@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Passwortstärke prüfen",
       "description": "Schätzt, wie viele Versuche nötig wären, um ein Passwort zu knacken: häufige Passwörter, Wörter, Tastaturmuster, Daten und Knackzeiten. Es wird nichts gesendet. Alles in Ihrem Browser."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Fiktive Testdaten generieren",
+      "description": "Namen, E-Mails, Adressen, Zahlen, Daten, UUIDs und mehr als JSON, CSV oder SQL INSERT. Reproduzierbar mit einem Seed und sicher: E-Mails und Telefonnummern nutzen reservierte Bereiche. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Brauchen Sie ein starkes Passwort?",
       "link": "Mit Createpass erzeugen"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Spalten",
+      "reset": "Zurücksetzen",
+      "add": "Spalte hinzufügen",
+      "up": "Nach oben",
+      "down": "Nach unten",
+      "name": "Spaltenname",
+      "type": "Datentyp",
+      "blank": "% leer",
+      "blankHint": "Anteil der Zellen, die leer bleiben (null)",
+      "remove": "Spalte entfernen"
+    },
+    "groups": {
+      "person": "Person",
+      "address": "Adresse und Firma",
+      "numbers": "Zahlen und Daten",
+      "other": "Sonstiges"
+    },
+    "types": {
+      "rowNumber": "Zeilennummer",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "fullName": "Vollständiger Name",
+      "email": "E-Mail",
+      "username": "Benutzername",
+      "phone": "Telefon",
+      "street": "Straße und Hausnummer",
+      "city": "Stadt",
+      "postalCode": "Postleitzahl",
+      "country": "Land",
+      "company": "Firma",
+      "integer": "Ganzzahl",
+      "decimal": "Dezimalzahl",
+      "boolean": "Boolescher Wert",
+      "date": "Datum",
+      "datetime": "Datum und Uhrzeit",
+      "uuid": "UUID",
+      "hexColor": "Hex-Farbe",
+      "ipv4": "IPv4-Adresse",
+      "sentence": "Lorem-ipsum-Satz",
+      "list": "Aus einer Liste wählen"
+    },
+    "options": {
+      "start": "Beginnen bei",
+      "min": "Min.",
+      "max": "Max.",
+      "decimals": "Dezimalstellen",
+      "from": "Von",
+      "to": "Bis",
+      "utc": "Zeiten in UTC.",
+      "values": "Werte, einer pro Zeile",
+      "valuesPlaceholder": "Bronze\nSilber\nGold"
+    },
+    "settings": {
+      "rows": "Zeilen",
+      "seed": "Seed",
+      "reroll": "Zufälliger Seed",
+      "region": "Namen und Orte",
+      "hint": "Bis zu {max} Zeilen. Gleicher Seed und gleiche Spalten ergeben immer dieselben Daten."
+    },
+    "regions": {
+      "es": "Spanien",
+      "en": "Vereinigte Staaten"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Trennzeichen",
+      "comma": "Komma (,)",
+      "semicolon": "Semikolon (;)",
+      "tab": "Tabulator"
+    },
+    "sql": {
+      "table": "Tabellenname",
+      "dialect": "Dialekt",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Ergebnis",
+      "copy": "Kopieren",
+      "copied": "Kopiert!",
+      "download": "Herunterladen",
+      "generating": "Wird erzeugt…",
+      "preview": "Vorschau der ersten {shown} von {total} Zeilen. Kopieren und Herunterladen enthalten alle.",
+      "downloadOnly": "Mehr als {limit} Zeilen: Laden Sie die Datei herunter, statt sie zu kopieren."
+    },
+    "errors": {
+      "noColumns": "Fügen Sie mindestens eine Spalte hinzu.",
+      "emptyList": "Spalte {column}: Fügen Sie der Liste mindestens einen Wert hinzu.",
+      "badDates": "Spalte {column}: Wählen Sie ein gültiges Start- und Enddatum.",
+      "clipboard": "Kopieren in die Zwischenablage fehlgeschlagen.",
+      "generate": "Die Datei konnte nicht erzeugt werden. Versuchen Sie es mit weniger Zeilen."
+    },
+    "safety": {
+      "title": "Sicher zu verwenden und zu teilen",
+      "email": "E-Mails verwenden nur example.com, example.org und example.net, für Dokumentation reservierte Domains (RFC 2606).",
+      "phone": "Telefonnummern verwenden nur 555-0100 bis 555-0199, den in Nordamerika für Fiktion reservierten Bereich. Spanien hat keinen solchen Bereich, daher nutzen ihn auch die spanischen Daten.",
+      "ip": "IP-Adressen stammen aus den für Dokumentation reservierten Bereichen (RFC 5737).",
+      "names": "Namen, Straßen und Firmen sind zufällige Kombinationen: Jede Übereinstimmung mit einer realen Person oder Firma ist Zufall."
     }
   },
   "dropzone": {

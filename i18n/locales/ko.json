@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "비밀번호 강도 확인",
       "description": "비밀번호를 알아내는 데 필요한 추측 횟수를 추정합니다: 흔한 비밀번호, 단어, 키보드 패턴, 날짜, 해독 시간. 아무것도 전송되지 않습니다. 모두 브라우저에서 처리됩니다."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "가짜 테스트 데이터 생성",
+      "description": "이름, 이메일, 주소, 숫자, 날짜, UUID 등을 JSON, CSV 또는 SQL INSERT로 생성합니다. 시드로 재현할 수 있고 안전합니다: 이메일과 전화번호는 예약된 범위를 사용합니다. 모두 브라우저에서 처리됩니다."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "강력한 비밀번호가 필요하신가요?",
       "link": "Createpass로 생성하기"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "열",
+      "reset": "초기화",
+      "add": "열 추가",
+      "up": "위로 이동",
+      "down": "아래로 이동",
+      "name": "열 이름",
+      "type": "데이터 유형",
+      "blank": "% 비어 있음",
+      "blankHint": "비워 둘(null) 셀의 비율",
+      "remove": "열 삭제"
+    },
+    "groups": {
+      "person": "인물",
+      "address": "주소와 회사",
+      "numbers": "숫자와 날짜",
+      "other": "기타"
+    },
+    "types": {
+      "rowNumber": "행 번호",
+      "firstName": "이름",
+      "lastName": "성",
+      "fullName": "전체 이름",
+      "email": "이메일",
+      "username": "사용자명",
+      "phone": "전화번호",
+      "street": "도로명 주소",
+      "city": "도시",
+      "postalCode": "우편번호",
+      "country": "국가",
+      "company": "회사",
+      "integer": "정수",
+      "decimal": "소수",
+      "boolean": "불리언",
+      "date": "날짜",
+      "datetime": "날짜와 시간",
+      "uuid": "UUID",
+      "hexColor": "16진수 색상",
+      "ipv4": "IPv4 주소",
+      "sentence": "Lorem ipsum 문장",
+      "list": "목록에서 선택"
+    },
+    "options": {
+      "start": "시작 값",
+      "min": "최소",
+      "max": "최대",
+      "decimals": "소수 자릿수",
+      "from": "시작",
+      "to": "끝",
+      "utc": "시간은 UTC 기준입니다.",
+      "values": "값, 한 줄에 하나씩",
+      "valuesPlaceholder": "브론즈\n실버\n골드"
+    },
+    "settings": {
+      "rows": "행 수",
+      "seed": "시드",
+      "reroll": "무작위 시드",
+      "region": "이름과 장소",
+      "hint": "최대 {max}행. 같은 시드와 열은 항상 같은 데이터를 만듭니다."
+    },
+    "regions": {
+      "es": "스페인",
+      "en": "미국"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "구분자",
+      "comma": "쉼표 (,)",
+      "semicolon": "세미콜론 (;)",
+      "tab": "탭"
+    },
+    "sql": {
+      "table": "테이블 이름",
+      "dialect": "SQL 방언",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "결과",
+      "copy": "복사",
+      "copied": "복사되었습니다!",
+      "download": "다운로드",
+      "generating": "생성 중…",
+      "preview": "전체 {total}행 중 처음 {shown}행 미리보기입니다. 복사와 다운로드에는 모두 포함됩니다.",
+      "downloadOnly": "{limit}행을 넘습니다. 복사하는 대신 파일을 다운로드하세요."
+    },
+    "errors": {
+      "noColumns": "열을 하나 이상 추가하세요.",
+      "emptyList": "{column} 열: 목록에 값을 하나 이상 추가하세요.",
+      "badDates": "{column} 열: 올바른 시작일과 종료일을 선택하세요.",
+      "clipboard": "클립보드에 복사하지 못했습니다.",
+      "generate": "파일을 생성하지 못했습니다. 행 수를 줄여 보세요."
+    },
+    "safety": {
+      "title": "안심하고 사용하고 공유하세요",
+      "email": "이메일은 문서용으로 예약된 도메인인 example.com, example.org, example.net만 사용합니다(RFC 2606).",
+      "phone": "전화번호는 북미에서 픽션용으로 예약된 555-0100~555-0199 범위만 사용합니다. 스페인에는 이런 범위가 없어서 스페인 데이터도 이 범위를 사용합니다.",
+      "ip": "IP 주소는 문서용으로 예약된 범위에서 가져옵니다(RFC 5737).",
+      "names": "이름, 거리, 회사는 무작위 조합입니다. 실제 인물이나 회사와 일치하더라도 우연입니다."
     }
   },
   "dropzone": {

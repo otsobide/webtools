@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Kontrola síly hesla",
       "description": "Odhadne, kolik pokusů by bylo potřeba k prolomení hesla: běžná hesla, slova, vzory na klávesnici, data a časy prolomení. Nic se nikam neodesílá. Vše ve vašem prohlížeči."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Generování fiktivních testovacích dat",
+      "description": "Jména, e-maily, adresy, čísla, data, UUID a další jako JSON, CSV nebo SQL INSERT. Reprodukovatelné pomocí seedu a bezpečné: e-maily a telefony používají vyhrazené rozsahy. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Potřebujete silné heslo?",
       "link": "Vygenerujte ho v Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Sloupce",
+      "reset": "Obnovit",
+      "add": "Přidat sloupec",
+      "up": "Posunout nahoru",
+      "down": "Posunout dolů",
+      "name": "Název sloupce",
+      "type": "Datový typ",
+      "blank": "% prázdných",
+      "blankHint": "Procento buněk ponechaných prázdných (null)",
+      "remove": "Odebrat sloupec"
+    },
+    "groups": {
+      "person": "Osoba",
+      "address": "Adresa a firma",
+      "numbers": "Čísla a data",
+      "other": "Ostatní"
+    },
+    "types": {
+      "rowNumber": "Číslo řádku",
+      "firstName": "Křestní jméno",
+      "lastName": "Příjmení",
+      "fullName": "Celé jméno",
+      "email": "E-mail",
+      "username": "Uživatelské jméno",
+      "phone": "Telefon",
+      "street": "Ulice a číslo",
+      "city": "Město",
+      "postalCode": "PSČ",
+      "country": "Země",
+      "company": "Firma",
+      "integer": "Celé číslo",
+      "decimal": "Desetinné číslo",
+      "boolean": "Logická hodnota",
+      "date": "Datum",
+      "datetime": "Datum a čas",
+      "uuid": "UUID",
+      "hexColor": "Hex barva",
+      "ipv4": "Adresa IPv4",
+      "sentence": "Věta lorem ipsum",
+      "list": "Výběr ze seznamu"
+    },
+    "options": {
+      "start": "Začít od",
+      "min": "Min.",
+      "max": "Max.",
+      "decimals": "Desetinná místa",
+      "from": "Od",
+      "to": "Do",
+      "utc": "Časy v UTC.",
+      "values": "Hodnoty, jedna na řádek",
+      "valuesPlaceholder": "Bronz\nStříbro\nZlato"
+    },
+    "settings": {
+      "rows": "Řádky",
+      "seed": "Seed",
+      "reroll": "Náhodný seed",
+      "region": "Jména a místa",
+      "hint": "Až {max} řádků. Stejný seed a sloupce dají vždy stejná data."
+    },
+    "regions": {
+      "es": "Španělsko",
+      "en": "Spojené státy"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Oddělovač",
+      "comma": "Čárka (,)",
+      "semicolon": "Středník (;)",
+      "tab": "Tabulátor"
+    },
+    "sql": {
+      "table": "Název tabulky",
+      "dialect": "Dialekt",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Výstup",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!",
+      "download": "Stáhnout",
+      "generating": "Generuji…",
+      "preview": "Náhled prvních {shown} z {total} řádků. Kopírování i stažení obsahují všechny.",
+      "downloadOnly": "Více než {limit} řádků: místo kopírování soubor stáhněte."
+    },
+    "errors": {
+      "noColumns": "Přidejte alespoň jeden sloupec.",
+      "emptyList": "Sloupec {column}: přidejte do seznamu alespoň jednu hodnotu.",
+      "badDates": "Sloupec {column}: zvolte platné počáteční a koncové datum.",
+      "clipboard": "Nepodařilo se zkopírovat do schránky.",
+      "generate": "Soubor se nepodařilo vygenerovat. Zkuste méně řádků."
+    },
+    "safety": {
+      "title": "Bezpečné k použití i sdílení",
+      "email": "E-maily používají jen example.com, example.org a example.net, domény vyhrazené pro dokumentaci (RFC 2606).",
+      "phone": "Telefonní čísla používají jen 555-0100 až 555-0199, rozsah vyhrazený v Severní Americe pro fikci. Španělsko takový rozsah nemá, proto ho používají i španělská data.",
+      "ip": "IP adresy pocházejí z rozsahů vyhrazených pro dokumentaci (RFC 5737).",
+      "names": "Jména, ulice a firmy jsou náhodné kombinace: jakákoli shoda se skutečnou osobou nebo firmou je čistě náhodná."
     }
   },
   "dropzone": {

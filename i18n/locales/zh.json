@@ -255,6 +255,11 @@
       "name": "Checkpass",
       "tagline": "检查密码强度",
       "description": "估算破解一个密码需要多少次猜测：常见密码、单词、键盘模式、日期以及破解时间。不会发送任何内容。所有处理都在您的浏览器中完成。"
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "生成虚构测试数据",
+      "description": "以 JSON、CSV 或 SQL INSERT 格式生成姓名、邮箱、地址、数字、日期、UUID 等。可用种子复现，并且安全：邮箱和电话号码使用保留范围。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -2064,6 +2069,115 @@
     "createpass": {
       "lead": "需要一个强密码？",
       "link": "用 Createpass 生成"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "列",
+      "reset": "重置",
+      "add": "添加列",
+      "up": "上移",
+      "down": "下移",
+      "name": "列名",
+      "type": "数据类型",
+      "blank": "% 为空",
+      "blankHint": "留空（null）的单元格百分比",
+      "remove": "删除列"
+    },
+    "groups": {
+      "person": "人物",
+      "address": "地址和公司",
+      "numbers": "数字和日期",
+      "other": "其他"
+    },
+    "types": {
+      "rowNumber": "行号",
+      "firstName": "名",
+      "lastName": "姓",
+      "fullName": "全名",
+      "email": "邮箱",
+      "username": "用户名",
+      "phone": "电话",
+      "street": "街道地址",
+      "city": "城市",
+      "postalCode": "邮政编码",
+      "country": "国家",
+      "company": "公司",
+      "integer": "整数",
+      "decimal": "小数",
+      "boolean": "布尔值",
+      "date": "日期",
+      "datetime": "日期和时间",
+      "uuid": "UUID",
+      "hexColor": "十六进制颜色",
+      "ipv4": "IPv4 地址",
+      "sentence": "Lorem ipsum 句子",
+      "list": "从列表中选择"
+    },
+    "options": {
+      "start": "起始值",
+      "min": "最小值",
+      "max": "最大值",
+      "decimals": "小数位数",
+      "from": "从",
+      "to": "到",
+      "utc": "时间为 UTC。",
+      "values": "取值，每行一个",
+      "valuesPlaceholder": "青铜\n白银\n黄金"
+    },
+    "settings": {
+      "rows": "行数",
+      "seed": "种子",
+      "reroll": "随机种子",
+      "region": "姓名和地点",
+      "hint": "最多 {max} 行。相同的种子和列总是生成相同的数据。"
+    },
+    "regions": {
+      "es": "西班牙",
+      "en": "美国"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "分隔符",
+      "comma": "逗号 (,)",
+      "semicolon": "分号 (;)",
+      "tab": "制表符"
+    },
+    "sql": {
+      "table": "表名",
+      "dialect": "SQL 方言",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "输出",
+      "copy": "复制",
+      "copied": "已复制！",
+      "download": "下载",
+      "generating": "正在生成…",
+      "preview": "预览 {total} 行中的前 {shown} 行。复制和下载包含全部行。",
+      "downloadOnly": "超过 {limit} 行：请下载文件，而不是复制。"
+    },
+    "errors": {
+      "noColumns": "请至少添加一列。",
+      "emptyList": "列 {column}：请在列表中至少添加一个值。",
+      "badDates": "列 {column}：请选择有效的开始和结束日期。",
+      "clipboard": "无法复制到剪贴板。",
+      "generate": "无法生成文件。请尝试减少行数。"
+    },
+    "safety": {
+      "title": "可放心使用和分享",
+      "email": "邮箱只使用 example.com、example.org 和 example.net，这些是为文档保留的域名（RFC 2606）。",
+      "phone": "电话号码只使用 555-0100 至 555-0199，这是北美为虚构作品保留的号段。西班牙没有类似号段，因此西班牙数据也使用它。",
+      "ip": "IP 地址来自为文档保留的地址段（RFC 5737）。",
+      "names": "姓名、街道和公司都是随机组合：与真实人物或公司的任何雷同纯属巧合。"
     }
   },
   "dropzone": {

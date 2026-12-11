@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Wachtwoordsterkte controleren",
       "description": "Schat hoeveel pogingen nodig zijn om een wachtwoord te kraken: veelgebruikte wachtwoorden, woorden, toetsenbordpatronen, datums en kraaktijden. Er wordt niets verzonden. Alles in uw browser."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Nep-testgegevens genereren",
+      "description": "Namen, e-mails, adressen, getallen, datums, UUID's en meer als JSON, CSV of SQL INSERT. Reproduceerbaar met een seed en veilig: e-mails en telefoonnummers gebruiken gereserveerde reeksen. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Een sterk wachtwoord nodig?",
       "link": "Maak er een met Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Kolommen",
+      "reset": "Herstellen",
+      "add": "Kolom toevoegen",
+      "up": "Omhoog",
+      "down": "Omlaag",
+      "name": "Kolomnaam",
+      "type": "Gegevenstype",
+      "blank": "% leeg",
+      "blankHint": "Percentage cellen dat leeg blijft (null)",
+      "remove": "Kolom verwijderen"
+    },
+    "groups": {
+      "person": "Persoon",
+      "address": "Adres en bedrijf",
+      "numbers": "Getallen en datums",
+      "other": "Overig"
+    },
+    "types": {
+      "rowNumber": "Rijnummer",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "fullName": "Volledige naam",
+      "email": "E-mail",
+      "username": "Gebruikersnaam",
+      "phone": "Telefoon",
+      "street": "Straat en huisnummer",
+      "city": "Plaats",
+      "postalCode": "Postcode",
+      "country": "Land",
+      "company": "Bedrijf",
+      "integer": "Geheel getal",
+      "decimal": "Decimaal getal",
+      "boolean": "Booleaans",
+      "date": "Datum",
+      "datetime": "Datum en tijd",
+      "uuid": "UUID",
+      "hexColor": "Hexkleur",
+      "ipv4": "IPv4-adres",
+      "sentence": "Lorem-ipsumzin",
+      "list": "Kiezen uit een lijst"
+    },
+    "options": {
+      "start": "Beginnen bij",
+      "min": "Min.",
+      "max": "Max.",
+      "decimals": "Decimalen",
+      "from": "Van",
+      "to": "Tot",
+      "utc": "Tijden in UTC.",
+      "values": "Waarden, één per regel",
+      "valuesPlaceholder": "Brons\nZilver\nGoud"
+    },
+    "settings": {
+      "rows": "Rijen",
+      "seed": "Seed",
+      "reroll": "Willekeurige seed",
+      "region": "Namen en plaatsen",
+      "hint": "Tot {max} rijen. Dezelfde seed en kolommen geven altijd dezelfde gegevens."
+    },
+    "regions": {
+      "es": "Spanje",
+      "en": "Verenigde Staten"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Scheidingsteken",
+      "comma": "Komma (,)",
+      "semicolon": "Puntkomma (;)",
+      "tab": "Tab"
+    },
+    "sql": {
+      "table": "Tabelnaam",
+      "dialect": "Dialect",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Resultaat",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!",
+      "download": "Downloaden",
+      "generating": "Bezig met genereren…",
+      "preview": "Voorbeeld van de eerste {shown} van {total} rijen. Kopiëren en downloaden bevatten ze allemaal.",
+      "downloadOnly": "Meer dan {limit} rijen: download het bestand in plaats van het te kopiëren."
+    },
+    "errors": {
+      "noColumns": "Voeg minstens één kolom toe.",
+      "emptyList": "Kolom {column}: voeg minstens één waarde aan de lijst toe.",
+      "badDates": "Kolom {column}: kies een geldige begin- en einddatum.",
+      "clipboard": "Kopiëren naar het klembord is mislukt.",
+      "generate": "Het bestand kon niet worden gegenereerd. Probeer het met minder rijen."
+    },
+    "safety": {
+      "title": "Veilig om te gebruiken en te delen",
+      "email": "E-mails gebruiken alleen example.com, example.org en example.net, domeinen die zijn gereserveerd voor documentatie (RFC 2606).",
+      "phone": "Telefoonnummers gebruiken alleen 555-0100 tot 555-0199, de reeks die in Noord-Amerika voor fictie is gereserveerd. Spanje heeft zo'n reeks niet, dus de Spaanse gegevens gebruiken die ook.",
+      "ip": "IP-adressen komen uit de reeksen die zijn gereserveerd voor documentatie (RFC 5737).",
+      "names": "Namen, straten en bedrijven zijn willekeurige combinaties: elke overeenkomst met een echte persoon of een echt bedrijf berust op toeval."
     }
   },
   "dropzone": {

@@ -255,6 +255,11 @@
       "name": "Checkpass",
       "tagline": "Verifique a força de uma senha",
       "description": "Estima quantas tentativas seriam necessárias para quebrar uma senha: senhas comuns, palavras, padrões de teclado, datas e tempos de quebra. Nada é enviado. Tudo no seu navegador."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Gere dados de teste fictícios",
+      "description": "Nomes, emails, endereços, números, datas, UUIDs e mais em JSON, CSV ou SQL INSERT. Reproduzíveis com um seed e seguros: emails e telefones usam faixas reservadas. Tudo no seu navegador."
     }
   },
   "gradienty": {
@@ -2064,6 +2069,115 @@
     "createpass": {
       "lead": "Precisa de uma senha forte?",
       "link": "Gere uma com o Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Colunas",
+      "reset": "Redefinir",
+      "add": "Adicionar coluna",
+      "up": "Mover para cima",
+      "down": "Mover para baixo",
+      "name": "Nome da coluna",
+      "type": "Tipo de dado",
+      "blank": "% vazio",
+      "blankHint": "Porcentagem de células deixadas vazias (null)",
+      "remove": "Remover coluna"
+    },
+    "groups": {
+      "person": "Pessoa",
+      "address": "Endereço e empresa",
+      "numbers": "Números e datas",
+      "other": "Outros"
+    },
+    "types": {
+      "rowNumber": "Número da linha",
+      "firstName": "Nome",
+      "lastName": "Sobrenome",
+      "fullName": "Nome completo",
+      "email": "Email",
+      "username": "Nome de usuário",
+      "phone": "Telefone",
+      "street": "Endereço",
+      "city": "Cidade",
+      "postalCode": "Código postal",
+      "country": "País",
+      "company": "Empresa",
+      "integer": "Número inteiro",
+      "decimal": "Número decimal",
+      "boolean": "Booleano",
+      "date": "Data",
+      "datetime": "Data e hora",
+      "uuid": "UUID",
+      "hexColor": "Cor hexadecimal",
+      "ipv4": "Endereço IPv4",
+      "sentence": "Frase lorem ipsum",
+      "list": "Escolher de uma lista"
+    },
+    "options": {
+      "start": "Começar em",
+      "min": "Mín.",
+      "max": "Máx.",
+      "decimals": "Casas decimais",
+      "from": "De",
+      "to": "Até",
+      "utc": "Horários em UTC.",
+      "values": "Valores, um por linha",
+      "valuesPlaceholder": "Bronze\nPrata\nOuro"
+    },
+    "settings": {
+      "rows": "Linhas",
+      "seed": "Seed",
+      "reroll": "Seed aleatório",
+      "region": "Nomes e lugares",
+      "hint": "Até {max} linhas. O mesmo seed e as mesmas colunas geram sempre os mesmos dados."
+    },
+    "regions": {
+      "es": "Espanha",
+      "en": "Estados Unidos"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Delimitador",
+      "comma": "Vírgula (,)",
+      "semicolon": "Ponto e vírgula (;)",
+      "tab": "Tabulação"
+    },
+    "sql": {
+      "table": "Nome da tabela",
+      "dialect": "Dialeto",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Resultado",
+      "copy": "Copiar",
+      "copied": "Copiado!",
+      "download": "Baixar",
+      "generating": "Gerando…",
+      "preview": "Prévia das primeiras {shown} de {total} linhas. Copiar e baixar incluem todas.",
+      "downloadOnly": "Mais de {limit} linhas: baixe o arquivo em vez de copiá-lo."
+    },
+    "errors": {
+      "noColumns": "Adicione pelo menos uma coluna.",
+      "emptyList": "Coluna {column}: adicione pelo menos um valor à lista.",
+      "badDates": "Coluna {column}: escolha datas de início e fim válidas.",
+      "clipboard": "Não foi possível copiar para a área de transferência.",
+      "generate": "Não foi possível gerar o arquivo. Tente com menos linhas."
+    },
+    "safety": {
+      "title": "Seguros para usar e compartilhar",
+      "email": "Os emails usam apenas example.com, example.org e example.net, domínios reservados para documentação (RFC 2606).",
+      "phone": "Os telefones usam apenas a faixa de 555-0100 a 555-0199, reservada para ficção na América do Norte. A Espanha não tem uma faixa assim, então os dados espanhóis também a usam.",
+      "ip": "Os endereços IP vêm das faixas reservadas para documentação (RFC 5737).",
+      "names": "Nomes, ruas e empresas são combinações aleatórias: qualquer semelhança com uma pessoa ou empresa real é coincidência."
     }
   },
   "dropzone": {

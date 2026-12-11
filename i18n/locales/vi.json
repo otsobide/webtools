@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Kiểm tra độ mạnh của mật khẩu",
       "description": "Ước tính cần bao nhiêu lần đoán để bẻ khóa một mật khẩu: mật khẩu phổ biến, từ ngữ, mẫu bàn phím, ngày tháng và thời gian bẻ khóa. Không gửi bất cứ thứ gì. Tất cả trong trình duyệt của bạn."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Tạo dữ liệu thử nghiệm giả",
+      "description": "Tên, email, địa chỉ, số, ngày tháng, UUID và hơn thế nữa dưới dạng JSON, CSV hoặc SQL INSERT. Tái tạo được bằng seed và an toàn: email và số điện thoại dùng các dải được dành riêng. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Cần một mật khẩu mạnh?",
       "link": "Tạo bằng Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Cột",
+      "reset": "Đặt lại",
+      "add": "Thêm cột",
+      "up": "Di chuyển lên",
+      "down": "Di chuyển xuống",
+      "name": "Tên cột",
+      "type": "Kiểu dữ liệu",
+      "blank": "% trống",
+      "blankHint": "Tỷ lệ ô để trống (null)",
+      "remove": "Xóa cột"
+    },
+    "groups": {
+      "person": "Người",
+      "address": "Địa chỉ và công ty",
+      "numbers": "Số và ngày tháng",
+      "other": "Khác"
+    },
+    "types": {
+      "rowNumber": "Số thứ tự dòng",
+      "firstName": "Tên",
+      "lastName": "Họ",
+      "fullName": "Họ và tên",
+      "email": "Email",
+      "username": "Tên người dùng",
+      "phone": "Điện thoại",
+      "street": "Địa chỉ đường phố",
+      "city": "Thành phố",
+      "postalCode": "Mã bưu chính",
+      "country": "Quốc gia",
+      "company": "Công ty",
+      "integer": "Số nguyên",
+      "decimal": "Số thập phân",
+      "boolean": "Boolean",
+      "date": "Ngày",
+      "datetime": "Ngày và giờ",
+      "uuid": "UUID",
+      "hexColor": "Màu hex",
+      "ipv4": "Địa chỉ IPv4",
+      "sentence": "Câu lorem ipsum",
+      "list": "Chọn từ danh sách"
+    },
+    "options": {
+      "start": "Bắt đầu từ",
+      "min": "Tối thiểu",
+      "max": "Tối đa",
+      "decimals": "Chữ số thập phân",
+      "from": "Từ",
+      "to": "Đến",
+      "utc": "Giờ theo UTC.",
+      "values": "Giá trị, mỗi dòng một giá trị",
+      "valuesPlaceholder": "Đồng\nBạc\nVàng"
+    },
+    "settings": {
+      "rows": "Số dòng",
+      "seed": "Seed",
+      "reroll": "Seed ngẫu nhiên",
+      "region": "Tên và địa danh",
+      "hint": "Tối đa {max} dòng. Cùng seed và cùng cột luôn cho ra cùng dữ liệu."
+    },
+    "regions": {
+      "es": "Tây Ban Nha",
+      "en": "Hoa Kỳ"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Dấu phân cách",
+      "comma": "Dấu phẩy (,)",
+      "semicolon": "Dấu chấm phẩy (;)",
+      "tab": "Tab"
+    },
+    "sql": {
+      "table": "Tên bảng",
+      "dialect": "Phương ngữ SQL",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Kết quả",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!",
+      "download": "Tải về",
+      "generating": "Đang tạo…",
+      "preview": "Xem trước {shown} dòng đầu trong tổng số {total} dòng. Sao chép và tải về bao gồm tất cả.",
+      "downloadOnly": "Hơn {limit} dòng: hãy tải tệp về thay vì sao chép."
+    },
+    "errors": {
+      "noColumns": "Thêm ít nhất một cột.",
+      "emptyList": "Cột {column}: thêm ít nhất một giá trị vào danh sách.",
+      "badDates": "Cột {column}: chọn ngày bắt đầu và kết thúc hợp lệ.",
+      "clipboard": "Không thể sao chép vào bộ nhớ tạm.",
+      "generate": "Không thể tạo tệp. Hãy thử với ít dòng hơn."
+    },
+    "safety": {
+      "title": "An toàn để dùng và chia sẻ",
+      "email": "Email chỉ dùng example.com, example.org và example.net, các tên miền dành riêng cho tài liệu (RFC 2606).",
+      "phone": "Số điện thoại chỉ dùng dải 555-0100 đến 555-0199, dải dành riêng cho hư cấu ở Bắc Mỹ. Tây Ban Nha không có dải như vậy nên dữ liệu Tây Ban Nha cũng dùng dải này.",
+      "ip": "Địa chỉ IP lấy từ các dải dành riêng cho tài liệu (RFC 5737).",
+      "names": "Tên, đường phố và công ty là các tổ hợp ngẫu nhiên: mọi sự trùng khớp với người hoặc công ty thật đều là tình cờ."
     }
   },
   "dropzone": {

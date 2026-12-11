@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Parola gücünü kontrol et",
       "description": "Bir parolayı kırmak için kaç tahmin gerektiğini tahmin eder: yaygın parolalar, kelimeler, klavye desenleri, tarihler ve kırılma süreleri. Hiçbir şey gönderilmez. Hepsi tarayıcınızda."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Sahte test verisi oluştur",
+      "description": "İsimler, e-postalar, adresler, sayılar, tarihler, UUID'ler ve daha fazlası; JSON, CSV veya SQL INSERT olarak. Bir tohumla yeniden üretilebilir ve güvenli: e-postalar ve telefonlar ayrılmış aralıkları kullanır. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Güçlü bir parolaya mı ihtiyacınız var?",
       "link": "Createpass ile oluşturun"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Sütunlar",
+      "reset": "Sıfırla",
+      "add": "Sütun ekle",
+      "up": "Yukarı taşı",
+      "down": "Aşağı taşı",
+      "name": "Sütun adı",
+      "type": "Veri türü",
+      "blank": "% boş",
+      "blankHint": "Boş (null) bırakılacak hücrelerin yüzdesi",
+      "remove": "Sütunu kaldır"
+    },
+    "groups": {
+      "person": "Kişi",
+      "address": "Adres ve şirket",
+      "numbers": "Sayılar ve tarihler",
+      "other": "Diğer"
+    },
+    "types": {
+      "rowNumber": "Satır numarası",
+      "firstName": "Ad",
+      "lastName": "Soyadı",
+      "fullName": "Ad soyad",
+      "email": "E-posta",
+      "username": "Kullanıcı adı",
+      "phone": "Telefon",
+      "street": "Sokak adresi",
+      "city": "Şehir",
+      "postalCode": "Posta kodu",
+      "country": "Ülke",
+      "company": "Şirket",
+      "integer": "Tam sayı",
+      "decimal": "Ondalık sayı",
+      "boolean": "Mantıksal değer",
+      "date": "Tarih",
+      "datetime": "Tarih ve saat",
+      "uuid": "UUID",
+      "hexColor": "Hex renk",
+      "ipv4": "IPv4 adresi",
+      "sentence": "Lorem ipsum cümlesi",
+      "list": "Listeden seç"
+    },
+    "options": {
+      "start": "Başlangıç",
+      "min": "En az",
+      "max": "En çok",
+      "decimals": "Ondalık basamak",
+      "from": "Başlangıç tarihi",
+      "to": "Bitiş tarihi",
+      "utc": "Saatler UTC'dir.",
+      "values": "Değerler, her satıra bir tane",
+      "valuesPlaceholder": "Bronz\nGümüş\nAltın"
+    },
+    "settings": {
+      "rows": "Satırlar",
+      "seed": "Tohum",
+      "reroll": "Rastgele tohum",
+      "region": "İsimler ve yerler",
+      "hint": "En fazla {max} satır. Aynı tohum ve sütunlar her zaman aynı veriyi üretir."
+    },
+    "regions": {
+      "es": "İspanya",
+      "en": "Amerika Birleşik Devletleri"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Ayırıcı",
+      "comma": "Virgül (,)",
+      "semicolon": "Noktalı virgül (;)",
+      "tab": "Sekme"
+    },
+    "sql": {
+      "table": "Tablo adı",
+      "dialect": "SQL lehçesi",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Sonuç",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!",
+      "download": "İndir",
+      "generating": "Oluşturuluyor…",
+      "preview": "Toplam {total} satırın ilk {shown} satırının önizlemesi. Kopyalama ve indirme hepsini içerir.",
+      "downloadOnly": "{limit} satırdan fazla: kopyalamak yerine dosyayı indirin."
+    },
+    "errors": {
+      "noColumns": "En az bir sütun ekleyin.",
+      "emptyList": "{column} sütunu: listeye en az bir değer ekleyin.",
+      "badDates": "{column} sütunu: geçerli bir başlangıç ve bitiş tarihi seçin.",
+      "clipboard": "Panoya kopyalanamadı.",
+      "generate": "Dosya oluşturulamadı. Daha az satırla deneyin."
+    },
+    "safety": {
+      "title": "Kullanmak ve paylaşmak güvenli",
+      "email": "E-postalar yalnızca belgeleme için ayrılmış example.com, example.org ve example.net alan adlarını kullanır (RFC 2606).",
+      "phone": "Telefon numaraları yalnızca Kuzey Amerika'da kurgu için ayrılmış 555-0100 ile 555-0199 aralığını kullanır. İspanya'da böyle bir aralık olmadığından İspanyol verileri de bunu kullanır.",
+      "ip": "IP adresleri belgeleme için ayrılmış aralıklardan gelir (RFC 5737).",
+      "names": "İsimler, sokaklar ve şirketler rastgele birleşimlerdir: gerçek bir kişi veya şirketle herhangi bir benzerlik tesadüftür."
     }
   },
   "dropzone": {

@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Comprueba la fortaleza de una contraseña",
       "description": "Estima cuántos intentos harían falta para descifrar una contraseña: contraseñas comunes, palabras, patrones de teclado, fechas y tiempos de ataque. No se envía nada. Todo en tu navegador."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Genera datos de prueba ficticios",
+      "description": "Nombres, emails, direcciones, números, fechas, UUID y más en JSON, CSV o SQL INSERT. Reproducibles con una semilla y seguros: los emails y teléfonos usan rangos reservados. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "¿Necesitas una contraseña segura?",
       "link": "Genérala con Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Columnas",
+      "reset": "Restablecer",
+      "add": "Añadir columna",
+      "up": "Subir",
+      "down": "Bajar",
+      "name": "Nombre de la columna",
+      "type": "Tipo de dato",
+      "blank": "% vacío",
+      "blankHint": "Porcentaje de celdas que quedan vacías (null)",
+      "remove": "Eliminar columna"
+    },
+    "groups": {
+      "person": "Persona",
+      "address": "Dirección y empresa",
+      "numbers": "Números y fechas",
+      "other": "Otros"
+    },
+    "types": {
+      "rowNumber": "Número de fila",
+      "firstName": "Nombre",
+      "lastName": "Apellidos",
+      "fullName": "Nombre completo",
+      "email": "Email",
+      "username": "Nombre de usuario",
+      "phone": "Teléfono",
+      "street": "Dirección",
+      "city": "Ciudad",
+      "postalCode": "Código postal",
+      "country": "País",
+      "company": "Empresa",
+      "integer": "Número entero",
+      "decimal": "Número decimal",
+      "boolean": "Booleano",
+      "date": "Fecha",
+      "datetime": "Fecha y hora",
+      "uuid": "UUID",
+      "hexColor": "Color hexadecimal",
+      "ipv4": "Dirección IPv4",
+      "sentence": "Frase lorem ipsum",
+      "list": "Elegir de una lista"
+    },
+    "options": {
+      "start": "Empezar en",
+      "min": "Mín.",
+      "max": "Máx.",
+      "decimals": "Decimales",
+      "from": "Desde",
+      "to": "Hasta",
+      "utc": "Horas en UTC.",
+      "values": "Valores, uno por línea",
+      "valuesPlaceholder": "Bronce\nPlata\nOro"
+    },
+    "settings": {
+      "rows": "Filas",
+      "seed": "Semilla",
+      "reroll": "Semilla aleatoria",
+      "region": "Nombres y lugares",
+      "hint": "Hasta {max} filas. La misma semilla y las mismas columnas dan siempre los mismos datos."
+    },
+    "regions": {
+      "es": "España",
+      "en": "Estados Unidos"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Delimitador",
+      "comma": "Coma (,)",
+      "semicolon": "Punto y coma (;)",
+      "tab": "Tabulador"
+    },
+    "sql": {
+      "table": "Nombre de la tabla",
+      "dialect": "Dialecto",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Resultado",
+      "copy": "Copiar",
+      "copied": "¡Copiado!",
+      "download": "Descargar",
+      "generating": "Generando…",
+      "preview": "Vista previa de las primeras {shown} de {total} filas. Al copiar o descargar se incluyen todas.",
+      "downloadOnly": "Más de {limit} filas: descarga el archivo en lugar de copiarlo."
+    },
+    "errors": {
+      "noColumns": "Añade al menos una columna.",
+      "emptyList": "Columna {column}: añade al menos un valor a la lista.",
+      "badDates": "Columna {column}: elige una fecha de inicio y de fin válidas.",
+      "clipboard": "No se pudo copiar al portapapeles.",
+      "generate": "No se pudo generar el archivo. Prueba con menos filas."
+    },
+    "safety": {
+      "title": "Datos seguros para usar y compartir",
+      "email": "Los emails solo usan example.com, example.org y example.net, dominios reservados para documentación (RFC 2606).",
+      "phone": "Los teléfonos solo usan del 555-0100 al 555-0199, el rango reservado para ficción en Norteamérica. España no tiene un rango así, por lo que los datos españoles también lo usan.",
+      "ip": "Las direcciones IP salen de los rangos reservados para documentación (RFC 5737).",
+      "names": "Los nombres, calles y empresas son combinaciones al azar: cualquier coincidencia con una persona o empresa real es casual."
     }
   },
   "dropzone": {

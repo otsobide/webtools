@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Tarkista salasanan vahvuus",
       "description": "Arvioi, montako arvausta salasanan murtaminen vaatisi: yleiset salasanat, sanat, näppäimistökuviot, päivämäärät ja murtoajat. Mitään ei lähetetä. Kaikki selaimessasi."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Luo kuvitteellista testidataa",
+      "description": "Nimiä, sähköposteja, osoitteita, numeroita, päivämääriä, UUID-tunnisteita ja muuta JSON-, CSV- tai SQL INSERT -muodossa. Toistettavissa siemenellä ja turvallista: sähköpostit ja puhelinnumerot käyttävät varattuja alueita. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Tarvitsetko vahvan salasanan?",
       "link": "Luo sellainen Createpassilla"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Sarakkeet",
+      "reset": "Palauta",
+      "add": "Lisää sarake",
+      "up": "Siirrä ylös",
+      "down": "Siirrä alas",
+      "name": "Sarakkeen nimi",
+      "type": "Tietotyyppi",
+      "blank": "% tyhjiä",
+      "blankHint": "Tyhjiksi (null) jätettävien solujen osuus",
+      "remove": "Poista sarake"
+    },
+    "groups": {
+      "person": "Henkilö",
+      "address": "Osoite ja yritys",
+      "numbers": "Numerot ja päivämäärät",
+      "other": "Muut"
+    },
+    "types": {
+      "rowNumber": "Rivinumero",
+      "firstName": "Etunimi",
+      "lastName": "Sukunimi",
+      "fullName": "Koko nimi",
+      "email": "Sähköposti",
+      "username": "Käyttäjänimi",
+      "phone": "Puhelin",
+      "street": "Katuosoite",
+      "city": "Kaupunki",
+      "postalCode": "Postinumero",
+      "country": "Maa",
+      "company": "Yritys",
+      "integer": "Kokonaisluku",
+      "decimal": "Desimaaliluku",
+      "boolean": "Totuusarvo",
+      "date": "Päivämäärä",
+      "datetime": "Päivämäärä ja aika",
+      "uuid": "UUID",
+      "hexColor": "Hex-väri",
+      "ipv4": "IPv4-osoite",
+      "sentence": "Lorem ipsum -lause",
+      "list": "Valinta listasta"
+    },
+    "options": {
+      "start": "Aloitusarvo",
+      "min": "Väh.",
+      "max": "Enint.",
+      "decimals": "Desimaalit",
+      "from": "Alkaen",
+      "to": "Asti",
+      "utc": "Ajat UTC-ajassa.",
+      "values": "Arvot, yksi per rivi",
+      "valuesPlaceholder": "Pronssi\nHopea\nKulta"
+    },
+    "settings": {
+      "rows": "Rivit",
+      "seed": "Siemen",
+      "reroll": "Satunnainen siemen",
+      "region": "Nimet ja paikat",
+      "hint": "Enintään {max} riviä. Sama siemen ja samat sarakkeet tuottavat aina samat tiedot."
+    },
+    "regions": {
+      "es": "Espanja",
+      "en": "Yhdysvallat"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Erotin",
+      "comma": "Pilkku (,)",
+      "semicolon": "Puolipiste (;)",
+      "tab": "Sarkain"
+    },
+    "sql": {
+      "table": "Taulun nimi",
+      "dialect": "SQL-murre",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Tulos",
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "download": "Lataa",
+      "generating": "Luodaan…",
+      "preview": "Esikatselu: ensimmäiset {shown} riviä, yhteensä {total}. Kopiointi ja lataus sisältävät kaikki.",
+      "downloadOnly": "Yli {limit} riviä: lataa tiedosto kopioinnin sijaan."
+    },
+    "errors": {
+      "noColumns": "Lisää vähintään yksi sarake.",
+      "emptyList": "Sarake {column}: lisää listaan vähintään yksi arvo.",
+      "badDates": "Sarake {column}: valitse kelvollinen alku- ja loppupäivä.",
+      "clipboard": "Leikepöydälle kopioiminen epäonnistui.",
+      "generate": "Tiedoston luominen epäonnistui. Kokeile pienemmällä rivimäärällä."
+    },
+    "safety": {
+      "title": "Turvallista käyttää ja jakaa",
+      "email": "Sähköpostit käyttävät vain verkkotunnuksia example.com, example.org ja example.net, jotka on varattu dokumentaatiota varten (RFC 2606).",
+      "phone": "Puhelinnumerot käyttävät vain aluetta 555-0100–555-0199, joka on Pohjois-Amerikassa varattu fiktiolle. Espanjassa ei ole vastaavaa aluetta, joten espanjalainen data käyttää samaa.",
+      "ip": "IP-osoitteet tulevat dokumentaatiota varten varatuista alueista (RFC 5737).",
+      "names": "Nimet, kadut ja yritykset ovat satunnaisia yhdistelmiä: kaikki yhtäläisyydet todellisiin henkilöihin tai yrityksiin ovat sattumaa."
     }
   },
   "dropzone": {

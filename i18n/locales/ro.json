@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Verifică puterea unei parole",
       "description": "Estimează câte încercări ar fi necesare pentru a sparge o parolă: parole comune, cuvinte, tipare de tastatură, date și timpi de spargere. Nu se trimite nimic. Totul în browserul tău."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Generează date de test fictive",
+      "description": "Nume, e-mailuri, adrese, numere, date, UUID-uri și altele în format JSON, CSV sau SQL INSERT. Reproductibile cu un seed și sigure: e-mailurile și telefoanele folosesc intervale rezervate. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Ai nevoie de o parolă puternică?",
       "link": "Generează una cu Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Coloane",
+      "reset": "Resetează",
+      "add": "Adaugă coloană",
+      "up": "Mută în sus",
+      "down": "Mută în jos",
+      "name": "Numele coloanei",
+      "type": "Tip de date",
+      "blank": "% goale",
+      "blankHint": "Procentul de celule lăsate goale (null)",
+      "remove": "Elimină coloana"
+    },
+    "groups": {
+      "person": "Persoană",
+      "address": "Adresă și companie",
+      "numbers": "Numere și date",
+      "other": "Altele"
+    },
+    "types": {
+      "rowNumber": "Număr de rând",
+      "firstName": "Prenume",
+      "lastName": "Nume de familie",
+      "fullName": "Nume complet",
+      "email": "E-mail",
+      "username": "Nume de utilizator",
+      "phone": "Telefon",
+      "street": "Stradă și număr",
+      "city": "Oraș",
+      "postalCode": "Cod poștal",
+      "country": "Țară",
+      "company": "Companie",
+      "integer": "Număr întreg",
+      "decimal": "Număr zecimal",
+      "boolean": "Boolean",
+      "date": "Dată",
+      "datetime": "Dată și oră",
+      "uuid": "UUID",
+      "hexColor": "Culoare hex",
+      "ipv4": "Adresă IPv4",
+      "sentence": "Propoziție lorem ipsum",
+      "list": "Alegere dintr-o listă"
+    },
+    "options": {
+      "start": "Începe de la",
+      "min": "Min.",
+      "max": "Max.",
+      "decimals": "Zecimale",
+      "from": "De la",
+      "to": "Până la",
+      "utc": "Ore în UTC.",
+      "values": "Valori, câte una pe rând",
+      "valuesPlaceholder": "Bronz\nArgint\nAur"
+    },
+    "settings": {
+      "rows": "Rânduri",
+      "seed": "Seed",
+      "reroll": "Seed aleatoriu",
+      "region": "Nume și locuri",
+      "hint": "Maximum {max} de rânduri. Același seed și aceleași coloane dau mereu aceleași date."
+    },
+    "regions": {
+      "es": "Spania",
+      "en": "Statele Unite"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Separator",
+      "comma": "Virgulă (,)",
+      "semicolon": "Punct și virgulă (;)",
+      "tab": "Tab"
+    },
+    "sql": {
+      "table": "Numele tabelului",
+      "dialect": "Dialect",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Rezultat",
+      "copy": "Copiază",
+      "copied": "Copiat!",
+      "download": "Descarcă",
+      "generating": "Se generează…",
+      "preview": "Previzualizare: primele {shown} de rânduri din {total}. Copierea și descărcarea le includ pe toate.",
+      "downloadOnly": "Peste {limit} de rânduri: descarcă fișierul în loc să-l copiezi."
+    },
+    "errors": {
+      "noColumns": "Adaugă cel puțin o coloană.",
+      "emptyList": "Coloana {column}: adaugă cel puțin o valoare în listă.",
+      "badDates": "Coloana {column}: alege o dată de început și una de sfârșit valide.",
+      "clipboard": "Nu s-a putut copia în clipboard.",
+      "generate": "Fișierul nu a putut fi generat. Încearcă cu mai puține rânduri."
+    },
+    "safety": {
+      "title": "Sigure de folosit și de distribuit",
+      "email": "E-mailurile folosesc doar example.com, example.org și example.net, domenii rezervate pentru documentație (RFC 2606).",
+      "phone": "Numerele de telefon folosesc doar intervalul 555-0100 – 555-0199, rezervat pentru ficțiune în America de Nord. Spania nu are un astfel de interval, așa că și datele spaniole îl folosesc.",
+      "ip": "Adresele IP provin din intervalele rezervate pentru documentație (RFC 5737).",
+      "names": "Numele, străzile și companiile sunt combinații aleatorii: orice asemănare cu o persoană sau o companie reală este o coincidență."
     }
   },
   "dropzone": {

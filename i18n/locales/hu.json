@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Jelszóerősség ellenőrzése",
       "description": "Megbecsli, hány próbálkozás kellene egy jelszó feltöréséhez: gyakori jelszavak, szavak, billentyűzetminták, dátumok és feltörési idők. Semmit nem küld el. Mindez az Ön böngészőjében."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Kitalált tesztadatok generálása",
+      "description": "Nevek, e-mailek, címek, számok, dátumok, UUID-k és más adatok JSON, CSV vagy SQL INSERT formátumban. Maggal reprodukálható és biztonságos: az e-mailek és telefonszámok fenntartott tartományokat használnak. Mindez az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Erős jelszóra van szüksége?",
       "link": "Készítsen egyet a Createpass segítségével"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Oszlopok",
+      "reset": "Visszaállítás",
+      "add": "Oszlop hozzáadása",
+      "up": "Feljebb",
+      "down": "Lejjebb",
+      "name": "Oszlopnév",
+      "type": "Adattípus",
+      "blank": "% üres",
+      "blankHint": "Az üresen (null) hagyott cellák aránya",
+      "remove": "Oszlop eltávolítása"
+    },
+    "groups": {
+      "person": "Személy",
+      "address": "Cím és cég",
+      "numbers": "Számok és dátumok",
+      "other": "Egyéb"
+    },
+    "types": {
+      "rowNumber": "Sorszám",
+      "firstName": "Utónév",
+      "lastName": "Vezetéknév",
+      "fullName": "Teljes név",
+      "email": "E-mail",
+      "username": "Felhasználónév",
+      "phone": "Telefon",
+      "street": "Utca, házszám",
+      "city": "Város",
+      "postalCode": "Irányítószám",
+      "country": "Ország",
+      "company": "Cég",
+      "integer": "Egész szám",
+      "decimal": "Tizedes szám",
+      "boolean": "Logikai érték",
+      "date": "Dátum",
+      "datetime": "Dátum és idő",
+      "uuid": "UUID",
+      "hexColor": "Hex szín",
+      "ipv4": "IPv4-cím",
+      "sentence": "Lorem ipsum mondat",
+      "list": "Választás listából"
+    },
+    "options": {
+      "start": "Kezdőérték",
+      "min": "Min.",
+      "max": "Max.",
+      "decimals": "Tizedesjegyek",
+      "from": "Ettől",
+      "to": "Eddig",
+      "utc": "Az idők UTC szerint.",
+      "values": "Értékek, soronként egy",
+      "valuesPlaceholder": "Bronz\nEzüst\nArany"
+    },
+    "settings": {
+      "rows": "Sorok",
+      "seed": "Mag",
+      "reroll": "Véletlen mag",
+      "region": "Nevek és helyek",
+      "hint": "Legfeljebb {max} sor. Ugyanaz a mag és ugyanazok az oszlopok mindig ugyanazokat az adatokat adják."
+    },
+    "regions": {
+      "es": "Spanyolország",
+      "en": "Egyesült Államok"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Elválasztó",
+      "comma": "Vessző (,)",
+      "semicolon": "Pontosvessző (;)",
+      "tab": "Tabulátor"
+    },
+    "sql": {
+      "table": "Táblanév",
+      "dialect": "Dialektus",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Eredmény",
+      "copy": "Másolás",
+      "copied": "Másolva!",
+      "download": "Letöltés",
+      "generating": "Generálás…",
+      "preview": "Előnézet: az első {shown} sor, összesen {total}. A másolás és a letöltés mindet tartalmazza.",
+      "downloadOnly": "Több mint {limit} sor: másolás helyett töltse le a fájlt."
+    },
+    "errors": {
+      "noColumns": "Adjon hozzá legalább egy oszlopot.",
+      "emptyList": "{column} oszlop: adjon legalább egy értéket a listához.",
+      "badDates": "{column} oszlop: válasszon érvényes kezdő- és záródátumot.",
+      "clipboard": "Nem sikerült a vágólapra másolni.",
+      "generate": "Nem sikerült létrehozni a fájlt. Próbálja kevesebb sorral."
+    },
+    "safety": {
+      "title": "Biztonságosan használható és megosztható",
+      "email": "Az e-mailek csak az example.com, example.org és example.net tartományt használják, amelyek dokumentációs célra vannak fenntartva (RFC 2606).",
+      "phone": "A telefonszámok csak az 555-0100–555-0199 tartományt használják, amelyet Észak-Amerikában fikciós célra tartanak fenn. Spanyolországban nincs ilyen tartomány, ezért a spanyol adatok is ezt használják.",
+      "ip": "Az IP-címek a dokumentációs célra fenntartott tartományokból származnak (RFC 5737).",
+      "names": "A nevek, utcák és cégek véletlenszerű kombinációk: a valós személyekkel vagy cégekkel való egyezés csak a véletlen műve."
     }
   },
   "dropzone": {

@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Periksa kekuatan kata sandi",
       "description": "Perkirakan berapa banyak tebakan yang dibutuhkan untuk membobol kata sandi: kata sandi umum, kata, pola keyboard, tanggal, dan waktu pembobolan. Tidak ada yang dikirim. Semua di peramban Anda."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Buat data uji fiktif",
+      "description": "Nama, email, alamat, angka, tanggal, UUID, dan lainnya sebagai JSON, CSV, atau SQL INSERT. Dapat direproduksi dengan seed dan aman: email dan nomor telepon memakai rentang yang dicadangkan. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Butuh kata sandi yang kuat?",
       "link": "Buat dengan Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Kolom",
+      "reset": "Atur ulang",
+      "add": "Tambah kolom",
+      "up": "Pindah ke atas",
+      "down": "Pindah ke bawah",
+      "name": "Nama kolom",
+      "type": "Tipe data",
+      "blank": "% kosong",
+      "blankHint": "Persentase sel yang dibiarkan kosong (null)",
+      "remove": "Hapus kolom"
+    },
+    "groups": {
+      "person": "Orang",
+      "address": "Alamat dan perusahaan",
+      "numbers": "Angka dan tanggal",
+      "other": "Lainnya"
+    },
+    "types": {
+      "rowNumber": "Nomor baris",
+      "firstName": "Nama depan",
+      "lastName": "Nama belakang",
+      "fullName": "Nama lengkap",
+      "email": "Email",
+      "username": "Nama pengguna",
+      "phone": "Telepon",
+      "street": "Alamat jalan",
+      "city": "Kota",
+      "postalCode": "Kode pos",
+      "country": "Negara",
+      "company": "Perusahaan",
+      "integer": "Bilangan bulat",
+      "decimal": "Bilangan desimal",
+      "boolean": "Boolean",
+      "date": "Tanggal",
+      "datetime": "Tanggal dan waktu",
+      "uuid": "UUID",
+      "hexColor": "Warna hex",
+      "ipv4": "Alamat IPv4",
+      "sentence": "Kalimat lorem ipsum",
+      "list": "Pilih dari daftar"
+    },
+    "options": {
+      "start": "Mulai dari",
+      "min": "Min",
+      "max": "Maks",
+      "decimals": "Desimal",
+      "from": "Dari",
+      "to": "Sampai",
+      "utc": "Waktu dalam UTC.",
+      "values": "Nilai, satu per baris",
+      "valuesPlaceholder": "Perunggu\nPerak\nEmas"
+    },
+    "settings": {
+      "rows": "Baris",
+      "seed": "Seed",
+      "reroll": "Seed acak",
+      "region": "Nama dan tempat",
+      "hint": "Hingga {max} baris. Seed dan kolom yang sama selalu menghasilkan data yang sama."
+    },
+    "regions": {
+      "es": "Spanyol",
+      "en": "Amerika Serikat"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Pemisah",
+      "comma": "Koma (,)",
+      "semicolon": "Titik koma (;)",
+      "tab": "Tab"
+    },
+    "sql": {
+      "table": "Nama tabel",
+      "dialect": "Dialek",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Hasil",
+      "copy": "Salin",
+      "copied": "Tersalin!",
+      "download": "Unduh",
+      "generating": "Membuat…",
+      "preview": "Pratinjau {shown} baris pertama dari {total} baris. Salin dan unduh mencakup semuanya.",
+      "downloadOnly": "Lebih dari {limit} baris: unduh berkasnya alih-alih menyalinnya."
+    },
+    "errors": {
+      "noColumns": "Tambahkan setidaknya satu kolom.",
+      "emptyList": "Kolom {column}: tambahkan setidaknya satu nilai ke daftar.",
+      "badDates": "Kolom {column}: pilih tanggal mulai dan akhir yang valid.",
+      "clipboard": "Tidak dapat menyalin ke papan klip.",
+      "generate": "Tidak dapat membuat berkas. Coba dengan lebih sedikit baris."
+    },
+    "safety": {
+      "title": "Aman digunakan dan dibagikan",
+      "email": "Email hanya memakai example.com, example.org, dan example.net, domain yang dicadangkan untuk dokumentasi (RFC 2606).",
+      "phone": "Nomor telepon hanya memakai 555-0100 hingga 555-0199, rentang yang dicadangkan untuk fiksi di Amerika Utara. Spanyol tidak punya rentang seperti itu, jadi data Spanyol juga memakainya.",
+      "ip": "Alamat IP berasal dari rentang yang dicadangkan untuk dokumentasi (RFC 5737).",
+      "names": "Nama, jalan, dan perusahaan adalah kombinasi acak: kemiripan dengan orang atau perusahaan nyata hanyalah kebetulan."
     }
   },
   "dropzone": {

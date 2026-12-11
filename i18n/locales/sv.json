@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Kontrollera hur starkt ett lösenord är",
       "description": "Uppskattar hur många gissningar som krävs för att knäcka ett lösenord: vanliga lösenord, ord, tangentbordsmönster, datum och knäcktider. Inget skickas någonstans. Allt i din webbläsare."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Skapa påhittad testdata",
+      "description": "Namn, e-postadresser, adresser, tal, datum, UUID och mer som JSON, CSV eller SQL INSERT. Reproducerbart med en seed och säkert: e-post och telefonnummer använder reserverade serier. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Behöver du ett starkt lösenord?",
       "link": "Skapa ett med Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Kolumner",
+      "reset": "Återställ",
+      "add": "Lägg till kolumn",
+      "up": "Flytta upp",
+      "down": "Flytta ned",
+      "name": "Kolumnnamn",
+      "type": "Datatyp",
+      "blank": "% tomma",
+      "blankHint": "Andel celler som lämnas tomma (null)",
+      "remove": "Ta bort kolumn"
+    },
+    "groups": {
+      "person": "Person",
+      "address": "Adress och företag",
+      "numbers": "Tal och datum",
+      "other": "Övrigt"
+    },
+    "types": {
+      "rowNumber": "Radnummer",
+      "firstName": "Förnamn",
+      "lastName": "Efternamn",
+      "fullName": "Fullständigt namn",
+      "email": "E-post",
+      "username": "Användarnamn",
+      "phone": "Telefon",
+      "street": "Gatuadress",
+      "city": "Ort",
+      "postalCode": "Postnummer",
+      "country": "Land",
+      "company": "Företag",
+      "integer": "Heltal",
+      "decimal": "Decimaltal",
+      "boolean": "Boolesk",
+      "date": "Datum",
+      "datetime": "Datum och tid",
+      "uuid": "UUID",
+      "hexColor": "Hexfärg",
+      "ipv4": "IPv4-adress",
+      "sentence": "Lorem ipsum-mening",
+      "list": "Välj ur en lista"
+    },
+    "options": {
+      "start": "Börja på",
+      "min": "Min",
+      "max": "Max",
+      "decimals": "Decimaler",
+      "from": "Från",
+      "to": "Till",
+      "utc": "Tider i UTC.",
+      "values": "Värden, ett per rad",
+      "valuesPlaceholder": "Brons\nSilver\nGuld"
+    },
+    "settings": {
+      "rows": "Rader",
+      "seed": "Seed",
+      "reroll": "Slumpmässig seed",
+      "region": "Namn och platser",
+      "hint": "Upp till {max} rader. Samma seed och kolumner ger alltid samma data."
+    },
+    "regions": {
+      "es": "Spanien",
+      "en": "USA"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Avgränsare",
+      "comma": "Komma (,)",
+      "semicolon": "Semikolon (;)",
+      "tab": "Tabb"
+    },
+    "sql": {
+      "table": "Tabellnamn",
+      "dialect": "Dialekt",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Resultat",
+      "copy": "Kopiera",
+      "copied": "Kopierat!",
+      "download": "Ladda ner",
+      "generating": "Genererar…",
+      "preview": "Förhandsvisning av de första {shown} av {total} rader. Kopiering och nedladdning innehåller alla.",
+      "downloadOnly": "Fler än {limit} rader: ladda ner filen i stället för att kopiera den."
+    },
+    "errors": {
+      "noColumns": "Lägg till minst en kolumn.",
+      "emptyList": "Kolumn {column}: lägg till minst ett värde i listan.",
+      "badDates": "Kolumn {column}: välj ett giltigt start- och slutdatum.",
+      "clipboard": "Det gick inte att kopiera till urklipp.",
+      "generate": "Det gick inte att skapa filen. Försök med färre rader."
+    },
+    "safety": {
+      "title": "Säker att använda och dela",
+      "email": "E-postadresser använder bara example.com, example.org och example.net, domäner reserverade för dokumentation (RFC 2606).",
+      "phone": "Telefonnummer använder bara 555-0100 till 555-0199, serien som är reserverad för fiktion i Nordamerika. Spanien har ingen sådan serie, så även spansk data använder den.",
+      "ip": "IP-adresser kommer från de serier som är reserverade för dokumentation (RFC 5737).",
+      "names": "Namn, gator och företag är slumpmässiga kombinationer: likheter med verkliga personer eller företag är en slump."
     }
   },
   "dropzone": {

@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Check how strong a password is",
       "description": "Estimate how many guesses it would take to crack a password: common passwords, words, keyboard patterns, dates and crack times. Nothing is sent anywhere. All in your browser."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Generate fake test data",
+      "description": "Names, emails, addresses, numbers, dates, UUIDs and more as JSON, CSV or SQL INSERT. Reproducible with a seed, and safe: emails and phone numbers use reserved ranges. All in your browser."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Need a strong password?",
       "link": "Generate one with Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Columns",
+      "reset": "Reset",
+      "add": "Add column",
+      "up": "Move up",
+      "down": "Move down",
+      "name": "Column name",
+      "type": "Data type",
+      "blank": "% empty",
+      "blankHint": "Percentage of cells left empty (null)",
+      "remove": "Remove column"
+    },
+    "groups": {
+      "person": "Person",
+      "address": "Address and company",
+      "numbers": "Numbers and dates",
+      "other": "Other"
+    },
+    "types": {
+      "rowNumber": "Row number",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "fullName": "Full name",
+      "email": "Email",
+      "username": "Username",
+      "phone": "Phone",
+      "street": "Street address",
+      "city": "City",
+      "postalCode": "Postal code",
+      "country": "Country",
+      "company": "Company",
+      "integer": "Integer",
+      "decimal": "Decimal number",
+      "boolean": "Boolean",
+      "date": "Date",
+      "datetime": "Date and time",
+      "uuid": "UUID",
+      "hexColor": "Hex color",
+      "ipv4": "IPv4 address",
+      "sentence": "Lorem ipsum sentence",
+      "list": "Pick from a list"
+    },
+    "options": {
+      "start": "Start at",
+      "min": "Min",
+      "max": "Max",
+      "decimals": "Decimals",
+      "from": "From",
+      "to": "To",
+      "utc": "Times in UTC.",
+      "values": "Values, one per line",
+      "valuesPlaceholder": "Bronze\nSilver\nGold"
+    },
+    "settings": {
+      "rows": "Rows",
+      "seed": "Seed",
+      "reroll": "Random seed",
+      "region": "Names and places",
+      "hint": "Up to {max} rows. The same seed and columns always give the same data."
+    },
+    "regions": {
+      "es": "Spain",
+      "en": "United States"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Delimiter",
+      "comma": "Comma (,)",
+      "semicolon": "Semicolon (;)",
+      "tab": "Tab"
+    },
+    "sql": {
+      "table": "Table name",
+      "dialect": "Dialect",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Output",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "download": "Download",
+      "generating": "Generating…",
+      "preview": "Preview of the first {shown} of {total} rows. Copy and download include them all.",
+      "downloadOnly": "More than {limit} rows: download the file instead of copying it."
+    },
+    "errors": {
+      "noColumns": "Add at least one column.",
+      "emptyList": "Column {column}: add at least one value to the list.",
+      "badDates": "Column {column}: pick a valid start and end date.",
+      "clipboard": "Could not copy to the clipboard.",
+      "generate": "Could not generate the file. Try fewer rows."
+    },
+    "safety": {
+      "title": "Safe to use and share",
+      "email": "Emails only use example.com, example.org and example.net, domains reserved for documentation (RFC 2606).",
+      "phone": "Phone numbers only use 555-0100 to 555-0199, the range reserved for fiction in North America. Spain has no such range, so Spanish data uses it too.",
+      "ip": "IP addresses come from the ranges reserved for documentation (RFC 5737).",
+      "names": "Names, streets and companies are random combinations: any match with a real person or business is a coincidence."
     }
   },
   "dropzone": {

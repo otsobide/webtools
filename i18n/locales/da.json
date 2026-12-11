@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Tjek en adgangskodes styrke",
       "description": "Anslår hvor mange gæt det kræver at knække en adgangskode: almindelige adgangskoder, ord, tastaturmønstre, datoer og knæktider. Intet sendes. Alt i din browser."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Generér fiktive testdata",
+      "description": "Navne, e-mails, adresser, tal, datoer, UUID'er og mere som JSON, CSV eller SQL INSERT. Reproducerbart med et seed og sikkert: e-mails og telefonnumre bruger reserverede intervaller. Alt i din browser."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Brug for en stærk adgangskode?",
       "link": "Lav en med Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Kolonner",
+      "reset": "Nulstil",
+      "add": "Tilføj kolonne",
+      "up": "Flyt op",
+      "down": "Flyt ned",
+      "name": "Kolonnenavn",
+      "type": "Datatype",
+      "blank": "% tomme",
+      "blankHint": "Procentdel af celler, der efterlades tomme (null)",
+      "remove": "Fjern kolonne"
+    },
+    "groups": {
+      "person": "Person",
+      "address": "Adresse og firma",
+      "numbers": "Tal og datoer",
+      "other": "Andet"
+    },
+    "types": {
+      "rowNumber": "Rækkenummer",
+      "firstName": "Fornavn",
+      "lastName": "Efternavn",
+      "fullName": "Fulde navn",
+      "email": "E-mail",
+      "username": "Brugernavn",
+      "phone": "Telefon",
+      "street": "Gadeadresse",
+      "city": "By",
+      "postalCode": "Postnummer",
+      "country": "Land",
+      "company": "Firma",
+      "integer": "Heltal",
+      "decimal": "Decimaltal",
+      "boolean": "Boolesk værdi",
+      "date": "Dato",
+      "datetime": "Dato og tid",
+      "uuid": "UUID",
+      "hexColor": "Hex-farve",
+      "ipv4": "IPv4-adresse",
+      "sentence": "Lorem ipsum-sætning",
+      "list": "Vælg fra liste"
+    },
+    "options": {
+      "start": "Start ved",
+      "min": "Min.",
+      "max": "Maks.",
+      "decimals": "Decimaler",
+      "from": "Fra",
+      "to": "Til",
+      "utc": "Tider i UTC.",
+      "values": "Værdier, én pr. linje",
+      "valuesPlaceholder": "Bronze\nSølv\nGuld"
+    },
+    "settings": {
+      "rows": "Rækker",
+      "seed": "Seed",
+      "reroll": "Tilfældigt seed",
+      "region": "Navne og steder",
+      "hint": "Op til {max} rækker. Samme seed og kolonner giver altid de samme data."
+    },
+    "regions": {
+      "es": "Spanien",
+      "en": "USA"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Skilletegn",
+      "comma": "Komma (,)",
+      "semicolon": "Semikolon (;)",
+      "tab": "Tabulator"
+    },
+    "sql": {
+      "table": "Tabelnavn",
+      "dialect": "Dialekt",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Resultat",
+      "copy": "Kopiér",
+      "copied": "Kopieret!",
+      "download": "Download",
+      "generating": "Genererer…",
+      "preview": "Forhåndsvisning af de første {shown} af {total} rækker. Kopiering og download indeholder dem alle.",
+      "downloadOnly": "Over {limit} rækker: download filen i stedet for at kopiere den."
+    },
+    "errors": {
+      "noColumns": "Tilføj mindst én kolonne.",
+      "emptyList": "Kolonne {column}: tilføj mindst én værdi til listen.",
+      "badDates": "Kolonne {column}: vælg en gyldig start- og slutdato.",
+      "clipboard": "Kunne ikke kopiere til udklipsholderen.",
+      "generate": "Kunne ikke generere filen. Prøv med færre rækker."
+    },
+    "safety": {
+      "title": "Sikre at bruge og dele",
+      "email": "E-mails bruger kun example.com, example.org og example.net, domæner reserveret til dokumentation (RFC 2606).",
+      "phone": "Telefonnumre bruger kun 555-0100 til 555-0199, intervallet der i Nordamerika er reserveret til fiktion. Spanien har ikke et sådant interval, så de spanske data bruger det også.",
+      "ip": "IP-adresser kommer fra intervaller reserveret til dokumentation (RFC 5737).",
+      "names": "Navne, gader og firmaer er tilfældige kombinationer: enhver lighed med virkelige personer eller firmaer er tilfældig."
     }
   },
   "dropzone": {

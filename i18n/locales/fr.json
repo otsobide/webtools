@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Vérifier la robustesse d’un mot de passe",
       "description": "Estime combien de tentatives il faudrait pour casser un mot de passe : mots de passe courants, mots, motifs de clavier, dates et temps de cassage. Rien n’est envoyé. Le tout dans votre navigateur."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Générer des données de test fictives",
+      "description": "Noms, e-mails, adresses, nombres, dates, UUID et plus en JSON, CSV ou SQL INSERT. Reproductibles avec une graine et sûres : e-mails et téléphones utilisent des plages réservées. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Besoin d’un mot de passe robuste ?",
       "link": "Générez-en un avec Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Colonnes",
+      "reset": "Réinitialiser",
+      "add": "Ajouter une colonne",
+      "up": "Monter",
+      "down": "Descendre",
+      "name": "Nom de la colonne",
+      "type": "Type de donnée",
+      "blank": "% vide",
+      "blankHint": "Pourcentage de cellules laissées vides (null)",
+      "remove": "Supprimer la colonne"
+    },
+    "groups": {
+      "person": "Personne",
+      "address": "Adresse et entreprise",
+      "numbers": "Nombres et dates",
+      "other": "Autres"
+    },
+    "types": {
+      "rowNumber": "Numéro de ligne",
+      "firstName": "Prénom",
+      "lastName": "Nom de famille",
+      "fullName": "Nom complet",
+      "email": "E-mail",
+      "username": "Nom d’utilisateur",
+      "phone": "Téléphone",
+      "street": "Adresse postale",
+      "city": "Ville",
+      "postalCode": "Code postal",
+      "country": "Pays",
+      "company": "Entreprise",
+      "integer": "Nombre entier",
+      "decimal": "Nombre décimal",
+      "boolean": "Booléen",
+      "date": "Date",
+      "datetime": "Date et heure",
+      "uuid": "UUID",
+      "hexColor": "Couleur hexadécimale",
+      "ipv4": "Adresse IPv4",
+      "sentence": "Phrase lorem ipsum",
+      "list": "Choisir dans une liste"
+    },
+    "options": {
+      "start": "Commencer à",
+      "min": "Min",
+      "max": "Max",
+      "decimals": "Décimales",
+      "from": "Du",
+      "to": "Au",
+      "utc": "Heures en UTC.",
+      "values": "Valeurs, une par ligne",
+      "valuesPlaceholder": "Bronze\nArgent\nOr"
+    },
+    "settings": {
+      "rows": "Lignes",
+      "seed": "Graine",
+      "reroll": "Graine aléatoire",
+      "region": "Noms et lieux",
+      "hint": "Jusqu’à {max} lignes. La même graine et les mêmes colonnes donnent toujours les mêmes données."
+    },
+    "regions": {
+      "es": "Espagne",
+      "en": "États-Unis"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Délimiteur",
+      "comma": "Virgule (,)",
+      "semicolon": "Point-virgule (;)",
+      "tab": "Tabulation"
+    },
+    "sql": {
+      "table": "Nom de la table",
+      "dialect": "Dialecte",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Résultat",
+      "copy": "Copier",
+      "copied": "Copié !",
+      "download": "Télécharger",
+      "generating": "Génération…",
+      "preview": "Aperçu des {shown} premières lignes sur {total}. La copie et le téléchargement les incluent toutes.",
+      "downloadOnly": "Plus de {limit} lignes : téléchargez le fichier au lieu de le copier."
+    },
+    "errors": {
+      "noColumns": "Ajoutez au moins une colonne.",
+      "emptyList": "Colonne {column} : ajoutez au moins une valeur à la liste.",
+      "badDates": "Colonne {column} : choisissez une date de début et une date de fin valides.",
+      "clipboard": "Impossible de copier dans le presse-papiers.",
+      "generate": "Impossible de générer le fichier. Essayez avec moins de lignes."
+    },
+    "safety": {
+      "title": "Sûres à utiliser et à partager",
+      "email": "Les e-mails n’utilisent que example.com, example.org et example.net, domaines réservés à la documentation (RFC 2606).",
+      "phone": "Les numéros de téléphone n’utilisent que 555-0100 à 555-0199, la plage réservée à la fiction en Amérique du Nord. L’Espagne n’a pas de plage équivalente, les données espagnoles l’utilisent donc aussi.",
+      "ip": "Les adresses IP proviennent des plages réservées à la documentation (RFC 5737).",
+      "names": "Les noms, rues et entreprises sont des combinaisons aléatoires : toute ressemblance avec une personne ou une entreprise réelle est fortuite."
     }
   },
   "dropzone": {

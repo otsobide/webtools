@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**49 tools** across **7 categories**, available in **25 languages**.
+**50 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -55,6 +55,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Generators | `/idkun` | Idkun | UUID v4/v7/NIL, ULID, NanoID |
 | Generators | `/lorempad` | Lorempad | Lorem ipsum generator |
 | Generators | `/mdtably` | Mdtably | CSV to an aligned Markdown table |
+| Generators | `/mocky` | Mocky | Fake test data as JSON, CSV or SQL (seeded) |
 | Generators | `/qrgen` | Qrgen | QR codes (SVG / PNG, customisable) |
 | Generators | `/randy` | Randy | Seeded, reproducible random numbers |
 | Development | `/casey` | Casey | Convert text case (camelCase, snake_case, Title Case, slug…) |
@@ -66,6 +67,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Development | `/idkun` | Idkun | UUID v4/v7/NIL, ULID, NanoID |
 | Development | `/jsonpad` | Jsonpad | Format and validate JSON |
 | Development | `/jwtdecoder` | JwtDecoder | Decode JSON Web Tokens |
+| Development | `/mocky` | Mocky | Fake test data as JSON, CSV or SQL (seeded) |
 | Development | `/regexpad` | Regexpad | Test regex and replace text |
 | Development | `/totpy` | Totpy | TOTP 2FA codes from a secret or otpauth URI |
 | Development | `/urlpad` | Urlpad | URL-encode / decode |

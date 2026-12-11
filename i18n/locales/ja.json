@@ -255,6 +255,11 @@
       "name": "Checkpass",
       "tagline": "パスワードの強度をチェック",
       "description": "パスワードの解読に必要な推測回数を推定します。よく使われるパスワード、単語、キーボードパターン、日付、解読時間を表示。何も送信されません。すべてブラウザで処理。"
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "テスト用の架空データを生成",
+      "description": "名前、メール、住所、数値、日付、UUID などを JSON、CSV、SQL INSERT で出力。シードで再現でき、安全です。メールと電話番号は予約済みの範囲を使用します。すべてブラウザで処理。"
     }
   },
   "gradienty": {
@@ -2064,6 +2069,115 @@
     "createpass": {
       "lead": "強力なパスワードが必要ですか？",
       "link": "Createpass で生成する"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "列",
+      "reset": "リセット",
+      "add": "列を追加",
+      "up": "上へ移動",
+      "down": "下へ移動",
+      "name": "列名",
+      "type": "データ型",
+      "blank": "% 空欄",
+      "blankHint": "空欄（null）にするセルの割合",
+      "remove": "列を削除"
+    },
+    "groups": {
+      "person": "人物",
+      "address": "住所と会社",
+      "numbers": "数値と日付",
+      "other": "その他"
+    },
+    "types": {
+      "rowNumber": "行番号",
+      "firstName": "名",
+      "lastName": "姓",
+      "fullName": "氏名",
+      "email": "メール",
+      "username": "ユーザー名",
+      "phone": "電話番号",
+      "street": "住所",
+      "city": "市区町村",
+      "postalCode": "郵便番号",
+      "country": "国",
+      "company": "会社",
+      "integer": "整数",
+      "decimal": "小数",
+      "boolean": "真偽値",
+      "date": "日付",
+      "datetime": "日時",
+      "uuid": "UUID",
+      "hexColor": "16進カラー",
+      "ipv4": "IPv4 アドレス",
+      "sentence": "Lorem ipsum の文",
+      "list": "リストから選択"
+    },
+    "options": {
+      "start": "開始値",
+      "min": "最小",
+      "max": "最大",
+      "decimals": "小数点以下の桁数",
+      "from": "開始日",
+      "to": "終了日",
+      "utc": "時刻は UTC です。",
+      "values": "値（1行に1つ）",
+      "valuesPlaceholder": "ブロンズ\nシルバー\nゴールド"
+    },
+    "settings": {
+      "rows": "行数",
+      "seed": "シード",
+      "reroll": "ランダムなシード",
+      "region": "名前と地名",
+      "hint": "最大 {max} 行。同じシードと列からは常に同じデータが生成されます。"
+    },
+    "regions": {
+      "es": "スペイン",
+      "en": "アメリカ合衆国"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "区切り文字",
+      "comma": "カンマ (,)",
+      "semicolon": "セミコロン (;)",
+      "tab": "タブ"
+    },
+    "sql": {
+      "table": "テーブル名",
+      "dialect": "SQL の方言",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "出力",
+      "copy": "コピー",
+      "copied": "コピーしました！",
+      "download": "ダウンロード",
+      "generating": "生成中…",
+      "preview": "{total} 行のうち最初の {shown} 行のプレビューです。コピーとダウンロードにはすべての行が含まれます。",
+      "downloadOnly": "{limit} 行を超えています。コピーではなくファイルをダウンロードしてください。"
+    },
+    "errors": {
+      "noColumns": "列を1つ以上追加してください。",
+      "emptyList": "列 {column}：リストに値を1つ以上追加してください。",
+      "badDates": "列 {column}：有効な開始日と終了日を選んでください。",
+      "clipboard": "クリップボードにコピーできませんでした。",
+      "generate": "ファイルを生成できませんでした。行数を減らしてお試しください。"
+    },
+    "safety": {
+      "title": "安心して使える・共有できるデータ",
+      "email": "メールアドレスには、文書用に予約されたドメイン example.com、example.org、example.net のみを使用します（RFC 2606）。",
+      "phone": "電話番号には、北米でフィクション用に予約されている 555-0100～555-0199 のみを使用します。スペインには同様の範囲がないため、スペインのデータにもこの範囲を使います。",
+      "ip": "IP アドレスは文書用に予約された範囲から選ばれます（RFC 5737）。",
+      "names": "名前、通り、会社名はランダムな組み合わせです。実在の人物や企業と一致しても偶然です。"
     }
   },
   "dropzone": {

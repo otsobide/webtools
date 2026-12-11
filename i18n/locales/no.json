@@ -260,6 +260,11 @@
       "name": "Checkpass",
       "tagline": "Sjekk hvor sterkt et passord er",
       "description": "Anslår hvor mange gjetninger som trengs for å knekke et passord: vanlige passord, ord, tastaturmønstre, datoer og knekketider. Ingenting sendes. Alt i nettleseren din."
+    },
+    "mocky": {
+      "name": "Mocky",
+      "tagline": "Generer fiktive testdata",
+      "description": "Navn, e-poster, adresser, tall, datoer, UUID-er og mer som JSON, CSV eller SQL INSERT. Reproduserbart med et seed og trygt: e-poster og telefonnumre bruker reserverte områder. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -2099,6 +2104,115 @@
     "createpass": {
       "lead": "Trenger du et sterkt passord?",
       "link": "Lag et med Createpass"
+    }
+  },
+  "mocky": {
+    "columns": {
+      "title": "Kolonner",
+      "reset": "Tilbakestill",
+      "add": "Legg til kolonne",
+      "up": "Flytt opp",
+      "down": "Flytt ned",
+      "name": "Kolonnenavn",
+      "type": "Datatype",
+      "blank": "% tomme",
+      "blankHint": "Andel celler som står tomme (null)",
+      "remove": "Fjern kolonne"
+    },
+    "groups": {
+      "person": "Person",
+      "address": "Adresse og firma",
+      "numbers": "Tall og datoer",
+      "other": "Annet"
+    },
+    "types": {
+      "rowNumber": "Radnummer",
+      "firstName": "Fornavn",
+      "lastName": "Etternavn",
+      "fullName": "Fullt navn",
+      "email": "E-post",
+      "username": "Brukernavn",
+      "phone": "Telefon",
+      "street": "Gateadresse",
+      "city": "By",
+      "postalCode": "Postnummer",
+      "country": "Land",
+      "company": "Firma",
+      "integer": "Heltall",
+      "decimal": "Desimaltall",
+      "boolean": "Boolsk verdi",
+      "date": "Dato",
+      "datetime": "Dato og tid",
+      "uuid": "UUID",
+      "hexColor": "Hex-farge",
+      "ipv4": "IPv4-adresse",
+      "sentence": "Lorem ipsum-setning",
+      "list": "Velg fra liste"
+    },
+    "options": {
+      "start": "Start på",
+      "min": "Min.",
+      "max": "Maks.",
+      "decimals": "Desimaler",
+      "from": "Fra",
+      "to": "Til",
+      "utc": "Tider i UTC.",
+      "values": "Verdier, én per linje",
+      "valuesPlaceholder": "Bronse\nSølv\nGull"
+    },
+    "settings": {
+      "rows": "Rader",
+      "seed": "Seed",
+      "reroll": "Tilfeldig seed",
+      "region": "Navn og steder",
+      "hint": "Opptil {max} rader. Samme seed og kolonner gir alltid de samme dataene."
+    },
+    "regions": {
+      "es": "Spania",
+      "en": "USA"
+    },
+    "formats": {
+      "json": "JSON",
+      "csv": "CSV",
+      "sql": "SQL INSERT"
+    },
+    "csv": {
+      "delimiter": "Skilletegn",
+      "comma": "Komma (,)",
+      "semicolon": "Semikolon (;)",
+      "tab": "Tabulator"
+    },
+    "sql": {
+      "table": "Tabellnavn",
+      "dialect": "Dialekt",
+      "dialects": {
+        "postgres": "PostgreSQL / SQLite",
+        "mysql": "MySQL / MariaDB",
+        "sqlserver": "SQL Server"
+      }
+    },
+    "output": {
+      "title": "Resultat",
+      "copy": "Kopier",
+      "copied": "Kopiert!",
+      "download": "Last ned",
+      "generating": "Genererer…",
+      "preview": "Forhåndsvisning av de første {shown} av {total} rader. Kopiering og nedlasting tar med alle.",
+      "downloadOnly": "Over {limit} rader: last ned filen i stedet for å kopiere den."
+    },
+    "errors": {
+      "noColumns": "Legg til minst én kolonne.",
+      "emptyList": "Kolonne {column}: legg til minst én verdi i listen.",
+      "badDates": "Kolonne {column}: velg en gyldig start- og sluttdato.",
+      "clipboard": "Kunne ikke kopiere til utklippstavlen.",
+      "generate": "Kunne ikke generere filen. Prøv med færre rader."
+    },
+    "safety": {
+      "title": "Trygge å bruke og dele",
+      "email": "E-poster bruker bare example.com, example.org og example.net, domener reservert for dokumentasjon (RFC 2606).",
+      "phone": "Telefonnumre bruker bare 555-0100 til 555-0199, området som i Nord-Amerika er reservert for fiksjon. Spania har ikke noe slikt område, så de spanske dataene bruker det også.",
+      "ip": "IP-adresser kommer fra områder reservert for dokumentasjon (RFC 5737).",
+      "names": "Navn, gater og firmaer er tilfeldige kombinasjoner: enhver likhet med virkelige personer eller firmaer er tilfeldig."
     }
   },
   "dropzone": {

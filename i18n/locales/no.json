@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Gjør PDF-sider om til bilder",
       "description": "Gjør sidene i en PDF om til PNG-, JPG- eller WebP-bilder i oppløsningen du velger, én om gangen eller alle samlet i en ZIP. Alt i nettleseren din."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Signer en PDF",
+      "description": "Tegn, skriv eller last opp signaturen din og plasser den på hvilken som helst side i en PDF, gjerne med dato. En visuell signatur, ikke en sertifisert digital signatur. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Kunne ikke konvertere sidene.",
       "invalidTokens": "Kunne ikke tolke: {tokens}.",
       "outOfRange": "Utenfor området (maks {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy legger til en visuell signatur: et bilde av signaturen din på siden, som når du signerer en utskrift. Det er ikke en sertifisert digital signatur. Ingen sertifikater brukes, den er verken PAdES eller kvalifisert etter eIDAS, og den beviser ikke hvem som signerte eller hindrer noen i å endre dokumentet senere.",
+    "dropzone": "Dra en PDF hit, eller klikk for å velge",
+    "dropzoneHint": "Filen forlater aldri enheten din.",
+    "pages": "Sider: {n}",
+    "pageOf": "Side {page} av {total}",
+    "prevPage": "Forrige side",
+    "nextPage": "Neste side",
+    "signature": {
+      "title": "1. Lag signaturen din",
+      "modes": {
+        "draw": "Tegn",
+        "type": "Skriv",
+        "upload": "Bilde"
+      },
+      "ink": "Blekk",
+      "inks": {
+        "blue": "Blå",
+        "black": "Svart",
+        "custom": "Egen farge"
+      },
+      "padLabel": "Signaturfelt",
+      "padHint": "Signer med mus, finger eller penn.",
+      "width": "Strektykkelse",
+      "undo": "Angre",
+      "clear": "Tøm",
+      "name": "Navnet ditt",
+      "namePlaceholder": "Skriv navnet ditt",
+      "style": "Stil",
+      "styles": {
+        "script": "Kalligrafi",
+        "hand": "Håndskrift",
+        "classic": "Klassisk"
+      },
+      "typeHint": "Utseendet avhenger av skriftene som er installert på denne enheten. PDF-en får nøyaktig det du ser her.",
+      "upload": "Velg et bilde",
+      "uploadAgain": "Velg et annet bilde",
+      "uploadHint": "Et bilde eller en skanning av signaturen din på hvitt papir fungerer best. En PNG med gjennomsiktig bakgrunn brukes som den er.",
+      "removeWhite": "Gjør hvit bakgrunn gjennomsiktig",
+      "strength": "Styrke",
+      "uploadEmpty": "Ingenting er igjen etter at bakgrunnen er fjernet. Senk styrken."
+    },
+    "place": {
+      "title": "2. Plasser den i dokumentet",
+      "hint": "Legg til signaturen, dra den på plass og dra i det runde håndtaket for å endre størrelsen. Piltastene flytter det valgte elementet, og Delete fjerner det.",
+      "addSignature": "Legg til signatur",
+      "date": "Datotekst",
+      "addDate": "Legg til dato",
+      "needSignature": "Lag signaturen din i trinn 1 først.",
+      "count": "Plassert: {n}",
+      "copyAll": "Kopier til alle sider",
+      "remove": "Fjern",
+      "stamp": "Signatur eller dato på siden",
+      "resize": "Dra for å endre størrelsen"
+    },
+    "export": {
+      "note": "Sidene gjøres ikke om til bilder: Teksten kan fortsatt merkes, og signaturen legges oppå. Hvis PDF-en allerede har digitale signaturer, er de ikke lenger gyldige etterpå.",
+      "download": "Last ned signert PDF",
+      "processing": "Signerer…"
+    },
+    "actions": {
+      "opening": "Åpner…",
+      "change": "Bytt PDF"
+    },
+    "errors": {
+      "notPdf": "{name} er ikke en PDF.",
+      "invalidPdf": "Kunne ikke lese {name}.",
+      "password": "Denne PDF-en er passordbeskyttet. Fjern passordet og prøv igjen.",
+      "encrypted": "Denne PDF-en er kryptert mot endringer, så det går ikke å legge til en signatur uten å ødelegge den. Fjern beskyttelsen først, for eksempel ved å skrive den ut til en ny PDF.",
+      "image": "Kunne ikke lese {name} som et bilde.",
+      "generic": "Kunne ikke signere PDF-en."
     }
   },
   "dropzone": {

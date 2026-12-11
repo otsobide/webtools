@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "PDF sayfalarını görsele dönüştürün",
       "description": "Bir PDF'nin sayfalarını seçtiğiniz çözünürlükte PNG, JPG veya WebP görsellerine dönüştürün; tek tek ya da hepsini bir ZIP içinde. Her şey tarayıcınızda."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "PDF'yi imzalayın",
+      "description": "İmzanızı çizin, yazın veya yükleyin ve isterseniz tarihle birlikte bir PDF'nin herhangi bir sayfasına yerleştirin. Görsel bir imzadır, sertifikalı bir dijital imza değildir. Her şey tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Sayfalar dönüştürülemedi.",
       "invalidTokens": "Çözümlenemedi: {tokens}.",
       "outOfRange": "Aralık dışı (maksimum {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy görsel bir imza ekler: imzanızın sayfadaki bir görüntüsü, tıpkı basılı bir kopyayı imzalamak gibi. Sertifikalı bir dijital imza değildir. Hiçbir sertifika kullanılmaz, PAdES değildir ve eIDAS'a göre nitelikli değildir; kimin imzaladığını kanıtlamaz ve belgenin sonradan değiştirilmesini engellemez.",
+    "dropzone": "Buraya bir PDF sürükleyin ya da seçmek için tıklayın",
+    "dropzoneHint": "Dosya cihazınızdan hiç çıkmaz.",
+    "pages": "Sayfa sayısı: {n}",
+    "pageOf": "Sayfa {page} / {total}",
+    "prevPage": "Önceki sayfa",
+    "nextPage": "Sonraki sayfa",
+    "signature": {
+      "title": "1. İmzanızı oluşturun",
+      "modes": {
+        "draw": "Çiz",
+        "type": "Yaz",
+        "upload": "Görsel"
+      },
+      "ink": "Mürekkep",
+      "inks": {
+        "blue": "Mavi",
+        "black": "Siyah",
+        "custom": "Özel renk"
+      },
+      "padLabel": "İmza alanı",
+      "padHint": "Fare, parmak veya kalemle imzalayın.",
+      "width": "Kalem kalınlığı",
+      "undo": "Geri al",
+      "clear": "Temizle",
+      "name": "Adınız",
+      "namePlaceholder": "Adınızı yazın",
+      "style": "Stil",
+      "styles": {
+        "script": "Kaligrafi",
+        "hand": "El yazısı",
+        "classic": "Klasik"
+      },
+      "typeHint": "Görünüm bu cihazda yüklü yazı tiplerine bağlıdır. PDF'ye tam olarak burada gördüğünüz eklenir.",
+      "upload": "Görsel seç",
+      "uploadAgain": "Başka görsel seç",
+      "uploadHint": "En iyi sonucu beyaz kâğıt üzerindeki imzanızın fotoğrafı veya taraması verir. Arka planı şeffaf bir PNG olduğu gibi kullanılır.",
+      "removeWhite": "Beyaz arka planı şeffaf yap",
+      "strength": "Güç",
+      "uploadEmpty": "Arka plan kaldırıldıktan sonra hiçbir şey kalmadı. Gücü azaltın."
+    },
+    "place": {
+      "title": "2. Belgeye yerleştirin",
+      "hint": "İmzanızı ekleyin, yerine sürükleyin ve boyutunu değiştirmek için yuvarlak tutamacı çekin. Ok tuşları seçili öğeyi kaydırır, Delete onu kaldırır.",
+      "addSignature": "İmza ekle",
+      "date": "Tarih metni",
+      "addDate": "Tarih ekle",
+      "needSignature": "Önce 1. adımda imzanızı oluşturun.",
+      "count": "Yerleştirilen: {n}",
+      "copyAll": "Her sayfaya kopyala",
+      "remove": "Kaldır",
+      "stamp": "Sayfadaki imza veya tarih",
+      "resize": "Boyutlandırmak için sürükleyin"
+    },
+    "export": {
+      "note": "Sayfalar görsele dönüştürülmez: metin seçilebilir kalır ve imza üstüne eklenir. PDF zaten dijital imzalar içeriyorsa, bunlar artık geçerli olmaz.",
+      "download": "İmzalı PDF'yi indir",
+      "processing": "İmzalanıyor…"
+    },
+    "actions": {
+      "opening": "Açılıyor…",
+      "change": "PDF'yi değiştir"
+    },
+    "errors": {
+      "notPdf": "{name} bir PDF değil.",
+      "invalidPdf": "{name} okunamadı.",
+      "password": "Bu PDF parola korumalı. Parolayı kaldırıp tekrar deneyin.",
+      "encrypted": "Bu PDF değişikliklere karşı şifrelenmiş, bu yüzden bozulmadan imza eklenemez. Önce korumayı kaldırın, örneğin yeni bir PDF olarak yazdırarak.",
+      "image": "{name} görsel olarak okunamadı.",
+      "generic": "PDF imzalanamadı."
     }
   },
   "dropzone": {

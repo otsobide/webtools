@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Transformă paginile PDF în imagini",
       "description": "Transformă paginile unui PDF în imagini PNG, JPG sau WebP la rezoluția aleasă, pe rând sau toate odată într-o arhivă ZIP. Totul în browserul tău."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Semnează un PDF",
+      "description": "Desenează, scrie sau încarcă semnătura ta și plaseaz-o pe orice pagină a unui PDF, cu data dacă vrei. O semnătură vizuală, nu o semnătură digitală certificată. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Paginile nu au putut fi convertite.",
       "invalidTokens": "Nu s-a putut interpreta: {tokens}.",
       "outOfRange": "În afara intervalului (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy adaugă o semnătură vizuală: o imagine a semnăturii tale pe pagină, ca atunci când semnezi o copie tipărită. Nu este o semnătură digitală certificată. Nu folosește niciun certificat, nu este PAdES și nici calificată conform eIDAS, nu dovedește cine a semnat și nu împiedică pe nimeni să modifice documentul ulterior.",
+    "dropzone": "Trage un PDF aici sau dă clic pentru a-l alege",
+    "dropzoneHint": "Fișierul nu părăsește niciodată dispozitivul tău.",
+    "pages": "Pagini: {n}",
+    "pageOf": "Pagina {page} din {total}",
+    "prevPage": "Pagina anterioară",
+    "nextPage": "Pagina următoare",
+    "signature": {
+      "title": "1. Creează-ți semnătura",
+      "modes": {
+        "draw": "Desenează",
+        "type": "Scrie",
+        "upload": "Imagine"
+      },
+      "ink": "Cerneală",
+      "inks": {
+        "blue": "Albastru",
+        "black": "Negru",
+        "custom": "Culoare personalizată"
+      },
+      "padLabel": "Zonă de semnătură",
+      "padHint": "Semnează cu mouse-ul, degetul sau un stylus.",
+      "width": "Grosimea liniei",
+      "undo": "Anulează",
+      "clear": "Șterge",
+      "name": "Numele tău",
+      "namePlaceholder": "Scrie-ți numele",
+      "style": "Stil",
+      "styles": {
+        "script": "Caligrafic",
+        "hand": "De mână",
+        "classic": "Clasic"
+      },
+      "typeHint": "Aspectul depinde de fonturile instalate pe acest dispozitiv. PDF-ul primește exact ce vezi aici.",
+      "upload": "Alege o imagine",
+      "uploadAgain": "Alege altă imagine",
+      "uploadHint": "Cel mai bine merge o fotografie sau o scanare a semnăturii pe hârtie albă. Un PNG cu fundal transparent este folosit ca atare.",
+      "removeWhite": "Fă fundalul alb transparent",
+      "strength": "Intensitate",
+      "uploadEmpty": "Nu rămâne nimic după eliminarea fundalului. Micșorează intensitatea."
+    },
+    "place": {
+      "title": "2. Plaseaz-o în document",
+      "hint": "Adaugă semnătura, trage-o la locul ei și trage de mânerul rotund pentru a o redimensiona. Săgețile mută elementul selectat, iar Delete îl elimină.",
+      "addSignature": "Adaugă semnătura",
+      "date": "Textul datei",
+      "addDate": "Adaugă data",
+      "needSignature": "Creează mai întâi semnătura la pasul 1.",
+      "count": "Plasate: {n}",
+      "copyAll": "Copiază pe fiecare pagină",
+      "remove": "Elimină",
+      "stamp": "Semnătură sau dată pe pagină",
+      "resize": "Trage pentru a redimensiona"
+    },
+    "export": {
+      "note": "Paginile nu sunt transformate în imagini: textul rămâne selectabil, iar semnătura se adaugă deasupra. Dacă PDF-ul are deja semnături digitale, acestea nu vor mai fi valide.",
+      "download": "Descarcă PDF-ul semnat",
+      "processing": "Se semnează…"
+    },
+    "actions": {
+      "opening": "Se deschide…",
+      "change": "Schimbă PDF-ul"
+    },
+    "errors": {
+      "notPdf": "{name} nu este un PDF.",
+      "invalidPdf": "{name} nu a putut fi citit.",
+      "password": "Acest PDF este protejat cu parolă. Elimină parola și încearcă din nou.",
+      "encrypted": "Acest PDF este criptat împotriva modificărilor, așa că nu se poate adăuga o semnătură fără a-l strica. Elimină mai întâi protecția, de exemplu tipărindu-l într-un PDF nou.",
+      "image": "{name} nu a putut fi citit ca imagine.",
+      "generic": "PDF-ul nu a putut fi semnat."
     }
   },
   "dropzone": {

@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Convertir des pages PDF en images",
       "description": "Transformez les pages d'un PDF en images PNG, JPG ou WebP à la résolution de votre choix, une par une ou toutes ensemble dans un ZIP. Tout dans votre navigateur."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Signer un PDF",
+      "description": "Dessinez, tapez ou importez votre signature et placez-la sur n'importe quelle page d'un PDF, avec la date si vous le souhaitez. Une signature visuelle, pas une signature numérique certifiée. Tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Impossible de convertir les pages.",
       "invalidTokens": "Impossible d'analyser : {tokens}.",
       "outOfRange": "Hors plage (max {max}) : {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy ajoute une signature visuelle : une image de votre signature sur la page, comme quand on signe une copie imprimée. Ce n'est pas une signature numérique certifiée. Aucun certificat n'est utilisé, elle n'est ni PAdES ni qualifiée au sens d'eIDAS, et elle ne prouve pas qui a signé ni n'empêche quiconque de modifier le document ensuite.",
+    "dropzone": "Glissez un PDF ici ou cliquez pour en choisir un",
+    "dropzoneHint": "Le fichier ne quitte jamais votre appareil.",
+    "pages": "Pages : {n}",
+    "pageOf": "Page {page} sur {total}",
+    "prevPage": "Page précédente",
+    "nextPage": "Page suivante",
+    "signature": {
+      "title": "1. Créez votre signature",
+      "modes": {
+        "draw": "Dessiner",
+        "type": "Taper",
+        "upload": "Image"
+      },
+      "ink": "Encre",
+      "inks": {
+        "blue": "Bleu",
+        "black": "Noir",
+        "custom": "Couleur personnalisée"
+      },
+      "padLabel": "Zone de signature",
+      "padHint": "Signez avec la souris, le doigt ou un stylet.",
+      "width": "Épaisseur du trait",
+      "undo": "Annuler",
+      "clear": "Effacer",
+      "name": "Votre nom",
+      "namePlaceholder": "Tapez votre nom",
+      "style": "Style",
+      "styles": {
+        "script": "Calligraphie",
+        "hand": "Manuscrit",
+        "classic": "Classique"
+      },
+      "typeHint": "L'apparence dépend des polices installées sur cet appareil. Le PDF reçoit exactement ce que vous voyez ici.",
+      "upload": "Choisir une image",
+      "uploadAgain": "Choisir une autre image",
+      "uploadHint": "Une photo ou un scan de votre signature sur papier blanc donne les meilleurs résultats. Un PNG à fond transparent est utilisé tel quel.",
+      "removeWhite": "Rendre le fond blanc transparent",
+      "strength": "Intensité",
+      "uploadEmpty": "Il ne reste rien après la suppression du fond. Baissez l'intensité."
+    },
+    "place": {
+      "title": "2. Placez-la sur le document",
+      "hint": "Ajoutez votre signature, faites-la glisser à sa place et tirez la poignée ronde pour la redimensionner. Les flèches du clavier déplacent l'élément sélectionné et Suppr le supprime.",
+      "addSignature": "Ajouter la signature",
+      "date": "Texte de la date",
+      "addDate": "Ajouter la date",
+      "needSignature": "Créez d'abord votre signature à l'étape 1.",
+      "count": "Placés : {n}",
+      "copyAll": "Copier sur toutes les pages",
+      "remove": "Supprimer",
+      "stamp": "Signature ou date sur la page",
+      "resize": "Faites glisser pour redimensionner"
+    },
+    "export": {
+      "note": "Les pages ne sont pas converties en images : le texte reste sélectionnable et la signature est ajoutée par-dessus. Si le PDF contient déjà des signatures numériques, elles ne seront plus valides.",
+      "download": "Télécharger le PDF signé",
+      "processing": "Signature en cours…"
+    },
+    "actions": {
+      "opening": "Ouverture…",
+      "change": "Changer de PDF"
+    },
+    "errors": {
+      "notPdf": "{name} n'est pas un PDF.",
+      "invalidPdf": "Impossible de lire {name}.",
+      "password": "Ce PDF est protégé par un mot de passe. Retirez-le et réessayez.",
+      "encrypted": "Ce PDF est chiffré pour empêcher les modifications : on ne peut pas y ajouter de signature sans l'abîmer. Retirez d'abord la protection, par exemple en l'imprimant dans un nouveau PDF.",
+      "image": "Impossible de lire {name} comme image.",
+      "generic": "Impossible de signer le PDF."
     }
   },
   "dropzone": {

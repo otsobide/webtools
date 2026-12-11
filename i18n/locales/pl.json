@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Zamień strony PDF na obrazy",
       "description": "Zamień strony pliku PDF na obrazy PNG, JPG lub WebP w wybranej rozdzielczości, pojedynczo lub wszystkie naraz w pliku ZIP. Wszystko w Twojej przeglądarce."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Podpisz PDF",
+      "description": "Narysuj, wpisz lub wczytaj swój podpis i umieść go na dowolnej stronie pliku PDF, w razie potrzeby z datą. To podpis wizualny, a nie certyfikowany podpis cyfrowy. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Nie udało się przekonwertować stron.",
       "invalidTokens": "Nie udało się przeanalizować: {tokens}.",
       "outOfRange": "Poza zakresem (maks. {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy dodaje podpis wizualny: obraz Twojego podpisu na stronie, tak jak przy podpisywaniu wydruku. To nie jest certyfikowany podpis cyfrowy. Nie używa żadnego certyfikatu, nie jest podpisem PAdES ani kwalifikowanym w rozumieniu eIDAS i nie dowodzi, kto podpisał, ani nie uniemożliwia późniejszej zmiany dokumentu.",
+    "dropzone": "Przeciągnij tutaj plik PDF lub kliknij, aby go wybrać",
+    "dropzoneHint": "Plik nigdy nie opuszcza Twojego urządzenia.",
+    "pages": "Strony: {n}",
+    "pageOf": "Strona {page} z {total}",
+    "prevPage": "Poprzednia strona",
+    "nextPage": "Następna strona",
+    "signature": {
+      "title": "1. Utwórz swój podpis",
+      "modes": {
+        "draw": "Rysuj",
+        "type": "Wpisz",
+        "upload": "Obraz"
+      },
+      "ink": "Atrament",
+      "inks": {
+        "blue": "Niebieski",
+        "black": "Czarny",
+        "custom": "Własny kolor"
+      },
+      "padLabel": "Pole podpisu",
+      "padHint": "Podpisz się myszą, palcem lub rysikiem.",
+      "width": "Grubość linii",
+      "undo": "Cofnij",
+      "clear": "Wyczyść",
+      "name": "Imię i nazwisko",
+      "namePlaceholder": "Wpisz imię i nazwisko",
+      "style": "Styl",
+      "styles": {
+        "script": "Kaligrafia",
+        "hand": "Pismo odręczne",
+        "classic": "Klasyczny"
+      },
+      "typeHint": "Wygląd zależy od czcionek zainstalowanych na tym urządzeniu. PDF otrzyma dokładnie to, co widzisz tutaj.",
+      "upload": "Wybierz obraz",
+      "uploadAgain": "Wybierz inny obraz",
+      "uploadHint": "Najlepiej sprawdza się zdjęcie lub skan podpisu na białym papierze. PNG z przezroczystym tłem jest używany bez zmian.",
+      "removeWhite": "Ustaw białe tło jako przezroczyste",
+      "strength": "Siła",
+      "uploadEmpty": "Po usunięciu tła nic nie zostało. Zmniejsz siłę."
+    },
+    "place": {
+      "title": "2. Umieść go w dokumencie",
+      "hint": "Dodaj podpis, przeciągnij go na miejsce i pociągnij okrągły uchwyt, aby zmienić rozmiar. Strzałki przesuwają zaznaczony element, a Delete go usuwa.",
+      "addSignature": "Dodaj podpis",
+      "date": "Tekst daty",
+      "addDate": "Dodaj datę",
+      "needSignature": "Najpierw utwórz podpis w kroku 1.",
+      "count": "Umieszczone: {n}",
+      "copyAll": "Kopiuj na każdą stronę",
+      "remove": "Usuń",
+      "stamp": "Podpis lub data na stronie",
+      "resize": "Przeciągnij, aby zmienić rozmiar"
+    },
+    "export": {
+      "note": "Strony nie są zamieniane na obrazy: tekst pozostaje zaznaczalny, a podpis jest dodawany na wierzchu. Jeśli PDF ma już podpisy cyfrowe, przestaną być ważne.",
+      "download": "Pobierz podpisany PDF",
+      "processing": "Podpisywanie…"
+    },
+    "actions": {
+      "opening": "Otwieranie…",
+      "change": "Zmień PDF"
+    },
+    "errors": {
+      "notPdf": "{name} nie jest plikiem PDF.",
+      "invalidPdf": "Nie udało się odczytać {name}.",
+      "password": "Ten PDF jest chroniony hasłem. Usuń hasło i spróbuj ponownie.",
+      "encrypted": "Ten PDF jest zaszyfrowany przed zmianami, więc nie da się dodać podpisu bez jego uszkodzenia. Najpierw usuń zabezpieczenie, na przykład drukując go do nowego pliku PDF.",
+      "image": "Nie udało się odczytać {name} jako obrazu.",
+      "generic": "Nie udało się podpisać pliku PDF."
     }
   },
   "dropzone": {

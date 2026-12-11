@@ -235,6 +235,11 @@
       "name": "Snappy",
       "tagline": "Converti pagine PDF in immagini",
       "description": "Trasforma le pagine di un PDF in immagini PNG, JPG o WebP alla risoluzione che preferisci, una alla volta o tutte insieme in uno ZIP. Tutto nel tuo browser."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Firma un PDF",
+      "description": "Disegna, scrivi o carica la tua firma e posizionala su qualsiasi pagina di un PDF, con la data se vuoi. Una firma visiva, non una firma digitale certificata. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -1759,6 +1764,79 @@
       "generic": "Impossibile convertire le pagine.",
       "invalidTokens": "Impossibile interpretare: {tokens}.",
       "outOfRange": "Fuori intervallo (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy aggiunge una firma visiva: un'immagine della tua firma sulla pagina, come quando firmi una copia stampata. Non è una firma digitale certificata. Non usa alcun certificato, non è PAdES né qualificata secondo eIDAS, e non dimostra chi ha firmato né impedisce a nessuno di modificare il documento in seguito.",
+    "dropzone": "Trascina qui un PDF o fai clic per sceglierne uno",
+    "dropzoneHint": "Il file non lascia mai il tuo dispositivo.",
+    "pages": "Pagine: {n}",
+    "pageOf": "Pagina {page} di {total}",
+    "prevPage": "Pagina precedente",
+    "nextPage": "Pagina successiva",
+    "signature": {
+      "title": "1. Crea la tua firma",
+      "modes": {
+        "draw": "Disegna",
+        "type": "Scrivi",
+        "upload": "Immagine"
+      },
+      "ink": "Inchiostro",
+      "inks": {
+        "blue": "Blu",
+        "black": "Nero",
+        "custom": "Colore personalizzato"
+      },
+      "padLabel": "Area della firma",
+      "padHint": "Firma con il mouse, il dito o una penna.",
+      "width": "Spessore del tratto",
+      "undo": "Annulla",
+      "clear": "Cancella",
+      "name": "Il tuo nome",
+      "namePlaceholder": "Scrivi il tuo nome",
+      "style": "Stile",
+      "styles": {
+        "script": "Calligrafico",
+        "hand": "Scrittura a mano",
+        "classic": "Classico"
+      },
+      "typeHint": "L'aspetto dipende dai caratteri installati su questo dispositivo. Il PDF riceve esattamente ciò che vedi qui.",
+      "upload": "Scegli un'immagine",
+      "uploadAgain": "Scegli un'altra immagine",
+      "uploadHint": "Funziona meglio una foto o una scansione della firma su carta bianca. Un PNG con sfondo trasparente viene usato così com'è.",
+      "removeWhite": "Rendi trasparente lo sfondo bianco",
+      "strength": "Intensità",
+      "uploadEmpty": "Dopo aver rimosso lo sfondo non resta nulla. Riduci l'intensità."
+    },
+    "place": {
+      "title": "2. Posizionala nel documento",
+      "hint": "Aggiungi la firma, trascinala al suo posto e tira la maniglia rotonda per ridimensionarla. Le frecce della tastiera spostano l'elemento selezionato e Canc lo elimina.",
+      "addSignature": "Aggiungi firma",
+      "date": "Testo della data",
+      "addDate": "Aggiungi data",
+      "needSignature": "Prima crea la tua firma al passo 1.",
+      "count": "Posizionati: {n}",
+      "copyAll": "Copia su tutte le pagine",
+      "remove": "Rimuovi",
+      "stamp": "Firma o data sulla pagina",
+      "resize": "Trascina per ridimensionare"
+    },
+    "export": {
+      "note": "Le pagine non vengono convertite in immagini: il testo resta selezionabile e la firma viene aggiunta sopra. Se il PDF contiene già firme digitali, non saranno più valide.",
+      "download": "Scarica PDF firmato",
+      "processing": "Firma in corso…"
+    },
+    "actions": {
+      "opening": "Apertura…",
+      "change": "Cambia PDF"
+    },
+    "errors": {
+      "notPdf": "{name} non è un PDF.",
+      "invalidPdf": "Impossibile leggere {name}.",
+      "password": "Questo PDF è protetto da password. Rimuovi la password e riprova.",
+      "encrypted": "Questo PDF è cifrato per impedire modifiche, quindi non si può aggiungere una firma senza danneggiarlo. Rimuovi prima la protezione, ad esempio stampandolo in un nuovo PDF.",
+      "image": "Impossibile leggere {name} come immagine.",
+      "generic": "Impossibile firmare il PDF."
     }
   },
   "dropzone": {

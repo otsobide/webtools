@@ -235,6 +235,11 @@
       "name": "Snappy",
       "tagline": "将 PDF 页面转换为图片",
       "description": "将 PDF 的页面按您选择的分辨率转换为 PNG、JPG 或 WebP 图片，可逐页下载，也可打包成 ZIP 一次下载。所有处理都在您的浏览器中完成。"
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "为 PDF 签名",
+      "description": "手写、输入或上传您的签名，并放到 PDF 的任意页面上，还可以附上日期。这是可视签名，不是经过认证的数字签名。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1759,6 +1764,79 @@
       "generic": "无法转换页面。",
       "invalidTokens": "无法解析：{tokens}。",
       "outOfRange": "超出范围（最大 {max}）：{tokens}。"
+    }
+  },
+  "signy": {
+    "notice": "Signy 添加的是可视签名：在页面上放一张您的签名图片，就像在打印件上签字一样。它不是经过认证的数字签名。不使用任何证书，既不是 PAdES 签名，也不是 eIDAS 合格签名，无法证明是谁签的，也无法阻止任何人之后修改文档。",
+    "dropzone": "将 PDF 拖到此处，或点击选择",
+    "dropzoneHint": "文件始终不会离开您的设备。",
+    "pages": "页数：{n}",
+    "pageOf": "第 {page} 页，共 {total} 页",
+    "prevPage": "上一页",
+    "nextPage": "下一页",
+    "signature": {
+      "title": "1. 创建签名",
+      "modes": {
+        "draw": "手写",
+        "type": "输入",
+        "upload": "图片"
+      },
+      "ink": "墨水",
+      "inks": {
+        "blue": "蓝色",
+        "black": "黑色",
+        "custom": "自定义颜色"
+      },
+      "padLabel": "签名区",
+      "padHint": "用鼠标、手指或触控笔签名。",
+      "width": "笔画粗细",
+      "undo": "撤销",
+      "clear": "清除",
+      "name": "您的姓名",
+      "namePlaceholder": "输入您的姓名",
+      "style": "样式",
+      "styles": {
+        "script": "书法",
+        "hand": "手写体",
+        "classic": "经典"
+      },
+      "typeHint": "外观取决于此设备上安装的字体。PDF 中的效果与这里看到的完全一致。",
+      "upload": "选择图片",
+      "uploadAgain": "选择其他图片",
+      "uploadHint": "白纸上签名的照片或扫描件效果最好。背景透明的 PNG 会原样使用。",
+      "removeWhite": "将白色背景设为透明",
+      "strength": "强度",
+      "uploadEmpty": "去除背景后什么都没剩下。请降低强度。"
+    },
+    "place": {
+      "title": "2. 放到文档中",
+      "hint": "添加签名，拖到合适的位置，再拖动圆形手柄调整大小。方向键可移动所选项目，Delete 键可将其删除。",
+      "addSignature": "添加签名",
+      "date": "日期文字",
+      "addDate": "添加日期",
+      "needSignature": "请先在第 1 步中创建签名。",
+      "count": "已放置：{n}",
+      "copyAll": "复制到每一页",
+      "remove": "删除",
+      "stamp": "页面上的签名或日期",
+      "resize": "拖动以调整大小"
+    },
+    "export": {
+      "note": "页面不会被转换为图片：文字仍可选择，签名叠加在上面。如果 PDF 中已有数字签名，这些签名将不再有效。",
+      "download": "下载已签名的 PDF",
+      "processing": "正在签名…"
+    },
+    "actions": {
+      "opening": "正在打开…",
+      "change": "更换 PDF"
+    },
+    "errors": {
+      "notPdf": "{name} 不是 PDF。",
+      "invalidPdf": "无法读取 {name}。",
+      "password": "此 PDF 受密码保护。请移除密码后重试。",
+      "encrypted": "此 PDF 已加密以防止修改，因此无法在不损坏它的情况下添加签名。请先移除保护，例如将其打印为新的 PDF。",
+      "image": "无法将 {name} 读取为图片。",
+      "generic": "无法为 PDF 签名。"
     }
   },
   "dropzone": {

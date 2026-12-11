@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Ubah halaman PDF menjadi gambar",
       "description": "Ubah halaman PDF menjadi gambar PNG, JPG, atau WebP dengan resolusi pilihan Anda, satu per satu atau semuanya sekaligus dalam ZIP. Semua di peramban Anda."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Tanda tangani PDF",
+      "description": "Gambar, ketik, atau unggah tanda tangan Anda dan letakkan di halaman mana pun dalam PDF, dengan tanggal jika mau. Tanda tangan visual, bukan tanda tangan digital bersertifikat. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Tidak dapat mengonversi halaman.",
       "invalidTokens": "Tidak dapat mengurai: {tokens}.",
       "outOfRange": "Di luar rentang (maks {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy menambahkan tanda tangan visual: gambar tanda tangan Anda di halaman, seperti menandatangani salinan cetak. Ini bukan tanda tangan digital bersertifikat. Tidak ada sertifikat yang digunakan, bukan PAdES dan tidak berkualifikasi menurut eIDAS, serta tidak membuktikan siapa yang menandatangani atau mencegah siapa pun mengubah dokumen setelahnya.",
+    "dropzone": "Seret PDF ke sini, atau klik untuk memilih",
+    "dropzoneHint": "File tidak pernah meninggalkan perangkat Anda.",
+    "pages": "Halaman: {n}",
+    "pageOf": "Halaman {page} dari {total}",
+    "prevPage": "Halaman sebelumnya",
+    "nextPage": "Halaman berikutnya",
+    "signature": {
+      "title": "1. Buat tanda tangan Anda",
+      "modes": {
+        "draw": "Gambar",
+        "type": "Ketik",
+        "upload": "Unggah"
+      },
+      "ink": "Tinta",
+      "inks": {
+        "blue": "Biru",
+        "black": "Hitam",
+        "custom": "Warna khusus"
+      },
+      "padLabel": "Area tanda tangan",
+      "padHint": "Tanda tangani dengan mouse, jari, atau stylus.",
+      "width": "Ketebalan pena",
+      "undo": "Urungkan",
+      "clear": "Hapus",
+      "name": "Nama Anda",
+      "namePlaceholder": "Ketik nama Anda",
+      "style": "Gaya",
+      "styles": {
+        "script": "Kaligrafi",
+        "hand": "Tulisan tangan",
+        "classic": "Klasik"
+      },
+      "typeHint": "Tampilannya bergantung pada font yang terpasang di perangkat ini. PDF akan menerima persis apa yang Anda lihat di sini.",
+      "upload": "Pilih gambar",
+      "uploadAgain": "Pilih gambar lain",
+      "uploadHint": "Foto atau pindaian tanda tangan Anda di atas kertas putih memberikan hasil terbaik. PNG dengan latar transparan digunakan apa adanya.",
+      "removeWhite": "Jadikan latar putih transparan",
+      "strength": "Kekuatan",
+      "uploadEmpty": "Tidak ada yang tersisa setelah latar dihapus. Turunkan kekuatannya."
+    },
+    "place": {
+      "title": "2. Letakkan di dokumen",
+      "hint": "Tambahkan tanda tangan Anda, seret ke tempatnya, dan tarik pegangan bulat untuk mengubah ukurannya. Tombol panah menggeser item terpilih dan Delete menghapusnya.",
+      "addSignature": "Tambah tanda tangan",
+      "date": "Teks tanggal",
+      "addDate": "Tambah tanggal",
+      "needSignature": "Buat tanda tangan Anda di langkah 1 terlebih dahulu.",
+      "count": "Diletakkan: {n}",
+      "copyAll": "Salin ke setiap halaman",
+      "remove": "Hapus",
+      "stamp": "Tanda tangan atau tanggal di halaman",
+      "resize": "Seret untuk mengubah ukuran"
+    },
+    "export": {
+      "note": "Halaman tidak diubah menjadi gambar: teks tetap dapat dipilih dan tanda tangan ditambahkan di atasnya. Jika PDF sudah memiliki tanda tangan digital, tanda tangan itu tidak akan berlaku lagi.",
+      "download": "Unduh PDF bertanda tangan",
+      "processing": "Menandatangani…"
+    },
+    "actions": {
+      "opening": "Membuka…",
+      "change": "Ganti PDF"
+    },
+    "errors": {
+      "notPdf": "{name} bukan PDF.",
+      "invalidPdf": "Tidak dapat membaca {name}.",
+      "password": "PDF ini dilindungi kata sandi. Hapus kata sandinya lalu coba lagi.",
+      "encrypted": "PDF ini dienkripsi agar tidak dapat diubah, jadi tanda tangan tidak bisa ditambahkan tanpa merusaknya. Hapus perlindungannya terlebih dahulu, misalnya dengan mencetaknya ke PDF baru.",
+      "image": "Tidak dapat membaca {name} sebagai gambar.",
+      "generic": "Tidak dapat menandatangani PDF."
     }
   },
   "dropzone": {

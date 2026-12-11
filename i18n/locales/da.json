@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Lav PDF-sider om til billeder",
       "description": "Lav siderne i en PDF om til PNG-, JPG- eller WebP-billeder i den opløsning, du vælger, én ad gangen eller alle samlet i en ZIP. Alt i din browser."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Underskriv en PDF",
+      "description": "Tegn, skriv eller upload din underskrift, og placer den på en hvilken som helst side i en PDF, gerne med dato. En visuel underskrift, ikke en certificeret digital signatur. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Siderne kunne ikke konverteres.",
       "invalidTokens": "Kunne ikke fortolke: {tokens}.",
       "outOfRange": "Uden for intervallet (maks. {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy tilføjer en visuel underskrift: et billede af din underskrift på siden, ligesom når du skriver under på en udskrift. Det er ikke en certificeret digital signatur. Der bruges intet certifikat, den er hverken PAdES eller kvalificeret efter eIDAS, og den beviser ikke, hvem der skrev under, og forhindrer ikke nogen i at ændre dokumentet bagefter.",
+    "dropzone": "Træk en PDF hertil, eller klik for at vælge",
+    "dropzoneHint": "Filen forlader aldrig din enhed.",
+    "pages": "Sider: {n}",
+    "pageOf": "Side {page} af {total}",
+    "prevPage": "Forrige side",
+    "nextPage": "Næste side",
+    "signature": {
+      "title": "1. Lav din underskrift",
+      "modes": {
+        "draw": "Tegn",
+        "type": "Skriv",
+        "upload": "Billede"
+      },
+      "ink": "Blæk",
+      "inks": {
+        "blue": "Blå",
+        "black": "Sort",
+        "custom": "Egen farve"
+      },
+      "padLabel": "Underskriftsfelt",
+      "padHint": "Skriv under med mus, finger eller pen.",
+      "width": "Stregtykkelse",
+      "undo": "Fortryd",
+      "clear": "Ryd",
+      "name": "Dit navn",
+      "namePlaceholder": "Skriv dit navn",
+      "style": "Stil",
+      "styles": {
+        "script": "Kalligrafi",
+        "hand": "Håndskrift",
+        "classic": "Klassisk"
+      },
+      "typeHint": "Udseendet afhænger af de skrifttyper, der er installeret på denne enhed. PDF-filen får præcis det, du ser her.",
+      "upload": "Vælg et billede",
+      "uploadAgain": "Vælg et andet billede",
+      "uploadHint": "Et foto eller en scanning af din underskrift på hvidt papir virker bedst. En PNG med gennemsigtig baggrund bruges, som den er.",
+      "removeWhite": "Gør hvid baggrund gennemsigtig",
+      "strength": "Styrke",
+      "uploadEmpty": "Der er intet tilbage, når baggrunden er fjernet. Sænk styrken."
+    },
+    "place": {
+      "title": "2. Placer den i dokumentet",
+      "hint": "Tilføj din underskrift, træk den på plads, og træk i det runde håndtag for at ændre størrelsen. Piletasterne flytter det valgte element, og Delete fjerner det.",
+      "addSignature": "Tilføj underskrift",
+      "date": "Datotekst",
+      "addDate": "Tilføj dato",
+      "needSignature": "Lav først din underskrift i trin 1.",
+      "count": "Placeret: {n}",
+      "copyAll": "Kopiér til alle sider",
+      "remove": "Fjern",
+      "stamp": "Underskrift eller dato på siden",
+      "resize": "Træk for at ændre størrelsen"
+    },
+    "export": {
+      "note": "Siderne laves ikke om til billeder: Teksten kan stadig markeres, og underskriften lægges ovenpå. Hvis PDF-filen allerede har digitale signaturer, er de ikke længere gyldige bagefter.",
+      "download": "Hent underskrevet PDF",
+      "processing": "Underskriver…"
+    },
+    "actions": {
+      "opening": "Åbner…",
+      "change": "Skift PDF"
+    },
+    "errors": {
+      "notPdf": "{name} er ikke en PDF.",
+      "invalidPdf": "{name} kunne ikke læses.",
+      "password": "Denne PDF er beskyttet med adgangskode. Fjern adgangskoden, og prøv igen.",
+      "encrypted": "Denne PDF er krypteret mod ændringer, så der kan ikke tilføjes en underskrift uden at ødelægge den. Fjern beskyttelsen først, for eksempel ved at udskrive den til en ny PDF.",
+      "image": "{name} kunne ikke læses som et billede.",
+      "generic": "PDF-filen kunne ikke underskrives."
     }
   },
   "dropzone": {

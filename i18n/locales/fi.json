@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Muunna PDF-sivut kuviksi",
       "description": "Muunna PDF-tiedoston sivut PNG-, JPG- tai WebP-kuviksi valitsemallasi tarkkuudella, yksi kerrallaan tai kaikki kerralla ZIP-tiedostoon. Kaikki selaimessasi."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Allekirjoita PDF",
+      "description": "Piirrä, kirjoita tai lataa allekirjoituksesi ja sijoita se mille tahansa PDF-tiedoston sivulle, halutessasi päivämäärän kanssa. Visuaalinen allekirjoitus, ei varmennettu sähköinen allekirjoitus. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Sivujen muuntaminen epäonnistui.",
       "invalidTokens": "Ei voitu jäsentää: {tokens}.",
       "outOfRange": "Alueen ulkopuolella (enintään {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy lisää visuaalisen allekirjoituksen: kuvan allekirjoituksestasi sivulle, kuten tulosteen allekirjoittaminen. Se ei ole varmennettu sähköinen allekirjoitus. Varmennetta ei käytetä, se ei ole PAdES-allekirjoitus eikä eIDAS-asetuksen mukainen hyväksytty allekirjoitus, eikä se todista, kuka allekirjoitti, tai estä ketään muuttamasta asiakirjaa jälkikäteen.",
+    "dropzone": "Vedä PDF tähän tai napsauta valitaksesi",
+    "dropzoneHint": "Tiedosto ei koskaan poistu laitteeltasi.",
+    "pages": "Sivuja: {n}",
+    "pageOf": "Sivu {page}/{total}",
+    "prevPage": "Edellinen sivu",
+    "nextPage": "Seuraava sivu",
+    "signature": {
+      "title": "1. Luo allekirjoituksesi",
+      "modes": {
+        "draw": "Piirrä",
+        "type": "Kirjoita",
+        "upload": "Kuva"
+      },
+      "ink": "Muste",
+      "inks": {
+        "blue": "Sininen",
+        "black": "Musta",
+        "custom": "Oma väri"
+      },
+      "padLabel": "Allekirjoituskenttä",
+      "padHint": "Allekirjoita hiirellä, sormella tai kynällä.",
+      "width": "Viivan paksuus",
+      "undo": "Kumoa",
+      "clear": "Tyhjennä",
+      "name": "Nimesi",
+      "namePlaceholder": "Kirjoita nimesi",
+      "style": "Tyyli",
+      "styles": {
+        "script": "Kalligrafia",
+        "hand": "Käsiala",
+        "classic": "Klassinen"
+      },
+      "typeHint": "Ulkoasu riippuu tähän laitteeseen asennetuista fonteista. PDF saa täsmälleen sen, mitä näet tässä.",
+      "upload": "Valitse kuva",
+      "uploadAgain": "Valitse toinen kuva",
+      "uploadHint": "Paras tulos syntyy valokuvasta tai skannauksesta, jossa allekirjoitus on valkoisella paperilla. Läpinäkyvätaustainen PNG käytetään sellaisenaan.",
+      "removeWhite": "Tee valkoisesta taustasta läpinäkyvä",
+      "strength": "Voimakkuus",
+      "uploadEmpty": "Taustan poistamisen jälkeen mitään ei jäänyt jäljelle. Pienennä voimakkuutta."
+    },
+    "place": {
+      "title": "2. Sijoita se asiakirjaan",
+      "hint": "Lisää allekirjoituksesi, vedä se paikalleen ja muuta kokoa pyöreästä kahvasta. Nuolinäppäimet siirtävät valittua kohdetta ja Delete poistaa sen.",
+      "addSignature": "Lisää allekirjoitus",
+      "date": "Päivämäärän teksti",
+      "addDate": "Lisää päivämäärä",
+      "needSignature": "Luo ensin allekirjoituksesi vaiheessa 1.",
+      "count": "Sijoitettu: {n}",
+      "copyAll": "Kopioi jokaiselle sivulle",
+      "remove": "Poista",
+      "stamp": "Allekirjoitus tai päivämäärä sivulla",
+      "resize": "Muuta kokoa vetämällä"
+    },
+    "export": {
+      "note": "Sivuja ei muuteta kuviksi: teksti on yhä valittavissa ja allekirjoitus lisätään päälle. Jos PDF:ssä on jo sähköisiä allekirjoituksia, ne eivät ole enää voimassa.",
+      "download": "Lataa allekirjoitettu PDF",
+      "processing": "Allekirjoitetaan…"
+    },
+    "actions": {
+      "opening": "Avataan…",
+      "change": "Vaihda PDF"
+    },
+    "errors": {
+      "notPdf": "{name} ei ole PDF.",
+      "invalidPdf": "Tiedostoa {name} ei voitu lukea.",
+      "password": "Tämä PDF on suojattu salasanalla. Poista salasana ja yritä uudelleen.",
+      "encrypted": "Tämä PDF on salattu muutoksia vastaan, joten allekirjoitusta ei voi lisätä vahingoittamatta sitä. Poista suojaus ensin, esimerkiksi tulostamalla se uudeksi PDF-tiedostoksi.",
+      "image": "Tiedostoa {name} ei voitu lukea kuvana.",
+      "generic": "PDF:n allekirjoittaminen epäonnistui."
     }
   },
   "dropzone": {

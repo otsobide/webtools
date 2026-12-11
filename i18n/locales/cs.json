@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Převeďte stránky PDF na obrázky",
       "description": "Převeďte stránky PDF na obrázky PNG, JPG nebo WebP ve zvoleném rozlišení, jednotlivě nebo všechny najednou v archivu ZIP. Vše ve vašem prohlížeči."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Podepište PDF",
+      "description": "Nakreslete, napište nebo nahrajte svůj podpis a umístěte ho na libovolnou stránku PDF, případně i s datem. Jde o vizuální podpis, ne o certifikovaný digitální podpis. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Stránky se nepodařilo převést.",
       "invalidTokens": "Nelze zpracovat: {tokens}.",
       "outOfRange": "Mimo rozsah (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy přidává vizuální podpis: obrázek vašeho podpisu na stránce, jako když podepíšete výtisk. Nejde o certifikovaný digitální podpis. Nepoužívá žádný certifikát, není to podpis PAdES ani kvalifikovaný podpis podle eIDAS a neprokazuje, kdo podepsal, ani nikomu nebrání dokument později změnit.",
+    "dropzone": "Přetáhněte sem PDF nebo klikněte a vyberte ho",
+    "dropzoneHint": "Soubor nikdy neopustí vaše zařízení.",
+    "pages": "Stránky: {n}",
+    "pageOf": "Strana {page} z {total}",
+    "prevPage": "Předchozí strana",
+    "nextPage": "Další strana",
+    "signature": {
+      "title": "1. Vytvořte svůj podpis",
+      "modes": {
+        "draw": "Kreslit",
+        "type": "Napsat",
+        "upload": "Obrázek"
+      },
+      "ink": "Inkoust",
+      "inks": {
+        "blue": "Modrá",
+        "black": "Černá",
+        "custom": "Vlastní barva"
+      },
+      "padLabel": "Pole pro podpis",
+      "padHint": "Podepište se myší, prstem nebo perem.",
+      "width": "Tloušťka pera",
+      "undo": "Zpět",
+      "clear": "Vymazat",
+      "name": "Vaše jméno",
+      "namePlaceholder": "Napište své jméno",
+      "style": "Styl",
+      "styles": {
+        "script": "Kaligrafie",
+        "hand": "Rukopis",
+        "classic": "Klasický"
+      },
+      "typeHint": "Vzhled závisí na písmech nainstalovaných v tomto zařízení. PDF dostane přesně to, co vidíte zde.",
+      "upload": "Vybrat obrázek",
+      "uploadAgain": "Vybrat jiný obrázek",
+      "uploadHint": "Nejlépe funguje fotka nebo sken podpisu na bílém papíře. PNG s průhledným pozadím se použije beze změny.",
+      "removeWhite": "Zprůhlednit bílé pozadí",
+      "strength": "Síla",
+      "uploadEmpty": "Po odstranění pozadí nic nezbylo. Snižte sílu."
+    },
+    "place": {
+      "title": "2. Umístěte ho do dokumentu",
+      "hint": "Přidejte podpis, přetáhněte ho na místo a velikost změňte kulatým úchytem. Šipky posouvají vybranou položku a Delete ji odstraní.",
+      "addSignature": "Přidat podpis",
+      "date": "Text data",
+      "addDate": "Přidat datum",
+      "needSignature": "Nejprve vytvořte podpis v kroku 1.",
+      "count": "Umístěno: {n}",
+      "copyAll": "Kopírovat na každou stránku",
+      "remove": "Odstranit",
+      "stamp": "Podpis nebo datum na stránce",
+      "resize": "Tažením změníte velikost"
+    },
+    "export": {
+      "note": "Stránky se nepřevádějí na obrázky: text zůstane označitelný a podpis se přidá navrch. Pokud PDF už obsahuje digitální podpisy, přestanou být platné.",
+      "download": "Stáhnout podepsané PDF",
+      "processing": "Podepisování…"
+    },
+    "actions": {
+      "opening": "Otevírání…",
+      "change": "Změnit PDF"
+    },
+    "errors": {
+      "notPdf": "{name} není PDF.",
+      "invalidPdf": "Soubor {name} nelze přečíst.",
+      "password": "Toto PDF je chráněno heslem. Odstraňte heslo a zkuste to znovu.",
+      "encrypted": "Toto PDF je zašifrované proti úpravám, takže do něj nelze přidat podpis, aniž by se poškodilo. Nejprve odstraňte ochranu, například vytištěním do nového PDF.",
+      "image": "Soubor {name} nelze načíst jako obrázek.",
+      "generic": "PDF se nepodařilo podepsat."
     }
   },
   "dropzone": {

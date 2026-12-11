@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "PDF-Seiten in Bilder umwandeln",
       "description": "Wandeln Sie die Seiten eines PDFs in PNG-, JPG- oder WebP-Bilder in der gewünschten Auflösung um, einzeln oder alle zusammen als ZIP. Alles im Browser."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "PDF unterschreiben",
+      "description": "Zeichnen, tippen oder laden Sie Ihre Unterschrift hoch und platzieren Sie sie auf einer beliebigen Seite eines PDFs, auf Wunsch mit Datum. Eine visuelle Unterschrift, keine zertifizierte digitale Signatur. Alles im Browser."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Die Seiten konnten nicht umgewandelt werden.",
       "invalidTokens": "Konnte nicht analysiert werden: {tokens}.",
       "outOfRange": "Außerhalb des Bereichs (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy fügt eine visuelle Unterschrift hinzu: ein Bild Ihrer Unterschrift auf der Seite, wie beim Unterschreiben eines Ausdrucks. Das ist keine zertifizierte digitale Signatur. Es wird kein Zertifikat verwendet, sie ist weder PAdES- noch eIDAS-qualifiziert und beweist weder, wer unterschrieben hat, noch verhindert sie, dass jemand das Dokument später ändert.",
+    "dropzone": "Ziehen Sie ein PDF hierher oder klicken Sie, um eines auszuwählen",
+    "dropzoneHint": "Die Datei verlässt Ihr Gerät nicht.",
+    "pages": "Seiten: {n}",
+    "pageOf": "Seite {page} von {total}",
+    "prevPage": "Vorherige Seite",
+    "nextPage": "Nächste Seite",
+    "signature": {
+      "title": "1. Unterschrift erstellen",
+      "modes": {
+        "draw": "Zeichnen",
+        "type": "Tippen",
+        "upload": "Bild"
+      },
+      "ink": "Tinte",
+      "inks": {
+        "blue": "Blau",
+        "black": "Schwarz",
+        "custom": "Eigene Farbe"
+      },
+      "padLabel": "Unterschriftenfeld",
+      "padHint": "Unterschreiben Sie mit Maus, Finger oder Stift.",
+      "width": "Strichstärke",
+      "undo": "Rückgängig",
+      "clear": "Löschen",
+      "name": "Ihr Name",
+      "namePlaceholder": "Geben Sie Ihren Namen ein",
+      "style": "Stil",
+      "styles": {
+        "script": "Kalligrafie",
+        "hand": "Handschrift",
+        "classic": "Klassisch"
+      },
+      "typeHint": "Das Aussehen hängt von den auf diesem Gerät installierten Schriften ab. Das PDF erhält genau das, was Sie hier sehen.",
+      "upload": "Bild auswählen",
+      "uploadAgain": "Anderes Bild auswählen",
+      "uploadHint": "Am besten eignet sich ein Foto oder Scan Ihrer Unterschrift auf weißem Papier. Ein PNG mit transparentem Hintergrund wird unverändert verwendet.",
+      "removeWhite": "Weißen Hintergrund transparent machen",
+      "strength": "Stärke",
+      "uploadEmpty": "Nach dem Entfernen des Hintergrunds bleibt nichts übrig. Verringern Sie die Stärke."
+    },
+    "place": {
+      "title": "2. Im Dokument platzieren",
+      "hint": "Fügen Sie Ihre Unterschrift hinzu, ziehen Sie sie an die richtige Stelle und ändern Sie die Größe am runden Griff. Die Pfeiltasten verschieben das ausgewählte Element, Entf entfernt es.",
+      "addSignature": "Unterschrift hinzufügen",
+      "date": "Datumstext",
+      "addDate": "Datum hinzufügen",
+      "needSignature": "Erstellen Sie zuerst Ihre Unterschrift in Schritt 1.",
+      "count": "Platziert: {n}",
+      "copyAll": "Auf jede Seite kopieren",
+      "remove": "Entfernen",
+      "stamp": "Unterschrift oder Datum auf der Seite",
+      "resize": "Ziehen, um die Größe zu ändern"
+    },
+    "export": {
+      "note": "Die Seiten werden nicht in Bilder umgewandelt: Der Text bleibt auswählbar und die Unterschrift wird darübergelegt. Enthält das PDF bereits digitale Signaturen, sind diese danach nicht mehr gültig.",
+      "download": "Unterschriebenes PDF herunterladen",
+      "processing": "Wird unterschrieben…"
+    },
+    "actions": {
+      "opening": "Wird geöffnet…",
+      "change": "PDF ändern"
+    },
+    "errors": {
+      "notPdf": "{name} ist kein PDF.",
+      "invalidPdf": "{name} konnte nicht gelesen werden.",
+      "password": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort und versuchen Sie es erneut.",
+      "encrypted": "Dieses PDF ist gegen Änderungen verschlüsselt, daher lässt sich keine Unterschrift hinzufügen, ohne es zu beschädigen. Entfernen Sie zuerst den Schutz, zum Beispiel indem Sie es als neues PDF drucken.",
+      "image": "{name} konnte nicht als Bild gelesen werden.",
+      "generic": "Das PDF konnte nicht unterschrieben werden."
     }
   },
   "dropzone": {

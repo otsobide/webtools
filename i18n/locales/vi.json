@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Chuyển trang PDF thành ảnh",
       "description": "Chuyển các trang của PDF thành ảnh PNG, JPG hoặc WebP ở độ phân giải bạn chọn, từng trang một hoặc tất cả cùng lúc trong một tệp ZIP. Mọi thứ trong trình duyệt."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Ký PDF",
+      "description": "Vẽ, gõ hoặc tải lên chữ ký của bạn và đặt nó vào bất kỳ trang nào của PDF, kèm ngày nếu muốn. Đây là chữ ký hình ảnh, không phải chữ ký số được chứng thực. Mọi thứ trong trình duyệt."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Không thể chuyển đổi các trang.",
       "invalidTokens": "Không thể phân tích: {tokens}.",
       "outOfRange": "Ngoài phạm vi (tối đa {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy thêm chữ ký hình ảnh: hình chữ ký của bạn trên trang, giống như ký vào bản in. Đây không phải chữ ký số được chứng thực. Không dùng chứng thư số nào, không phải PAdES hay chữ ký đủ điều kiện theo eIDAS, không chứng minh ai đã ký và không ngăn ai đó sửa tài liệu sau này.",
+    "dropzone": "Kéo PDF vào đây, hoặc nhấp để chọn",
+    "dropzoneHint": "Tệp không bao giờ rời khỏi thiết bị của bạn.",
+    "pages": "Số trang: {n}",
+    "pageOf": "Trang {page} / {total}",
+    "prevPage": "Trang trước",
+    "nextPage": "Trang sau",
+    "signature": {
+      "title": "1. Tạo chữ ký của bạn",
+      "modes": {
+        "draw": "Vẽ",
+        "type": "Gõ",
+        "upload": "Ảnh"
+      },
+      "ink": "Mực",
+      "inks": {
+        "blue": "Xanh dương",
+        "black": "Đen",
+        "custom": "Màu tùy chọn"
+      },
+      "padLabel": "Ô ký tên",
+      "padHint": "Ký bằng chuột, ngón tay hoặc bút cảm ứng.",
+      "width": "Độ dày nét",
+      "undo": "Hoàn tác",
+      "clear": "Xóa",
+      "name": "Tên của bạn",
+      "namePlaceholder": "Nhập tên của bạn",
+      "style": "Kiểu",
+      "styles": {
+        "script": "Thư pháp",
+        "hand": "Viết tay",
+        "classic": "Cổ điển"
+      },
+      "typeHint": "Giao diện phụ thuộc vào phông chữ cài trên thiết bị này. PDF nhận đúng những gì bạn thấy ở đây.",
+      "upload": "Chọn ảnh",
+      "uploadAgain": "Chọn ảnh khác",
+      "uploadHint": "Ảnh chụp hoặc bản quét chữ ký trên giấy trắng cho kết quả tốt nhất. Ảnh PNG có nền trong suốt được dùng nguyên trạng.",
+      "removeWhite": "Làm nền trắng trong suốt",
+      "strength": "Mức độ",
+      "uploadEmpty": "Không còn gì sau khi xóa nền. Hãy giảm mức độ."
+    },
+    "place": {
+      "title": "2. Đặt vào tài liệu",
+      "hint": "Thêm chữ ký, kéo nó vào đúng chỗ và kéo tay nắm tròn để đổi kích thước. Phím mũi tên di chuyển mục đang chọn và Delete để xóa.",
+      "addSignature": "Thêm chữ ký",
+      "date": "Nội dung ngày",
+      "addDate": "Thêm ngày",
+      "needSignature": "Hãy tạo chữ ký ở bước 1 trước.",
+      "count": "Đã đặt: {n}",
+      "copyAll": "Sao chép sang mọi trang",
+      "remove": "Xóa",
+      "stamp": "Chữ ký hoặc ngày trên trang",
+      "resize": "Kéo để đổi kích thước"
+    },
+    "export": {
+      "note": "Các trang không bị chuyển thành ảnh: văn bản vẫn chọn được và chữ ký được thêm lên trên. Nếu PDF đã có chữ ký số, chúng sẽ không còn hợp lệ.",
+      "download": "Tải PDF đã ký",
+      "processing": "Đang ký…"
+    },
+    "actions": {
+      "opening": "Đang mở…",
+      "change": "Đổi PDF"
+    },
+    "errors": {
+      "notPdf": "{name} không phải là PDF.",
+      "invalidPdf": "Không thể đọc {name}.",
+      "password": "PDF này được bảo vệ bằng mật khẩu. Hãy gỡ mật khẩu rồi thử lại.",
+      "encrypted": "PDF này được mã hóa để chống chỉnh sửa nên không thể thêm chữ ký mà không làm hỏng nó. Hãy gỡ bảo vệ trước, ví dụ in nó ra một PDF mới.",
+      "image": "Không thể đọc {name} dưới dạng ảnh.",
+      "generic": "Không thể ký PDF."
     }
   },
   "dropzone": {

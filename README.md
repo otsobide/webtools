@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**45 tools** across **7 categories**, available in **25 languages**.
+**46 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -37,6 +37,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Documents | `/metapdf` | Metapdf | Read and edit PDF metadata (title, author, dates…) |
 | Documents | `/pdfspinner` | PdfSpinner | Rotate pages of a PDF |
 | Documents | `/scissor` | Scissor | Extract pages from a PDF |
+| Documents | `/signy` | Signy | Place a visual signature on a PDF |
 | Documents | `/snappy` | Snappy | Export PDF pages as PNG, JPG or WebP |
 | Documents | `/stapler` | Stapler | Merge several PDFs into one |
 | Documents | `/wordy` | Wordy | Word/character counter + reading time |
@@ -45,6 +46,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Privacy | `/hashy` | Hashy | Hashes (SHA-1/256/384/512) + integrity check |
 | Privacy | `/inky` | Inky | Redact sensitive areas, add a text watermark and custom metadata to images and PDFs |
 | Privacy | `/metaimg` | Metaimg | Read, edit or strip EXIF metadata |
+| Privacy | `/signy` | Signy | Place a visual signature on a PDF |
 | Generators | `/combiny` | Combiny | Combine fields into variants (emails, usernames…) |
 | Generators | `/createpass` | Createpass | Generate strong passwords |
 | Generators | `/idkun` | Idkun | UUID v4/v7/NIL, ULID, NanoID |

@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "PDF-oldalak képpé alakítása",
       "description": "Alakítsa egy PDF oldalait PNG, JPG vagy WebP képekké a választott felbontásban, egyenként vagy mindet egyszerre egy ZIP-fájlban. Minden a böngészőben."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "PDF aláírása",
+      "description": "Rajzolja meg, gépelje be vagy töltse fel az aláírását, és helyezze el egy PDF bármelyik oldalán, akár dátummal együtt. Vizuális aláírás, nem tanúsított digitális aláírás. Minden a böngészőben."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Nem sikerült átalakítani az oldalakat.",
       "invalidTokens": "Nem sikerült értelmezni: {tokens}.",
       "outOfRange": "Tartományon kívül (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "A Signy vizuális aláírást ad hozzá: az aláírása képét az oldalon, mintha egy kinyomtatott példányt írna alá. Ez nem tanúsított digitális aláírás. Nem használ tanúsítványt, nem PAdES és nem minősített aláírás az eIDAS szerint, nem bizonyítja, ki írta alá, és nem akadályozza meg, hogy valaki később módosítsa a dokumentumot.",
+    "dropzone": "Húzzon ide egy PDF-et, vagy kattintson a kiválasztáshoz",
+    "dropzoneHint": "A fájl nem hagyja el az eszközét.",
+    "pages": "Oldalak: {n}",
+    "pageOf": "{page}. oldal / {total}",
+    "prevPage": "Előző oldal",
+    "nextPage": "Következő oldal",
+    "signature": {
+      "title": "1. Hozza létre az aláírását",
+      "modes": {
+        "draw": "Rajzolás",
+        "type": "Gépelés",
+        "upload": "Kép"
+      },
+      "ink": "Tinta",
+      "inks": {
+        "blue": "Kék",
+        "black": "Fekete",
+        "custom": "Egyéni szín"
+      },
+      "padLabel": "Aláírási mező",
+      "padHint": "Írjon alá egérrel, ujjal vagy érintőtollal.",
+      "width": "Vonalvastagság",
+      "undo": "Visszavonás",
+      "clear": "Törlés",
+      "name": "Az Ön neve",
+      "namePlaceholder": "Írja be a nevét",
+      "style": "Stílus",
+      "styles": {
+        "script": "Kalligrafikus",
+        "hand": "Kézírásos",
+        "classic": "Klasszikus"
+      },
+      "typeHint": "A megjelenés az eszközre telepített betűtípusoktól függ. A PDF pontosan azt kapja, amit itt lát.",
+      "upload": "Kép kiválasztása",
+      "uploadAgain": "Másik kép kiválasztása",
+      "uploadHint": "Az aláírás fehér papíron készült fotója vagy szkennelt képe működik a legjobban. Az átlátszó hátterű PNG változtatás nélkül kerül fel.",
+      "removeWhite": "Fehér háttér átlátszóvá tétele",
+      "strength": "Erősség",
+      "uploadEmpty": "A háttér eltávolítása után semmi sem maradt. Csökkentse az erősséget."
+    },
+    "place": {
+      "title": "2. Helyezze el a dokumentumban",
+      "hint": "Adja hozzá az aláírását, húzza a helyére, és a kerek fogantyúval méretezze át. A nyílbillentyűk mozgatják a kijelölt elemet, a Delete eltávolítja.",
+      "addSignature": "Aláírás hozzáadása",
+      "date": "Dátum szövege",
+      "addDate": "Dátum hozzáadása",
+      "needSignature": "Először hozza létre az aláírást az 1. lépésben.",
+      "count": "Elhelyezve: {n}",
+      "copyAll": "Másolás minden oldalra",
+      "remove": "Eltávolítás",
+      "stamp": "Aláírás vagy dátum az oldalon",
+      "resize": "Húzza az átméretezéshez"
+    },
+    "export": {
+      "note": "Az oldalak nem alakulnak képpé: a szöveg kijelölhető marad, az aláírás pedig rákerül. Ha a PDF már tartalmaz digitális aláírásokat, azok többé nem lesznek érvényesek.",
+      "download": "Aláírt PDF letöltése",
+      "processing": "Aláírás…"
+    },
+    "actions": {
+      "opening": "Megnyitás…",
+      "change": "Másik PDF"
+    },
+    "errors": {
+      "notPdf": "A(z) {name} nem PDF.",
+      "invalidPdf": "A(z) {name} nem olvasható.",
+      "password": "Ez a PDF jelszóval védett. Távolítsa el a jelszót, és próbálja újra.",
+      "encrypted": "Ez a PDF módosítás ellen titkosított, ezért nem adható hozzá aláírás úgy, hogy ne sérüljön. Először távolítsa el a védelmet, például nyomtassa ki egy új PDF-be.",
+      "image": "A(z) {name} nem olvasható be képként.",
+      "generic": "Nem sikerült aláírni a PDF-et."
     }
   },
   "dropzone": {

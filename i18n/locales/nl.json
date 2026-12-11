@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Zet PDF-pagina's om in afbeeldingen",
       "description": "Zet de pagina's van een PDF om in PNG-, JPG- of WebP-afbeeldingen in de resolutie die u kiest, één voor één of allemaal samen in een ZIP. Alles in uw browser."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Onderteken een PDF",
+      "description": "Teken, typ of upload uw handtekening en plaats die op een willekeurige pagina van een PDF, desgewenst met de datum. Een visuele handtekening, geen gecertificeerde digitale handtekening. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Kon de pagina's niet omzetten.",
       "invalidTokens": "Kon niet verwerken: {tokens}.",
       "outOfRange": "Buiten bereik (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy voegt een visuele handtekening toe: een afbeelding van uw handtekening op de pagina, zoals wanneer u een afdruk ondertekent. Het is geen gecertificeerde digitale handtekening. Er wordt geen certificaat gebruikt, ze is niet PAdES- of eIDAS-gekwalificeerd en ze bewijst niet wie heeft getekend en voorkomt niet dat iemand het document later wijzigt.",
+    "dropzone": "Sleep een PDF hierheen of klik om er een te kiezen",
+    "dropzoneHint": "Het bestand verlaat uw apparaat nooit.",
+    "pages": "Pagina's: {n}",
+    "pageOf": "Pagina {page} van {total}",
+    "prevPage": "Vorige pagina",
+    "nextPage": "Volgende pagina",
+    "signature": {
+      "title": "1. Maak uw handtekening",
+      "modes": {
+        "draw": "Tekenen",
+        "type": "Typen",
+        "upload": "Afbeelding"
+      },
+      "ink": "Inkt",
+      "inks": {
+        "blue": "Blauw",
+        "black": "Zwart",
+        "custom": "Aangepaste kleur"
+      },
+      "padLabel": "Handtekeningveld",
+      "padHint": "Teken met uw muis, vinger of stylus.",
+      "width": "Pendikte",
+      "undo": "Ongedaan maken",
+      "clear": "Wissen",
+      "name": "Uw naam",
+      "namePlaceholder": "Typ uw naam",
+      "style": "Stijl",
+      "styles": {
+        "script": "Kalligrafie",
+        "hand": "Handschrift",
+        "classic": "Klassiek"
+      },
+      "typeHint": "Het uiterlijk hangt af van de lettertypen op dit apparaat. De PDF krijgt precies wat u hier ziet.",
+      "upload": "Kies een afbeelding",
+      "uploadAgain": "Kies een andere afbeelding",
+      "uploadHint": "Een foto of scan van uw handtekening op wit papier werkt het best. Een PNG met een transparante achtergrond wordt ongewijzigd gebruikt.",
+      "removeWhite": "Witte achtergrond transparant maken",
+      "strength": "Sterkte",
+      "uploadEmpty": "Na het verwijderen van de achtergrond blijft er niets over. Verlaag de sterkte."
+    },
+    "place": {
+      "title": "2. Plaats hem in het document",
+      "hint": "Voeg uw handtekening toe, sleep hem op zijn plaats en trek aan de ronde greep om het formaat te wijzigen. De pijltjestoetsen verschuiven het geselecteerde item en Delete verwijdert het.",
+      "addSignature": "Handtekening toevoegen",
+      "date": "Datumtekst",
+      "addDate": "Datum toevoegen",
+      "needSignature": "Maak eerst uw handtekening in stap 1.",
+      "count": "Geplaatst: {n}",
+      "copyAll": "Naar elke pagina kopiëren",
+      "remove": "Verwijderen",
+      "stamp": "Handtekening of datum op de pagina",
+      "resize": "Sleep om het formaat te wijzigen"
+    },
+    "export": {
+      "note": "De pagina's worden niet omgezet in afbeeldingen: de tekst blijft selecteerbaar en de handtekening komt erbovenop. Als de PDF al digitale handtekeningen bevat, zijn die daarna niet meer geldig.",
+      "download": "Ondertekende PDF downloaden",
+      "processing": "Ondertekenen…"
+    },
+    "actions": {
+      "opening": "Openen…",
+      "change": "Andere PDF"
+    },
+    "errors": {
+      "notPdf": "{name} is geen PDF.",
+      "invalidPdf": "Kon {name} niet lezen.",
+      "password": "Deze PDF is met een wachtwoord beveiligd. Verwijder het wachtwoord en probeer het opnieuw.",
+      "encrypted": "Deze PDF is versleuteld tegen wijzigingen, dus er kan geen handtekening worden toegevoegd zonder hem te beschadigen. Verwijder eerst de beveiliging, bijvoorbeeld door hem af te drukken naar een nieuwe PDF.",
+      "image": "Kon {name} niet als afbeelding lezen.",
+      "generic": "Kon de PDF niet ondertekenen."
     }
   },
   "dropzone": {

@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Convert PDF pages to images",
       "description": "Turn the pages of a PDF into PNG, JPG or WebP images at the resolution you choose, one at a time or all together in a ZIP. All in your browser."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Sign a PDF",
+      "description": "Draw, type or upload your signature and place it on any page of a PDF, with the date if you like. A visual signature, not a certified digital one. All in your browser."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Could not render the pages.",
       "invalidTokens": "Could not parse: {tokens}.",
       "outOfRange": "Out of range (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy adds a visual signature: an image of your signature on the page, like signing a printout. It is not a certified digital signature. There is no certificate, it is not PAdES or eIDAS qualified, and it doesn't prove who signed or stop anyone from changing the document afterwards.",
+    "dropzone": "Drag a PDF here, or click to select one",
+    "dropzoneHint": "The file never leaves your device.",
+    "pages": "Pages: {n}",
+    "pageOf": "Page {page} of {total}",
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "signature": {
+      "title": "1. Create your signature",
+      "modes": {
+        "draw": "Draw",
+        "type": "Type",
+        "upload": "Image"
+      },
+      "ink": "Ink",
+      "inks": {
+        "blue": "Blue",
+        "black": "Black",
+        "custom": "Custom color"
+      },
+      "padLabel": "Signature pad",
+      "padHint": "Sign with your mouse, finger or stylus.",
+      "width": "Pen width",
+      "undo": "Undo",
+      "clear": "Clear",
+      "name": "Your name",
+      "namePlaceholder": "Type your name",
+      "style": "Style",
+      "styles": {
+        "script": "Calligraphy",
+        "hand": "Handwriting",
+        "classic": "Classic"
+      },
+      "typeHint": "The look depends on the fonts installed on this device. The PDF gets exactly what you see here.",
+      "upload": "Choose an image",
+      "uploadAgain": "Choose another image",
+      "uploadHint": "A photo or scan of your signature on white paper works best. A PNG with a transparent background is used as is.",
+      "removeWhite": "Make the white background transparent",
+      "strength": "Strength",
+      "uploadEmpty": "Nothing is left after removing the background. Lower the strength."
+    },
+    "place": {
+      "title": "2. Place it on the document",
+      "hint": "Add your signature, then drag it into place and pull the round handle to resize it. The arrow keys nudge the selected item and Delete removes it.",
+      "addSignature": "Add signature",
+      "date": "Date text",
+      "addDate": "Add date",
+      "needSignature": "Create your signature in step 1 first.",
+      "count": "Placed: {n}",
+      "copyAll": "Copy to every page",
+      "remove": "Remove",
+      "stamp": "Signature or date on the page",
+      "resize": "Drag to resize"
+    },
+    "export": {
+      "note": "The pages are not turned into images: the text stays selectable and the signature is added on top. If the PDF already carries digital signatures, they will no longer validate.",
+      "download": "Download signed PDF",
+      "processing": "Signing…"
+    },
+    "actions": {
+      "opening": "Opening…",
+      "change": "Change PDF"
+    },
+    "errors": {
+      "notPdf": "{name} is not a PDF.",
+      "invalidPdf": "Could not read {name}.",
+      "password": "This PDF is password-protected. Remove the password and try again.",
+      "encrypted": "This PDF is encrypted to prevent changes, so a signature can't be added without breaking it. Remove the protection first, for example by printing it to a new PDF.",
+      "image": "Could not read {name} as an image.",
+      "generic": "Could not sign the PDF."
     }
   },
   "dropzone": {

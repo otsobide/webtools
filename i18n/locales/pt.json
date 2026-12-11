@@ -235,6 +235,11 @@
       "name": "Snappy",
       "tagline": "Converta páginas de PDF em imagens",
       "description": "Transforme as páginas de um PDF em imagens PNG, JPG ou WebP na resolução que você escolher, uma de cada vez ou todas juntas em um ZIP. Tudo no seu navegador."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Assine um PDF",
+      "description": "Desenhe, digite ou carregue sua assinatura e coloque-a em qualquer página de um PDF, com a data se quiser. Uma assinatura visual, não uma assinatura digital certificada. Tudo no seu navegador."
     }
   },
   "gradienty": {
@@ -1759,6 +1764,79 @@
       "generic": "Não foi possível gerar as páginas.",
       "invalidTokens": "Não foi possível interpretar: {tokens}.",
       "outOfRange": "Fora do intervalo (máx. {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "O Signy adiciona uma assinatura visual: uma imagem da sua assinatura na página, como assinar uma cópia impressa. Não é uma assinatura digital certificada. Não usa nenhum certificado, não é PAdES nem qualificada segundo o eIDAS, e não prova quem assinou nem impede que alguém altere o documento depois.",
+    "dropzone": "Arraste um PDF aqui ou clique para selecionar um",
+    "dropzoneHint": "O arquivo nunca sai do seu dispositivo.",
+    "pages": "Páginas: {n}",
+    "pageOf": "Página {page} de {total}",
+    "prevPage": "Página anterior",
+    "nextPage": "Próxima página",
+    "signature": {
+      "title": "1. Crie sua assinatura",
+      "modes": {
+        "draw": "Desenhar",
+        "type": "Digitar",
+        "upload": "Imagem"
+      },
+      "ink": "Tinta",
+      "inks": {
+        "blue": "Azul",
+        "black": "Preto",
+        "custom": "Cor personalizada"
+      },
+      "padLabel": "Área de assinatura",
+      "padHint": "Assine com o mouse, o dedo ou uma caneta.",
+      "width": "Espessura do traço",
+      "undo": "Desfazer",
+      "clear": "Limpar",
+      "name": "Seu nome",
+      "namePlaceholder": "Digite seu nome",
+      "style": "Estilo",
+      "styles": {
+        "script": "Caligrafia",
+        "hand": "Manuscrito",
+        "classic": "Clássico"
+      },
+      "typeHint": "A aparência depende das fontes instaladas neste dispositivo. O PDF recebe exatamente o que você vê aqui.",
+      "upload": "Escolher uma imagem",
+      "uploadAgain": "Escolher outra imagem",
+      "uploadHint": "Uma foto ou digitalização da sua assinatura em papel branco funciona melhor. Um PNG com fundo transparente é usado como está.",
+      "removeWhite": "Deixar o fundo branco transparente",
+      "strength": "Intensidade",
+      "uploadEmpty": "Não sobra nada depois de remover o fundo. Diminua a intensidade."
+    },
+    "place": {
+      "title": "2. Coloque-a no documento",
+      "hint": "Adicione sua assinatura, arraste-a até o lugar certo e puxe a alça redonda para redimensioná-la. As setas do teclado movem o item selecionado e Delete o remove.",
+      "addSignature": "Adicionar assinatura",
+      "date": "Texto da data",
+      "addDate": "Adicionar data",
+      "needSignature": "Primeiro crie sua assinatura no passo 1.",
+      "count": "Colocados: {n}",
+      "copyAll": "Copiar para todas as páginas",
+      "remove": "Remover",
+      "stamp": "Assinatura ou data na página",
+      "resize": "Arraste para redimensionar"
+    },
+    "export": {
+      "note": "As páginas não são convertidas em imagens: o texto continua selecionável e a assinatura é adicionada por cima. Se o PDF já tiver assinaturas digitais, elas deixarão de ser válidas.",
+      "download": "Baixar PDF assinado",
+      "processing": "Assinando…"
+    },
+    "actions": {
+      "opening": "Abrindo…",
+      "change": "Trocar PDF"
+    },
+    "errors": {
+      "notPdf": "{name} não é um PDF.",
+      "invalidPdf": "Não foi possível ler {name}.",
+      "password": "Este PDF está protegido por senha. Remova a senha e tente novamente.",
+      "encrypted": "Este PDF está criptografado para impedir alterações, então não é possível adicionar uma assinatura sem corrompê-lo. Remova a proteção primeiro, por exemplo imprimindo-o em um novo PDF.",
+      "image": "Não foi possível ler {name} como imagem.",
+      "generic": "Não foi possível assinar o PDF."
     }
   },
   "dropzone": {

@@ -240,6 +240,11 @@
       "name": "Snappy",
       "tagline": "Gör om PDF-sidor till bilder",
       "description": "Gör om sidorna i en PDF till PNG-, JPG- eller WebP-bilder i den upplösning du väljer, en i taget eller alla samlade i en ZIP. Allt i din webbläsare."
+    },
+    "signy": {
+      "name": "Signy",
+      "tagline": "Signera en PDF",
+      "description": "Rita, skriv eller ladda upp din namnteckning och placera den på valfri sida i en PDF, gärna med datum. En visuell signatur, inte en certifierad digital signatur. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1794,6 +1799,79 @@
       "generic": "Kunde inte konvertera sidorna.",
       "invalidTokens": "Kunde inte tolka: {tokens}.",
       "outOfRange": "Utanför intervallet (max {max}): {tokens}."
+    }
+  },
+  "signy": {
+    "notice": "Signy lägger till en visuell signatur: en bild av din namnteckning på sidan, som när du skriver under en utskrift. Det är inte en certifierad digital signatur. Inget certifikat används, den är varken PAdES eller kvalificerad enligt eIDAS, och den bevisar inte vem som skrev under och hindrar inte någon från att ändra dokumentet efteråt.",
+    "dropzone": "Dra en PDF hit, eller klicka för att välja",
+    "dropzoneHint": "Filen lämnar aldrig din enhet.",
+    "pages": "Sidor: {n}",
+    "pageOf": "Sida {page} av {total}",
+    "prevPage": "Föregående sida",
+    "nextPage": "Nästa sida",
+    "signature": {
+      "title": "1. Skapa din namnteckning",
+      "modes": {
+        "draw": "Rita",
+        "type": "Skriv",
+        "upload": "Bild"
+      },
+      "ink": "Bläck",
+      "inks": {
+        "blue": "Blått",
+        "black": "Svart",
+        "custom": "Egen färg"
+      },
+      "padLabel": "Signaturfält",
+      "padHint": "Skriv under med mus, finger eller penna.",
+      "width": "Linjebredd",
+      "undo": "Ångra",
+      "clear": "Rensa",
+      "name": "Ditt namn",
+      "namePlaceholder": "Skriv ditt namn",
+      "style": "Stil",
+      "styles": {
+        "script": "Kalligrafi",
+        "hand": "Handskrift",
+        "classic": "Klassisk"
+      },
+      "typeHint": "Utseendet beror på vilka typsnitt som finns på den här enheten. PDF:en får exakt det du ser här.",
+      "upload": "Välj en bild",
+      "uploadAgain": "Välj en annan bild",
+      "uploadHint": "Ett foto eller en skanning av din namnteckning på vitt papper fungerar bäst. En PNG med genomskinlig bakgrund används som den är.",
+      "removeWhite": "Gör vit bakgrund genomskinlig",
+      "strength": "Styrka",
+      "uploadEmpty": "Ingenting finns kvar när bakgrunden tagits bort. Sänk styrkan."
+    },
+    "place": {
+      "title": "2. Placera den i dokumentet",
+      "hint": "Lägg till din namnteckning, dra den på plats och dra i det runda handtaget för att ändra storleken. Piltangenterna flyttar det valda objektet och Delete tar bort det.",
+      "addSignature": "Lägg till namnteckning",
+      "date": "Datumtext",
+      "addDate": "Lägg till datum",
+      "needSignature": "Skapa först din namnteckning i steg 1.",
+      "count": "Placerade: {n}",
+      "copyAll": "Kopiera till alla sidor",
+      "remove": "Ta bort",
+      "stamp": "Namnteckning eller datum på sidan",
+      "resize": "Dra för att ändra storlek"
+    },
+    "export": {
+      "note": "Sidorna görs inte om till bilder: texten går fortfarande att markera och namnteckningen läggs ovanpå. Om PDF:en redan har digitala signaturer slutar de att vara giltiga.",
+      "download": "Ladda ner signerad PDF",
+      "processing": "Signerar…"
+    },
+    "actions": {
+      "opening": "Öppnar…",
+      "change": "Byt PDF"
+    },
+    "errors": {
+      "notPdf": "{name} är inte en PDF.",
+      "invalidPdf": "Kunde inte läsa {name}.",
+      "password": "Den här PDF:en är lösenordsskyddad. Ta bort lösenordet och försök igen.",
+      "encrypted": "Den här PDF:en är krypterad mot ändringar, så det går inte att lägga till en namnteckning utan att förstöra den. Ta bort skyddet först, till exempel genom att skriva ut den till en ny PDF.",
+      "image": "Kunde inte läsa {name} som en bild.",
+      "generic": "Kunde inte signera PDF:en."
     }
   },
   "dropzone": {

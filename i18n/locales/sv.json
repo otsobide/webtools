@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formatera och validera JSON",
       "description": "Klistra in JSON, validera och snyggformatera med önskat indrag. Minifiera, sortera nycklar och se statistik. Allt i din webbläsare."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Växla mellan versaler och gemener",
+      "description": "VERSALER, gemener, Varje Ord Med Versal, camelCase, snake_case, kebab-case, slugs och mer, allt på en gång. Förstår förkortningar och alla alfabet. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Endast JPEG-filer (.jpg / .jpeg) stöds.",
       "invalidValue": "Ogiltigt värde för taggen {tag}."
+    }
+  },
+  "casey": {
+    "input": "Text",
+    "inputPlaceholder": "Skriv eller klistra in text eller identifierare som XMLHttpRequest…",
+    "results": "Konverteringar",
+    "perLine": "Konvertera varje rad för sig",
+    "locale": {
+      "label": "Regler för versaler",
+      "standard": "Standard (Unicode)",
+      "hint": "Vissa språk har egna regler: turkiska och azerbajdzjanska skiljer på i med och utan prick, litauiska behåller pricken över i med accent, grekiska tar bort accenter i versaler och nederländska skriver IJ med versaler tillsammans."
+    },
+    "formats": {
+      "upper": "VERSALER",
+      "lower": "gemener",
+      "title": "Varje Ord Med Versal",
+      "sentence": "Som en mening",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-slug",
+      "inverse": "oMVÄND",
+      "alternating": "vÄxLaNdE"
+    },
+    "actions": {
+      "example": "Exempel",
+      "clear": "Rensa",
+      "copy": "Kopiera",
+      "copied": "Kopierat!"
     }
   },
   "dropzone": {

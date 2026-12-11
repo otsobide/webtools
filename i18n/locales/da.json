@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formatér og valider JSON",
       "description": "Indsæt JSON, validér det og pretty-print med den indrykning, du foretrækker. Minify, sortér nøgler og se statistik. Alt i din browser."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Skift mellem store og små bogstaver",
+      "description": "STORE, små, Hvert Ord Med Stort, camelCase, snake_case, kebab-case, slugs og mere, alt på én gang. Forstår forkortelser og ethvert alfabet. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Kun JPEG-filer (.jpg / .jpeg) understøttes.",
       "invalidValue": "Ugyldig værdi for tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Tekst",
+    "inputPlaceholder": "Skriv eller indsæt tekst eller identifikatorer som XMLHttpRequest…",
+    "results": "Konverteringer",
+    "perLine": "Konvertér hver linje for sig",
+    "locale": {
+      "label": "Regler for store bogstaver",
+      "standard": "Standard (Unicode)",
+      "hint": "Nogle sprog har egne regler: tyrkisk og aserbajdsjansk skelner mellem i med og uden prik, litauisk beholder prikken over i med accent, græsk dropper accenter i store bogstaver, og nederlandsk skriver IJ med stort sammen."
+    },
+    "formats": {
+      "upper": "STORE BOGSTAVER",
+      "lower": "små bogstaver",
+      "title": "Hvert Ord Med Stort",
+      "sentence": "Som en sætning",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-slug",
+      "inverse": "oMVENDT",
+      "alternating": "sKiFtEvIs"
+    },
+    "actions": {
+      "example": "Eksempel",
+      "clear": "Ryd",
+      "copy": "Kopiér",
+      "copied": "Kopieret!"
     }
   },
   "dropzone": {

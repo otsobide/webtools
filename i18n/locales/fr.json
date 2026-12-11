@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formater et valider du JSON",
       "description": "Collez du JSON, validez-le et formatez-le avec l'indentation de votre choix. Minifiez, triez les clés et consultez les statistiques. Le tout dans votre navigateur."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Changer la casse d’un texte",
+      "description": "MAJUSCULES, minuscules, Casse De Titre, camelCase, snake_case, kebab-case, slugs et plus, tout à la fois. Comprend les sigles et tous les alphabets. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Seuls les fichiers JPEG (.jpg / .jpeg) sont pris en charge.",
       "invalidValue": "Valeur invalide pour le tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Texte",
+    "inputPlaceholder": "Saisissez ou collez du texte, ou des identifiants comme XMLHttpRequest…",
+    "results": "Conversions",
+    "perLine": "Convertir chaque ligne séparément",
+    "locale": {
+      "label": "Règles de casse",
+      "standard": "Standard (Unicode)",
+      "hint": "Certaines langues ont leurs propres règles : le turc et l’azéri distinguent le i avec et sans point, le lituanien garde le point du i accentué, le grec supprime les accents en majuscules et le néerlandais met IJ en majuscules ensemble."
+    },
+    "formats": {
+      "upper": "MAJUSCULES",
+      "lower": "minuscules",
+      "title": "Casse De Titre",
+      "sentence": "Casse de phrase",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "Slug d’URL",
+      "inverse": "cASSE iNVERSÉE",
+      "alternating": "aLtErNéE"
+    },
+    "actions": {
+      "example": "Exemple",
+      "clear": "Effacer",
+      "copy": "Copier",
+      "copied": "Copié !"
     }
   },
   "dropzone": {

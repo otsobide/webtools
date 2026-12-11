@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Muotoile ja validoi JSON",
       "description": "Liitä JSON, validoi se ja muotoile haluamallasi sisennyksellä. Minimoi, lajittele avaimet ja näe tilastot. Kaikki selaimessasi."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Muunna tekstin kirjainkoko",
+      "description": "ISOT, pienet, Jokainen Sana Isolla, camelCase, snake_case, kebab-case, slugit ja muuta, kaikki kerralla. Ymmärtää lyhenteet ja kaikki aakkostot. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Vain JPEG-tiedostot (.jpg / .jpeg) ovat tuettuja.",
       "invalidValue": "Virheellinen arvo tagille {tag}."
+    }
+  },
+  "casey": {
+    "input": "Teksti",
+    "inputPlaceholder": "Kirjoita tai liitä tekstiä tai tunnisteita kuten XMLHttpRequest…",
+    "results": "Muunnokset",
+    "perLine": "Muunna jokainen rivi erikseen",
+    "locale": {
+      "label": "Kirjainkoon säännöt",
+      "standard": "Vakio (Unicode)",
+      "hint": "Joillakin kielillä on omat sääntönsä: turkki ja azeri erottavat pisteellisen ja pisteettömän i:n, liettua säilyttää pisteen aksentillisen i:n päällä, kreikka jättää aksentit pois isoista kirjaimista ja hollanti kirjoittaa IJ:n isolla yhdessä."
+    },
+    "formats": {
+      "upper": "ISOT KIRJAIMET",
+      "lower": "pienet kirjaimet",
+      "title": "Jokainen Sana Isolla",
+      "sentence": "Kuin virkkeessä",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-slug",
+      "inverse": "kÄÄNNETTY",
+      "alternating": "vUoRoTtElEvA"
+    },
+    "actions": {
+      "example": "Esimerkki",
+      "clear": "Tyhjennä",
+      "copy": "Kopioi",
+      "copied": "Kopioitu!"
     }
   },
   "dropzone": {

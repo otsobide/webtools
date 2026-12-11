@@ -210,6 +210,11 @@
       "name": "Jsonpad",
       "tagline": "格式化和验证 JSON",
       "description": "粘贴 JSON，验证并按您喜欢的缩进格式化。压缩、排序键和显示统计信息。所有处理都在您的浏览器中完成。"
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "转换文本的大小写",
+      "description": "全部大写、全部小写、标题格式、camelCase、snake_case、kebab-case、slug 等一次全部显示。能识别缩写，支持任何文字。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1465,6 +1470,38 @@
     "errors": {
       "notJpeg": "仅支持 JPEG 文件（.jpg / .jpeg）。",
       "invalidValue": "标签 {tag} 的值无效。"
+    }
+  },
+  "casey": {
+    "input": "文本",
+    "inputPlaceholder": "输入或粘贴文本，或像 XMLHttpRequest 这样的标识符…",
+    "results": "转换结果",
+    "perLine": "逐行分别转换",
+    "locale": {
+      "label": "大小写规则",
+      "standard": "标准（Unicode）",
+      "hint": "部分语言有自己的规则：土耳其语和阿塞拜疆语区分带点和不带点的 i，立陶宛语保留带重音 i 上的点，希腊语大写时去掉重音，荷兰语把 IJ 一起大写。"
+    },
+    "formats": {
+      "upper": "全部大写",
+      "lower": "全部小写",
+      "title": "标题格式",
+      "sentence": "句首大写",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL slug",
+      "inverse": "大小写反转",
+      "alternating": "大小写交替"
+    },
+    "actions": {
+      "example": "示例",
+      "clear": "清除",
+      "copy": "复制",
+      "copied": "已复制！"
     }
   },
   "dropzone": {

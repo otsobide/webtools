@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "JSON'u biçimlendir ve doğrula",
       "description": "JSON yapıştırın, doğrulayın ve istediğiniz girinti ile güzelce yazdırın. Küçültün, anahtarları sıralayın ve istatistikleri görün. Hepsi tarayıcınızda."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Metnin büyük/küçük harflerini dönüştür",
+      "description": "BÜYÜK HARF, küçük harf, Başlık Biçimi, camelCase, snake_case, kebab-case, slug ve daha fazlası, hepsi bir arada. Kısaltmaları ve her alfabeyi anlar. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Yalnızca JPEG dosyaları (.jpg / .jpeg) desteklenir.",
       "invalidValue": "{tag} etiketi için geçersiz değer."
+    }
+  },
+  "casey": {
+    "input": "Metin",
+    "inputPlaceholder": "Metin ya da XMLHttpRequest gibi tanımlayıcılar yazın veya yapıştırın…",
+    "results": "Dönüşümler",
+    "perLine": "Her satırı ayrı dönüştür",
+    "locale": {
+      "label": "Harf kuralları",
+      "standard": "Standart (Unicode)",
+      "hint": "Bazı dillerin kendi kuralları vardır: Türkçe ve Azerbaycanca noktalı ve noktasız i’yi ayırır, Litvanca aksanlı i’nin noktasını korur, Yunanca büyük harflerde aksanları kaldırır ve Felemenkçe IJ’yi birlikte büyük yazar."
+    },
+    "formats": {
+      "upper": "BÜYÜK HARF",
+      "lower": "küçük harf",
+      "title": "Başlık Biçimi",
+      "sentence": "Cümle düzeni",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL slug",
+      "inverse": "tERS hARF",
+      "alternating": "dEğİşKeN"
+    },
+    "actions": {
+      "example": "Örnek",
+      "clear": "Temizle",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!"
     }
   },
   "dropzone": {

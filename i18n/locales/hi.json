@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "JSON को फ़ॉर्मेट और सत्यापित करें",
       "description": "JSON पेस्ट करें, उसे सत्यापित करें और अपनी पसंद के इंडेंट के साथ सुंदर रूप से प्रिंट करें। मिनिफ़ाई करें, कुंजियाँ क्रमबद्ध करें और आँकड़े देखें। सब कुछ आपके ब्राउज़र में।"
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "टेक्स्ट के अक्षरों का केस बदलें",
+      "description": "UPPER, lower, Title Case, camelCase, snake_case, kebab-case, स्लग और बहुत कुछ, सब एक साथ। संक्षिप्त रूपों और किसी भी लिपि को समझता है। सब कुछ आपके ब्राउज़र में।"
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "केवल JPEG फ़ाइलें (.jpg / .jpeg) समर्थित हैं।",
       "invalidValue": "टैग {tag} के लिए अमान्य मान।"
+    }
+  },
+  "casey": {
+    "input": "टेक्स्ट",
+    "inputPlaceholder": "टेक्स्ट या XMLHttpRequest जैसे आइडेंटिफ़ायर लिखें या पेस्ट करें…",
+    "results": "रूपांतरण",
+    "perLine": "हर पंक्ति को अलग से बदलें",
+    "locale": {
+      "label": "केस के नियम",
+      "standard": "मानक (Unicode)",
+      "hint": "कुछ भाषाओं के अपने नियम हैं: तुर्की और अज़रबैजानी में बिंदु वाला और बिना बिंदु वाला i अलग होता है, लिथुआनियाई में उच्चारण चिह्न वाले i पर बिंदु बना रहता है, ग्रीक में बड़े अक्षरों से उच्चारण चिह्न हट जाते हैं और डच में IJ एक साथ बड़े अक्षरों में लिखा जाता है।"
+    },
+    "formats": {
+      "upper": "बड़े अक्षर (UPPER)",
+      "lower": "छोटे अक्षर (lower)",
+      "title": "शीर्षक केस",
+      "sentence": "वाक्य केस",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL स्लग",
+      "inverse": "उलटा केस",
+      "alternating": "बारी-बारी केस"
+    },
+    "actions": {
+      "example": "उदाहरण",
+      "clear": "साफ़ करें",
+      "copy": "कॉपी करें",
+      "copied": "कॉपी हो गया!"
     }
   },
   "dropzone": {

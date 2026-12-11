@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "JSON formatteren en valideren",
       "description": "Plak JSON, valideer het en print het netjes met de gewenste inspringing. Minify, sorteer sleutels en bekijk statistieken. Alles in uw browser."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Hoofdletters en kleine letters omzetten",
+      "description": "HOOFDLETTERS, kleine letters, Elk Woord Een Hoofdletter, camelCase, snake_case, kebab-case, slugs en meer, alles tegelijk. Begrijpt afkortingen en elk alfabet. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Alleen JPEG-bestanden (.jpg / .jpeg) worden ondersteund.",
       "invalidValue": "Ongeldige waarde voor tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Tekst",
+    "inputPlaceholder": "Typ of plak tekst, of namen zoals XMLHttpRequest…",
+    "results": "Omzettingen",
+    "perLine": "Elke regel afzonderlijk omzetten",
+    "locale": {
+      "label": "Hoofdletterregels",
+      "standard": "Standaard (Unicode)",
+      "hint": "Sommige talen hebben eigen regels: Turks en Azerbeidzjaans hebben een i met en zonder punt, Litouws behoudt de punt op de i met accent, Grieks laat accenten weg in hoofdletters en in het Nederlands krijgt IJ samen een hoofdletter."
+    },
+    "formats": {
+      "upper": "HOOFDLETTERS",
+      "lower": "kleine letters",
+      "title": "Elk Woord Een Hoofdletter",
+      "sentence": "Zoals een zin",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-slug",
+      "inverse": "oMGEKEERD",
+      "alternating": "aFwIsSeLeNd"
+    },
+    "actions": {
+      "example": "Voorbeeld",
+      "clear": "Wissen",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!"
     }
   },
   "dropzone": {

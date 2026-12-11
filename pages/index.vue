@@ -13,10 +13,10 @@ const localePath = useLocalePath()
 
 const categoriesRaw = [
   { id: 'imageEdit', tools: ['mochi', 'metaimg', 'convy', 'pixely', 'brandy', 'croppy'] },
-  { id: 'documents', tools: ['stapler', 'scissor', 'pdfspinner', 'albumy', 'metapdf', 'markpdf', 'wordy', 'inky'] },
+  { id: 'documents', tools: ['stapler', 'scissor', 'pdfspinner', 'albumy', 'metapdf', 'markpdf', 'wordy', 'inky', 'casey'] },
   { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky'] },
   { id: 'generators', tools: ['createpass', 'idkun', 'combiny', 'lorempad', 'mdtably', 'qrgen', 'randy'] },
-  { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun'] },
+  { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun', 'casey'] },
   { id: 'design', tools: ['gradienty', 'shadowy', 'colory', 'picky', 'unity'] },
   { id: 'calculators', tools: ['timely', 'basey', 'lapsy', 'yieldy'] },
 ] as const
@@ -62,6 +62,7 @@ const toolPaths: Record<string, string> = {
   lapsy: '/lapsy',
   yieldy: '/yieldy',
   inky: '/inky',
+  casey: '/casey',
 }
 
 const categories = computed(() =>

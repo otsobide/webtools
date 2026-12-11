@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formátování a validace JSON",
       "description": "Vložte JSON, ověřte jej a hezky vytiskněte s odsazením, které vám vyhovuje. Minifikujte, seřaďte klíče a zobrazte statistiky. Vše ve vašem prohlížeči."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Změňte velikost písmen v textu",
+      "description": "VELKÁ, malá, Velká Na Začátku Slov, camelCase, snake_case, kebab-case, slugy a další, vše najednou. Rozumí zkratkám a jakékoli abecedě. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Podporovány jsou pouze JPEG soubory (.jpg / .jpeg).",
       "invalidValue": "Neplatná hodnota pro tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Text",
+    "inputPlaceholder": "Napište nebo vložte text či identifikátory jako XMLHttpRequest…",
+    "results": "Převody",
+    "perLine": "Převést každý řádek zvlášť",
+    "locale": {
+      "label": "Pravidla velikosti písmen",
+      "standard": "Standardní (Unicode)",
+      "hint": "Některé jazyky mají vlastní pravidla: turečtina a ázerbájdžánština rozlišují i s tečkou a bez tečky, litevština zachovává tečku nad i s diakritikou, řečtina ve velkých písmenech vynechává akcenty a nizozemština píše IJ velkými písmeny společně."
+    },
+    "formats": {
+      "upper": "VELKÁ PÍSMENA",
+      "lower": "malá písmena",
+      "title": "Velká Na Začátku Slov",
+      "sentence": "Jako věta",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL slug",
+      "inverse": "oBRÁCENĚ",
+      "alternating": "sTřÍdAvĚ"
+    },
+    "actions": {
+      "example": "Příklad",
+      "clear": "Vymazat",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!"
     }
   },
   "dropzone": {

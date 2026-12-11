@@ -210,6 +210,11 @@
       "name": "Jsonpad",
       "tagline": "Formatta e valida JSON",
       "description": "Incolla JSON, validalo e formattalo con l'indentazione che preferisci. Minifica, ordina chiavi e mostra statistiche. Tutto nel tuo browser."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Converti il testo tra maiuscole e minuscole",
+      "description": "MAIUSCOLO, minuscolo, Iniziali Maiuscole, camelCase, snake_case, kebab-case, slug e altro, tutto insieme. Riconosce le sigle e qualsiasi alfabeto. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -1465,6 +1470,38 @@
     "errors": {
       "notJpeg": "Sono supportati solo file JPEG (.jpg / .jpeg).",
       "invalidValue": "Valore non valido per il tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Testo",
+    "inputPlaceholder": "Scrivi o incolla del testo, o identificatori come XMLHttpRequest…",
+    "results": "Conversioni",
+    "perLine": "Converti ogni riga separatamente",
+    "locale": {
+      "label": "Regole per le maiuscole",
+      "standard": "Standard (Unicode)",
+      "hint": "Alcune lingue cambiano le regole: turco e azero hanno la i con e senza punto, il lituano mantiene il punto sulla i accentata, il greco toglie gli accenti in maiuscolo e l’olandese scrive IJ maiuscole insieme."
+    },
+    "formats": {
+      "upper": "MAIUSCOLO",
+      "lower": "minuscolo",
+      "title": "Iniziali Maiuscole",
+      "sentence": "Come una frase",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "Slug URL",
+      "inverse": "iNVERTITO",
+      "alternating": "aLtErNaTo"
+    },
+    "actions": {
+      "example": "Esempio",
+      "clear": "Pulisci",
+      "copy": "Copia",
+      "copied": "Copiato!"
     }
   },
   "dropzone": {

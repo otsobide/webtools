@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "JSON formázása és érvényesítése",
       "description": "Illesszen be JSON-t, érvényesítse és formázza tetszőleges behúzással. Tömörítsen, rendezze a kulcsokat, és nézze meg a statisztikát. Mindez a böngészőben."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Kis- és nagybetűk átalakítása",
+      "description": "NAGYBETŰS, kisbetűs, Minden Szó Nagybetűs, camelCase, snake_case, kebab-case, slugok és még több, egyszerre. Felismeri a rövidítéseket és bármilyen ábécét. Mindez az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Csak JPEG fájlok (.jpg / .jpeg) támogatottak.",
       "invalidValue": "Érvénytelen érték a(z) {tag} címkéhez."
+    }
+  },
+  "casey": {
+    "input": "Szöveg",
+    "inputPlaceholder": "Írjon be vagy illesszen be szöveget vagy azonosítókat, például XMLHttpRequest…",
+    "results": "Átalakítások",
+    "perLine": "Minden sor külön átalakítása",
+    "locale": {
+      "label": "Kis- és nagybetű-szabályok",
+      "standard": "Szabványos (Unicode)",
+      "hint": "Egyes nyelveknek saját szabályaik vannak: a török és az azeri megkülönbözteti a pontos és a pont nélküli i-t, a litván megtartja a pontot az ékezetes i-n, a görög nagybetűknél elhagyja az ékezeteket, a holland pedig együtt írja nagybetűvel az IJ-t."
+    },
+    "formats": {
+      "upper": "NAGYBETŰS",
+      "lower": "kisbetűs",
+      "title": "Minden Szó Nagybetűs",
+      "sentence": "Mondatszerű",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-slug",
+      "inverse": "fORDÍTOTT",
+      "alternating": "vÁlTaKoZó"
+    },
+    "actions": {
+      "example": "Példa",
+      "clear": "Törlés",
+      "copy": "Másolás",
+      "copied": "Másolva!"
     }
   },
   "dropzone": {

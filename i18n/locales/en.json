@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Format and validate JSON",
       "description": "Paste JSON, validate it and pretty-print with the indent you like. Minify, sort keys and see stats. All in your browser."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Convert text between letter cases",
+      "description": "UPPER, lower, Title Case, camelCase, snake_case, kebab-case, slugs and more, all at once. Understands acronyms and any alphabet. All in your browser."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Only JPEG files (.jpg / .jpeg) are supported.",
       "invalidValue": "Invalid value for tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Text",
+    "inputPlaceholder": "Type or paste text, or identifiers like XMLHttpRequest…",
+    "results": "Conversions",
+    "perLine": "Convert each line separately",
+    "locale": {
+      "label": "Case rules",
+      "standard": "Standard (Unicode)",
+      "hint": "Some languages change the rules: Turkish and Azerbaijani have a dotted and a dotless i, Lithuanian keeps the dot on accented i, Greek drops accents in capitals and Dutch capitalises IJ together."
+    },
+    "formats": {
+      "upper": "UPPER CASE",
+      "lower": "lower case",
+      "title": "Title Case",
+      "sentence": "Sentence case",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL slug",
+      "inverse": "iNVERSE cASE",
+      "alternating": "aLtErNaTiNg"
+    },
+    "actions": {
+      "example": "Example",
+      "clear": "Clear",
+      "copy": "Copy",
+      "copied": "Copied!"
     }
   },
   "dropzone": {

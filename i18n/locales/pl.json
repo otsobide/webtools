@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formatuj i waliduj JSON",
       "description": "Wklej JSON, zwaliduj go i sformatuj z wybranym wcięciem. Minifikuj, sortuj klucze i sprawdzaj statystyki. Wszystko w Twojej przeglądarce."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Zmień wielkość liter w tekście",
+      "description": "WIELKIE, małe, Jak W Tytule, camelCase, snake_case, kebab-case, slugi i więcej, wszystko naraz. Rozumie skrótowce i każdy alfabet. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Obsługiwane są tylko pliki JPEG (.jpg / .jpeg).",
       "invalidValue": "Nieprawidłowa wartość dla tagu {tag}."
+    }
+  },
+  "casey": {
+    "input": "Tekst",
+    "inputPlaceholder": "Wpisz lub wklej tekst albo identyfikatory, np. XMLHttpRequest…",
+    "results": "Konwersje",
+    "perLine": "Konwertuj każdą linię osobno",
+    "locale": {
+      "label": "Reguły wielkości liter",
+      "standard": "Standardowe (Unicode)",
+      "hint": "Niektóre języki mają własne reguły: turecki i azerski rozróżniają i z kropką i bez kropki, litewski zachowuje kropkę nad akcentowanym i, grecki usuwa akcenty w wielkich literach, a w niderlandzkim IJ pisze się wielkimi literami razem."
+    },
+    "formats": {
+      "upper": "WIELKIE LITERY",
+      "lower": "małe litery",
+      "title": "Jak W Tytule",
+      "sentence": "Jak w zdaniu",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "Slug URL",
+      "inverse": "oDWRÓCONE",
+      "alternating": "nApRzEmIeNnIe"
+    },
+    "actions": {
+      "example": "Przykład",
+      "clear": "Wyczyść",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!"
     }
   },
   "dropzone": {

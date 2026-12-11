@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "JSON formatieren und validieren",
       "description": "Fügen Sie JSON ein, validieren Sie es und formatieren Sie es mit der gewünschten Einrückung. Minimieren, Schlüssel sortieren und Statistiken einsehen. Alles in Ihrem Browser."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Groß- und Kleinschreibung umwandeln",
+      "description": "GROSSBUCHSTABEN, kleinbuchstaben, Jedes Wort Groß, camelCase, snake_case, kebab-case, Slugs und mehr, alles auf einmal. Versteht Abkürzungen und jedes Alphabet. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Es werden nur JPEG-Dateien (.jpg / .jpeg) unterstützt.",
       "invalidValue": "Ungültiger Wert für Tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Text",
+    "inputPlaceholder": "Geben Sie Text oder Bezeichner wie XMLHttpRequest ein oder fügen Sie sie ein…",
+    "results": "Umwandlungen",
+    "perLine": "Jede Zeile einzeln umwandeln",
+    "locale": {
+      "label": "Schreibregeln",
+      "standard": "Standard (Unicode)",
+      "hint": "Manche Sprachen haben eigene Regeln: Türkisch und Aserbaidschanisch unterscheiden i mit und ohne Punkt, Litauisch behält den Punkt auf dem i mit Akzent, Griechisch lässt Akzente in Großbuchstaben weg und im Niederländischen wird IJ gemeinsam großgeschrieben."
+    },
+    "formats": {
+      "upper": "GROSSBUCHSTABEN",
+      "lower": "kleinbuchstaben",
+      "title": "Jedes Wort Groß",
+      "sentence": "Satzanfang groß",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-Slug",
+      "inverse": "uMGEKEHRT",
+      "alternating": "aBwEcHsElNd"
+    },
+    "actions": {
+      "example": "Beispiel",
+      "clear": "Leeren",
+      "copy": "Kopieren",
+      "copied": "Kopiert!"
     }
   },
   "dropzone": {

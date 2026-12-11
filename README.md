@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**40 tools** across **7 categories**, available in **25 languages**.
+**41 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -29,6 +29,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Image editing | `/mochi` | Mochi | Resize images |
 | Image editing | `/pixely` | Pixely | Pixelate an image (full or selected area) |
 | Documents | `/albumy` | Albumy | Combine several images into a single PDF |
+| Documents | `/casey` | Casey | Convert text case (camelCase, snake_case, Title Case, slug…) |
 | Documents | `/inky` | Inky | Redact sensitive areas, add a text watermark and custom metadata to images and PDFs |
 | Documents | `/markpdf` | Markpdf | Add a text watermark to PDF pages |
 | Documents | `/metapdf` | Metapdf | Read and edit PDF metadata (title, author, dates…) |
@@ -47,6 +48,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Generators | `/mdtably` | Mdtably | CSV to an aligned Markdown table |
 | Generators | `/qrgen` | Qrgen | QR codes (SVG / PNG, customisable) |
 | Generators | `/randy` | Randy | Seeded, reproducible random numbers |
+| Development | `/casey` | Casey | Convert text case (camelCase, snake_case, Title Case, slug…) |
 | Development | `/codecpad` | Codecpad | Multi-format encoder (UTF-8, Base64, Base32, Hex, Base58) |
 | Development | `/cronpad` | Cronpad | Explain cron expressions + preview next runs |
 | Development | `/csvjson` | CsvJson | Convert between CSV and JSON |

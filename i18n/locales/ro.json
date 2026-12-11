@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formatează și validează JSON",
       "description": "Lipește JSON, validează-l și formatează-l cu indentarea dorită. Minifică, sortează cheile și vezi statistici. Totul în browserul tău."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Schimbă majusculele și minusculele unui text",
+      "description": "MAJUSCULE, minuscule, Fiecare Cuvânt Cu Majusculă, camelCase, snake_case, kebab-case, slug-uri și altele, toate deodată. Înțelege acronimele și orice alfabet. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Sunt acceptate doar fișiere JPEG (.jpg / .jpeg).",
       "invalidValue": "Valoare nevalidă pentru eticheta {tag}."
+    }
+  },
+  "casey": {
+    "input": "Text",
+    "inputPlaceholder": "Scrie sau lipește text ori identificatori ca XMLHttpRequest…",
+    "results": "Conversii",
+    "perLine": "Convertește fiecare linie separat",
+    "locale": {
+      "label": "Reguli pentru majuscule",
+      "standard": "Standard (Unicode)",
+      "hint": "Unele limbi au reguli proprii: turca și azera disting i cu punct și fără punct, lituaniana păstrează punctul pe i accentuat, greaca elimină accentele la majuscule, iar neerlandeza scrie IJ cu majuscule împreună."
+    },
+    "formats": {
+      "upper": "MAJUSCULE",
+      "lower": "minuscule",
+      "title": "Fiecare Cuvânt Cu Majusculă",
+      "sentence": "Ca în propoziție",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "Slug URL",
+      "inverse": "iNVERSAT",
+      "alternating": "aLtErNaT"
+    },
+    "actions": {
+      "example": "Exemplu",
+      "clear": "Șterge",
+      "copy": "Copiază",
+      "copied": "Copiat!"
     }
   },
   "dropzone": {

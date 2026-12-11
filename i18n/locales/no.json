@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Formater og valider JSON",
       "description": "Lim inn JSON, valider den og pretty-print med innrykket du foretrekker. Minimer, sorter nøkler og se statistikk. Alt i nettleseren din."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Bytt mellom store og små bokstaver",
+      "description": "STORE, små, Hvert Ord Med Stor Forbokstav, camelCase, snake_case, kebab-case, slugs og mer, alt på én gang. Forstår forkortelser og alle alfabeter. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Bare JPEG-filer (.jpg / .jpeg) støttes.",
       "invalidValue": "Ugyldig verdi for tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Tekst",
+    "inputPlaceholder": "Skriv eller lim inn tekst eller identifikatorer som XMLHttpRequest…",
+    "results": "Konverteringer",
+    "perLine": "Konverter hver linje for seg",
+    "locale": {
+      "label": "Regler for store bokstaver",
+      "standard": "Standard (Unicode)",
+      "hint": "Noen språk har egne regler: tyrkisk og aserbajdsjansk skiller mellom i med og uten prikk, litauisk beholder prikken over i med aksent, gresk dropper aksenter i store bokstaver, og nederlandsk skriver IJ med stor bokstav sammen."
+    },
+    "formats": {
+      "upper": "STORE BOKSTAVER",
+      "lower": "små bokstaver",
+      "title": "Hvert Ord Med Stor Forbokstav",
+      "sentence": "Som en setning",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL-slug",
+      "inverse": "oMVENDT",
+      "alternating": "vEkSlEnDe"
+    },
+    "actions": {
+      "example": "Eksempel",
+      "clear": "Tøm",
+      "copy": "Kopier",
+      "copied": "Kopiert!"
     }
   },
   "dropzone": {

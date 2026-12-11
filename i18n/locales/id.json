@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Format dan validasi JSON",
       "description": "Tempel JSON, validasi, dan cetak rapi dengan indentasi yang Anda suka. Minify, urutkan kunci, dan lihat statistik. Semua di peramban Anda."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Ubah huruf besar dan kecil pada teks",
+      "description": "HURUF BESAR, huruf kecil, Gaya Judul, camelCase, snake_case, kebab-case, slug, dan lainnya sekaligus. Memahami singkatan dan alfabet apa pun. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Hanya file JPEG (.jpg / .jpeg) yang didukung.",
       "invalidValue": "Nilai tidak valid untuk tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Teks",
+    "inputPlaceholder": "Ketik atau tempel teks, atau pengenal seperti XMLHttpRequest…",
+    "results": "Hasil konversi",
+    "perLine": "Konversi setiap baris secara terpisah",
+    "locale": {
+      "label": "Aturan huruf besar",
+      "standard": "Standar (Unicode)",
+      "hint": "Beberapa bahasa punya aturan sendiri: bahasa Turki dan Azerbaijan membedakan i bertitik dan tanpa titik, bahasa Lituania mempertahankan titik pada i beraksen, bahasa Yunani menghapus aksen pada huruf besar, dan bahasa Belanda menulis IJ dengan huruf besar bersamaan."
+    },
+    "formats": {
+      "upper": "HURUF BESAR",
+      "lower": "huruf kecil",
+      "title": "Gaya Judul",
+      "sentence": "Gaya kalimat",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "Slug URL",
+      "inverse": "tERBALIK",
+      "alternating": "bErGaNtIaN"
+    },
+    "actions": {
+      "example": "Contoh",
+      "clear": "Bersihkan",
+      "copy": "Salin",
+      "copied": "Tersalin!"
     }
   },
   "dropzone": {

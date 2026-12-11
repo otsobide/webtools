@@ -210,6 +210,11 @@
       "name": "Jsonpad",
       "tagline": "JSONをフォーマット・検証",
       "description": "JSONを貼り付けて検証し、好みのインデントで整形。圧縮、キーのソート、統計表示が可能。すべてブラウザで処理。"
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "テキストの大文字・小文字を変換",
+      "description": "大文字、小文字、タイトルケース、camelCase、snake_case、kebab-case、スラッグなどを一度に表示。略語やあらゆる文字体系に対応。すべてブラウザで処理。"
     }
   },
   "gradienty": {
@@ -1465,6 +1470,38 @@
     "errors": {
       "notJpeg": "JPEGファイル（.jpg / .jpeg）のみ対応しています。",
       "invalidValue": "タグ {tag} の値が無効です。"
+    }
+  },
+  "casey": {
+    "input": "テキスト",
+    "inputPlaceholder": "テキストや XMLHttpRequest のような識別子を入力または貼り付け…",
+    "results": "変換結果",
+    "perLine": "各行を個別に変換",
+    "locale": {
+      "label": "大文字・小文字の規則",
+      "standard": "標準（Unicode）",
+      "hint": "一部の言語には独自の規則があります。トルコ語とアゼルバイジャン語は点のある i とない i を区別し、リトアニア語はアクセント付きの i の点を残し、ギリシャ語は大文字でアクセントを省き、オランダ語は IJ をまとめて大文字にします。"
+    },
+    "formats": {
+      "upper": "大文字",
+      "lower": "小文字",
+      "title": "タイトルケース",
+      "sentence": "文頭のみ大文字",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "URL スラッグ",
+      "inverse": "大小反転",
+      "alternating": "大小交互"
+    },
+    "actions": {
+      "example": "例",
+      "clear": "クリア",
+      "copy": "コピー",
+      "copied": "コピーしました！"
     }
   },
   "dropzone": {

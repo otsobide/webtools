@@ -215,6 +215,11 @@
       "name": "Jsonpad",
       "tagline": "Định dạng và xác thực JSON",
       "description": "Dán JSON, xác thực và in đẹp với độ thụt lề bạn thích. Thu gọn, sắp xếp khóa và xem thống kê. Tất cả trong trình duyệt."
+    },
+    "casey": {
+      "name": "Casey",
+      "tagline": "Chuyển đổi chữ hoa và chữ thường",
+      "description": "CHỮ HOA, chữ thường, Kiểu Tiêu Đề, camelCase, snake_case, kebab-case, slug và hơn thế nữa, tất cả cùng lúc. Hiểu từ viết tắt và mọi bảng chữ cái. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1500,6 +1505,38 @@
     "errors": {
       "notJpeg": "Chỉ hỗ trợ tệp JPEG (.jpg / .jpeg).",
       "invalidValue": "Giá trị không hợp lệ cho tag {tag}."
+    }
+  },
+  "casey": {
+    "input": "Văn bản",
+    "inputPlaceholder": "Nhập hoặc dán văn bản, hoặc định danh như XMLHttpRequest…",
+    "results": "Kết quả chuyển đổi",
+    "perLine": "Chuyển đổi từng dòng riêng",
+    "locale": {
+      "label": "Quy tắc viết hoa",
+      "standard": "Chuẩn (Unicode)",
+      "hint": "Một số ngôn ngữ có quy tắc riêng: tiếng Thổ Nhĩ Kỳ và tiếng Azerbaijan phân biệt i có chấm và không chấm, tiếng Litva giữ dấu chấm trên i có dấu, tiếng Hy Lạp bỏ dấu khi viết hoa và tiếng Hà Lan viết hoa IJ cùng nhau."
+    },
+    "formats": {
+      "upper": "CHỮ HOA",
+      "lower": "chữ thường",
+      "title": "Kiểu Tiêu Đề",
+      "sentence": "Kiểu câu",
+      "camel": "camelCase",
+      "pascal": "PascalCase",
+      "snake": "snake_case",
+      "constant": "CONSTANT_CASE",
+      "kebab": "kebab-case",
+      "dot": "dot.case",
+      "slug": "Slug URL",
+      "inverse": "đẢO nGƯỢC",
+      "alternating": "xEn Kẽ"
+    },
+    "actions": {
+      "example": "Ví dụ",
+      "clear": "Xóa",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!"
     }
   },
   "dropzone": {

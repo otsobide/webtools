@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**34 tools** across **7 categories**, available in **25 languages**.
+**40 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -22,7 +22,9 @@ no uploads, no telemetry: files never leave the user's device.
 
 | Category | Path | Tool | What it does |
 |---|---|---|---|
+| Image editing | `/brandy` | Brandy | Stamp a text or image watermark on photos |
 | Image editing | `/convy` | Convy | Convert images between PNG, JPG and WebP |
+| Image editing | `/croppy` | Croppy | Crop images (drag or exact pixels, locked ratios) |
 | Image editing | `/metaimg` | Metaimg | Read, edit or strip EXIF metadata |
 | Image editing | `/mochi` | Mochi | Resize images |
 | Image editing | `/pixely` | Pixely | Pixelate an image (full or selected area) |
@@ -42,7 +44,9 @@ no uploads, no telemetry: files never leave the user's device.
 | Generators | `/createpass` | Createpass | Generate strong passwords |
 | Generators | `/idkun` | Idkun | UUID v4/v7/NIL, ULID, NanoID |
 | Generators | `/lorempad` | Lorempad | Lorem ipsum generator |
+| Generators | `/mdtably` | Mdtably | CSV to an aligned Markdown table |
 | Generators | `/qrgen` | Qrgen | QR codes (SVG / PNG, customisable) |
+| Generators | `/randy` | Randy | Seeded, reproducible random numbers |
 | Development | `/codecpad` | Codecpad | Multi-format encoder (UTF-8, Base64, Base32, Hex, Base58) |
 | Development | `/cronpad` | Cronpad | Explain cron expressions + preview next runs |
 | Development | `/csvjson` | CsvJson | Convert between CSV and JSON |
@@ -61,6 +65,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Calculators | `/basey` | Basey | Convert between number bases (BigInt) |
 | Calculators | `/lapsy` | Lapsy | Time between two dates (live) |
 | Calculators | `/timely` | Timely | Convert timestamps and dates |
+| Calculators | `/yieldy` | Yieldy | Compound interest with regular contributions |
 | Legal | `/privacy` `/terms` `/cookies` | — | Legal pages |
 
 A few tools intentionally appear under more than one category on the

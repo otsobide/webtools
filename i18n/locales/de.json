@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "2FA-Codes erzeugen und testen",
       "description": "TOTP-Codes aus einem Secret oder einer otpauth-URI, dazu neue Secrets mit QR-Code zum Testen von Zwei-Faktor-Einrichtungen. Alles im Browser."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Passwortstärke prüfen",
+      "description": "Schätzt, wie viele Versuche nötig wären, um ein Passwort zu knacken: häufige Passwörter, Wörter, Tastaturmuster, Daten und Knackzeiten. Es wird nichts gesendet. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Das Intervall muss eine ganze Zahl von Sekunden zwischen 1 und 3600 sein.",
       "clipboard": "Konnte nicht in die Zwischenablage kopiert werden.",
       "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    }
+  },
+  "checkpass": {
+    "input": "Zu prüfendes Passwort",
+    "inputPlaceholder": "Passwort eingeben oder einfügen",
+    "actions": {
+      "show": "Anzeigen",
+      "hide": "Verbergen",
+      "clear": "Leeren"
+    },
+    "privacy": "Die Prüfung erfolgt nur auf diesem Gerät: Das Passwort wird weder gesendet noch gespeichert oder protokolliert, und es wird keine Datenbank mit Datenlecks abgefragt.",
+    "empty": "Geben Sie ein Passwort ein, um zu sehen, wie schwer es zu erraten ist.",
+    "score": {
+      "veryWeak": "Sehr schwach",
+      "weak": "Schwach",
+      "fair": "Mittelmäßig",
+      "good": "Gut",
+      "strong": "Stark"
+    },
+    "guesses": "Geschätzte Versuche:",
+    "bits": "etwa {bits} Bit",
+    "length": "{count} Zeichen",
+    "classes": {
+      "lower": "Kleinbuchstaben",
+      "upper": "Großbuchstaben",
+      "digit": "Ziffern",
+      "symbol": "Sonderzeichen",
+      "other": "andere Zeichen"
+    },
+    "truncated": "Nur die ersten {max} Zeichen werden analysiert.",
+    "crack": {
+      "title": "Zeit zum Knacken",
+      "hint": "Angenommen wird, dass der Angreifer die wahrscheinlichsten Kandidaten zuerst probiert, wie es echte Cracking-Tools tun."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, mit Begrenzung",
+        "desc": "{rate} Versuche pro Stunde gegen ein Login, das wiederholte Versuche bremst oder sperrt"
+      },
+      "onlineFast": {
+        "name": "Online, ohne Begrenzung",
+        "desc": "{rate} Versuche pro Sekunde gegen ein ungeschütztes Login"
+      },
+      "offlineSlow": {
+        "name": "Offline, langsamer Hash",
+        "desc": "{rate} Versuche pro Sekunde gegen gestohlene Hashes, geschützt mit bcrypt, scrypt oder Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, schneller Hash",
+        "desc": "{rate} Versuche pro Sekunde mit GPUs gegen gestohlene MD5- oder SHA-1-Hashes"
+      }
+    },
+    "time": {
+      "instant": "weniger als eine Sekunde",
+      "centuries": "Jahrhunderte"
+    },
+    "issues": {
+      "title": "Schwachstellen",
+      "none": "Keine offensichtlichen Schwachstellen gefunden.",
+      "veryCommon": "Dies ist eines der meistgenutzten Passwörter der Welt oder eine triviale Abwandlung davon.",
+      "common": "Enthält ein weit verbreitetes Passwort:",
+      "word": "Enthält ein gängiges Wort oder einen Namen:",
+      "reversed": "Ein Wort rückwärts zu schreiben hilft kaum:",
+      "l33t": "Buchstaben durch ähnliche Zeichen zu ersetzen, etwa $ für s oder 0 für o, gehört zu den ersten Dingen, die Angreifer probieren.",
+      "capsFirst": "Nur den ersten Buchstaben großzuschreiben hilft kaum.",
+      "capsAll": "Nur Großbuchstaben sind fast so leicht zu erraten wie nur Kleinbuchstaben.",
+      "spatial": "Tastaturmuster:",
+      "sequence": "Vorhersehbare Folge:",
+      "repeat": "Wiederholte Zeichen oder Blöcke:",
+      "date": "Enthält ein Datum:",
+      "year": "Enthält eine Jahreszahl:",
+      "short": "Kurz: Verwenden Sie mindestens 12 Zeichen, besser 16 oder mehr."
+    },
+    "suggestions": {
+      "title": "Vorschläge",
+      "passphrase": "Verwenden Sie vier oder mehr zufällige, voneinander unabhängige Wörter oder 16 oder mehr zufällige Zeichen aus einem Passwortgenerator.",
+      "avoidWords": "Vermeiden Sie häufige Passwörter, Wörter und Namen, auch mit zusätzlichen Symbolen oder Großbuchstaben.",
+      "avoidPatterns": "Vermeiden Sie Tastaturmuster, Folgen und wiederholte Zeichen.",
+      "avoidDates": "Vermeiden Sie Daten und Jahreszahlen, besonders solche, die mit Ihnen zu tun haben.",
+      "unpredictable": "Vorhersehbare Großbuchstaben und Symbole bringen wenig; ein weiteres zufälliges Wort bringt viel mehr.",
+      "longer": "Fast geschafft: Fügen Sie ein weiteres Wort oder ein paar zufällige Zeichen hinzu.",
+      "unique": "Verwenden Sie es nur für ein Konto und bewahren Sie es in einem Passwort-Manager auf."
+    },
+    "breakdown": {
+      "title": "Wie geschätzt wurde",
+      "hint": "Das Passwort wird in die Teile zerlegt, die ein Angreifer am günstigsten erraten würde. Das eingebaute Wörterbuch ist klein (etwa 1300 Passwörter und Wörter), daher zählt ein unbekanntes Wort als zufällige Buchstaben: Betrachten Sie das Ergebnis als günstigsten Fall."
+    },
+    "patterns": {
+      "password": "häufiges Passwort",
+      "word": "Wort",
+      "spatial": "Tastaturmuster",
+      "sequence": "Folge",
+      "repeat": "Wiederholung",
+      "date": "Datum",
+      "year": "Jahr",
+      "bruteforce": "Brute Force"
+    },
+    "details": {
+      "reversed": "rückwärts",
+      "l33t": "Ersetzungen",
+      "caps": "Großbuchstaben",
+      "keypad": "Ziffernblock"
+    },
+    "createpass": {
+      "lead": "Brauchen Sie ein starkes Passwort?",
+      "link": "Mit Createpass erzeugen"
     }
   },
   "dropzone": {

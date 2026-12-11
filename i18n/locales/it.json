@@ -250,6 +250,11 @@
       "name": "Totpy",
       "tagline": "Genera e verifica codici 2FA",
       "description": "Codici TOTP da un segreto o da un URI otpauth, più nuovi segreti con il relativo codice QR per testare l'autenticazione a due fattori. Tutto nel tuo browser."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Verifica la robustezza di una password",
+      "description": "Stima quanti tentativi servirebbero per violare una password: password comuni, parole, schemi di tastiera, date e tempi di attacco. Non viene inviato nulla. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -1953,6 +1958,112 @@
       "period": "Il periodo deve essere un numero intero di secondi tra 1 e 3600.",
       "clipboard": "Impossibile copiare negli appunti.",
       "generic": "Qualcosa è andato storto. Riprova."
+    }
+  },
+  "checkpass": {
+    "input": "Password da verificare",
+    "inputPlaceholder": "Scrivi o incolla una password",
+    "actions": {
+      "show": "Mostra",
+      "hide": "Nascondi",
+      "clear": "Pulisci"
+    },
+    "privacy": "Verificata solo su questo dispositivo: la password non viene inviata, salvata né registrata, e non viene consultato alcun database di violazioni.",
+    "empty": "Scrivi una password per vedere quanto è difficile indovinarla.",
+    "score": {
+      "veryWeak": "Molto debole",
+      "weak": "Debole",
+      "fair": "Discreta",
+      "good": "Buona",
+      "strong": "Forte"
+    },
+    "guesses": "Tentativi stimati:",
+    "bits": "circa {bits} bit",
+    "length": "{count} caratteri",
+    "classes": {
+      "lower": "minuscole",
+      "upper": "maiuscole",
+      "digit": "cifre",
+      "symbol": "simboli",
+      "other": "altri caratteri"
+    },
+    "truncated": "Vengono analizzati solo i primi {max} caratteri.",
+    "crack": {
+      "title": "Tempo per violarla",
+      "hint": "Si presume che l’attaccante provi prima i tentativi più probabili, come fanno i veri strumenti di cracking."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, con limite di tentativi",
+        "desc": "{rate} tentativi all’ora contro un login che rallenta o blocca i tentativi ripetuti"
+      },
+      "onlineFast": {
+        "name": "Online, senza limiti",
+        "desc": "{rate} tentativi al secondo contro un login non protetto"
+      },
+      "offlineSlow": {
+        "name": "Offline, hash lento",
+        "desc": "{rate} tentativi al secondo contro hash rubati protetti con bcrypt, scrypt o Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, hash veloce",
+        "desc": "{rate} tentativi al secondo con GPU contro hash MD5 o SHA-1 rubati"
+      }
+    },
+    "time": {
+      "instant": "meno di un secondo",
+      "centuries": "secoli"
+    },
+    "issues": {
+      "title": "Punti deboli",
+      "none": "Nessun punto debole evidente.",
+      "veryCommon": "È una delle password più usate al mondo, o una sua variante banale.",
+      "common": "Contiene una password molto diffusa:",
+      "word": "Contiene una parola o un nome comune:",
+      "reversed": "Scrivere una parola al contrario aiuta poco:",
+      "l33t": "Sostituire lettere con simboli simili, come $ per s o 0 per o, è una delle prime cose che provano gli attaccanti.",
+      "capsFirst": "Mettere in maiuscolo solo la prima lettera aiuta poco.",
+      "capsAll": "Tutto maiuscolo è facile da indovinare quasi quanto tutto minuscolo.",
+      "spatial": "Schema di tastiera:",
+      "sequence": "Sequenza prevedibile:",
+      "repeat": "Caratteri o blocchi ripetuti:",
+      "date": "Contiene una data:",
+      "year": "Contiene un anno:",
+      "short": "Corta: usa almeno 12 caratteri, meglio 16 o più."
+    },
+    "suggestions": {
+      "title": "Suggerimenti",
+      "passphrase": "Usa quattro o più parole casuali e scollegate tra loro, oppure 16 o più caratteri casuali presi da un generatore di password.",
+      "avoidWords": "Evita password comuni, parole e nomi, anche aggiungendo simboli o maiuscole.",
+      "avoidPatterns": "Evita schemi di tastiera, sequenze e caratteri ripetuti.",
+      "avoidDates": "Evita date e anni, soprattutto quelli legati a te.",
+      "unpredictable": "Maiuscole e simboli prevedibili aggiungono poco; un’altra parola casuale aggiunge molto di più.",
+      "longer": "Ci sei quasi: aggiungi un’altra parola o qualche carattere casuale.",
+      "unique": "Usala per un solo account e conservala in un gestore di password."
+    },
+    "breakdown": {
+      "title": "Come è stata stimata",
+      "hint": "La password viene divisa nei pezzi che un attaccante indovinerebbe con meno sforzo. Il dizionario integrato è piccolo (circa 1.300 password e parole), quindi una parola che non conosce conta come lettere casuali: considera il risultato come il caso migliore."
+    },
+    "patterns": {
+      "password": "password comune",
+      "word": "parola",
+      "spatial": "schema di tastiera",
+      "sequence": "sequenza",
+      "repeat": "ripetizione",
+      "date": "data",
+      "year": "anno",
+      "bruteforce": "forza bruta"
+    },
+    "details": {
+      "reversed": "al contrario",
+      "l33t": "sostituzioni",
+      "caps": "maiuscole",
+      "keypad": "tastierino numerico"
+    },
+    "createpass": {
+      "lead": "Ti serve una password sicura?",
+      "link": "Generala con Createpass"
     }
   },
   "dropzone": {

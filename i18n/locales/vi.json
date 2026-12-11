@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Tạo và kiểm tra mã 2FA",
       "description": "Mã TOTP từ khóa bí mật hoặc URI otpauth, cùng khóa mới kèm mã QR để kiểm tra xác thực hai yếu tố. Tất cả trong trình duyệt của bạn."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Kiểm tra độ mạnh của mật khẩu",
+      "description": "Ước tính cần bao nhiêu lần đoán để bẻ khóa một mật khẩu: mật khẩu phổ biến, từ ngữ, mẫu bàn phím, ngày tháng và thời gian bẻ khóa. Không gửi bất cứ thứ gì. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Chu kỳ phải là số giây nguyên từ 1 đến 3600.",
       "clipboard": "Không thể sao chép vào clipboard.",
       "generic": "Đã xảy ra lỗi. Vui lòng thử lại."
+    }
+  },
+  "checkpass": {
+    "input": "Mật khẩu cần kiểm tra",
+    "inputPlaceholder": "Nhập hoặc dán mật khẩu",
+    "actions": {
+      "show": "Hiện",
+      "hide": "Ẩn",
+      "clear": "Xóa"
+    },
+    "privacy": "Chỉ kiểm tra trên thiết bị này: mật khẩu không được gửi đi, lưu lại hay ghi nhật ký, và không tra cứu cơ sở dữ liệu rò rỉ nào.",
+    "empty": "Nhập mật khẩu để xem nó khó đoán đến mức nào.",
+    "score": {
+      "veryWeak": "Rất yếu",
+      "weak": "Yếu",
+      "fair": "Trung bình",
+      "good": "Khá",
+      "strong": "Mạnh"
+    },
+    "guesses": "Số lần đoán ước tính:",
+    "bits": "khoảng {bits} bit",
+    "length": "{count} ký tự",
+    "classes": {
+      "lower": "chữ thường",
+      "upper": "chữ hoa",
+      "digit": "chữ số",
+      "symbol": "ký hiệu",
+      "other": "ký tự khác"
+    },
+    "truncated": "Chỉ phân tích {max} ký tự đầu tiên.",
+    "crack": {
+      "title": "Thời gian bẻ khóa",
+      "hint": "Giả định kẻ tấn công thử những khả năng cao nhất trước, giống các công cụ bẻ khóa thực tế."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Trực tuyến, có giới hạn",
+        "desc": "{rate} lần đoán mỗi giờ vào trang đăng nhập làm chậm hoặc chặn các lần thử lặp lại"
+      },
+      "onlineFast": {
+        "name": "Trực tuyến, không giới hạn",
+        "desc": "{rate} lần đoán mỗi giây vào trang đăng nhập không được bảo vệ"
+      },
+      "offlineSlow": {
+        "name": "Ngoại tuyến, hàm băm chậm",
+        "desc": "{rate} lần đoán mỗi giây vào các bản băm bị đánh cắp được bảo vệ bằng bcrypt, scrypt hoặc Argon2"
+      },
+      "offlineFast": {
+        "name": "Ngoại tuyến, hàm băm nhanh",
+        "desc": "{rate} lần đoán mỗi giây bằng GPU vào các bản băm MD5 hoặc SHA-1 bị đánh cắp"
+      }
+    },
+    "time": {
+      "instant": "dưới một giây",
+      "centuries": "hàng thế kỷ"
+    },
+    "issues": {
+      "title": "Điểm yếu",
+      "none": "Không tìm thấy điểm yếu rõ ràng.",
+      "veryCommon": "Đây là một trong những mật khẩu được dùng nhiều nhất thế giới, hoặc một biến thể đơn giản của nó.",
+      "common": "Chứa một mật khẩu phổ biến:",
+      "word": "Chứa một từ hoặc tên thông dụng:",
+      "reversed": "Viết ngược một từ hầu như không giúp ích:",
+      "l33t": "Thay chữ cái bằng ký hiệu trông giống, như $ thay cho s hoặc 0 thay cho o, là một trong những điều đầu tiên kẻ tấn công thử.",
+      "capsFirst": "Chỉ viết hoa chữ cái đầu hầu như không giúp ích.",
+      "capsAll": "Viết hoa toàn bộ cũng dễ đoán gần như viết thường toàn bộ.",
+      "spatial": "Mẫu bàn phím:",
+      "sequence": "Chuỗi dễ đoán:",
+      "repeat": "Ký tự hoặc khối lặp lại:",
+      "date": "Chứa ngày tháng:",
+      "year": "Chứa năm:",
+      "short": "Ngắn: nên dùng ít nhất 12 ký tự, tốt hơn là 16 trở lên."
+    },
+    "suggestions": {
+      "title": "Gợi ý",
+      "passphrase": "Dùng từ bốn từ ngẫu nhiên không liên quan trở lên, hoặc từ 16 ký tự ngẫu nhiên trở lên lấy từ trình tạo mật khẩu.",
+      "avoidWords": "Tránh mật khẩu phổ biến, từ ngữ và tên, kể cả khi thêm ký hiệu hoặc chữ hoa.",
+      "avoidPatterns": "Tránh mẫu bàn phím, chuỗi liên tiếp và ký tự lặp lại.",
+      "avoidDates": "Tránh ngày tháng và năm, nhất là những mốc liên quan đến bạn.",
+      "unpredictable": "Chữ hoa và ký hiệu dễ đoán giúp rất ít; thêm một từ ngẫu nhiên giúp nhiều hơn hẳn.",
+      "longer": "Gần được rồi: thêm một từ nữa hoặc vài ký tự ngẫu nhiên.",
+      "unique": "Chỉ dùng cho một tài khoản và lưu trong trình quản lý mật khẩu."
+    },
+    "breakdown": {
+      "title": "Cách ước tính",
+      "hint": "Mật khẩu được chia thành các phần mà kẻ tấn công đoán tốn ít công nhất. Từ điển tích hợp khá nhỏ (khoảng 1.300 mật khẩu và từ), nên một từ không có trong đó được tính như chữ cái ngẫu nhiên: hãy xem kết quả là trường hợp tốt nhất."
+    },
+    "patterns": {
+      "password": "mật khẩu phổ biến",
+      "word": "từ",
+      "spatial": "mẫu bàn phím",
+      "sequence": "chuỗi",
+      "repeat": "lặp lại",
+      "date": "ngày",
+      "year": "năm",
+      "bruteforce": "vét cạn"
+    },
+    "details": {
+      "reversed": "viết ngược",
+      "l33t": "thay thế",
+      "caps": "chữ hoa",
+      "keypad": "bàn phím số"
+    },
+    "createpass": {
+      "lead": "Cần một mật khẩu mạnh?",
+      "link": "Tạo bằng Createpass"
     }
   },
   "dropzone": {

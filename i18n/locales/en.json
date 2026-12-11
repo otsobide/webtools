@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Generate and test 2FA codes",
       "description": "TOTP codes from a secret or an otpauth URI, plus new secrets with their QR code to test two-factor setups. All in your browser."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Check how strong a password is",
+      "description": "Estimate how many guesses it would take to crack a password: common passwords, words, keyboard patterns, dates and crack times. Nothing is sent anywhere. All in your browser."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "The period must be a whole number of seconds from 1 to 3600.",
       "clipboard": "Could not copy to clipboard.",
       "generic": "Something went wrong. Please try again."
+    }
+  },
+  "checkpass": {
+    "input": "Password to check",
+    "inputPlaceholder": "Type or paste a password",
+    "actions": {
+      "show": "Show",
+      "hide": "Hide",
+      "clear": "Clear"
+    },
+    "privacy": "Checked on this device only: the password is not sent, stored or logged, and no breach database is queried.",
+    "empty": "Type a password to see how hard it is to guess.",
+    "score": {
+      "veryWeak": "Very weak",
+      "weak": "Weak",
+      "fair": "Fair",
+      "good": "Good",
+      "strong": "Strong"
+    },
+    "guesses": "Estimated guesses:",
+    "bits": "about {bits} bits",
+    "length": "{count} characters",
+    "classes": {
+      "lower": "lowercase",
+      "upper": "uppercase",
+      "digit": "digits",
+      "symbol": "symbols",
+      "other": "other characters"
+    },
+    "truncated": "Only the first {max} characters are analysed.",
+    "crack": {
+      "title": "Time to crack",
+      "hint": "Assumes the attacker tries the most likely guesses first, as real cracking tools do."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, rate-limited",
+        "desc": "{rate} guesses per hour against a login that slows down or blocks repeated attempts"
+      },
+      "onlineFast": {
+        "name": "Online, no rate limit",
+        "desc": "{rate} guesses per second against an unprotected login"
+      },
+      "offlineSlow": {
+        "name": "Offline, slow hash",
+        "desc": "{rate} guesses per second against stolen hashes protected with bcrypt, scrypt or Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, fast hash",
+        "desc": "{rate} guesses per second on GPUs against stolen MD5 or SHA-1 hashes"
+      }
+    },
+    "time": {
+      "instant": "less than a second",
+      "centuries": "centuries"
+    },
+    "issues": {
+      "title": "Weaknesses",
+      "none": "No obvious weaknesses found.",
+      "veryCommon": "This is one of the most used passwords in the world, or a trivial variation of one.",
+      "common": "Contains a widely used password:",
+      "word": "Contains a common word or name:",
+      "reversed": "Writing a word backwards barely helps:",
+      "l33t": "Swapping letters for look-alike symbols, like $ for s or 0 for o, is one of the first things attackers try.",
+      "capsFirst": "Capitalising only the first letter barely helps.",
+      "capsAll": "All capitals are almost as easy to guess as all lowercase.",
+      "spatial": "Keyboard pattern:",
+      "sequence": "Predictable sequence:",
+      "repeat": "Repeated characters or blocks:",
+      "date": "Contains a date:",
+      "year": "Contains a year:",
+      "short": "Short: aim for at least 12 characters, and 16 or more is better."
+    },
+    "suggestions": {
+      "title": "Suggestions",
+      "passphrase": "Use four or more random, unrelated words, or 16 or more random characters from a password generator.",
+      "avoidWords": "Avoid common passwords, words and names, even with symbols or capitals added.",
+      "avoidPatterns": "Avoid keyboard patterns, sequences and repeated characters.",
+      "avoidDates": "Avoid dates and years, especially ones linked to you.",
+      "unpredictable": "Predictable capitals and symbols add little; another random word adds much more.",
+      "longer": "Almost there: add another word or a few random characters.",
+      "unique": "Use it for one account only, and keep it in a password manager."
+    },
+    "breakdown": {
+      "title": "How it was estimated",
+      "hint": "The password is split into the pieces an attacker would guess most cheaply. The built-in dictionary is small (about 1,300 passwords and words), so a word it doesn't know counts as random letters: treat the result as a best case."
+    },
+    "patterns": {
+      "password": "common password",
+      "word": "word",
+      "spatial": "keyboard pattern",
+      "sequence": "sequence",
+      "repeat": "repeat",
+      "date": "date",
+      "year": "year",
+      "bruteforce": "brute force"
+    },
+    "details": {
+      "reversed": "reversed",
+      "l33t": "substitutions",
+      "caps": "capitals",
+      "keypad": "numeric keypad"
+    },
+    "createpass": {
+      "lead": "Need a strong password?",
+      "link": "Generate one with Createpass"
     }
   },
   "dropzone": {

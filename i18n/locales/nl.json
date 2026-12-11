@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "2FA-codes genereren en testen",
       "description": "TOTP-codes uit een geheime sleutel of een otpauth-URI, plus nieuwe sleutels met QR-code om tweestapsverificatie te testen. Alles in uw browser."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Wachtwoordsterkte controleren",
+      "description": "Schat hoeveel pogingen nodig zijn om een wachtwoord te kraken: veelgebruikte wachtwoorden, woorden, toetsenbordpatronen, datums en kraaktijden. Er wordt niets verzonden. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "De periode moet een geheel aantal seconden tussen 1 en 3600 zijn.",
       "clipboard": "Kon niet naar het klembord kopiëren.",
       "generic": "Er is iets misgegaan. Probeer het opnieuw."
+    }
+  },
+  "checkpass": {
+    "input": "Te controleren wachtwoord",
+    "inputPlaceholder": "Typ of plak een wachtwoord",
+    "actions": {
+      "show": "Tonen",
+      "hide": "Verbergen",
+      "clear": "Wissen"
+    },
+    "privacy": "Alleen op dit apparaat gecontroleerd: het wachtwoord wordt niet verzonden, opgeslagen of gelogd, en er wordt geen database met datalekken geraadpleegd.",
+    "empty": "Typ een wachtwoord om te zien hoe moeilijk het te raden is.",
+    "score": {
+      "veryWeak": "Zeer zwak",
+      "weak": "Zwak",
+      "fair": "Matig",
+      "good": "Goed",
+      "strong": "Sterk"
+    },
+    "guesses": "Geschatte pogingen:",
+    "bits": "ongeveer {bits} bits",
+    "length": "{count} tekens",
+    "classes": {
+      "lower": "kleine letters",
+      "upper": "hoofdletters",
+      "digit": "cijfers",
+      "symbol": "symbolen",
+      "other": "overige tekens"
+    },
+    "truncated": "Alleen de eerste {max} tekens worden geanalyseerd.",
+    "crack": {
+      "title": "Tijd om te kraken",
+      "hint": "Gaat ervan uit dat de aanvaller eerst de waarschijnlijkste gokken probeert, zoals echte kraaktools doen."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, met limiet",
+        "desc": "{rate} pogingen per uur tegen een login die herhaalde pogingen vertraagt of blokkeert"
+      },
+      "onlineFast": {
+        "name": "Online, zonder limiet",
+        "desc": "{rate} pogingen per seconde tegen een onbeveiligde login"
+      },
+      "offlineSlow": {
+        "name": "Offline, trage hash",
+        "desc": "{rate} pogingen per seconde tegen gestolen hashes beveiligd met bcrypt, scrypt of Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, snelle hash",
+        "desc": "{rate} pogingen per seconde met GPU's tegen gestolen MD5- of SHA-1-hashes"
+      }
+    },
+    "time": {
+      "instant": "minder dan een seconde",
+      "centuries": "eeuwen"
+    },
+    "issues": {
+      "title": "Zwakke punten",
+      "none": "Geen duidelijke zwakke punten gevonden.",
+      "veryCommon": "Dit is een van de meestgebruikte wachtwoorden ter wereld, of een triviale variant daarvan.",
+      "common": "Bevat een veelgebruikt wachtwoord:",
+      "word": "Bevat een gangbaar woord of een naam:",
+      "reversed": "Een woord achterstevoren schrijven helpt nauwelijks:",
+      "l33t": "Letters vervangen door gelijkende tekens, zoals $ voor s of 0 voor o, is een van de eerste dingen die aanvallers proberen.",
+      "capsFirst": "Alleen de eerste letter als hoofdletter helpt nauwelijks.",
+      "capsAll": "Alleen hoofdletters is bijna even makkelijk te raden als alleen kleine letters.",
+      "spatial": "Toetsenbordpatroon:",
+      "sequence": "Voorspelbare reeks:",
+      "repeat": "Herhaalde tekens of blokken:",
+      "date": "Bevat een datum:",
+      "year": "Bevat een jaartal:",
+      "short": "Kort: gebruik minstens 12 tekens, en liever 16 of meer."
+    },
+    "suggestions": {
+      "title": "Suggesties",
+      "passphrase": "Gebruik vier of meer willekeurige, losse woorden, of 16 of meer willekeurige tekens uit een wachtwoordgenerator.",
+      "avoidWords": "Vermijd veelgebruikte wachtwoorden, woorden en namen, ook met extra symbolen of hoofdletters.",
+      "avoidPatterns": "Vermijd toetsenbordpatronen, reeksen en herhaalde tekens.",
+      "avoidDates": "Vermijd datums en jaartallen, vooral die met u te maken hebben.",
+      "unpredictable": "Voorspelbare hoofdletters en symbolen voegen weinig toe; nog een willekeurig woord voegt veel meer toe.",
+      "longer": "Bijna: voeg nog een woord of een paar willekeurige tekens toe.",
+      "unique": "Gebruik het voor één account en bewaar het in een wachtwoordmanager."
+    },
+    "breakdown": {
+      "title": "Hoe het is geschat",
+      "hint": "Het wachtwoord wordt opgesplitst in de stukken die een aanvaller het goedkoopst zou raden. Het ingebouwde woordenboek is klein (ongeveer 1300 wachtwoorden en woorden), dus een onbekend woord telt als willekeurige letters: zie het resultaat als het gunstigste geval."
+    },
+    "patterns": {
+      "password": "veelgebruikt wachtwoord",
+      "word": "woord",
+      "spatial": "toetsenbordpatroon",
+      "sequence": "reeks",
+      "repeat": "herhaling",
+      "date": "datum",
+      "year": "jaar",
+      "bruteforce": "brute force"
+    },
+    "details": {
+      "reversed": "achterstevoren",
+      "l33t": "vervangingen",
+      "caps": "hoofdletters",
+      "keypad": "numeriek toetsenblok"
+    },
+    "createpass": {
+      "lead": "Een sterk wachtwoord nodig?",
+      "link": "Maak er een met Createpass"
     }
   },
   "dropzone": {

@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Buat dan uji kode 2FA",
       "description": "Kode TOTP dari kunci rahasia atau URI otpauth, serta kunci baru beserta kode QR-nya untuk menguji autentikasi dua faktor. Semua di peramban Anda."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Periksa kekuatan kata sandi",
+      "description": "Perkirakan berapa banyak tebakan yang dibutuhkan untuk membobol kata sandi: kata sandi umum, kata, pola keyboard, tanggal, dan waktu pembobolan. Tidak ada yang dikirim. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Periode harus berupa bilangan bulat detik dari 1 sampai 3600.",
       "clipboard": "Tidak dapat menyalin ke clipboard.",
       "generic": "Terjadi kesalahan. Silakan coba lagi."
+    }
+  },
+  "checkpass": {
+    "input": "Kata sandi yang diperiksa",
+    "inputPlaceholder": "Ketik atau tempel kata sandi",
+    "actions": {
+      "show": "Tampilkan",
+      "hide": "Sembunyikan",
+      "clear": "Bersihkan"
+    },
+    "privacy": "Diperiksa hanya di perangkat ini: kata sandi tidak dikirim, disimpan, atau dicatat, dan tidak ada basis data kebocoran yang dihubungi.",
+    "empty": "Ketik kata sandi untuk melihat seberapa sulit ditebak.",
+    "score": {
+      "veryWeak": "Sangat lemah",
+      "weak": "Lemah",
+      "fair": "Cukup",
+      "good": "Baik",
+      "strong": "Kuat"
+    },
+    "guesses": "Perkiraan tebakan:",
+    "bits": "sekitar {bits} bit",
+    "length": "{count} karakter",
+    "classes": {
+      "lower": "huruf kecil",
+      "upper": "huruf besar",
+      "digit": "angka",
+      "symbol": "simbol",
+      "other": "karakter lain"
+    },
+    "truncated": "Hanya {max} karakter pertama yang dianalisis.",
+    "crack": {
+      "title": "Waktu untuk membobol",
+      "hint": "Diasumsikan penyerang mencoba tebakan yang paling mungkin terlebih dahulu, seperti alat pembobol sungguhan."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, dengan batas percobaan",
+        "desc": "{rate} tebakan per jam terhadap login yang memperlambat atau memblokir percobaan berulang"
+      },
+      "onlineFast": {
+        "name": "Online, tanpa batas",
+        "desc": "{rate} tebakan per detik terhadap login tanpa perlindungan"
+      },
+      "offlineSlow": {
+        "name": "Offline, hash lambat",
+        "desc": "{rate} tebakan per detik terhadap hash curian yang dilindungi bcrypt, scrypt, atau Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, hash cepat",
+        "desc": "{rate} tebakan per detik dengan GPU terhadap hash MD5 atau SHA-1 curian"
+      }
+    },
+    "time": {
+      "instant": "kurang dari satu detik",
+      "centuries": "berabad-abad"
+    },
+    "issues": {
+      "title": "Kelemahan",
+      "none": "Tidak ditemukan kelemahan yang jelas.",
+      "veryCommon": "Ini salah satu kata sandi yang paling banyak dipakai di dunia, atau variasi sederhananya.",
+      "common": "Berisi kata sandi yang banyak dipakai:",
+      "word": "Berisi kata atau nama umum:",
+      "reversed": "Menulis kata secara terbalik hampir tidak membantu:",
+      "l33t": "Mengganti huruf dengan simbol yang mirip, seperti $ untuk s atau 0 untuk o, adalah salah satu hal pertama yang dicoba penyerang.",
+      "capsFirst": "Hanya menjadikan huruf pertama kapital hampir tidak membantu.",
+      "capsAll": "Semua huruf kapital hampir sama mudahnya ditebak dengan semua huruf kecil.",
+      "spatial": "Pola keyboard:",
+      "sequence": "Urutan yang mudah ditebak:",
+      "repeat": "Karakter atau blok berulang:",
+      "date": "Berisi tanggal:",
+      "year": "Berisi tahun:",
+      "short": "Pendek: gunakan minimal 12 karakter, lebih baik 16 atau lebih."
+    },
+    "suggestions": {
+      "title": "Saran",
+      "passphrase": "Gunakan empat kata acak atau lebih yang tidak saling berhubungan, atau 16 karakter acak atau lebih dari pembuat kata sandi.",
+      "avoidWords": "Hindari kata sandi umum, kata, dan nama, meski ditambah simbol atau huruf kapital.",
+      "avoidPatterns": "Hindari pola keyboard, urutan, dan karakter berulang.",
+      "avoidDates": "Hindari tanggal dan tahun, terutama yang berkaitan dengan Anda.",
+      "unpredictable": "Huruf kapital dan simbol yang mudah ditebak tidak banyak membantu; satu kata acak tambahan jauh lebih berguna.",
+      "longer": "Hampir: tambahkan satu kata lagi atau beberapa karakter acak.",
+      "unique": "Gunakan untuk satu akun saja dan simpan di pengelola kata sandi."
+    },
+    "breakdown": {
+      "title": "Cara perkiraannya",
+      "hint": "Kata sandi dipecah menjadi bagian-bagian yang paling mudah ditebak penyerang. Kamus bawaan kecil (sekitar 1.300 kata sandi dan kata), jadi kata yang tidak dikenalnya dihitung sebagai huruf acak: anggap hasilnya sebagai kasus terbaik."
+    },
+    "patterns": {
+      "password": "kata sandi umum",
+      "word": "kata",
+      "spatial": "pola keyboard",
+      "sequence": "urutan",
+      "repeat": "pengulangan",
+      "date": "tanggal",
+      "year": "tahun",
+      "bruteforce": "brute force"
+    },
+    "details": {
+      "reversed": "terbalik",
+      "l33t": "substitusi",
+      "caps": "huruf kapital",
+      "keypad": "keypad numerik"
+    },
+    "createpass": {
+      "lead": "Butuh kata sandi yang kuat?",
+      "link": "Buat dengan Createpass"
     }
   },
   "dropzone": {

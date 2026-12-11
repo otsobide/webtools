@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Genera y prueba códigos 2FA",
       "description": "Códigos TOTP a partir de un secreto o una URI otpauth, y secretos nuevos con su código QR para probar la verificación en dos pasos. Todo en tu navegador."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Comprueba la fortaleza de una contraseña",
+      "description": "Estima cuántos intentos harían falta para descifrar una contraseña: contraseñas comunes, palabras, patrones de teclado, fechas y tiempos de ataque. No se envía nada. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "El periodo debe ser un número entero de segundos entre 1 y 3600.",
       "clipboard": "No se pudo copiar al portapapeles.",
       "generic": "Algo ha fallado. Inténtalo de nuevo."
+    }
+  },
+  "checkpass": {
+    "input": "Contraseña a comprobar",
+    "inputPlaceholder": "Escribe o pega una contraseña",
+    "actions": {
+      "show": "Mostrar",
+      "hide": "Ocultar",
+      "clear": "Limpiar"
+    },
+    "privacy": "Se comprueba solo en este dispositivo: la contraseña no se envía, no se guarda ni se registra, y no se consulta ninguna base de datos de filtraciones.",
+    "empty": "Escribe una contraseña para ver lo difícil que es de adivinar.",
+    "score": {
+      "veryWeak": "Muy débil",
+      "weak": "Débil",
+      "fair": "Regular",
+      "good": "Buena",
+      "strong": "Fuerte"
+    },
+    "guesses": "Intentos estimados:",
+    "bits": "unos {bits} bits",
+    "length": "{count} caracteres",
+    "classes": {
+      "lower": "minúsculas",
+      "upper": "mayúsculas",
+      "digit": "dígitos",
+      "symbol": "símbolos",
+      "other": "otros caracteres"
+    },
+    "truncated": "Solo se analizan los primeros {max} caracteres.",
+    "crack": {
+      "title": "Tiempo para descifrarla",
+      "hint": "Se asume que el atacante prueba primero las opciones más probables, como hacen las herramientas reales."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "En línea, con límite de intentos",
+        "desc": "{rate} intentos por hora contra un inicio de sesión que frena o bloquea los intentos repetidos"
+      },
+      "onlineFast": {
+        "name": "En línea, sin límite",
+        "desc": "{rate} intentos por segundo contra un inicio de sesión sin protección"
+      },
+      "offlineSlow": {
+        "name": "Sin conexión, hash lento",
+        "desc": "{rate} intentos por segundo contra hashes robados protegidos con bcrypt, scrypt o Argon2"
+      },
+      "offlineFast": {
+        "name": "Sin conexión, hash rápido",
+        "desc": "{rate} intentos por segundo con GPU contra hashes MD5 o SHA-1 robados"
+      }
+    },
+    "time": {
+      "instant": "menos de un segundo",
+      "centuries": "siglos"
+    },
+    "issues": {
+      "title": "Puntos débiles",
+      "none": "No se han encontrado puntos débiles evidentes.",
+      "veryCommon": "Es una de las contraseñas más usadas del mundo, o una variación trivial de una de ellas.",
+      "common": "Contiene una contraseña muy usada:",
+      "word": "Contiene una palabra o un nombre común:",
+      "reversed": "Escribir una palabra al revés apenas ayuda:",
+      "l33t": "Cambiar letras por símbolos parecidos, como $ por s o 0 por o, es de lo primero que prueban los atacantes.",
+      "capsFirst": "Poner en mayúscula solo la primera letra apenas ayuda.",
+      "capsAll": "Todo en mayúsculas es casi igual de fácil de adivinar que todo en minúsculas.",
+      "spatial": "Patrón de teclado:",
+      "sequence": "Secuencia predecible:",
+      "repeat": "Caracteres o bloques repetidos:",
+      "date": "Contiene una fecha:",
+      "year": "Contiene un año:",
+      "short": "Es corta: usa al menos 12 caracteres, y mejor 16 o más."
+    },
+    "suggestions": {
+      "title": "Sugerencias",
+      "passphrase": "Usa cuatro o más palabras aleatorias sin relación entre sí, o 16 o más caracteres aleatorios de un generador de contraseñas.",
+      "avoidWords": "Evita contraseñas comunes, palabras y nombres, aunque les añadas símbolos o mayúsculas.",
+      "avoidPatterns": "Evita patrones de teclado, secuencias y caracteres repetidos.",
+      "avoidDates": "Evita fechas y años, sobre todo los relacionados contigo.",
+      "unpredictable": "Las mayúsculas y los símbolos previsibles aportan poco; otra palabra aleatoria aporta mucho más.",
+      "longer": "Casi lo tienes: añade otra palabra o unos cuantos caracteres aleatorios.",
+      "unique": "Úsala solo en una cuenta y guárdala en un gestor de contraseñas."
+    },
+    "breakdown": {
+      "title": "Cómo se ha estimado",
+      "hint": "La contraseña se divide en las piezas que a un atacante le costaría menos adivinar. El diccionario integrado es pequeño (unas 1300 contraseñas y palabras), así que una palabra que no conoce cuenta como letras al azar: toma el resultado como el mejor de los casos."
+    },
+    "patterns": {
+      "password": "contraseña común",
+      "word": "palabra",
+      "spatial": "patrón de teclado",
+      "sequence": "secuencia",
+      "repeat": "repetición",
+      "date": "fecha",
+      "year": "año",
+      "bruteforce": "fuerza bruta"
+    },
+    "details": {
+      "reversed": "al revés",
+      "l33t": "sustituciones",
+      "caps": "mayúsculas",
+      "keypad": "teclado numérico"
+    },
+    "createpass": {
+      "lead": "¿Necesitas una contraseña segura?",
+      "link": "Genérala con Createpass"
     }
   },
   "dropzone": {

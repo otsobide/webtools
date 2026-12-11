@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Skapa och testa 2FA-koder",
       "description": "TOTP-koder från en hemlig nyckel eller en otpauth-URI, plus nya nycklar med QR-kod för att testa tvåfaktorsautentisering. Allt i din webbläsare."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Kontrollera hur starkt ett lösenord är",
+      "description": "Uppskattar hur många gissningar som krävs för att knäcka ett lösenord: vanliga lösenord, ord, tangentbordsmönster, datum och knäcktider. Inget skickas någonstans. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Perioden måste vara ett heltal sekunder mellan 1 och 3600.",
       "clipboard": "Kunde inte kopiera till urklipp.",
       "generic": "Något gick fel. Försök igen."
+    }
+  },
+  "checkpass": {
+    "input": "Lösenord att kontrollera",
+    "inputPlaceholder": "Skriv eller klistra in ett lösenord",
+    "actions": {
+      "show": "Visa",
+      "hide": "Dölj",
+      "clear": "Rensa"
+    },
+    "privacy": "Kontrolleras bara på den här enheten: lösenordet skickas, sparas och loggas inte, och ingen databas över dataläckor tillfrågas.",
+    "empty": "Skriv ett lösenord för att se hur svårt det är att gissa.",
+    "score": {
+      "veryWeak": "Mycket svagt",
+      "weak": "Svagt",
+      "fair": "Godtagbart",
+      "good": "Bra",
+      "strong": "Starkt"
+    },
+    "guesses": "Uppskattade gissningar:",
+    "bits": "ungefär {bits} bitar",
+    "length": "{count} tecken",
+    "classes": {
+      "lower": "gemener",
+      "upper": "versaler",
+      "digit": "siffror",
+      "symbol": "symboler",
+      "other": "andra tecken"
+    },
+    "truncated": "Bara de första {max} tecknen analyseras.",
+    "crack": {
+      "title": "Tid att knäcka",
+      "hint": "Förutsätter att angriparen provar de mest sannolika gissningarna först, som riktiga knäckverktyg gör."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, med begränsning",
+        "desc": "{rate} gissningar per timme mot en inloggning som bromsar eller blockerar upprepade försök"
+      },
+      "onlineFast": {
+        "name": "Online, utan begränsning",
+        "desc": "{rate} gissningar per sekund mot en oskyddad inloggning"
+      },
+      "offlineSlow": {
+        "name": "Offline, långsam hash",
+        "desc": "{rate} gissningar per sekund mot stulna hashar skyddade med bcrypt, scrypt eller Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, snabb hash",
+        "desc": "{rate} gissningar per sekund med GPU:er mot stulna MD5- eller SHA-1-hashar"
+      }
+    },
+    "time": {
+      "instant": "mindre än en sekund",
+      "centuries": "århundraden"
+    },
+    "issues": {
+      "title": "Svagheter",
+      "none": "Inga uppenbara svagheter hittades.",
+      "veryCommon": "Det här är ett av världens mest använda lösenord, eller en enkel variant av ett.",
+      "common": "Innehåller ett vanligt lösenord:",
+      "word": "Innehåller ett vanligt ord eller namn:",
+      "reversed": "Att skriva ett ord baklänges hjälper knappt:",
+      "l33t": "Att byta bokstäver mot liknande tecken, som $ för s eller 0 för o, är något av det första angripare provar.",
+      "capsFirst": "Att bara ha stor första bokstav hjälper knappt.",
+      "capsAll": "Bara versaler är nästan lika lätt att gissa som bara gemener.",
+      "spatial": "Tangentbordsmönster:",
+      "sequence": "Förutsägbar följd:",
+      "repeat": "Upprepade tecken eller block:",
+      "date": "Innehåller ett datum:",
+      "year": "Innehåller ett årtal:",
+      "short": "Kort: sikta på minst 12 tecken, och 16 eller fler är bättre."
+    },
+    "suggestions": {
+      "title": "Förslag",
+      "passphrase": "Använd fyra eller fler slumpmässiga, orelaterade ord, eller 16 eller fler slumpmässiga tecken från en lösenordsgenerator.",
+      "avoidWords": "Undvik vanliga lösenord, ord och namn, även med tillagda symboler eller versaler.",
+      "avoidPatterns": "Undvik tangentbordsmönster, följder och upprepade tecken.",
+      "avoidDates": "Undvik datum och årtal, särskilt sådana som hör ihop med dig.",
+      "unpredictable": "Förutsägbara versaler och symboler tillför lite; ytterligare ett slumpmässigt ord tillför mycket mer.",
+      "longer": "Nästan: lägg till ett ord till eller några slumpmässiga tecken.",
+      "unique": "Använd det bara för ett konto och spara det i en lösenordshanterare."
+    },
+    "breakdown": {
+      "title": "Hur det uppskattades",
+      "hint": "Lösenordet delas upp i de bitar som en angripare skulle gissa billigast. Den inbyggda ordlistan är liten (cirka 1 300 lösenord och ord), så ett ord den inte känner till räknas som slumpmässiga bokstäver: se resultatet som bästa fall."
+    },
+    "patterns": {
+      "password": "vanligt lösenord",
+      "word": "ord",
+      "spatial": "tangentbordsmönster",
+      "sequence": "följd",
+      "repeat": "upprepning",
+      "date": "datum",
+      "year": "år",
+      "bruteforce": "brute force"
+    },
+    "details": {
+      "reversed": "baklänges",
+      "l33t": "ersättningar",
+      "caps": "versaler",
+      "keypad": "numeriskt tangentbord"
+    },
+    "createpass": {
+      "lead": "Behöver du ett starkt lösenord?",
+      "link": "Skapa ett med Createpass"
     }
   },
   "dropzone": {

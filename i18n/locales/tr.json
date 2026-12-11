@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "2FA kodları oluştur ve test et",
       "description": "Bir gizli anahtardan veya otpauth URI'sinden TOTP kodları; ayrıca iki adımlı doğrulamayı test etmek için QR kodlu yeni anahtarlar. Hepsi tarayıcınızda."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Parola gücünü kontrol et",
+      "description": "Bir parolayı kırmak için kaç tahmin gerektiğini tahmin eder: yaygın parolalar, kelimeler, klavye desenleri, tarihler ve kırılma süreleri. Hiçbir şey gönderilmez. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Süre, 1 ile 3600 arasında tam sayı olarak saniye cinsinden olmalıdır.",
       "clipboard": "Panoya kopyalanamadı.",
       "generic": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+    }
+  },
+  "checkpass": {
+    "input": "Kontrol edilecek parola",
+    "inputPlaceholder": "Bir parola yazın veya yapıştırın",
+    "actions": {
+      "show": "Göster",
+      "hide": "Gizle",
+      "clear": "Temizle"
+    },
+    "privacy": "Yalnızca bu cihazda kontrol edilir: parola gönderilmez, saklanmaz veya kaydedilmez ve hiçbir sızıntı veritabanına sorgu yapılmaz.",
+    "empty": "Ne kadar zor tahmin edildiğini görmek için bir parola yazın.",
+    "score": {
+      "veryWeak": "Çok zayıf",
+      "weak": "Zayıf",
+      "fair": "Orta",
+      "good": "İyi",
+      "strong": "Güçlü"
+    },
+    "guesses": "Tahmini deneme sayısı:",
+    "bits": "yaklaşık {bits} bit",
+    "length": "{count} karakter",
+    "classes": {
+      "lower": "küçük harf",
+      "upper": "büyük harf",
+      "digit": "rakam",
+      "symbol": "sembol",
+      "other": "diğer karakterler"
+    },
+    "truncated": "Yalnızca ilk {max} karakter analiz edilir.",
+    "crack": {
+      "title": "Kırılma süresi",
+      "hint": "Saldırganın, gerçek kırma araçları gibi, önce en olası tahminleri denediği varsayılır."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Çevrim içi, sınırlı",
+        "desc": "Tekrarlanan denemeleri yavaşlatan veya engelleyen bir girişe karşı saatte {rate} tahmin"
+      },
+      "onlineFast": {
+        "name": "Çevrim içi, sınırsız",
+        "desc": "Korumasız bir girişe karşı saniyede {rate} tahmin"
+      },
+      "offlineSlow": {
+        "name": "Çevrim dışı, yavaş hash",
+        "desc": "bcrypt, scrypt veya Argon2 ile korunan çalınmış hash'lere karşı saniyede {rate} tahmin"
+      },
+      "offlineFast": {
+        "name": "Çevrim dışı, hızlı hash",
+        "desc": "Çalınmış MD5 veya SHA-1 hash'lerine karşı GPU'larla saniyede {rate} tahmin"
+      }
+    },
+    "time": {
+      "instant": "bir saniyeden az",
+      "centuries": "yüzyıllar"
+    },
+    "issues": {
+      "title": "Zayıf noktalar",
+      "none": "Belirgin bir zayıf nokta bulunamadı.",
+      "veryCommon": "Bu, dünyada en çok kullanılan parolalardan biri ya da onun basit bir varyasyonu.",
+      "common": "Çok kullanılan bir parola içeriyor:",
+      "word": "Yaygın bir kelime veya isim içeriyor:",
+      "reversed": "Bir kelimeyi tersten yazmak neredeyse hiç işe yaramaz:",
+      "l33t": "Harfleri benzer sembollerle değiştirmek, örneğin s yerine $ ya da o yerine 0, saldırganların ilk denediği şeylerdendir.",
+      "capsFirst": "Yalnızca ilk harfi büyük yazmak neredeyse hiç işe yaramaz.",
+      "capsAll": "Tamamı büyük harf, tamamı küçük harf kadar kolay tahmin edilir.",
+      "spatial": "Klavye deseni:",
+      "sequence": "Tahmin edilebilir dizi:",
+      "repeat": "Tekrarlanan karakterler veya bloklar:",
+      "date": "Tarih içeriyor:",
+      "year": "Yıl içeriyor:",
+      "short": "Kısa: en az 12 karakter, tercihen 16 veya daha fazla kullanın."
+    },
+    "suggestions": {
+      "title": "Öneriler",
+      "passphrase": "Birbiriyle ilgisiz dört veya daha fazla rastgele kelime ya da bir parola oluşturucudan 16 veya daha fazla rastgele karakter kullanın.",
+      "avoidWords": "Sembol veya büyük harf eklenmiş olsa bile yaygın parolalardan, kelimelerden ve isimlerden kaçının.",
+      "avoidPatterns": "Klavye desenlerinden, dizilerden ve tekrarlanan karakterlerden kaçının.",
+      "avoidDates": "Tarihlerden ve yıllardan, özellikle sizinle ilgili olanlardan kaçının.",
+      "unpredictable": "Tahmin edilebilir büyük harfler ve semboller az katkı sağlar; bir rastgele kelime daha çok daha fazlasını sağlar.",
+      "longer": "Neredeyse oldu: bir kelime daha veya birkaç rastgele karakter ekleyin.",
+      "unique": "Yalnızca tek bir hesapta kullanın ve bir parola yöneticisinde saklayın."
+    },
+    "breakdown": {
+      "title": "Nasıl tahmin edildi",
+      "hint": "Parola, bir saldırganın en ucuza tahmin edeceği parçalara bölünür. Yerleşik sözlük küçüktür (yaklaşık 1.300 parola ve kelime), bu yüzden tanımadığı bir kelime rastgele harf sayılır: sonucu en iyi durum olarak değerlendirin."
+    },
+    "patterns": {
+      "password": "yaygın parola",
+      "word": "kelime",
+      "spatial": "klavye deseni",
+      "sequence": "dizi",
+      "repeat": "tekrar",
+      "date": "tarih",
+      "year": "yıl",
+      "bruteforce": "kaba kuvvet"
+    },
+    "details": {
+      "reversed": "ters",
+      "l33t": "değiştirmeler",
+      "caps": "büyük harf",
+      "keypad": "sayısal tuş takımı"
+    },
+    "createpass": {
+      "lead": "Güçlü bir parolaya mı ihtiyacınız var?",
+      "link": "Createpass ile oluşturun"
     }
   },
   "dropzone": {

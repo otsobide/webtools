@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Générer et tester des codes 2FA",
       "description": "Codes TOTP à partir d'un secret ou d'une URI otpauth, et nouveaux secrets avec leur QR code pour tester une authentification à deux facteurs. Tout dans votre navigateur."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Vérifier la robustesse d’un mot de passe",
+      "description": "Estime combien de tentatives il faudrait pour casser un mot de passe : mots de passe courants, mots, motifs de clavier, dates et temps de cassage. Rien n’est envoyé. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "La période doit être un nombre entier de secondes entre 1 et 3600.",
       "clipboard": "Impossible de copier dans le presse-papiers.",
       "generic": "Une erreur s'est produite. Veuillez réessayer."
+    }
+  },
+  "checkpass": {
+    "input": "Mot de passe à vérifier",
+    "inputPlaceholder": "Saisissez ou collez un mot de passe",
+    "actions": {
+      "show": "Afficher",
+      "hide": "Masquer",
+      "clear": "Effacer"
+    },
+    "privacy": "Vérifié uniquement sur cet appareil : le mot de passe n’est ni envoyé, ni enregistré, ni journalisé, et aucune base de fuites de données n’est consultée.",
+    "empty": "Saisissez un mot de passe pour voir à quel point il est difficile à deviner.",
+    "score": {
+      "veryWeak": "Très faible",
+      "weak": "Faible",
+      "fair": "Moyen",
+      "good": "Bon",
+      "strong": "Robuste"
+    },
+    "guesses": "Tentatives estimées :",
+    "bits": "environ {bits} bits",
+    "length": "{count} caractères",
+    "classes": {
+      "lower": "minuscules",
+      "upper": "majuscules",
+      "digit": "chiffres",
+      "symbol": "symboles",
+      "other": "autres caractères"
+    },
+    "truncated": "Seuls les {max} premiers caractères sont analysés.",
+    "crack": {
+      "title": "Temps pour le casser",
+      "hint": "On suppose que l’attaquant essaie d’abord les candidats les plus probables, comme le font les vrais outils de cassage."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "En ligne, avec limitation",
+        "desc": "{rate} tentatives par heure contre une connexion qui ralentit ou bloque les essais répétés"
+      },
+      "onlineFast": {
+        "name": "En ligne, sans limitation",
+        "desc": "{rate} tentatives par seconde contre une connexion non protégée"
+      },
+      "offlineSlow": {
+        "name": "Hors ligne, hachage lent",
+        "desc": "{rate} tentatives par seconde contre des hachages volés protégés par bcrypt, scrypt ou Argon2"
+      },
+      "offlineFast": {
+        "name": "Hors ligne, hachage rapide",
+        "desc": "{rate} tentatives par seconde sur GPU contre des hachages MD5 ou SHA-1 volés"
+      }
+    },
+    "time": {
+      "instant": "moins d’une seconde",
+      "centuries": "des siècles"
+    },
+    "issues": {
+      "title": "Points faibles",
+      "none": "Aucun point faible évident.",
+      "veryCommon": "C’est l’un des mots de passe les plus utilisés au monde, ou une variante triviale de l’un d’eux.",
+      "common": "Contient un mot de passe très répandu :",
+      "word": "Contient un mot ou un prénom courant :",
+      "reversed": "Écrire un mot à l’envers n’aide presque pas :",
+      "l33t": "Remplacer des lettres par des symboles ressemblants, comme $ pour s ou 0 pour o, est l’une des premières choses que tentent les attaquants.",
+      "capsFirst": "Mettre seulement la première lettre en majuscule n’aide presque pas.",
+      "capsAll": "Tout en majuscules est presque aussi facile à deviner que tout en minuscules.",
+      "spatial": "Motif de clavier :",
+      "sequence": "Suite prévisible :",
+      "repeat": "Caractères ou blocs répétés :",
+      "date": "Contient une date :",
+      "year": "Contient une année :",
+      "short": "Court : visez au moins 12 caractères, et 16 ou plus c’est mieux."
+    },
+    "suggestions": {
+      "title": "Suggestions",
+      "passphrase": "Utilisez au moins quatre mots aléatoires sans lien entre eux, ou au moins 16 caractères aléatoires issus d’un générateur de mots de passe.",
+      "avoidWords": "Évitez les mots de passe courants, les mots et les prénoms, même avec des symboles ou des majuscules en plus.",
+      "avoidPatterns": "Évitez les motifs de clavier, les suites et les caractères répétés.",
+      "avoidDates": "Évitez les dates et les années, surtout celles qui vous concernent.",
+      "unpredictable": "Des majuscules et des symboles prévisibles apportent peu ; un mot aléatoire de plus apporte bien davantage.",
+      "longer": "Presque : ajoutez un autre mot ou quelques caractères aléatoires.",
+      "unique": "Ne l’utilisez que pour un seul compte et conservez-le dans un gestionnaire de mots de passe."
+    },
+    "breakdown": {
+      "title": "Comment l’estimation est faite",
+      "hint": "Le mot de passe est découpé en morceaux que l’attaquant devinerait au moindre coût. Le dictionnaire intégré est petit (environ 1 300 mots de passe et mots) : un mot qu’il ne connaît pas compte comme des lettres aléatoires, considérez donc le résultat comme le meilleur des cas."
+    },
+    "patterns": {
+      "password": "mot de passe courant",
+      "word": "mot",
+      "spatial": "motif de clavier",
+      "sequence": "suite",
+      "repeat": "répétition",
+      "date": "date",
+      "year": "année",
+      "bruteforce": "force brute"
+    },
+    "details": {
+      "reversed": "à l’envers",
+      "l33t": "substitutions",
+      "caps": "majuscules",
+      "keypad": "pavé numérique"
+    },
+    "createpass": {
+      "lead": "Besoin d’un mot de passe robuste ?",
+      "link": "Générez-en un avec Createpass"
     }
   },
   "dropzone": {

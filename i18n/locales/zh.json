@@ -250,6 +250,11 @@
       "name": "Totpy",
       "tagline": "生成并测试 2FA 验证码",
       "description": "根据密钥或 otpauth URI 生成 TOTP 验证码，还可创建带二维码的新密钥，用于测试双重验证。全部在您的浏览器中完成。"
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "检查密码强度",
+      "description": "估算破解一个密码需要多少次猜测：常见密码、单词、键盘模式、日期以及破解时间。不会发送任何内容。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1953,6 +1958,112 @@
       "period": "周期必须是 1 到 3600 之间的整数秒。",
       "clipboard": "无法复制到剪贴板。",
       "generic": "出了点问题。请重试。"
+    }
+  },
+  "checkpass": {
+    "input": "要检查的密码",
+    "inputPlaceholder": "输入或粘贴密码",
+    "actions": {
+      "show": "显示",
+      "hide": "隐藏",
+      "clear": "清除"
+    },
+    "privacy": "仅在本设备上检查：密码不会被发送、保存或记录，也不会查询任何泄露数据库。",
+    "empty": "输入密码，看看它有多难被猜中。",
+    "score": {
+      "veryWeak": "非常弱",
+      "weak": "弱",
+      "fair": "一般",
+      "good": "良好",
+      "strong": "强"
+    },
+    "guesses": "估计猜测次数：",
+    "bits": "约 {bits} 位",
+    "length": "{count} 个字符",
+    "classes": {
+      "lower": "小写字母",
+      "upper": "大写字母",
+      "digit": "数字",
+      "symbol": "符号",
+      "other": "其他字符"
+    },
+    "truncated": "仅分析前 {max} 个字符。",
+    "crack": {
+      "title": "破解所需时间",
+      "hint": "假设攻击者像真实的破解工具一样，优先尝试最可能的猜测。"
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "在线，有频率限制",
+        "desc": "每小时 {rate} 次猜测，针对会减慢或阻止重复尝试的登录"
+      },
+      "onlineFast": {
+        "name": "在线，无频率限制",
+        "desc": "每秒 {rate} 次猜测，针对没有保护的登录"
+      },
+      "offlineSlow": {
+        "name": "离线，慢速哈希",
+        "desc": "每秒 {rate} 次猜测，针对用 bcrypt、scrypt 或 Argon2 保护的被盗哈希"
+      },
+      "offlineFast": {
+        "name": "离线，快速哈希",
+        "desc": "每秒 {rate} 次猜测，使用 GPU 针对被盗的 MD5 或 SHA-1 哈希"
+      }
+    },
+    "time": {
+      "instant": "不到一秒",
+      "centuries": "数个世纪"
+    },
+    "issues": {
+      "title": "弱点",
+      "none": "未发现明显弱点。",
+      "veryCommon": "这是全世界最常用的密码之一，或其简单变体。",
+      "common": "包含一个常用密码：",
+      "word": "包含一个常见单词或名字：",
+      "reversed": "把单词倒过来写几乎没有帮助：",
+      "l33t": "用相似的符号替换字母，比如用 $ 代替 s、用 0 代替 o，是攻击者最先尝试的手段之一。",
+      "capsFirst": "只把首字母大写几乎没有帮助。",
+      "capsAll": "全部大写和全部小写几乎一样容易被猜中。",
+      "spatial": "键盘模式：",
+      "sequence": "可预测的序列：",
+      "repeat": "重复的字符或片段：",
+      "date": "包含日期：",
+      "year": "包含年份：",
+      "short": "太短：至少使用 12 个字符，16 个或更多更好。"
+    },
+    "suggestions": {
+      "title": "建议",
+      "passphrase": "使用四个或更多互不相关的随机单词，或使用密码生成器生成的 16 个或更多随机字符。",
+      "avoidWords": "避免常用密码、单词和名字，即使加上了符号或大写字母。",
+      "avoidPatterns": "避免键盘模式、序列和重复字符。",
+      "avoidDates": "避免日期和年份，尤其是与您相关的。",
+      "unpredictable": "可预测的大写字母和符号作用不大；再加一个随机单词效果好得多。",
+      "longer": "快好了：再加一个单词或几个随机字符。",
+      "unique": "只在一个账户中使用，并保存在密码管理器中。"
+    },
+    "breakdown": {
+      "title": "估算方式",
+      "hint": "密码会被拆分成攻击者最容易猜中的若干部分。内置词典很小（约 1300 个密码和单词），因此词典中没有的单词会被视为随机字母：请把结果看作最理想的情况。"
+    },
+    "patterns": {
+      "password": "常用密码",
+      "word": "单词",
+      "spatial": "键盘模式",
+      "sequence": "序列",
+      "repeat": "重复",
+      "date": "日期",
+      "year": "年份",
+      "bruteforce": "暴力破解"
+    },
+    "details": {
+      "reversed": "倒序",
+      "l33t": "替换",
+      "caps": "大写",
+      "keypad": "数字小键盘"
+    },
+    "createpass": {
+      "lead": "需要一个强密码？",
+      "link": "用 Createpass 生成"
     }
   },
   "dropzone": {

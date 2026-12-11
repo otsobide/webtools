@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Generuj i testuj kody 2FA",
       "description": "Kody TOTP z sekretu lub URI otpauth oraz nowe sekrety z kodem QR do testowania uwierzytelniania dwuskładnikowego. Wszystko w Twojej przeglądarce."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Sprawdź siłę hasła",
+      "description": "Szacuje, ile prób potrzeba do złamania hasła: popularne hasła, słowa, wzory klawiaturowe, daty i czasy łamania. Nic nie jest wysyłane. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Okres musi być całkowitą liczbą sekund od 1 do 3600.",
       "clipboard": "Nie udało się skopiować do schowka.",
       "generic": "Coś poszło nie tak. Spróbuj ponownie."
+    }
+  },
+  "checkpass": {
+    "input": "Hasło do sprawdzenia",
+    "inputPlaceholder": "Wpisz lub wklej hasło",
+    "actions": {
+      "show": "Pokaż",
+      "hide": "Ukryj",
+      "clear": "Wyczyść"
+    },
+    "privacy": "Sprawdzane tylko na tym urządzeniu: hasło nie jest wysyłane, zapisywane ani logowane i nie jest sprawdzane w żadnej bazie wycieków.",
+    "empty": "Wpisz hasło, aby zobaczyć, jak trudno je odgadnąć.",
+    "score": {
+      "veryWeak": "Bardzo słabe",
+      "weak": "Słabe",
+      "fair": "Przeciętne",
+      "good": "Dobre",
+      "strong": "Silne"
+    },
+    "guesses": "Szacowana liczba prób:",
+    "bits": "około {bits} bitów",
+    "length": "Znaki: {count}",
+    "classes": {
+      "lower": "małe litery",
+      "upper": "wielkie litery",
+      "digit": "cyfry",
+      "symbol": "symbole",
+      "other": "inne znaki"
+    },
+    "truncated": "Analizowanych jest tylko pierwszych {max} znaków.",
+    "crack": {
+      "title": "Czas złamania",
+      "hint": "Zakłada się, że atakujący najpierw próbuje najbardziej prawdopodobnych haseł, tak jak prawdziwe narzędzia do łamania."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, z limitem prób",
+        "desc": "{rate} prób na godzinę wobec logowania, które spowalnia lub blokuje powtarzane próby"
+      },
+      "onlineFast": {
+        "name": "Online, bez limitu",
+        "desc": "{rate} prób na sekundę wobec niechronionego logowania"
+      },
+      "offlineSlow": {
+        "name": "Offline, wolny hash",
+        "desc": "{rate} prób na sekundę wobec skradzionych hashy chronionych przez bcrypt, scrypt lub Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, szybki hash",
+        "desc": "{rate} prób na sekundę na GPU wobec skradzionych hashy MD5 lub SHA-1"
+      }
+    },
+    "time": {
+      "instant": "mniej niż sekunda",
+      "centuries": "stulecia"
+    },
+    "issues": {
+      "title": "Słabe punkty",
+      "none": "Nie znaleziono oczywistych słabych punktów.",
+      "veryCommon": "To jedno z najczęściej używanych haseł na świecie albo jego banalna odmiana.",
+      "common": "Zawiera popularne hasło:",
+      "word": "Zawiera popularne słowo lub imię:",
+      "reversed": "Pisanie słowa od tyłu prawie nie pomaga:",
+      "l33t": "Zastępowanie liter podobnymi symbolami, np. $ zamiast s albo 0 zamiast o, to jedna z pierwszych rzeczy, które próbują atakujący.",
+      "capsFirst": "Wielka tylko pierwsza litera prawie nie pomaga.",
+      "capsAll": "Same wielkie litery są niemal tak łatwe do odgadnięcia jak same małe.",
+      "spatial": "Wzór klawiaturowy:",
+      "sequence": "Przewidywalny ciąg:",
+      "repeat": "Powtarzające się znaki lub bloki:",
+      "date": "Zawiera datę:",
+      "year": "Zawiera rok:",
+      "short": "Krótkie: użyj co najmniej 12 znaków, a najlepiej 16 lub więcej."
+    },
+    "suggestions": {
+      "title": "Sugestie",
+      "passphrase": "Użyj czterech lub więcej losowych, niezwiązanych ze sobą słów albo 16 lub więcej losowych znaków z generatora haseł.",
+      "avoidWords": "Unikaj popularnych haseł, słów i imion, nawet z dodanymi symbolami lub wielkimi literami.",
+      "avoidPatterns": "Unikaj wzorów klawiaturowych, ciągów i powtarzających się znaków.",
+      "avoidDates": "Unikaj dat i lat, zwłaszcza tych związanych z Tobą.",
+      "unpredictable": "Przewidywalne wielkie litery i symbole niewiele dają; kolejne losowe słowo daje znacznie więcej.",
+      "longer": "Prawie: dodaj jeszcze jedno słowo lub kilka losowych znaków.",
+      "unique": "Używaj go tylko do jednego konta i przechowuj w menedżerze haseł."
+    },
+    "breakdown": {
+      "title": "Jak to oszacowano",
+      "hint": "Hasło jest dzielone na fragmenty, które atakujący odgadłby najmniejszym kosztem. Wbudowany słownik jest mały (około 1300 haseł i słów), więc nieznane mu słowo liczy się jak losowe litery: traktuj wynik jako najlepszy przypadek."
+    },
+    "patterns": {
+      "password": "popularne hasło",
+      "word": "słowo",
+      "spatial": "wzór klawiaturowy",
+      "sequence": "ciąg",
+      "repeat": "powtórzenie",
+      "date": "data",
+      "year": "rok",
+      "bruteforce": "brute force"
+    },
+    "details": {
+      "reversed": "od tyłu",
+      "l33t": "zamiany",
+      "caps": "wielkie litery",
+      "keypad": "klawiatura numeryczna"
+    },
+    "createpass": {
+      "lead": "Potrzebujesz silnego hasła?",
+      "link": "Wygeneruj je w Createpass"
     }
   },
   "dropzone": {

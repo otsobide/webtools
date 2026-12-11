@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "2FA-kódok generálása és tesztelése",
       "description": "TOTP-kódok titkos kulcsból vagy otpauth URI-ból, valamint új kulcsok QR-kóddal a kétlépcsős azonosítás teszteléséhez. Mindez a böngészőben."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Jelszóerősség ellenőrzése",
+      "description": "Megbecsli, hány próbálkozás kellene egy jelszó feltöréséhez: gyakori jelszavak, szavak, billentyűzetminták, dátumok és feltörési idők. Semmit nem küld el. Mindez az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Az időköznek 1 és 3600 közötti egész számú másodpercnek kell lennie.",
       "clipboard": "Nem sikerült a vágólapra másolni.",
       "generic": "Hiba történt. Próbálja újra."
+    }
+  },
+  "checkpass": {
+    "input": "Ellenőrizendő jelszó",
+    "inputPlaceholder": "Írjon be vagy illesszen be egy jelszót",
+    "actions": {
+      "show": "Megjelenítés",
+      "hide": "Elrejtés",
+      "clear": "Törlés"
+    },
+    "privacy": "Az ellenőrzés csak ezen az eszközön történik: a jelszót nem küldjük el, nem tároljuk és nem naplózzuk, és semmilyen kiszivárgási adatbázist nem kérdezünk le.",
+    "empty": "Írjon be egy jelszót, és megmutatjuk, mennyire nehéz kitalálni.",
+    "score": {
+      "veryWeak": "Nagyon gyenge",
+      "weak": "Gyenge",
+      "fair": "Közepes",
+      "good": "Jó",
+      "strong": "Erős"
+    },
+    "guesses": "Becsült próbálkozások:",
+    "bits": "kb. {bits} bit",
+    "length": "{count} karakter",
+    "classes": {
+      "lower": "kisbetűk",
+      "upper": "nagybetűk",
+      "digit": "számjegyek",
+      "symbol": "szimbólumok",
+      "other": "egyéb karakterek"
+    },
+    "truncated": "Csak az első {max} karaktert elemezzük.",
+    "crack": {
+      "title": "Feltörési idő",
+      "hint": "Feltételezzük, hogy a támadó a legvalószínűbb tippekkel kezd, ahogy a valódi feltörőeszközök is."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, korlátozott próbálkozással",
+        "desc": "Óránként {rate} próbálkozás egy olyan bejelentkezés ellen, amely lassítja vagy letiltja az ismételt próbálkozásokat"
+      },
+      "onlineFast": {
+        "name": "Online, korlátozás nélkül",
+        "desc": "Másodpercenként {rate} próbálkozás egy védelem nélküli bejelentkezés ellen"
+      },
+      "offlineSlow": {
+        "name": "Offline, lassú hash",
+        "desc": "Másodpercenként {rate} próbálkozás bcrypt, scrypt vagy Argon2 által védett ellopott hashek ellen"
+      },
+      "offlineFast": {
+        "name": "Offline, gyors hash",
+        "desc": "Másodpercenként {rate} próbálkozás GPU-kon ellopott MD5- vagy SHA-1-hashek ellen"
+      }
+    },
+    "time": {
+      "instant": "kevesebb mint egy másodperc",
+      "centuries": "évszázadok"
+    },
+    "issues": {
+      "title": "Gyenge pontok",
+      "none": "Nem találtunk nyilvánvaló gyenge pontot.",
+      "veryCommon": "Ez a világ egyik leggyakrabban használt jelszava, vagy annak egy egyszerű változata.",
+      "common": "Gyakran használt jelszót tartalmaz:",
+      "word": "Gyakori szót vagy nevet tartalmaz:",
+      "reversed": "Egy szót visszafelé írni alig segít:",
+      "l33t": "A betűk hasonló jelekre cserélése, például $ az s vagy 0 az o helyett, az egyik első dolog, amit a támadók kipróbálnak.",
+      "capsFirst": "Ha csak az első betű nagy, az alig segít.",
+      "capsAll": "A csupa nagybetű majdnem ugyanolyan könnyen kitalálható, mint a csupa kisbetű.",
+      "spatial": "Billentyűzetminta:",
+      "sequence": "Kiszámítható sorozat:",
+      "repeat": "Ismétlődő karakterek vagy blokkok:",
+      "date": "Dátumot tartalmaz:",
+      "year": "Évszámot tartalmaz:",
+      "short": "Rövid: legalább 12 karaktert használjon, de jobb a 16 vagy több."
+    },
+    "suggestions": {
+      "title": "Javaslatok",
+      "passphrase": "Használjon négy vagy több véletlenszerű, egymáshoz nem kapcsolódó szót, vagy egy jelszógenerátorból 16 vagy több véletlen karaktert.",
+      "avoidWords": "Kerülje a gyakori jelszavakat, szavakat és neveket, még hozzáadott szimbólumokkal vagy nagybetűkkel is.",
+      "avoidPatterns": "Kerülje a billentyűzetmintákat, sorozatokat és ismétlődő karaktereket.",
+      "avoidDates": "Kerülje a dátumokat és évszámokat, különösen az Önhöz kötődőket.",
+      "unpredictable": "A kiszámítható nagybetűk és szimbólumok keveset adnak hozzá; egy újabb véletlen szó sokkal többet.",
+      "longer": "Majdnem kész: adjon hozzá még egy szót vagy néhány véletlen karaktert.",
+      "unique": "Csak egy fiókhoz használja, és tárolja jelszókezelőben."
+    },
+    "breakdown": {
+      "title": "Hogyan készült a becslés",
+      "hint": "A jelszót olyan részekre bontjuk, amelyeket egy támadó a legolcsóbban találna ki. A beépített szótár kicsi (kb. 1300 jelszó és szó), így az ismeretlen szavak véletlen betűknek számítanak: tekintse az eredményt a legjobb esetnek."
+    },
+    "patterns": {
+      "password": "gyakori jelszó",
+      "word": "szó",
+      "spatial": "billentyűzetminta",
+      "sequence": "sorozat",
+      "repeat": "ismétlés",
+      "date": "dátum",
+      "year": "év",
+      "bruteforce": "nyers erő"
+    },
+    "details": {
+      "reversed": "visszafelé",
+      "l33t": "cserék",
+      "caps": "nagybetűk",
+      "keypad": "numerikus billentyűzet"
+    },
+    "createpass": {
+      "lead": "Erős jelszóra van szüksége?",
+      "link": "Készítsen egyet a Createpass segítségével"
     }
   },
   "dropzone": {

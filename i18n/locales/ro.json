@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Generează și testează coduri 2FA",
       "description": "Coduri TOTP dintr-un secret sau un URI otpauth, plus secrete noi cu codul lor QR pentru a testa autentificarea în doi pași. Totul în browserul tău."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Verifică puterea unei parole",
+      "description": "Estimează câte încercări ar fi necesare pentru a sparge o parolă: parole comune, cuvinte, tipare de tastatură, date și timpi de spargere. Nu se trimite nimic. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Perioada trebuie să fie un număr întreg de secunde între 1 și 3600.",
       "clipboard": "Nu s-a putut copia în clipboard.",
       "generic": "Ceva n-a mers bine. Încearcă din nou."
+    }
+  },
+  "checkpass": {
+    "input": "Parola de verificat",
+    "inputPlaceholder": "Scrie sau lipește o parolă",
+    "actions": {
+      "show": "Arată",
+      "hide": "Ascunde",
+      "clear": "Șterge"
+    },
+    "privacy": "Verificarea se face doar pe acest dispozitiv: parola nu este trimisă, salvată sau înregistrată și nu este interogată nicio bază de date cu scurgeri.",
+    "empty": "Scrie o parolă ca să vezi cât de greu poate fi ghicită.",
+    "score": {
+      "veryWeak": "Foarte slabă",
+      "weak": "Slabă",
+      "fair": "Medie",
+      "good": "Bună",
+      "strong": "Puternică"
+    },
+    "guesses": "Încercări estimate:",
+    "bits": "aproximativ {bits} biți",
+    "length": "Caractere: {count}",
+    "classes": {
+      "lower": "litere mici",
+      "upper": "litere mari",
+      "digit": "cifre",
+      "symbol": "simboluri",
+      "other": "alte caractere"
+    },
+    "truncated": "Se analizează doar începutul parolei, până la caracterul {max}.",
+    "crack": {
+      "title": "Timp de spargere",
+      "hint": "Se presupune că atacatorul încearcă mai întâi variantele cele mai probabile, ca instrumentele reale de spargere."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, cu limită de încercări",
+        "desc": "Încercări pe oră: {rate}, împotriva unei autentificări care încetinește sau blochează încercările repetate"
+      },
+      "onlineFast": {
+        "name": "Online, fără limită",
+        "desc": "Încercări pe secundă: {rate}, împotriva unei autentificări neprotejate"
+      },
+      "offlineSlow": {
+        "name": "Offline, hash lent",
+        "desc": "Încercări pe secundă: {rate}, împotriva unor hash-uri furate, protejate cu bcrypt, scrypt sau Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, hash rapid",
+        "desc": "Încercări pe secundă: {rate}, pe GPU, împotriva unor hash-uri MD5 sau SHA-1 furate"
+      }
+    },
+    "time": {
+      "instant": "mai puțin de o secundă",
+      "centuries": "secole"
+    },
+    "issues": {
+      "title": "Puncte slabe",
+      "none": "Nu s-au găsit puncte slabe evidente.",
+      "veryCommon": "Este una dintre cele mai folosite parole din lume sau o variație banală a uneia.",
+      "common": "Conține o parolă foarte folosită:",
+      "word": "Conține un cuvânt sau un nume comun:",
+      "reversed": "Scrierea unui cuvânt de la coadă la cap aproape că nu ajută:",
+      "l33t": "Înlocuirea literelor cu simboluri asemănătoare, cum ar fi $ în loc de s sau 0 în loc de o, este printre primele lucruri pe care le încearcă atacatorii.",
+      "capsFirst": "Doar prima literă mare aproape că nu ajută.",
+      "capsAll": "Numai majusculele sunt aproape la fel de ușor de ghicit ca numai literele mici.",
+      "spatial": "Tipar de tastatură:",
+      "sequence": "Secvență previzibilă:",
+      "repeat": "Caractere sau blocuri repetate:",
+      "date": "Conține o dată:",
+      "year": "Conține un an:",
+      "short": "Scurtă: folosește cel puțin 12 caractere, iar 16 sau mai multe e și mai bine."
+    },
+    "suggestions": {
+      "title": "Sugestii",
+      "passphrase": "Folosește patru sau mai multe cuvinte aleatorii, fără legătură între ele, sau cel puțin 16 caractere aleatorii dintr-un generator de parole.",
+      "avoidWords": "Evită parolele comune, cuvintele și numele, chiar și cu simboluri sau majuscule adăugate.",
+      "avoidPatterns": "Evită tiparele de tastatură, secvențele și caracterele repetate.",
+      "avoidDates": "Evită datele și anii, mai ales pe cei legați de tine.",
+      "unpredictable": "Majusculele și simbolurile previzibile adaugă puțin; încă un cuvânt aleatoriu adaugă mult mai mult.",
+      "longer": "Aproape gata: adaugă încă un cuvânt sau câteva caractere aleatorii.",
+      "unique": "Folosește-o pentru un singur cont și păstreaz-o într-un manager de parole."
+    },
+    "breakdown": {
+      "title": "Cum a fost estimată",
+      "hint": "Parola este împărțită în bucățile pe care un atacator le-ar ghici cel mai ieftin. Dicționarul integrat este mic (circa 1.300 de parole și cuvinte), așa că un cuvânt necunoscut contează ca litere aleatorii: consideră rezultatul drept cel mai bun caz."
+    },
+    "patterns": {
+      "password": "parolă comună",
+      "word": "cuvânt",
+      "spatial": "tipar de tastatură",
+      "sequence": "secvență",
+      "repeat": "repetiție",
+      "date": "dată",
+      "year": "an",
+      "bruteforce": "forță brută"
+    },
+    "details": {
+      "reversed": "inversat",
+      "l33t": "substituții",
+      "caps": "majuscule",
+      "keypad": "tastatură numerică"
+    },
+    "createpass": {
+      "lead": "Ai nevoie de o parolă puternică?",
+      "link": "Generează una cu Createpass"
     }
   },
   "dropzone": {

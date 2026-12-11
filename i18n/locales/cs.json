@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Generování a testování kódů 2FA",
       "description": "Kódy TOTP z tajného klíče nebo URI otpauth a nové klíče s QR kódem pro testování dvoufázového ověření. Vše ve vašem prohlížeči."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Kontrola síly hesla",
+      "description": "Odhadne, kolik pokusů by bylo potřeba k prolomení hesla: běžná hesla, slova, vzory na klávesnici, data a časy prolomení. Nic se nikam neodesílá. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Perioda musí být celý počet sekund od 1 do 3600.",
       "clipboard": "Nelze zkopírovat do schránky.",
       "generic": "Něco se pokazilo. Zkuste to znovu."
+    }
+  },
+  "checkpass": {
+    "input": "Heslo ke kontrole",
+    "inputPlaceholder": "Napište nebo vložte heslo",
+    "actions": {
+      "show": "Zobrazit",
+      "hide": "Skrýt",
+      "clear": "Vymazat"
+    },
+    "privacy": "Kontroluje se jen na tomto zařízení: heslo se neodesílá, neukládá ani nezaznamenává a nedotazuje se žádná databáze úniků.",
+    "empty": "Napište heslo a uvidíte, jak těžké je ho uhodnout.",
+    "score": {
+      "veryWeak": "Velmi slabé",
+      "weak": "Slabé",
+      "fair": "Průměrné",
+      "good": "Dobré",
+      "strong": "Silné"
+    },
+    "guesses": "Odhadovaný počet pokusů:",
+    "bits": "asi {bits} bitů",
+    "length": "Znaků: {count}",
+    "classes": {
+      "lower": "malá písmena",
+      "upper": "velká písmena",
+      "digit": "číslice",
+      "symbol": "symboly",
+      "other": "jiné znaky"
+    },
+    "truncated": "Analyzuje se jen prvních {max} znaků.",
+    "crack": {
+      "title": "Doba prolomení",
+      "hint": "Předpokládá se, že útočník zkouší nejpravděpodobnější možnosti jako první, stejně jako skutečné nástroje na lámání hesel."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, s omezením pokusů",
+        "desc": "{rate} pokusů za hodinu proti přihlášení, které opakované pokusy zpomaluje nebo blokuje"
+      },
+      "onlineFast": {
+        "name": "Online, bez omezení",
+        "desc": "{rate} pokusů za sekundu proti nechráněnému přihlášení"
+      },
+      "offlineSlow": {
+        "name": "Offline, pomalý hash",
+        "desc": "{rate} pokusů za sekundu proti odcizeným hashům chráněným pomocí bcrypt, scrypt nebo Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, rychlý hash",
+        "desc": "{rate} pokusů za sekundu na GPU proti odcizeným hashům MD5 nebo SHA-1"
+      }
+    },
+    "time": {
+      "instant": "méně než sekunda",
+      "centuries": "staletí"
+    },
+    "issues": {
+      "title": "Slabá místa",
+      "none": "Nebyla nalezena žádná zjevná slabá místa.",
+      "veryCommon": "Jde o jedno z nejpoužívanějších hesel na světě nebo o jeho triviální obměnu.",
+      "common": "Obsahuje často používané heslo:",
+      "word": "Obsahuje běžné slovo nebo jméno:",
+      "reversed": "Napsat slovo pozpátku skoro nepomůže:",
+      "l33t": "Nahrazování písmen podobnými symboly, třeba $ místo s nebo 0 místo o, je jedna z prvních věcí, které útočníci zkoušejí.",
+      "capsFirst": "Velké jen první písmeno skoro nepomůže.",
+      "capsAll": "Samá velká písmena se uhodnou skoro stejně snadno jako samá malá.",
+      "spatial": "Vzor na klávesnici:",
+      "sequence": "Předvídatelná řada:",
+      "repeat": "Opakované znaky nebo bloky:",
+      "date": "Obsahuje datum:",
+      "year": "Obsahuje rok:",
+      "short": "Krátké: použijte alespoň 12 znaků, lépe 16 a více."
+    },
+    "suggestions": {
+      "title": "Doporučení",
+      "passphrase": "Použijte čtyři nebo více náhodných, nesouvisejících slov, nebo 16 a více náhodných znaků z generátoru hesel.",
+      "avoidWords": "Vyhněte se běžným heslům, slovům a jménům, i s přidanými symboly nebo velkými písmeny.",
+      "avoidPatterns": "Vyhněte se vzorům na klávesnici, řadám a opakovaným znakům.",
+      "avoidDates": "Vyhněte se datům a letopočtům, zvlášť těm, které s vámi souvisejí.",
+      "unpredictable": "Předvídatelná velká písmena a symboly pomohou málo; další náhodné slovo pomůže mnohem víc.",
+      "longer": "Skoro hotovo: přidejte další slovo nebo pár náhodných znaků.",
+      "unique": "Používejte ho jen pro jeden účet a uložte ho do správce hesel."
+    },
+    "breakdown": {
+      "title": "Jak byl odhad spočítán",
+      "hint": "Heslo se rozdělí na části, které by útočník uhodl nejlevněji. Vestavěný slovník je malý (asi 1 300 hesel a slov), takže slovo, které nezná, se počítá jako náhodná písmena: berte výsledek jako nejlepší možný případ."
+    },
+    "patterns": {
+      "password": "běžné heslo",
+      "word": "slovo",
+      "spatial": "vzor na klávesnici",
+      "sequence": "řada",
+      "repeat": "opakování",
+      "date": "datum",
+      "year": "rok",
+      "bruteforce": "hrubá síla"
+    },
+    "details": {
+      "reversed": "pozpátku",
+      "l33t": "záměny",
+      "caps": "velká písmena",
+      "keypad": "numerická klávesnice"
+    },
+    "createpass": {
+      "lead": "Potřebujete silné heslo?",
+      "link": "Vygenerujte ho v Createpass"
     }
   },
   "dropzone": {

@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Generer og test 2FA-koder",
       "description": "TOTP-koder fra en hemmelig nøkkel eller en otpauth-URI, pluss nye nøkler med QR-kode for å teste totrinnsbekreftelse. Alt i nettleseren din."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Sjekk hvor sterkt et passord er",
+      "description": "Anslår hvor mange gjetninger som trengs for å knekke et passord: vanlige passord, ord, tastaturmønstre, datoer og knekketider. Ingenting sendes. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Perioden må være et helt antall sekunder fra 1 til 3600.",
       "clipboard": "Kunne ikke kopiere til utklippstavlen.",
       "generic": "Noe gikk galt. Prøv igjen."
+    }
+  },
+  "checkpass": {
+    "input": "Passord som skal sjekkes",
+    "inputPlaceholder": "Skriv inn eller lim inn et passord",
+    "actions": {
+      "show": "Vis",
+      "hide": "Skjul",
+      "clear": "Tøm"
+    },
+    "privacy": "Sjekkes bare på denne enheten: passordet blir ikke sendt, lagret eller logget, og ingen lekkasjedatabase blir spurt.",
+    "empty": "Skriv inn et passord for å se hvor vanskelig det er å gjette.",
+    "score": {
+      "veryWeak": "Svært svakt",
+      "weak": "Svakt",
+      "fair": "Middels",
+      "good": "Bra",
+      "strong": "Sterkt"
+    },
+    "guesses": "Anslåtte gjetninger:",
+    "bits": "omtrent {bits} bit",
+    "length": "Tegn: {count}",
+    "classes": {
+      "lower": "små bokstaver",
+      "upper": "store bokstaver",
+      "digit": "sifre",
+      "symbol": "symboler",
+      "other": "andre tegn"
+    },
+    "truncated": "Bare de første {max} tegnene analyseres.",
+    "crack": {
+      "title": "Tid til å knekke",
+      "hint": "Det antas at angriperen prøver de mest sannsynlige gjetningene først, slik ekte knekkeverktøy gjør."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Nett, med begrensning",
+        "desc": "{rate} gjetninger i timen mot en innlogging som bremser eller blokkerer gjentatte forsøk"
+      },
+      "onlineFast": {
+        "name": "Nett, uten begrensning",
+        "desc": "{rate} gjetninger i sekundet mot en ubeskyttet innlogging"
+      },
+      "offlineSlow": {
+        "name": "Frakoblet, treg hash",
+        "desc": "{rate} gjetninger i sekundet mot stjålne hasher beskyttet med bcrypt, scrypt eller Argon2"
+      },
+      "offlineFast": {
+        "name": "Frakoblet, rask hash",
+        "desc": "{rate} gjetninger i sekundet på GPU-er mot stjålne MD5- eller SHA-1-hasher"
+      }
+    },
+    "time": {
+      "instant": "under ett sekund",
+      "centuries": "århundrer"
+    },
+    "issues": {
+      "title": "Svakheter",
+      "none": "Fant ingen tydelige svakheter.",
+      "veryCommon": "Dette er et av verdens mest brukte passord, eller en triviell variant av et.",
+      "common": "Inneholder et mye brukt passord:",
+      "word": "Inneholder et vanlig ord eller navn:",
+      "reversed": "Å skrive et ord baklengs hjelper nesten ikke:",
+      "l33t": "Å bytte ut bokstaver med lignende symboler, som $ for s eller 0 for o, er noe av det første angripere prøver.",
+      "capsFirst": "Stor bokstav bare først hjelper nesten ikke.",
+      "capsAll": "Bare store bokstaver er nesten like lett å gjette som bare små.",
+      "spatial": "Tastaturmønster:",
+      "sequence": "Forutsigbar sekvens:",
+      "repeat": "Gjentatte tegn eller blokker:",
+      "date": "Inneholder en dato:",
+      "year": "Inneholder et årstall:",
+      "short": "Kort: bruk minst 12 tegn, helst 16 eller flere."
+    },
+    "suggestions": {
+      "title": "Forslag",
+      "passphrase": "Bruk fire eller flere tilfeldige, urelaterte ord, eller 16 eller flere tilfeldige tegn fra en passordgenerator.",
+      "avoidWords": "Unngå vanlige passord, ord og navn, også med ekstra symboler eller store bokstaver.",
+      "avoidPatterns": "Unngå tastaturmønstre, sekvenser og gjentatte tegn.",
+      "avoidDates": "Unngå datoer og årstall, særlig de som har med deg å gjøre.",
+      "unpredictable": "Forutsigbare store bokstaver og symboler gir lite; ett ekstra tilfeldig ord gir mye mer.",
+      "longer": "Nesten: legg til ett ord til eller noen tilfeldige tegn.",
+      "unique": "Bruk det bare til én konto, og lagre det i en passordbehandler."
+    },
+    "breakdown": {
+      "title": "Slik ble det anslått",
+      "hint": "Passordet deles opp i bitene en angriper billigst ville gjettet. Den innebygde ordboken er liten (omtrent 1300 passord og ord), så et ord den ikke kjenner, regnes som tilfeldige bokstaver: se resultatet som det beste tilfellet."
+    },
+    "patterns": {
+      "password": "vanlig passord",
+      "word": "ord",
+      "spatial": "tastaturmønster",
+      "sequence": "sekvens",
+      "repeat": "gjentakelse",
+      "date": "dato",
+      "year": "år",
+      "bruteforce": "rå kraft"
+    },
+    "details": {
+      "reversed": "baklengs",
+      "l33t": "bytter",
+      "caps": "store bokstaver",
+      "keypad": "talltastatur"
+    },
+    "createpass": {
+      "lead": "Trenger du et sterkt passord?",
+      "link": "Lag et med Createpass"
     }
   },
   "dropzone": {

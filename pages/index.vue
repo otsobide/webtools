@@ -14,7 +14,7 @@ const localePath = useLocalePath()
 const categoriesRaw = [
   { id: 'imageEdit', tools: ['mochi', 'metaimg', 'convy', 'pixely', 'brandy', 'croppy', 'flippy', 'typewriter'] },
   { id: 'documents', tools: ['stapler', 'scissor', 'pdfspinner', 'albumy', 'metapdf', 'markpdf', 'wordy', 'inky', 'casey', 'snappy', 'signy'] },
-  { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky', 'ghosty', 'signy', 'padlock', 'totpy'] },
+  { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky', 'ghosty', 'signy', 'padlock', 'totpy', 'checkpass'] },
   { id: 'generators', tools: ['createpass', 'idkun', 'combiny', 'lorempad', 'mdtably', 'qrgen', 'randy'] },
   { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun', 'casey', 'ghosty', 'totpy'] },
   { id: 'design', tools: ['gradienty', 'shadowy', 'colory', 'picky', 'unity'] },
@@ -70,6 +70,7 @@ const toolPaths: Record<string, string> = {
   signy: '/signy',
   padlock: '/padlock',
   totpy: '/totpy',
+  checkpass: '/checkpass',
 }
 
 const categories = computed(() =>

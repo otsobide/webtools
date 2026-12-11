@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Generér og test 2FA-koder",
       "description": "TOTP-koder ud fra en hemmelig nøgle eller en otpauth-URI, plus nye nøgler med QR-kode til at teste totrinsbekræftelse. Alt i din browser."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Tjek en adgangskodes styrke",
+      "description": "Anslår hvor mange gæt det kræver at knække en adgangskode: almindelige adgangskoder, ord, tastaturmønstre, datoer og knæktider. Intet sendes. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Perioden skal være et helt antal sekunder fra 1 til 3600.",
       "clipboard": "Kunne ikke kopiere til udklipsholderen.",
       "generic": "Noget gik galt. Prøv igen."
+    }
+  },
+  "checkpass": {
+    "input": "Adgangskode der skal tjekkes",
+    "inputPlaceholder": "Skriv eller indsæt en adgangskode",
+    "actions": {
+      "show": "Vis",
+      "hide": "Skjul",
+      "clear": "Ryd"
+    },
+    "privacy": "Tjekkes kun på denne enhed: adgangskoden sendes, gemmes og logges ikke, og ingen lækagedatabase bliver spurgt.",
+    "empty": "Skriv en adgangskode for at se, hvor svær den er at gætte.",
+    "score": {
+      "veryWeak": "Meget svag",
+      "weak": "Svag",
+      "fair": "Middel",
+      "good": "God",
+      "strong": "Stærk"
+    },
+    "guesses": "Anslåede gæt:",
+    "bits": "cirka {bits} bit",
+    "length": "Tegn: {count}",
+    "classes": {
+      "lower": "små bogstaver",
+      "upper": "store bogstaver",
+      "digit": "cifre",
+      "symbol": "symboler",
+      "other": "andre tegn"
+    },
+    "truncated": "Kun de første {max} tegn analyseres.",
+    "crack": {
+      "title": "Tid til at knække",
+      "hint": "Det antages, at angriberen prøver de mest sandsynlige gæt først, ligesom rigtige knækværktøjer."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Online, med begrænsning",
+        "desc": "{rate} gæt i timen mod et login, der bremser eller blokerer gentagne forsøg"
+      },
+      "onlineFast": {
+        "name": "Online, uden begrænsning",
+        "desc": "{rate} gæt i sekundet mod et ubeskyttet login"
+      },
+      "offlineSlow": {
+        "name": "Offline, langsom hash",
+        "desc": "{rate} gæt i sekundet mod stjålne hashes beskyttet med bcrypt, scrypt eller Argon2"
+      },
+      "offlineFast": {
+        "name": "Offline, hurtig hash",
+        "desc": "{rate} gæt i sekundet på GPU'er mod stjålne MD5- eller SHA-1-hashes"
+      }
+    },
+    "time": {
+      "instant": "under et sekund",
+      "centuries": "århundreder"
+    },
+    "issues": {
+      "title": "Svagheder",
+      "none": "Ingen tydelige svagheder fundet.",
+      "veryCommon": "Det er en af verdens mest brugte adgangskoder eller en triviel variant af en.",
+      "common": "Indeholder en meget brugt adgangskode:",
+      "word": "Indeholder et almindeligt ord eller navn:",
+      "reversed": "At skrive et ord baglæns hjælper næsten ikke:",
+      "l33t": "At erstatte bogstaver med lignende symboler, som $ for s eller 0 for o, er noget af det første, angribere prøver.",
+      "capsFirst": "Stort kun på første bogstav hjælper næsten ikke.",
+      "capsAll": "Kun store bogstaver er næsten lige så let at gætte som kun små.",
+      "spatial": "Tastaturmønster:",
+      "sequence": "Forudsigelig sekvens:",
+      "repeat": "Gentagne tegn eller blokke:",
+      "date": "Indeholder en dato:",
+      "year": "Indeholder et årstal:",
+      "short": "Kort: brug mindst 12 tegn, gerne 16 eller flere."
+    },
+    "suggestions": {
+      "title": "Forslag",
+      "passphrase": "Brug fire eller flere tilfældige, urelaterede ord eller 16 eller flere tilfældige tegn fra en adgangskodegenerator.",
+      "avoidWords": "Undgå almindelige adgangskoder, ord og navne, også med tilføjede symboler eller store bogstaver.",
+      "avoidPatterns": "Undgå tastaturmønstre, sekvenser og gentagne tegn.",
+      "avoidDates": "Undgå datoer og årstal, især dem der har med dig at gøre.",
+      "unpredictable": "Forudsigelige store bogstaver og symboler giver kun lidt; et ekstra tilfældigt ord giver meget mere.",
+      "longer": "Næsten: tilføj et ord mere eller et par tilfældige tegn.",
+      "unique": "Brug den kun til én konto, og gem den i en adgangskodeadministrator."
+    },
+    "breakdown": {
+      "title": "Sådan blev det anslået",
+      "hint": "Adgangskoden deles op i de stykker, en angriber billigst ville gætte. Den indbyggede ordbog er lille (omkring 1.300 adgangskoder og ord), så et ord, den ikke kender, tæller som tilfældige bogstaver: se resultatet som det bedste tilfælde."
+    },
+    "patterns": {
+      "password": "almindelig adgangskode",
+      "word": "ord",
+      "spatial": "tastaturmønster",
+      "sequence": "sekvens",
+      "repeat": "gentagelse",
+      "date": "dato",
+      "year": "år",
+      "bruteforce": "brute force"
+    },
+    "details": {
+      "reversed": "baglæns",
+      "l33t": "udskiftninger",
+      "caps": "store bogstaver",
+      "keypad": "numerisk tastatur"
+    },
+    "createpass": {
+      "lead": "Brug for en stærk adgangskode?",
+      "link": "Lav en med Createpass"
     }
   },
   "dropzone": {

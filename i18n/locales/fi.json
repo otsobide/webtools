@@ -255,6 +255,11 @@
       "name": "Totpy",
       "tagline": "Luo ja testaa 2FA-koodeja",
       "description": "TOTP-koodit salaisesta avaimesta tai otpauth-URI:sta sekä uusia avaimia QR-koodeineen kaksivaiheisen tunnistautumisen testaamiseen. Kaikki selaimessasi."
+    },
+    "checkpass": {
+      "name": "Checkpass",
+      "tagline": "Tarkista salasanan vahvuus",
+      "description": "Arvioi, montako arvausta salasanan murtaminen vaatisi: yleiset salasanat, sanat, näppäimistökuviot, päivämäärät ja murtoajat. Mitään ei lähetetä. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1988,6 +1993,112 @@
       "period": "Jakson on oltava kokonainen määrä sekunteja väliltä 1–3600.",
       "clipboard": "Leikepöydälle ei voitu kopioida.",
       "generic": "Jokin meni vikaan. Yritä uudelleen."
+    }
+  },
+  "checkpass": {
+    "input": "Tarkistettava salasana",
+    "inputPlaceholder": "Kirjoita tai liitä salasana",
+    "actions": {
+      "show": "Näytä",
+      "hide": "Piilota",
+      "clear": "Tyhjennä"
+    },
+    "privacy": "Tarkistus tehdään vain tällä laitteella: salasanaa ei lähetetä, tallenneta eikä kirjata, eikä mitään vuototietokantaa kysytä.",
+    "empty": "Kirjoita salasana nähdäksesi, kuinka vaikea se on arvata.",
+    "score": {
+      "veryWeak": "Erittäin heikko",
+      "weak": "Heikko",
+      "fair": "Kohtalainen",
+      "good": "Hyvä",
+      "strong": "Vahva"
+    },
+    "guesses": "Arvioitu arvausmäärä:",
+    "bits": "noin {bits} bittiä",
+    "length": "Merkkejä: {count}",
+    "classes": {
+      "lower": "pienet kirjaimet",
+      "upper": "isot kirjaimet",
+      "digit": "numerot",
+      "symbol": "symbolit",
+      "other": "muut merkit"
+    },
+    "truncated": "Vain ensimmäiset {max} merkkiä analysoidaan.",
+    "crack": {
+      "title": "Aika murtamiseen",
+      "hint": "Oletetaan, että hyökkääjä kokeilee todennäköisimpiä arvauksia ensin, kuten oikeat murtotyökalut."
+    },
+    "scenarios": {
+      "onlineThrottled": {
+        "name": "Verkossa, rajoitettu",
+        "desc": "{rate} arvausta tunnissa kirjautumista vastaan, joka hidastaa tai estää toistuvat yritykset"
+      },
+      "onlineFast": {
+        "name": "Verkossa, rajoittamaton",
+        "desc": "{rate} arvausta sekunnissa suojaamatonta kirjautumista vastaan"
+      },
+      "offlineSlow": {
+        "name": "Offline, hidas tiiviste",
+        "desc": "{rate} arvausta sekunnissa varastettuja tiivisteitä vastaan, jotka on suojattu bcryptillä, scryptillä tai Argon2:lla"
+      },
+      "offlineFast": {
+        "name": "Offline, nopea tiiviste",
+        "desc": "{rate} arvausta sekunnissa näytönohjaimilla varastettuja MD5- tai SHA-1-tiivisteitä vastaan"
+      }
+    },
+    "time": {
+      "instant": "alle sekunti",
+      "centuries": "vuosisatoja"
+    },
+    "issues": {
+      "title": "Heikkoudet",
+      "none": "Selviä heikkouksia ei löytynyt.",
+      "veryCommon": "Tämä on yksi maailman käytetyimmistä salasanoista tai sen yksinkertainen muunnelma.",
+      "common": "Sisältää yleisesti käytetyn salasanan:",
+      "word": "Sisältää yleisen sanan tai nimen:",
+      "reversed": "Sanan kirjoittaminen takaperin ei juuri auta:",
+      "l33t": "Kirjainten korvaaminen samannäköisillä symboleilla, kuten $ s:n tai 0 o:n tilalla, on hyökkääjien ensimmäisiä kokeiluja.",
+      "capsFirst": "Pelkkä iso alkukirjain ei juuri auta.",
+      "capsAll": "Pelkät isot kirjaimet on lähes yhtä helppo arvata kuin pelkät pienet.",
+      "spatial": "Näppäimistökuvio:",
+      "sequence": "Ennustettava jono:",
+      "repeat": "Toistuvia merkkejä tai lohkoja:",
+      "date": "Sisältää päivämäärän:",
+      "year": "Sisältää vuosiluvun:",
+      "short": "Lyhyt: käytä vähintään 12 merkkiä, mieluiten 16 tai enemmän."
+    },
+    "suggestions": {
+      "title": "Ehdotukset",
+      "passphrase": "Käytä neljää tai useampaa satunnaista, toisiinsa liittymätöntä sanaa tai vähintään 16 satunnaista merkkiä salasanageneraattorista.",
+      "avoidWords": "Vältä yleisiä salasanoja, sanoja ja nimiä, vaikka lisäisit symboleja tai isoja kirjaimia.",
+      "avoidPatterns": "Vältä näppäimistökuvioita, jonoja ja toistuvia merkkejä.",
+      "avoidDates": "Vältä päivämääriä ja vuosilukuja, varsinkin sinuun liittyviä.",
+      "unpredictable": "Ennustettavat isot kirjaimet ja symbolit lisäävät vähän; yksi satunnainen sana lisää paljon enemmän.",
+      "longer": "Melkein: lisää vielä yksi sana tai muutama satunnainen merkki.",
+      "unique": "Käytä sitä vain yhdessä tilissä ja säilytä se salasanojen hallintaohjelmassa."
+    },
+    "breakdown": {
+      "title": "Miten arvio tehtiin",
+      "hint": "Salasana jaetaan osiin, jotka hyökkääjä arvaisi halvimmalla. Sisäänrakennettu sanasto on pieni (noin 1 300 salasanaa ja sanaa), joten sana, jota se ei tunne, lasketaan satunnaisiksi kirjaimiksi: pidä tulosta parhaana mahdollisena tapauksena."
+    },
+    "patterns": {
+      "password": "yleinen salasana",
+      "word": "sana",
+      "spatial": "näppäimistökuvio",
+      "sequence": "jono",
+      "repeat": "toisto",
+      "date": "päivämäärä",
+      "year": "vuosi",
+      "bruteforce": "raaka voima"
+    },
+    "details": {
+      "reversed": "takaperin",
+      "l33t": "korvaukset",
+      "caps": "isot kirjaimet",
+      "keypad": "numeronäppäimistö"
+    },
+    "createpass": {
+      "lead": "Tarvitsetko vahvan salasanan?",
+      "link": "Luo sellainen Createpassilla"
     }
   },
   "dropzone": {

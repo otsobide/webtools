@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**48 tools** across **7 categories**, available in **25 languages**.
+**49 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -41,6 +41,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Documents | `/snappy` | Snappy | Export PDF pages as PNG, JPG or WebP |
 | Documents | `/stapler` | Stapler | Merge several PDFs into one |
 | Documents | `/wordy` | Wordy | Word/character counter + reading time |
+| Privacy | `/checkpass` | Checkpass | Estimate password strength and crack time, locally |
 | Privacy | `/createpass` | Createpass | Generate strong passwords |
 | Privacy | `/ghosty` | Ghosty | Reveal and remove invisible characters and lookalike letters |
 | Privacy | `/hashy` | Hashy | Hashes (SHA-1/256/384/512) + integrity check |

@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Tạo dữ liệu thử nghiệm giả",
       "description": "Tên, email, địa chỉ, số, ngày tháng, UUID và hơn thế nữa dưới dạng JSON, CSV hoặc SQL INSERT. Tái tạo được bằng seed và an toàn: email và số điện thoại dùng các dải được dành riêng. Tất cả trong trình duyệt của bạn."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Tạo mã vạch",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 và Code 39 với chữ số kiểm tra tự động. Điều chỉnh kích thước, lề và màu sắc rồi tải xuống dạng SVG hoặc PNG. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Số điện thoại chỉ dùng dải 555-0100 đến 555-0199, dải dành riêng cho hư cấu ở Bắc Mỹ. Tây Ban Nha không có dải như vậy nên dữ liệu Tây Ban Nha cũng dùng dải này.",
       "ip": "Địa chỉ IP lấy từ các dải dành riêng cho tài liệu (RFC 5737).",
       "names": "Tên, đường phố và công ty là các tổ hợp ngẫu nhiên: mọi sự trùng khớp với người hoặc công ty thật đều là tình cờ."
+    }
+  },
+  "barcody": {
+    "symbology": "Loại mã vạch",
+    "data": "Dữ liệu",
+    "placeholders": {
+      "ean13": "12 hoặc 13 chữ số",
+      "ean8": "7 hoặc 8 chữ số",
+      "upca": "11 hoặc 12 chữ số",
+      "code128": "Văn bản, số hoặc ký hiệu",
+      "code39": "Chữ in hoa và chữ số"
+    },
+    "hints": {
+      "ean13": "Mã vạch tiêu chuẩn cho hàng bán lẻ trên toàn thế giới. Nhập 12 chữ số để tính chữ số kiểm tra, hoặc nhập đủ 13 chữ số để xác minh. Dấu cách và dấu gạch nối được bỏ qua.",
+      "ean8": "Dành cho bao bì nhỏ ít chỗ. Nhập 7 chữ số để tính chữ số kiểm tra, hoặc nhập đủ 8 chữ số để xác minh.",
+      "upca": "Mã vạch bán lẻ của Hoa Kỳ và Canada. Nhập 11 chữ số để tính chữ số kiểm tra, hoặc nhập đủ 12 chữ số để xác minh.",
+      "code128": "Bất kỳ văn bản ASCII nào. Lựa chọn gọn nhất cho các dãy số dài, phổ biến trên nhãn vận chuyển và trong logistics. Bộ mã được chọn tự động.",
+      "code39": "Chữ in hoa, chữ số, dấu cách và {symbols}. Chữ thường được chuyển thành chữ in hoa. Phổ biến trên nhãn công nghiệp và thẻ nhân viên."
+    },
+    "code39Check": "Thêm ký tự kiểm tra modulo 43",
+    "code128Escapes": "Diễn giải chuỗi thoát ({list}) để nhập ký tự điều khiển",
+    "empty": "Nhập dữ liệu cần mã hóa.",
+    "moduleWidth": "Độ rộng module (px)",
+    "barHeight": "Chiều cao vạch (px)",
+    "quietZone": "Vùng trống (module)",
+    "sizeHint": "Module là vạch hẹp nhất. Mỗi vạch và mỗi khoảng trống rộng đúng một số nguyên module, nên các cạnh luôn sắc nét. Vùng trống là lề trắng mà máy quét cần ở mỗi bên.",
+    "showText": "Hiển thị chữ bên dưới các vạch",
+    "fgColor": "Màu vạch",
+    "bgColor": "Màu nền",
+    "info": {
+      "checkComputed": "Chữ số kiểm tra {digit} (đã tính)",
+      "checkVerified": "Chữ số kiểm tra {digit} (đã xác minh)",
+      "checkChar": "Ký tự kiểm tra: {char}",
+      "codeSets": "Bộ mã: {sets}",
+      "checksum": "Tổng kiểm tra: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} cần vùng trống ít nhất {min} module. Nếu ít hơn, một số máy quét có thể không đọc được.",
+      "contrast": "Máy quét cần vạch tối trên nền sáng với độ tương phản cao. Những màu này có thể không quét được."
+    },
+    "actions": {
+      "example": "Ví dụ",
+      "copySvg": "Sao chép SVG",
+      "copied": "Đã sao chép!",
+      "downloadSvg": "Tải SVG",
+      "downloadPng": "Tải PNG"
+    },
+    "errors": {
+      "digitsOnly": "Chỉ được nhập chữ số (dấu cách và dấu gạch nối được bỏ qua).",
+      "length": "{name} gồm {short} chữ số, hoặc {full} chữ số kể cả chữ số kiểm tra. Bạn đã nhập {count}.",
+      "checkDigit": "Chữ số kiểm tra phải là {expected}, không phải {given}. Hãy sửa lại hoặc bỏ đi để được tính tự động.",
+      "nonAscii": "Không thể mã hóa “{char}”: Code 128 chỉ chấp nhận ký tự ASCII (không dấu, không emoji).",
+      "badEscape": "Chuỗi thoát không xác định “{seq}”. Các chuỗi hợp lệ là {list}.",
+      "code39Char": "Không thể mã hóa “{char}” bằng Code 39. Chỉ chấp nhận A–Z, 0–9, dấu cách và {symbols}.",
+      "png": "Không thể tạo PNG."
     }
   },
   "dropzone": {

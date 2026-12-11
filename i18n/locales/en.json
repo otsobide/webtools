@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Generate fake test data",
       "description": "Names, emails, addresses, numbers, dates, UUIDs and more as JSON, CSV or SQL INSERT. Reproducible with a seed, and safe: emails and phone numbers use reserved ranges. All in your browser."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Generate barcodes",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 and Code 39 with automatic check digits. Adjust size, margins and colors and download as SVG or PNG. All in your browser."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Phone numbers only use 555-0100 to 555-0199, the range reserved for fiction in North America. Spain has no such range, so Spanish data uses it too.",
       "ip": "IP addresses come from the ranges reserved for documentation (RFC 5737).",
       "names": "Names, streets and companies are random combinations: any match with a real person or business is a coincidence."
+    }
+  },
+  "barcody": {
+    "symbology": "Barcode type",
+    "data": "Data",
+    "placeholders": {
+      "ean13": "12 or 13 digits",
+      "ean8": "7 or 8 digits",
+      "upca": "11 or 12 digits",
+      "code128": "Text, numbers or symbols",
+      "code39": "Uppercase letters and digits"
+    },
+    "hints": {
+      "ean13": "The standard retail barcode worldwide. Enter 12 digits and the check digit is calculated, or all 13 to verify it. Spaces and hyphens are ignored.",
+      "ean8": "For small packages with little room. Enter 7 digits and the check digit is calculated, or all 8 to verify it.",
+      "upca": "The retail barcode of the US and Canada. Enter 11 digits and the check digit is calculated, or all 12 to verify it.",
+      "code128": "Any ASCII text. The most compact choice for long numbers, used on shipping labels and in logistics. Code sets are chosen automatically.",
+      "code39": "Uppercase letters, digits, space and {symbols}. Lowercase is converted to uppercase. Common on industrial labels and ID badges."
+    },
+    "code39Check": "Add a mod 43 check character",
+    "code128Escapes": "Interpret escape sequences ({list}) to type control characters",
+    "empty": "Enter the data to encode.",
+    "moduleWidth": "Module width (px)",
+    "barHeight": "Bar height (px)",
+    "quietZone": "Quiet zone (modules)",
+    "sizeHint": "A module is the narrowest bar. Every bar and space is a whole number of modules, so the edges stay sharp. The quiet zone is the blank margin scanners need on each side.",
+    "showText": "Show the text below the bars",
+    "fgColor": "Bar color",
+    "bgColor": "Background color",
+    "info": {
+      "checkComputed": "Check digit {digit} (calculated)",
+      "checkVerified": "Check digit {digit} (verified)",
+      "checkChar": "Check character: {char}",
+      "codeSets": "Code sets: {sets}",
+      "checksum": "Checksum: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} needs a quiet zone of at least {min} modules. With less, some scanners may not read it.",
+      "contrast": "Scanners need dark bars on a light background with strong contrast. These colors may not scan."
+    },
+    "actions": {
+      "example": "Example",
+      "copySvg": "Copy SVG",
+      "copied": "Copied!",
+      "downloadSvg": "Download SVG",
+      "downloadPng": "Download PNG"
+    },
+    "errors": {
+      "digitsOnly": "Only digits are allowed (spaces and hyphens are ignored).",
+      "length": "{name} takes {short} digits, or {full} including the check digit. You entered {count}.",
+      "checkDigit": "The check digit should be {expected}, not {given}. Fix it, or leave it out to have it calculated.",
+      "nonAscii": "“{char}” can't be encoded: Code 128 only accepts ASCII characters (no accents or emoji).",
+      "badEscape": "Unknown escape sequence “{seq}”. The valid ones are {list}.",
+      "code39Char": "“{char}” can't be encoded in Code 39. It accepts A–Z, 0–9, space and {symbols}.",
+      "png": "Couldn't create the PNG."
     }
   },
   "dropzone": {

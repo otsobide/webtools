@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Skapa påhittad testdata",
       "description": "Namn, e-postadresser, adresser, tal, datum, UUID och mer som JSON, CSV eller SQL INSERT. Reproducerbart med en seed och säkert: e-post och telefonnummer använder reserverade serier. Allt i din webbläsare."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Skapa streckkoder",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 och Code 39 med automatisk kontrollsiffra. Justera storlek, marginaler och färger och ladda ner som SVG eller PNG. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Telefonnummer använder bara 555-0100 till 555-0199, serien som är reserverad för fiktion i Nordamerika. Spanien har ingen sådan serie, så även spansk data använder den.",
       "ip": "IP-adresser kommer från de serier som är reserverade för dokumentation (RFC 5737).",
       "names": "Namn, gator och företag är slumpmässiga kombinationer: likheter med verkliga personer eller företag är en slump."
+    }
+  },
+  "barcody": {
+    "symbology": "Streckkodstyp",
+    "data": "Innehåll",
+    "placeholders": {
+      "ean13": "12 eller 13 siffror",
+      "ean8": "7 eller 8 siffror",
+      "upca": "11 eller 12 siffror",
+      "code128": "Text, siffror eller symboler",
+      "code39": "Versaler och siffror"
+    },
+    "hints": {
+      "ean13": "Standardstreckkoden för detaljhandeln i hela världen. Ange 12 siffror så räknas kontrollsiffran ut, eller alla 13 för att kontrollera den. Mellanslag och bindestreck ignoreras.",
+      "ean8": "För små förpackningar med lite utrymme. Ange 7 siffror så räknas kontrollsiffran ut, eller alla 8 för att kontrollera den.",
+      "upca": "Detaljhandelns streckkod i USA och Kanada. Ange 11 siffror så räknas kontrollsiffran ut, eller alla 12 för att kontrollera den.",
+      "code128": "Valfri ASCII-text. Det mest kompakta valet för långa nummer, vanligt på fraktetiketter och inom logistik. Teckenuppsättningarna väljs automatiskt.",
+      "code39": "Versaler, siffror, mellanslag och {symbols}. Gemener görs om till versaler. Vanlig på industrietiketter och id-kort."
+    },
+    "code39Check": "Lägg till kontrolltecken modulo 43",
+    "code128Escapes": "Tolka escape-sekvenser ({list}) för att skriva styrtecken",
+    "empty": "Ange data som ska kodas.",
+    "moduleWidth": "Modulbredd (px)",
+    "barHeight": "Streckhöjd (px)",
+    "quietZone": "Frizon (moduler)",
+    "sizeHint": "En modul är det smalaste strecket. Varje streck och mellanrum är ett helt antal moduler brett, så kanterna förblir skarpa. Frizonen är den tomma marginal som skannrar behöver på varje sida.",
+    "showText": "Visa text under strecken",
+    "fgColor": "Streckfärg",
+    "bgColor": "Bakgrundsfärg",
+    "info": {
+      "checkComputed": "Kontrollsiffra {digit} (beräknad)",
+      "checkVerified": "Kontrollsiffra {digit} (kontrollerad)",
+      "checkChar": "Kontrolltecken: {char}",
+      "codeSets": "Teckenuppsättningar: {sets}",
+      "checksum": "Kontrollsumma: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} kräver en frizon på minst {min} moduler. Med mindre kan vissa skannrar inte läsa koden.",
+      "contrast": "Skannrar behöver mörka streck på ljus bakgrund med hög kontrast. Dessa färger kanske inte går att skanna."
+    },
+    "actions": {
+      "example": "Exempel",
+      "copySvg": "Kopiera SVG",
+      "copied": "Kopierat!",
+      "downloadSvg": "Ladda ner SVG",
+      "downloadPng": "Ladda ner PNG"
+    },
+    "errors": {
+      "digitsOnly": "Endast siffror är tillåtna (mellanslag och bindestreck ignoreras).",
+      "length": "{name} har {short} siffror, eller {full} med kontrollsiffran. Du angav {count}.",
+      "checkDigit": "Kontrollsiffran borde vara {expected}, inte {given}. Rätta den eller ta bort den så räknas den ut.",
+      "nonAscii": "”{char}” kan inte kodas: Code 128 tar bara emot ASCII-tecken (inga accenter eller emojier).",
+      "badEscape": "Okänd escape-sekvens ”{seq}”. Giltiga är {list}.",
+      "code39Char": "”{char}” kan inte kodas i Code 39. Tillåtna är A–Z, 0–9, mellanslag och {symbols}.",
+      "png": "Det gick inte att skapa PNG-filen."
     }
   },
   "dropzone": {

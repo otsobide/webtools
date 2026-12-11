@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Fiktive Testdaten generieren",
       "description": "Namen, E-Mails, Adressen, Zahlen, Daten, UUIDs und mehr als JSON, CSV oder SQL INSERT. Reproduzierbar mit einem Seed und sicher: E-Mails und Telefonnummern nutzen reservierte Bereiche. Alles in Ihrem Browser."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Barcodes generieren",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 und Code 39 mit automatischer Prüfziffer. Passen Sie Größe, Ränder und Farben an und laden Sie das Ergebnis als SVG oder PNG herunter. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Telefonnummern verwenden nur 555-0100 bis 555-0199, den in Nordamerika für Fiktion reservierten Bereich. Spanien hat keinen solchen Bereich, daher nutzen ihn auch die spanischen Daten.",
       "ip": "IP-Adressen stammen aus den für Dokumentation reservierten Bereichen (RFC 5737).",
       "names": "Namen, Straßen und Firmen sind zufällige Kombinationen: Jede Übereinstimmung mit einer realen Person oder Firma ist Zufall."
+    }
+  },
+  "barcody": {
+    "symbology": "Barcode-Typ",
+    "data": "Daten",
+    "placeholders": {
+      "ean13": "12 oder 13 Ziffern",
+      "ean8": "7 oder 8 Ziffern",
+      "upca": "11 oder 12 Ziffern",
+      "code128": "Text, Zahlen oder Symbole",
+      "code39": "Großbuchstaben und Ziffern"
+    },
+    "hints": {
+      "ean13": "Der weltweite Standard-Barcode im Handel. Geben Sie 12 Ziffern ein, dann wird die Prüfziffer berechnet, oder alle 13, um sie zu prüfen. Leerzeichen und Bindestriche werden ignoriert.",
+      "ean8": "Für kleine Verpackungen mit wenig Platz. Geben Sie 7 Ziffern ein, dann wird die Prüfziffer berechnet, oder alle 8, um sie zu prüfen.",
+      "upca": "Der Handels-Barcode der USA und Kanadas. Geben Sie 11 Ziffern ein, dann wird die Prüfziffer berechnet, oder alle 12, um sie zu prüfen.",
+      "code128": "Beliebiger ASCII-Text. Die kompakteste Wahl für lange Nummern, verbreitet auf Versandetiketten und in der Logistik. Die Zeichensätze werden automatisch gewählt.",
+      "code39": "Großbuchstaben, Ziffern, Leerzeichen und {symbols}. Kleinbuchstaben werden in Großbuchstaben umgewandelt. Verbreitet auf Industrieetiketten und Ausweisen."
+    },
+    "code39Check": "Prüfzeichen nach Modulo 43 hinzufügen",
+    "code128Escapes": "Escape-Sequenzen ({list}) für Steuerzeichen auswerten",
+    "empty": "Geben Sie die zu codierenden Daten ein.",
+    "moduleWidth": "Modulbreite (px)",
+    "barHeight": "Balkenhöhe (px)",
+    "quietZone": "Ruhezone (Module)",
+    "sizeHint": "Ein Modul ist der schmalste Balken. Jeder Balken und jede Lücke ist ein ganzzahliges Vielfaches davon, daher bleiben die Kanten scharf. Die Ruhezone ist der leere Rand, den Scanner auf jeder Seite brauchen.",
+    "showText": "Text unter den Balken anzeigen",
+    "fgColor": "Balkenfarbe",
+    "bgColor": "Hintergrundfarbe",
+    "info": {
+      "checkComputed": "Prüfziffer {digit} (berechnet)",
+      "checkVerified": "Prüfziffer {digit} (geprüft)",
+      "checkChar": "Prüfzeichen: {char}",
+      "codeSets": "Zeichensätze: {sets}",
+      "checksum": "Prüfsumme: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} braucht eine Ruhezone von mindestens {min} Modulen. Mit weniger können manche Scanner den Code nicht lesen.",
+      "contrast": "Scanner brauchen dunkle Balken auf hellem Hintergrund mit starkem Kontrast. Diese Farben werden eventuell nicht erkannt."
+    },
+    "actions": {
+      "example": "Beispiel",
+      "copySvg": "SVG kopieren",
+      "copied": "Kopiert!",
+      "downloadSvg": "SVG herunterladen",
+      "downloadPng": "PNG herunterladen"
+    },
+    "errors": {
+      "digitsOnly": "Nur Ziffern sind erlaubt (Leerzeichen und Bindestriche werden ignoriert).",
+      "length": "{name} hat {short} Ziffern, oder {full} mit Prüfziffer. Sie haben {count} eingegeben.",
+      "checkDigit": "Die Prüfziffer müsste {expected} sein, nicht {given}. Korrigieren Sie sie oder lassen Sie sie weg, damit sie berechnet wird.",
+      "nonAscii": "„{char}“ kann nicht codiert werden: Code 128 akzeptiert nur ASCII-Zeichen (keine Akzente oder Emojis).",
+      "badEscape": "Unbekannte Escape-Sequenz „{seq}“. Gültig sind {list}.",
+      "code39Char": "„{char}“ kann in Code 39 nicht codiert werden. Erlaubt sind A–Z, 0–9, Leerzeichen und {symbols}.",
+      "png": "Das PNG konnte nicht erstellt werden."
     }
   },
   "dropzone": {

@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Generuj fikcyjne dane testowe",
       "description": "Imiona, e-maile, adresy, liczby, daty, UUID i więcej jako JSON, CSV lub SQL INSERT. Powtarzalne dzięki ziarnu i bezpieczne: e-maile i telefony korzystają z zarezerwowanych zakresów. Wszystko w Twojej przeglądarce."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Generuj kody kreskowe",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 i Code 39 z automatyczną cyfrą kontrolną. Dostosuj rozmiar, marginesy i kolory, a potem pobierz jako SVG lub PNG. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Numery telefonów używają tylko zakresu 555-0100–555-0199, zarezerwowanego w Ameryce Północnej dla fikcji. Hiszpania nie ma takiego zakresu, więc hiszpańskie dane też z niego korzystają.",
       "ip": "Adresy IP pochodzą z zakresów zarezerwowanych do dokumentacji (RFC 5737).",
       "names": "Imiona, ulice i firmy to losowe kombinacje: wszelkie podobieństwo do prawdziwych osób lub firm jest przypadkowe."
+    }
+  },
+  "barcody": {
+    "symbology": "Typ kodu kreskowego",
+    "data": "Dane",
+    "placeholders": {
+      "ean13": "12 lub 13 cyfr",
+      "ean8": "7 lub 8 cyfr",
+      "upca": "11 lub 12 cyfr",
+      "code128": "Tekst, liczby lub symbole",
+      "code39": "Wielkie litery i cyfry"
+    },
+    "hints": {
+      "ean13": "Standardowy kod kreskowy handlu detalicznego na całym świecie. Wpisz 12 cyfr, a cyfra kontrolna zostanie obliczona, albo wszystkie 13, aby ją sprawdzić. Spacje i myślniki są pomijane.",
+      "ean8": "Do małych opakowań z niewielką ilością miejsca. Wpisz 7 cyfr, a cyfra kontrolna zostanie obliczona, albo wszystkie 8, aby ją sprawdzić.",
+      "upca": "Kod kreskowy handlu detalicznego w USA i Kanadzie. Wpisz 11 cyfr, a cyfra kontrolna zostanie obliczona, albo wszystkie 12, aby ją sprawdzić.",
+      "code128": "Dowolny tekst ASCII. Najbardziej zwarty wybór dla długich numerów, popularny na etykietach wysyłkowych i w logistyce. Zestawy kodów są wybierane automatycznie.",
+      "code39": "Wielkie litery, cyfry, spacja oraz {symbols}. Małe litery są zamieniane na wielkie. Popularny na etykietach przemysłowych i identyfikatorach."
+    },
+    "code39Check": "Dodaj znak kontrolny modulo 43",
+    "code128Escapes": "Interpretuj sekwencje ucieczki ({list}), aby wpisywać znaki sterujące",
+    "empty": "Wpisz dane do zakodowania.",
+    "moduleWidth": "Szerokość modułu (px)",
+    "barHeight": "Wysokość kresek (px)",
+    "quietZone": "Strefa ciszy (moduły)",
+    "sizeHint": "Moduł to najwęższa kreska. Każda kreska i każda przerwa ma całkowitą liczbę modułów, więc krawędzie pozostają ostre. Strefa ciszy to pusty margines, którego czytniki potrzebują z każdej strony.",
+    "showText": "Pokaż tekst pod kreskami",
+    "fgColor": "Kolor kresek",
+    "bgColor": "Kolor tła",
+    "info": {
+      "checkComputed": "Cyfra kontrolna {digit} (obliczona)",
+      "checkVerified": "Cyfra kontrolna {digit} (sprawdzona)",
+      "checkChar": "Znak kontrolny: {char}",
+      "codeSets": "Zestawy kodów: {sets}",
+      "checksum": "Suma kontrolna: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} wymaga strefy ciszy o szerokości co najmniej {min} modułów. Przy mniejszej niektóre czytniki mogą go nie odczytać.",
+      "contrast": "Czytniki potrzebują ciemnych kresek na jasnym tle z dużym kontrastem. Te kolory mogą nie zostać odczytane."
+    },
+    "actions": {
+      "example": "Przykład",
+      "copySvg": "Kopiuj SVG",
+      "copied": "Skopiowano!",
+      "downloadSvg": "Pobierz SVG",
+      "downloadPng": "Pobierz PNG"
+    },
+    "errors": {
+      "digitsOnly": "Dozwolone są tylko cyfry (spacje i myślniki są pomijane).",
+      "length": "{name}: wymagane jest {short} cyfr lub {full} z cyfrą kontrolną. Wpisano: {count}.",
+      "checkDigit": "Cyfra kontrolna powinna wynosić {expected}, a nie {given}. Popraw ją lub usuń, aby została obliczona.",
+      "nonAscii": "Nie można zakodować „{char}”: Code 128 przyjmuje tylko znaki ASCII (bez znaków diakrytycznych i emoji).",
+      "badEscape": "Nieznana sekwencja ucieczki „{seq}”. Prawidłowe to {list}.",
+      "code39Char": "Nie można zakodować „{char}” w Code 39. Dozwolone są A–Z, 0–9, spacja oraz {symbols}.",
+      "png": "Nie udało się utworzyć pliku PNG."
     }
   },
   "dropzone": {

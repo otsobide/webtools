@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Generér fiktive testdata",
       "description": "Navne, e-mails, adresser, tal, datoer, UUID'er og mere som JSON, CSV eller SQL INSERT. Reproducerbart med et seed og sikkert: e-mails og telefonnumre bruger reserverede intervaller. Alt i din browser."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Generér stregkoder",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 og Code 39 med automatisk kontrolciffer. Justér størrelse, margener og farver, og hent som SVG eller PNG. Alt i din browser."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Telefonnumre bruger kun 555-0100 til 555-0199, intervallet der i Nordamerika er reserveret til fiktion. Spanien har ikke et sådant interval, så de spanske data bruger det også.",
       "ip": "IP-adresser kommer fra intervaller reserveret til dokumentation (RFC 5737).",
       "names": "Navne, gader og firmaer er tilfældige kombinationer: enhver lighed med virkelige personer eller firmaer er tilfældig."
+    }
+  },
+  "barcody": {
+    "symbology": "Stregkodetype",
+    "data": "Indhold",
+    "placeholders": {
+      "ean13": "12 eller 13 cifre",
+      "ean8": "7 eller 8 cifre",
+      "upca": "11 eller 12 cifre",
+      "code128": "Tekst, tal eller symboler",
+      "code39": "Store bogstaver og cifre"
+    },
+    "hints": {
+      "ean13": "Detailhandelens standardstregkode i hele verden. Indtast 12 cifre, så beregnes kontrolcifferet, eller alle 13 for at kontrollere det. Mellemrum og bindestreger ignoreres.",
+      "ean8": "Til små emballager med begrænset plads. Indtast 7 cifre, så beregnes kontrolcifferet, eller alle 8 for at kontrollere det.",
+      "upca": "Detailhandelens stregkode i USA og Canada. Indtast 11 cifre, så beregnes kontrolcifferet, eller alle 12 for at kontrollere det.",
+      "code128": "Vilkårlig ASCII-tekst. Det mest kompakte valg til lange numre, udbredt på forsendelsesetiketter og i logistik. Tegnsættene vælges automatisk.",
+      "code39": "Store bogstaver, cifre, mellemrum og {symbols}. Små bogstaver laves om til store. Udbredt på industrietiketter og id-kort."
+    },
+    "code39Check": "Tilføj kontroltegn modulo 43",
+    "code128Escapes": "Fortolk escape-sekvenser ({list}) for at skrive kontroltegn",
+    "empty": "Indtast de data, der skal kodes.",
+    "moduleWidth": "Modulbredde (px)",
+    "barHeight": "Stregehøjde (px)",
+    "quietZone": "Frizone (moduler)",
+    "sizeHint": "Et modul er den smalleste streg. Hver streg og hvert mellemrum er et helt antal moduler bredt, så kanterne forbliver skarpe. Frizonen er den tomme margen, som scannere har brug for på hver side.",
+    "showText": "Vis tekst under stregerne",
+    "fgColor": "Stregfarve",
+    "bgColor": "Baggrundsfarve",
+    "info": {
+      "checkComputed": "Kontrolciffer {digit} (beregnet)",
+      "checkVerified": "Kontrolciffer {digit} (kontrolleret)",
+      "checkChar": "Kontroltegn: {char}",
+      "codeSets": "Tegnsæt: {sets}",
+      "checksum": "Kontrolsum: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} kræver en frizone på mindst {min} moduler. Med mindre kan nogle scannere ikke læse koden.",
+      "contrast": "Scannere har brug for mørke streger på lys baggrund med høj kontrast. Disse farver kan muligvis ikke scannes."
+    },
+    "actions": {
+      "example": "Eksempel",
+      "copySvg": "Kopiér SVG",
+      "copied": "Kopieret!",
+      "downloadSvg": "Hent SVG",
+      "downloadPng": "Hent PNG"
+    },
+    "errors": {
+      "digitsOnly": "Kun cifre er tilladt (mellemrum og bindestreger ignoreres).",
+      "length": "{name} har {short} cifre, eller {full} med kontrolcifferet. Du indtastede {count}.",
+      "checkDigit": "Kontrolcifferet burde være {expected}, ikke {given}. Ret det, eller fjern det, så det beregnes.",
+      "nonAscii": "»{char}« kan ikke kodes: Code 128 accepterer kun ASCII-tegn (ingen accenter eller emojis).",
+      "badEscape": "Ukendt escape-sekvens »{seq}«. Gyldige er {list}.",
+      "code39Char": "»{char}« kan ikke kodes i Code 39. Tilladt er A–Z, 0–9, mellemrum og {symbols}.",
+      "png": "PNG-filen kunne ikke oprettes."
     }
   },
   "dropzone": {

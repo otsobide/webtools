@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Nep-testgegevens genereren",
       "description": "Namen, e-mails, adressen, getallen, datums, UUID's en meer als JSON, CSV of SQL INSERT. Reproduceerbaar met een seed en veilig: e-mails en telefoonnummers gebruiken gereserveerde reeksen. Alles in uw browser."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Barcodes genereren",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 en Code 39 met automatisch controlecijfer. Pas grootte, marges en kleuren aan en download als SVG of PNG. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Telefoonnummers gebruiken alleen 555-0100 tot 555-0199, de reeks die in Noord-Amerika voor fictie is gereserveerd. Spanje heeft zo'n reeks niet, dus de Spaanse gegevens gebruiken die ook.",
       "ip": "IP-adressen komen uit de reeksen die zijn gereserveerd voor documentatie (RFC 5737).",
       "names": "Namen, straten en bedrijven zijn willekeurige combinaties: elke overeenkomst met een echte persoon of een echt bedrijf berust op toeval."
+    }
+  },
+  "barcody": {
+    "symbology": "Barcodetype",
+    "data": "Gegevens",
+    "placeholders": {
+      "ean13": "12 of 13 cijfers",
+      "ean8": "7 of 8 cijfers",
+      "upca": "11 of 12 cijfers",
+      "code128": "Tekst, cijfers of symbolen",
+      "code39": "Hoofdletters en cijfers"
+    },
+    "hints": {
+      "ean13": "De wereldwijde standaardbarcode in de detailhandel. Voer 12 cijfers in en het controlecijfer wordt berekend, of alle 13 om het te controleren. Spaties en koppeltekens worden genegeerd.",
+      "ean8": "Voor kleine verpakkingen met weinig ruimte. Voer 7 cijfers in en het controlecijfer wordt berekend, of alle 8 om het te controleren.",
+      "upca": "De winkelbarcode van de Verenigde Staten en Canada. Voer 11 cijfers in en het controlecijfer wordt berekend, of alle 12 om het te controleren.",
+      "code128": "Willekeurige ASCII-tekst. De compactste keuze voor lange nummers, veel gebruikt op verzendlabels en in de logistiek. De tekensets worden automatisch gekozen.",
+      "code39": "Hoofdletters, cijfers, spatie en {symbols}. Kleine letters worden omgezet in hoofdletters. Veel gebruikt op industriële labels en badges."
+    },
+    "code39Check": "Controleteken modulo 43 toevoegen",
+    "code128Escapes": "Escapereeksen ({list}) interpreteren om stuurtekens in te voeren",
+    "empty": "Voer de gegevens in die u wilt coderen.",
+    "moduleWidth": "Modulebreedte (px)",
+    "barHeight": "Streephoogte (px)",
+    "quietZone": "Rustzone (modules)",
+    "sizeHint": "Een module is de smalste streep. Elke streep en elke spatie is een geheel aantal modules breed, zodat de randen scherp blijven. De rustzone is de lege marge die scanners aan elke kant nodig hebben.",
+    "showText": "Tekst onder de strepen tonen",
+    "fgColor": "Streepkleur",
+    "bgColor": "Achtergrondkleur",
+    "info": {
+      "checkComputed": "Controlecijfer {digit} (berekend)",
+      "checkVerified": "Controlecijfer {digit} (gecontroleerd)",
+      "checkChar": "Controleteken: {char}",
+      "codeSets": "Tekensets: {sets}",
+      "checksum": "Controlesom: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} heeft een rustzone van minstens {min} modules nodig. Met minder kunnen sommige scanners de code niet lezen.",
+      "contrast": "Scanners hebben donkere strepen op een lichte achtergrond met sterk contrast nodig. Deze kleuren worden mogelijk niet gelezen."
+    },
+    "actions": {
+      "example": "Voorbeeld",
+      "copySvg": "SVG kopiëren",
+      "copied": "Gekopieerd!",
+      "downloadSvg": "SVG downloaden",
+      "downloadPng": "PNG downloaden"
+    },
+    "errors": {
+      "digitsOnly": "Alleen cijfers zijn toegestaan (spaties en koppeltekens worden genegeerd).",
+      "length": "{name} heeft {short} cijfers, of {full} met het controlecijfer. U hebt er {count} ingevoerd.",
+      "checkDigit": "Het controlecijfer zou {expected} moeten zijn, niet {given}. Corrigeer het of laat het weg om het te laten berekenen.",
+      "nonAscii": "„{char}” kan niet worden gecodeerd: Code 128 accepteert alleen ASCII-tekens (geen accenten of emoji).",
+      "badEscape": "Onbekende escapereeks „{seq}”. Geldig zijn {list}.",
+      "code39Char": "„{char}” kan niet in Code 39 worden gecodeerd. Toegestaan zijn A–Z, 0–9, spatie en {symbols}.",
+      "png": "Kan de PNG niet maken."
     }
   },
   "dropzone": {

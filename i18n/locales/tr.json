@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Sahte test verisi oluştur",
       "description": "İsimler, e-postalar, adresler, sayılar, tarihler, UUID'ler ve daha fazlası; JSON, CSV veya SQL INSERT olarak. Bir tohumla yeniden üretilebilir ve güvenli: e-postalar ve telefonlar ayrılmış aralıkları kullanır. Hepsi tarayıcınızda."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Barkod oluştur",
+      "description": "Otomatik kontrol basamaklı EAN-13, EAN-8, UPC-A, Code 128 ve Code 39. Boyutu, kenar boşluklarını ve renkleri ayarlayın, SVG veya PNG olarak indirin. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Telefon numaraları yalnızca Kuzey Amerika'da kurgu için ayrılmış 555-0100 ile 555-0199 aralığını kullanır. İspanya'da böyle bir aralık olmadığından İspanyol verileri de bunu kullanır.",
       "ip": "IP adresleri belgeleme için ayrılmış aralıklardan gelir (RFC 5737).",
       "names": "İsimler, sokaklar ve şirketler rastgele birleşimlerdir: gerçek bir kişi veya şirketle herhangi bir benzerlik tesadüftür."
+    }
+  },
+  "barcody": {
+    "symbology": "Barkod türü",
+    "data": "Veri",
+    "placeholders": {
+      "ean13": "12 veya 13 hane",
+      "ean8": "7 veya 8 hane",
+      "upca": "11 veya 12 hane",
+      "code128": "Metin, sayı veya sembol",
+      "code39": "Büyük harfler ve rakamlar"
+    },
+    "hints": {
+      "ean13": "Dünya genelinde perakendenin standart barkodu. 12 hane girerseniz kontrol basamağı hesaplanır; 13 hanenin tamamını girerseniz doğrulanır. Boşluklar ve kısa çizgiler yok sayılır.",
+      "ean8": "Az yer olan küçük ambalajlar için. 7 hane girerseniz kontrol basamağı hesaplanır; 8 hanenin tamamını girerseniz doğrulanır.",
+      "upca": "ABD ve Kanada'nın perakende barkodu. 11 hane girerseniz kontrol basamağı hesaplanır; 12 hanenin tamamını girerseniz doğrulanır.",
+      "code128": "Herhangi bir ASCII metni. Uzun numaralar için en kompakt seçenek; kargo etiketlerinde ve lojistikte yaygındır. Kod kümeleri otomatik seçilir.",
+      "code39": "Büyük harfler, rakamlar, boşluk ve {symbols}. Küçük harfler büyük harfe dönüştürülür. Endüstriyel etiketlerde ve kimlik kartlarında yaygındır."
+    },
+    "code39Check": "Mod 43 kontrol karakteri ekle",
+    "code128Escapes": "Kontrol karakterleri yazmak için kaçış dizilerini ({list}) yorumla",
+    "empty": "Kodlanacak veriyi girin.",
+    "moduleWidth": "Modül genişliği (px)",
+    "barHeight": "Çubuk yüksekliği (px)",
+    "quietZone": "Sessiz bölge (modül)",
+    "sizeHint": "Modül, en ince çubuktur. Her çubuk ve boşluk tam sayıda modül genişliğindedir, bu yüzden kenarlar keskin kalır. Sessiz bölge, barkod okuyucuların her iki yanda ihtiyaç duyduğu boş kenar boşluğudur.",
+    "showText": "Çubukların altında metni göster",
+    "fgColor": "Çubuk rengi",
+    "bgColor": "Arka plan rengi",
+    "info": {
+      "checkComputed": "Kontrol basamağı {digit} (hesaplandı)",
+      "checkVerified": "Kontrol basamağı {digit} (doğrulandı)",
+      "checkChar": "Kontrol karakteri: {char}",
+      "codeSets": "Kod kümeleri: {sets}",
+      "checksum": "Sağlama toplamı: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} için en az {min} modüllük sessiz bölge gerekir. Daha azıyla bazı okuyucular kodu okuyamayabilir.",
+      "contrast": "Barkod okuyucular, açık renkli arka plan üzerinde güçlü kontrastlı koyu çubuklara ihtiyaç duyar. Bu renkler okunmayabilir."
+    },
+    "actions": {
+      "example": "Örnek",
+      "copySvg": "SVG'yi kopyala",
+      "copied": "Kopyalandı!",
+      "downloadSvg": "SVG indir",
+      "downloadPng": "PNG indir"
+    },
+    "errors": {
+      "digitsOnly": "Yalnızca rakamlara izin verilir (boşluklar ve kısa çizgiler yok sayılır).",
+      "length": "{name}: {short} hane veya kontrol basamağıyla birlikte {full} hane gerekir. Girilen: {count}.",
+      "checkDigit": "Kontrol basamağı {given} değil, {expected} olmalı. Düzeltin ya da hesaplanması için silin.",
+      "nonAscii": "“{char}” kodlanamaz: Code 128 yalnızca ASCII karakterleri kabul eder (aksanlı harf ve emoji olmaz).",
+      "badEscape": "Bilinmeyen kaçış dizisi “{seq}”. Geçerli olanlar: {list}.",
+      "code39Char": "“{char}” Code 39 ile kodlanamaz. Kabul edilenler: A–Z, 0–9, boşluk ve {symbols}.",
+      "png": "PNG oluşturulamadı."
     }
   },
   "dropzone": {

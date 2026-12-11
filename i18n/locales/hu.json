@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Kitalált tesztadatok generálása",
       "description": "Nevek, e-mailek, címek, számok, dátumok, UUID-k és más adatok JSON, CSV vagy SQL INSERT formátumban. Maggal reprodukálható és biztonságos: az e-mailek és telefonszámok fenntartott tartományokat használnak. Mindez az Ön böngészőjében."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Vonalkódok generálása",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 és Code 39, automatikus ellenőrző számjeggyel. Állítsa be a méretet, a margókat és a színeket, majd töltse le SVG vagy PNG formátumban. Mindez az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "A telefonszámok csak az 555-0100–555-0199 tartományt használják, amelyet Észak-Amerikában fikciós célra tartanak fenn. Spanyolországban nincs ilyen tartomány, ezért a spanyol adatok is ezt használják.",
       "ip": "Az IP-címek a dokumentációs célra fenntartott tartományokból származnak (RFC 5737).",
       "names": "A nevek, utcák és cégek véletlenszerű kombinációk: a valós személyekkel vagy cégekkel való egyezés csak a véletlen műve."
+    }
+  },
+  "barcody": {
+    "symbology": "Vonalkód típusa",
+    "data": "Adatok",
+    "placeholders": {
+      "ean13": "12 vagy 13 számjegy",
+      "ean8": "7 vagy 8 számjegy",
+      "upca": "11 vagy 12 számjegy",
+      "code128": "Szöveg, számok vagy szimbólumok",
+      "code39": "Nagybetűk és számjegyek"
+    },
+    "hints": {
+      "ean13": "A kiskereskedelem szabványos vonalkódja világszerte. Adjon meg 12 számjegyet, és az ellenőrző számjegyet kiszámítjuk, vagy mind a 13-at az ellenőrzéséhez. A szóközöket és kötőjeleket figyelmen kívül hagyjuk.",
+      "ean8": "Kis csomagolásokhoz, ahol kevés a hely. Adjon meg 7 számjegyet, és az ellenőrző számjegyet kiszámítjuk, vagy mind a 8-at az ellenőrzéséhez.",
+      "upca": "Az Egyesült Államok és Kanada kiskereskedelmi vonalkódja. Adjon meg 11 számjegyet, és az ellenőrző számjegyet kiszámítjuk, vagy mind a 12-t az ellenőrzéséhez.",
+      "code128": "Bármilyen ASCII szöveg. A legtömörebb választás hosszú számokhoz, gyakori a szállítási címkéken és a logisztikában. A kódkészletek kiválasztása automatikus.",
+      "code39": "Nagybetűk, számjegyek, szóköz és {symbols}. A kisbetűket nagybetűvé alakítjuk. Gyakori ipari címkéken és azonosítókártyákon."
+    },
+    "code39Check": "Modulo 43 ellenőrző karakter hozzáadása",
+    "code128Escapes": "Escape-szekvenciák ({list}) értelmezése vezérlőkarakterek beírásához",
+    "empty": "Adja meg a kódolandó adatokat.",
+    "moduleWidth": "Modulszélesség (px)",
+    "barHeight": "Vonalmagasság (px)",
+    "quietZone": "Csendes zóna (modul)",
+    "sizeHint": "A modul a legkeskenyebb vonal. Minden vonal és köz egész számú modul széles, így az élek élesek maradnak. A csendes zóna az az üres margó, amelyre a leolvasóknak mindkét oldalon szükségük van.",
+    "showText": "Szöveg megjelenítése a vonalak alatt",
+    "fgColor": "Vonalak színe",
+    "bgColor": "Háttérszín",
+    "info": {
+      "checkComputed": "Ellenőrző számjegy: {digit} (kiszámítva)",
+      "checkVerified": "Ellenőrző számjegy: {digit} (ellenőrizve)",
+      "checkChar": "Ellenőrző karakter: {char}",
+      "codeSets": "Kódkészletek: {sets}",
+      "checksum": "Ellenőrzőösszeg: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "A(z) {name} legalább {min} modul széles csendes zónát igényel. Ennél kisebbel egyes leolvasók nem tudják beolvasni.",
+      "contrast": "A leolvasóknak sötét vonalakra van szükségük világos háttéren, erős kontraszttal. Előfordulhat, hogy ezek a színek nem olvashatók be."
+    },
+    "actions": {
+      "example": "Példa",
+      "copySvg": "SVG másolása",
+      "copied": "Másolva!",
+      "downloadSvg": "SVG letöltése",
+      "downloadPng": "PNG letöltése"
+    },
+    "errors": {
+      "digitsOnly": "Csak számjegyek használhatók (a szóközöket és kötőjeleket figyelmen kívül hagyjuk).",
+      "length": "{name}: {short} számjegy kell, vagy {full} az ellenőrző számjeggyel együtt. Megadott számjegyek: {count}.",
+      "checkDigit": "Az ellenőrző számjegynek {expected} kellene lennie, nem {given}. Javítsa ki, vagy hagyja el, és kiszámítjuk.",
+      "nonAscii": "„{char}” nem kódolható: a Code 128 csak ASCII karaktereket fogad el (ékezeteket és emojikat nem).",
+      "badEscape": "Ismeretlen escape-szekvencia: „{seq}”. Az érvényesek: {list}.",
+      "code39Char": "„{char}” nem kódolható Code 39-ben. Elfogadott: A–Z, 0–9, szóköz és {symbols}.",
+      "png": "Nem sikerült létrehozni a PNG-t."
     }
   },
   "dropzone": {

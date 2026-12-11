@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**50 tools** across **7 categories**, available in **25 languages**.
+**51 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -50,6 +50,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Privacy | `/padlock` | Padlock | Encrypt and decrypt files or text with a password (AES-256-GCM) |
 | Privacy | `/signy` | Signy | Place a visual signature on a PDF |
 | Privacy | `/totpy` | Totpy | TOTP 2FA codes from a secret or otpauth URI |
+| Generators | `/barcody` | Barcody | Barcodes: EAN-13/8, UPC-A, Code 128, Code 39 (SVG / PNG) |
 | Generators | `/combiny` | Combiny | Combine fields into variants (emails, usernames…) |
 | Generators | `/createpass` | Createpass | Generate strong passwords |
 | Generators | `/idkun` | Idkun | UUID v4/v7/NIL, ULID, NanoID |

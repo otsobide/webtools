@@ -260,6 +260,11 @@
       "name": "Mocky",
       "tagline": "Gere dados de teste fictícios",
       "description": "Nomes, emails, endereços, números, datas, UUIDs e mais em JSON, CSV ou SQL INSERT. Reproduzíveis com um seed e seguros: emails e telefones usam faixas reservadas. Tudo no seu navegador."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Gere códigos de barras",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 e Code 39 com dígito verificador automático. Ajuste tamanho, margens e cores e baixe em SVG ou PNG. Tudo no seu navegador."
     }
   },
   "gradienty": {
@@ -2178,6 +2183,62 @@
       "phone": "Os telefones usam apenas a faixa de 555-0100 a 555-0199, reservada para ficção na América do Norte. A Espanha não tem uma faixa assim, então os dados espanhóis também a usam.",
       "ip": "Os endereços IP vêm das faixas reservadas para documentação (RFC 5737).",
       "names": "Nomes, ruas e empresas são combinações aleatórias: qualquer semelhança com uma pessoa ou empresa real é coincidência."
+    }
+  },
+  "barcody": {
+    "symbology": "Tipo de código",
+    "data": "Dados",
+    "placeholders": {
+      "ean13": "12 ou 13 dígitos",
+      "ean8": "7 ou 8 dígitos",
+      "upca": "11 ou 12 dígitos",
+      "code128": "Texto, números ou símbolos",
+      "code39": "Letras maiúsculas e dígitos"
+    },
+    "hints": {
+      "ean13": "O código de barras padrão do varejo no mundo todo. Digite 12 dígitos e o dígito verificador é calculado, ou os 13 para conferi-lo. Espaços e hifens são ignorados.",
+      "ean8": "Para embalagens pequenas com pouco espaço. Digite 7 dígitos e o dígito verificador é calculado, ou os 8 para conferi-lo.",
+      "upca": "O código de barras comercial dos Estados Unidos e do Canadá. Digite 11 dígitos e o dígito verificador é calculado, ou os 12 para conferi-lo.",
+      "code128": "Qualquer texto ASCII. A opção mais compacta para números longos, comum em etiquetas de envio e na logística. Os conjuntos de códigos são escolhidos automaticamente.",
+      "code39": "Letras maiúsculas, dígitos, espaço e {symbols}. Letras minúsculas são convertidas em maiúsculas. Comum em etiquetas industriais e crachás."
+    },
+    "code39Check": "Adicionar caractere verificador módulo 43",
+    "code128Escapes": "Interpretar sequências de escape ({list}) para digitar caracteres de controle",
+    "empty": "Digite os dados a codificar.",
+    "moduleWidth": "Largura do módulo (px)",
+    "barHeight": "Altura das barras (px)",
+    "quietZone": "Zona de silêncio (módulos)",
+    "sizeHint": "Um módulo é a barra mais estreita. Cada barra e cada espaço mede um número inteiro de módulos, por isso as bordas ficam nítidas. A zona de silêncio é a margem em branco de que os leitores precisam em cada lado.",
+    "showText": "Mostrar o texto abaixo das barras",
+    "fgColor": "Cor das barras",
+    "bgColor": "Cor de fundo",
+    "info": {
+      "checkComputed": "Dígito verificador {digit} (calculado)",
+      "checkVerified": "Dígito verificador {digit} (conferido)",
+      "checkChar": "Caractere verificador: {char}",
+      "codeSets": "Conjuntos de códigos: {sets}",
+      "checksum": "Soma de verificação: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} precisa de uma zona de silêncio de pelo menos {min} módulos. Com menos, alguns leitores podem não conseguir lê-lo.",
+      "contrast": "Os leitores precisam de barras escuras sobre fundo claro, com contraste forte. Essas cores podem não ser lidas."
+    },
+    "actions": {
+      "example": "Exemplo",
+      "copySvg": "Copiar SVG",
+      "copied": "Copiado!",
+      "downloadSvg": "Baixar SVG",
+      "downloadPng": "Baixar PNG"
+    },
+    "errors": {
+      "digitsOnly": "Só são permitidos dígitos (espaços e hifens são ignorados).",
+      "length": "{name} tem {short} dígitos, ou {full} com o dígito verificador. Você digitou {count}.",
+      "checkDigit": "O dígito verificador deveria ser {expected}, não {given}. Corrija-o ou remova-o para que seja calculado.",
+      "nonAscii": "Não é possível codificar “{char}”: o Code 128 só aceita caracteres ASCII (sem acentos nem emojis).",
+      "badEscape": "Sequência de escape desconhecida “{seq}”. As válidas são {list}.",
+      "code39Char": "Não é possível codificar “{char}” em Code 39. Ele aceita A–Z, 0–9, espaço e {symbols}.",
+      "png": "Não foi possível criar o PNG."
     }
   },
   "dropzone": {

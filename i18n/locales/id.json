@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Buat data uji fiktif",
       "description": "Nama, email, alamat, angka, tanggal, UUID, dan lainnya sebagai JSON, CSV, atau SQL INSERT. Dapat direproduksi dengan seed dan aman: email dan nomor telepon memakai rentang yang dicadangkan. Semua di peramban Anda."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Buat barcode",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128, dan Code 39 dengan digit periksa otomatis. Atur ukuran, margin, dan warna, lalu unduh sebagai SVG atau PNG. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Nomor telepon hanya memakai 555-0100 hingga 555-0199, rentang yang dicadangkan untuk fiksi di Amerika Utara. Spanyol tidak punya rentang seperti itu, jadi data Spanyol juga memakainya.",
       "ip": "Alamat IP berasal dari rentang yang dicadangkan untuk dokumentasi (RFC 5737).",
       "names": "Nama, jalan, dan perusahaan adalah kombinasi acak: kemiripan dengan orang atau perusahaan nyata hanyalah kebetulan."
+    }
+  },
+  "barcody": {
+    "symbology": "Jenis barcode",
+    "data": "Data yang dikodekan",
+    "placeholders": {
+      "ean13": "12 atau 13 digit",
+      "ean8": "7 atau 8 digit",
+      "upca": "11 atau 12 digit",
+      "code128": "Teks, angka, atau simbol",
+      "code39": "Huruf kapital dan angka"
+    },
+    "hints": {
+      "ean13": "Barcode standar ritel di seluruh dunia. Masukkan 12 digit dan digit periksa akan dihitung, atau ke-13 digit untuk memverifikasinya. Spasi dan tanda hubung diabaikan.",
+      "ean8": "Untuk kemasan kecil dengan ruang terbatas. Masukkan 7 digit dan digit periksa akan dihitung, atau ke-8 digit untuk memverifikasinya.",
+      "upca": "Barcode ritel di Amerika Serikat dan Kanada. Masukkan 11 digit dan digit periksa akan dihitung, atau ke-12 digit untuk memverifikasinya.",
+      "code128": "Teks ASCII apa pun. Pilihan paling ringkas untuk nomor panjang, umum di label pengiriman dan logistik. Set kode dipilih secara otomatis.",
+      "code39": "Huruf kapital, angka, spasi, dan {symbols}. Huruf kecil diubah menjadi huruf kapital. Umum di label industri dan kartu identitas."
+    },
+    "code39Check": "Tambahkan karakter periksa modulo 43",
+    "code128Escapes": "Tafsirkan urutan escape ({list}) untuk mengetik karakter kontrol",
+    "empty": "Masukkan data yang akan dikodekan.",
+    "moduleWidth": "Lebar modul (px)",
+    "barHeight": "Tinggi batang (px)",
+    "quietZone": "Zona tenang (modul)",
+    "sizeHint": "Modul adalah batang tersempit. Setiap batang dan spasi selebar bilangan bulat modul, sehingga tepinya tetap tajam. Zona tenang adalah margin kosong yang dibutuhkan pemindai di setiap sisi.",
+    "showText": "Tampilkan teks di bawah batang",
+    "fgColor": "Warna batang",
+    "bgColor": "Warna latar",
+    "info": {
+      "checkComputed": "Digit periksa {digit} (dihitung)",
+      "checkVerified": "Digit periksa {digit} (terverifikasi)",
+      "checkChar": "Karakter periksa: {char}",
+      "codeSets": "Set kode: {sets}",
+      "checksum": "Jumlah periksa: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} memerlukan zona tenang minimal {min} modul. Jika kurang, beberapa pemindai mungkin tidak dapat membacanya.",
+      "contrast": "Pemindai memerlukan batang gelap di atas latar terang dengan kontras tinggi. Warna-warna ini mungkin tidak terbaca."
+    },
+    "actions": {
+      "example": "Contoh",
+      "copySvg": "Salin SVG",
+      "copied": "Tersalin!",
+      "downloadSvg": "Unduh SVG",
+      "downloadPng": "Unduh PNG"
+    },
+    "errors": {
+      "digitsOnly": "Hanya digit yang diizinkan (spasi dan tanda hubung diabaikan).",
+      "length": "{name} terdiri dari {short} digit, atau {full} digit dengan digit periksa. Anda memasukkan {count}.",
+      "checkDigit": "Digit periksa seharusnya {expected}, bukan {given}. Perbaiki, atau hapus agar dihitung otomatis.",
+      "nonAscii": "“{char}” tidak dapat dikodekan: Code 128 hanya menerima karakter ASCII (tanpa aksen atau emoji).",
+      "badEscape": "Urutan escape “{seq}” tidak dikenal. Yang valid adalah {list}.",
+      "code39Char": "“{char}” tidak dapat dikodekan dalam Code 39. Yang diterima: A–Z, 0–9, spasi, dan {symbols}.",
+      "png": "Tidak dapat membuat PNG."
     }
   },
   "dropzone": {

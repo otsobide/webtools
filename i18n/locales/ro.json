@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Generează date de test fictive",
       "description": "Nume, e-mailuri, adrese, numere, date, UUID-uri și altele în format JSON, CSV sau SQL INSERT. Reproductibile cu un seed și sigure: e-mailurile și telefoanele folosesc intervale rezervate. Totul în browserul tău."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Generează coduri de bare",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 și Code 39 cu cifră de control automată. Ajustează dimensiunea, marginile și culorile și descarcă în SVG sau PNG. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Numerele de telefon folosesc doar intervalul 555-0100 – 555-0199, rezervat pentru ficțiune în America de Nord. Spania nu are un astfel de interval, așa că și datele spaniole îl folosesc.",
       "ip": "Adresele IP provin din intervalele rezervate pentru documentație (RFC 5737).",
       "names": "Numele, străzile și companiile sunt combinații aleatorii: orice asemănare cu o persoană sau o companie reală este o coincidență."
+    }
+  },
+  "barcody": {
+    "symbology": "Tip de cod",
+    "data": "Date",
+    "placeholders": {
+      "ean13": "12 sau 13 cifre",
+      "ean8": "7 sau 8 cifre",
+      "upca": "11 sau 12 cifre",
+      "code128": "Text, numere sau simboluri",
+      "code39": "Majuscule și cifre"
+    },
+    "hints": {
+      "ean13": "Codul de bare standard din comerț, în toată lumea. Introdu 12 cifre și cifra de control se calculează, sau toate 13 pentru a o verifica. Spațiile și cratimele sunt ignorate.",
+      "ean8": "Pentru ambalaje mici, cu puțin spațiu. Introdu 7 cifre și cifra de control se calculează, sau toate 8 pentru a o verifica.",
+      "upca": "Codul de bare comercial din Statele Unite și Canada. Introdu 11 cifre și cifra de control se calculează, sau toate 12 pentru a o verifica.",
+      "code128": "Orice text ASCII. Cea mai compactă alegere pentru numere lungi, folosită pe etichete de expediere și în logistică. Seturile de coduri se aleg automat.",
+      "code39": "Majuscule, cifre, spațiu și {symbols}. Literele mici sunt transformate în majuscule. Frecvent pe etichete industriale și ecusoane."
+    },
+    "code39Check": "Adaugă caracter de control modulo 43",
+    "code128Escapes": "Interpretează secvențele de escape ({list}) pentru a introduce caractere de control",
+    "empty": "Introdu datele de codificat.",
+    "moduleWidth": "Lățimea modulului (px)",
+    "barHeight": "Înălțimea barelor (px)",
+    "quietZone": "Zonă liniștită (module)",
+    "sizeHint": "Un modul este cea mai îngustă bară. Fiecare bară și fiecare spațiu are un număr întreg de module, așa că marginile rămân clare. Zona liniștită este marginea goală de care cititoarele au nevoie pe fiecare parte.",
+    "showText": "Afișează textul sub bare",
+    "fgColor": "Culoarea barelor",
+    "bgColor": "Culoarea fundalului",
+    "info": {
+      "checkComputed": "Cifră de control {digit} (calculată)",
+      "checkVerified": "Cifră de control {digit} (verificată)",
+      "checkChar": "Caracter de control: {char}",
+      "codeSets": "Seturi de coduri: {sets}",
+      "checksum": "Sumă de control: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} are nevoie de o zonă liniștită de cel puțin {min} module. Cu mai puțin, unele cititoare s-ar putea să nu-l citească.",
+      "contrast": "Cititoarele au nevoie de bare închise la culoare pe un fundal deschis, cu contrast puternic. Este posibil ca aceste culori să nu fie citite."
+    },
+    "actions": {
+      "example": "Exemplu",
+      "copySvg": "Copiază SVG",
+      "copied": "Copiat!",
+      "downloadSvg": "Descarcă SVG",
+      "downloadPng": "Descarcă PNG"
+    },
+    "errors": {
+      "digitsOnly": "Sunt permise doar cifre (spațiile și cratimele sunt ignorate).",
+      "length": "{name} are {short} cifre, sau {full} cu cifra de control. Ai introdus {count}.",
+      "checkDigit": "Cifra de control ar trebui să fie {expected}, nu {given}. Corecteaz-o sau elimin-o ca să fie calculată.",
+      "nonAscii": "„{char}” nu poate fi codificat: Code 128 acceptă doar caractere ASCII (fără diacritice sau emoji).",
+      "badEscape": "Secvență de escape necunoscută „{seq}”. Cele valide sunt {list}.",
+      "code39Char": "„{char}” nu poate fi codificat în Code 39. Acceptă A–Z, 0–9, spațiu și {symbols}.",
+      "png": "Nu s-a putut crea PNG-ul."
     }
   },
   "dropzone": {

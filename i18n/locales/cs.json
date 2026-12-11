@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Generování fiktivních testovacích dat",
       "description": "Jména, e-maily, adresy, čísla, data, UUID a další jako JSON, CSV nebo SQL INSERT. Reprodukovatelné pomocí seedu a bezpečné: e-maily a telefony používají vyhrazené rozsahy. Vše ve vašem prohlížeči."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Generování čárových kódů",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 a Code 39 s automatickou kontrolní číslicí. Upravte velikost, okraje a barvy a stáhněte jako SVG nebo PNG. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Telefonní čísla používají jen 555-0100 až 555-0199, rozsah vyhrazený v Severní Americe pro fikci. Španělsko takový rozsah nemá, proto ho používají i španělská data.",
       "ip": "IP adresy pocházejí z rozsahů vyhrazených pro dokumentaci (RFC 5737).",
       "names": "Jména, ulice a firmy jsou náhodné kombinace: jakákoli shoda se skutečnou osobou nebo firmou je čistě náhodná."
+    }
+  },
+  "barcody": {
+    "symbology": "Typ čárového kódu",
+    "data": "Kódovaná data",
+    "placeholders": {
+      "ean13": "12 nebo 13 číslic",
+      "ean8": "7 nebo 8 číslic",
+      "upca": "11 nebo 12 číslic",
+      "code128": "Text, čísla nebo symboly",
+      "code39": "Velká písmena a číslice"
+    },
+    "hints": {
+      "ean13": "Standardní čárový kód maloobchodu po celém světě. Zadejte 12 číslic a kontrolní číslice se dopočítá, nebo všech 13 pro její ověření. Mezery a pomlčky se ignorují.",
+      "ean8": "Pro malá balení s omezeným místem. Zadejte 7 číslic a kontrolní číslice se dopočítá, nebo všech 8 pro její ověření.",
+      "upca": "Maloobchodní čárový kód v USA a Kanadě. Zadejte 11 číslic a kontrolní číslice se dopočítá, nebo všech 12 pro její ověření.",
+      "code128": "Libovolný text ASCII. Nejkompaktnější volba pro dlouhá čísla, běžná na přepravních štítcích a v logistice. Znakové sady se volí automaticky.",
+      "code39": "Velká písmena, číslice, mezera a {symbols}. Malá písmena se převedou na velká. Běžný na průmyslových štítcích a identifikačních kartách."
+    },
+    "code39Check": "Přidat kontrolní znak modulo 43",
+    "code128Escapes": "Interpretovat escape sekvence ({list}) pro zadání řídicích znaků",
+    "empty": "Zadejte data, která chcete zakódovat.",
+    "moduleWidth": "Šířka modulu (px)",
+    "barHeight": "Výška čar (px)",
+    "quietZone": "Klidová zóna (moduly)",
+    "sizeHint": "Modul je nejužší čára. Každá čára i mezera má celý počet modulů, takže okraje zůstávají ostré. Klidová zóna je prázdný okraj, který čtečky potřebují na každé straně.",
+    "showText": "Zobrazit text pod čarami",
+    "fgColor": "Barva čar",
+    "bgColor": "Barva pozadí",
+    "info": {
+      "checkComputed": "Kontrolní číslice {digit} (dopočítaná)",
+      "checkVerified": "Kontrolní číslice {digit} (ověřená)",
+      "checkChar": "Kontrolní znak: {char}",
+      "codeSets": "Znakové sady: {sets}",
+      "checksum": "Kontrolní součet: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} vyžaduje klidovou zónu alespoň {min} modulů. Při menší ho některé čtečky nemusí přečíst.",
+      "contrast": "Čtečky potřebují tmavé čáry na světlém pozadí s vysokým kontrastem. Tyto barvy nemusí jít načíst."
+    },
+    "actions": {
+      "example": "Příklad",
+      "copySvg": "Kopírovat SVG",
+      "copied": "Zkopírováno!",
+      "downloadSvg": "Stáhnout SVG",
+      "downloadPng": "Stáhnout PNG"
+    },
+    "errors": {
+      "digitsOnly": "Povoleny jsou jen číslice (mezery a pomlčky se ignorují).",
+      "length": "{name}: je potřeba {short} číslic, nebo {full} včetně kontrolní číslice. Zadáno: {count}.",
+      "checkDigit": "Kontrolní číslice by měla být {expected}, ne {given}. Opravte ji, nebo ji vynechte a nechte ji dopočítat.",
+      "nonAscii": "„{char}“ nelze zakódovat: Code 128 přijímá jen znaky ASCII (bez diakritiky a emoji).",
+      "badEscape": "Neznámá escape sekvence „{seq}“. Platné jsou {list}.",
+      "code39Char": "„{char}“ nelze v Code 39 zakódovat. Povoleny jsou A–Z, 0–9, mezera a {symbols}.",
+      "png": "PNG se nepodařilo vytvořit."
     }
   },
   "dropzone": {

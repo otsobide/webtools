@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Genera datos de prueba ficticios",
       "description": "Nombres, emails, direcciones, números, fechas, UUID y más en JSON, CSV o SQL INSERT. Reproducibles con una semilla y seguros: los emails y teléfonos usan rangos reservados. Todo en tu navegador."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Genera códigos de barras",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 y Code 39 con dígito de control automático. Ajusta tamaño, márgenes y colores y descárgalo en SVG o PNG. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Los teléfonos solo usan del 555-0100 al 555-0199, el rango reservado para ficción en Norteamérica. España no tiene un rango así, por lo que los datos españoles también lo usan.",
       "ip": "Las direcciones IP salen de los rangos reservados para documentación (RFC 5737).",
       "names": "Los nombres, calles y empresas son combinaciones al azar: cualquier coincidencia con una persona o empresa real es casual."
+    }
+  },
+  "barcody": {
+    "symbology": "Tipo de código",
+    "data": "Datos",
+    "placeholders": {
+      "ean13": "12 o 13 dígitos",
+      "ean8": "7 u 8 dígitos",
+      "upca": "11 o 12 dígitos",
+      "code128": "Texto, números o símbolos",
+      "code39": "Letras mayúsculas y dígitos"
+    },
+    "hints": {
+      "ean13": "El código de barras estándar del comercio en todo el mundo. Escribe 12 dígitos y se calcula el dígito de control, o los 13 para verificarlo. Se ignoran espacios y guiones.",
+      "ean8": "Para envases pequeños con poco espacio. Escribe 7 dígitos y se calcula el dígito de control, o los 8 para verificarlo.",
+      "upca": "El código de barras comercial de Estados Unidos y Canadá. Escribe 11 dígitos y se calcula el dígito de control, o los 12 para verificarlo.",
+      "code128": "Cualquier texto ASCII. La opción más compacta para números largos, habitual en etiquetas de envío y logística. Los juegos de código se eligen automáticamente.",
+      "code39": "Letras mayúsculas, dígitos, espacio y {symbols}. Las minúsculas se convierten en mayúsculas. Habitual en etiquetas industriales y credenciales."
+    },
+    "code39Check": "Añadir carácter de control módulo 43",
+    "code128Escapes": "Interpretar secuencias de escape ({list}) para escribir caracteres de control",
+    "empty": "Escribe los datos que quieres codificar.",
+    "moduleWidth": "Ancho de módulo (px)",
+    "barHeight": "Alto de las barras (px)",
+    "quietZone": "Zona de silencio (módulos)",
+    "sizeHint": "Un módulo es la barra más estrecha. Cada barra y cada espacio mide un número entero de módulos, así los bordes quedan nítidos. La zona de silencio es el margen en blanco que los lectores necesitan a cada lado.",
+    "showText": "Mostrar el texto bajo las barras",
+    "fgColor": "Color de las barras",
+    "bgColor": "Color de fondo",
+    "info": {
+      "checkComputed": "Dígito de control {digit} (calculado)",
+      "checkVerified": "Dígito de control {digit} (verificado)",
+      "checkChar": "Carácter de control: {char}",
+      "codeSets": "Juegos de código: {sets}",
+      "checksum": "Suma de control: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} necesita una zona de silencio de al menos {min} módulos. Con menos, algunos lectores podrían no leerlo.",
+      "contrast": "Los lectores necesitan barras oscuras sobre un fondo claro con buen contraste. Puede que estos colores no se lean."
+    },
+    "actions": {
+      "example": "Ejemplo",
+      "copySvg": "Copiar SVG",
+      "copied": "¡Copiado!",
+      "downloadSvg": "Descargar SVG",
+      "downloadPng": "Descargar PNG"
+    },
+    "errors": {
+      "digitsOnly": "Solo se admiten dígitos (los espacios y guiones se ignoran).",
+      "length": "{name} lleva {short} dígitos, o {full} con el dígito de control. Has escrito {count}.",
+      "checkDigit": "El dígito de control debería ser {expected}, no {given}. Corrígelo o quítalo para que se calcule solo.",
+      "nonAscii": "No se puede codificar «{char}»: Code 128 solo admite caracteres ASCII (sin tildes ni emojis).",
+      "badEscape": "Secuencia de escape desconocida «{seq}». Las válidas son {list}.",
+      "code39Char": "No se puede codificar «{char}» en Code 39. Admite A–Z, 0–9, espacio y {symbols}.",
+      "png": "No se pudo crear el PNG."
     }
   },
   "dropzone": {

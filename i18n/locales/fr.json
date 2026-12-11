@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Générer des données de test fictives",
       "description": "Noms, e-mails, adresses, nombres, dates, UUID et plus en JSON, CSV ou SQL INSERT. Reproductibles avec une graine et sûres : e-mails et téléphones utilisent des plages réservées. Le tout dans votre navigateur."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Générer des codes-barres",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 et Code 39 avec chiffre de contrôle automatique. Réglez la taille, les marges et les couleurs, puis téléchargez en SVG ou PNG. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Les numéros de téléphone n’utilisent que 555-0100 à 555-0199, la plage réservée à la fiction en Amérique du Nord. L’Espagne n’a pas de plage équivalente, les données espagnoles l’utilisent donc aussi.",
       "ip": "Les adresses IP proviennent des plages réservées à la documentation (RFC 5737).",
       "names": "Les noms, rues et entreprises sont des combinaisons aléatoires : toute ressemblance avec une personne ou une entreprise réelle est fortuite."
+    }
+  },
+  "barcody": {
+    "symbology": "Type de code-barres",
+    "data": "Données",
+    "placeholders": {
+      "ean13": "12 ou 13 chiffres",
+      "ean8": "7 ou 8 chiffres",
+      "upca": "11 ou 12 chiffres",
+      "code128": "Texte, chiffres ou symboles",
+      "code39": "Lettres majuscules et chiffres"
+    },
+    "hints": {
+      "ean13": "Le code-barres standard du commerce dans le monde entier. Saisissez 12 chiffres et le chiffre de contrôle est calculé, ou les 13 pour le vérifier. Les espaces et les tirets sont ignorés.",
+      "ean8": "Pour les petits emballages qui manquent de place. Saisissez 7 chiffres et le chiffre de contrôle est calculé, ou les 8 pour le vérifier.",
+      "upca": "Le code-barres commercial des États-Unis et du Canada. Saisissez 11 chiffres et le chiffre de contrôle est calculé, ou les 12 pour le vérifier.",
+      "code128": "N’importe quel texte ASCII. Le choix le plus compact pour les longs numéros, courant sur les étiquettes d’expédition et en logistique. Les jeux de codes sont choisis automatiquement.",
+      "code39": "Lettres majuscules, chiffres, espace et {symbols}. Les minuscules sont converties en majuscules. Courant sur les étiquettes industrielles et les badges."
+    },
+    "code39Check": "Ajouter un caractère de contrôle modulo 43",
+    "code128Escapes": "Interpréter les séquences d’échappement ({list}) pour saisir des caractères de contrôle",
+    "empty": "Saisissez les données à encoder.",
+    "moduleWidth": "Largeur de module (px)",
+    "barHeight": "Hauteur des barres (px)",
+    "quietZone": "Zone de silence (modules)",
+    "sizeHint": "Un module est la barre la plus étroite. Chaque barre et chaque espace mesure un nombre entier de modules, les bords restent donc nets. La zone de silence est la marge vide dont les lecteurs ont besoin de chaque côté.",
+    "showText": "Afficher le texte sous les barres",
+    "fgColor": "Couleur des barres",
+    "bgColor": "Couleur de fond",
+    "info": {
+      "checkComputed": "Chiffre de contrôle {digit} (calculé)",
+      "checkVerified": "Chiffre de contrôle {digit} (vérifié)",
+      "checkChar": "Caractère de contrôle : {char}",
+      "codeSets": "Jeux de codes : {sets}",
+      "checksum": "Somme de contrôle : {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} nécessite une zone de silence d’au moins {min} modules. En dessous, certains lecteurs risquent de ne pas le lire.",
+      "contrast": "Les lecteurs ont besoin de barres foncées sur un fond clair, avec un fort contraste. Ces couleurs risquent de ne pas être lues."
+    },
+    "actions": {
+      "example": "Exemple",
+      "copySvg": "Copier le SVG",
+      "copied": "Copié !",
+      "downloadSvg": "Télécharger le SVG",
+      "downloadPng": "Télécharger le PNG"
+    },
+    "errors": {
+      "digitsOnly": "Seuls les chiffres sont autorisés (les espaces et les tirets sont ignorés).",
+      "length": "{name} comporte {short} chiffres, ou {full} avec le chiffre de contrôle. Vous en avez saisi {count}.",
+      "checkDigit": "Le chiffre de contrôle devrait être {expected}, et non {given}. Corrigez-le ou retirez-le pour qu’il soit calculé.",
+      "nonAscii": "« {char} » ne peut pas être encodé : Code 128 n’accepte que les caractères ASCII (ni accents ni emojis).",
+      "badEscape": "Séquence d’échappement inconnue « {seq} ». Les séquences valides sont {list}.",
+      "code39Char": "« {char} » ne peut pas être encodé en Code 39. Il accepte A–Z, 0–9, l’espace et {symbols}.",
+      "png": "Impossible de créer le PNG."
     }
   },
   "dropzone": {

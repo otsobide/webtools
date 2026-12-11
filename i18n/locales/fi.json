@@ -265,6 +265,11 @@
       "name": "Mocky",
       "tagline": "Luo kuvitteellista testidataa",
       "description": "Nimiä, sähköposteja, osoitteita, numeroita, päivämääriä, UUID-tunnisteita ja muuta JSON-, CSV- tai SQL INSERT -muodossa. Toistettavissa siemenellä ja turvallista: sähköpostit ja puhelinnumerot käyttävät varattuja alueita. Kaikki selaimessasi."
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "Luo viivakoodeja",
+      "description": "EAN-13, EAN-8, UPC-A, Code 128 ja Code 39 automaattisella tarkistusnumerolla. Säädä kokoa, marginaaleja ja värejä ja lataa SVG- tai PNG-tiedostona. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -2213,6 +2218,62 @@
       "phone": "Puhelinnumerot käyttävät vain aluetta 555-0100–555-0199, joka on Pohjois-Amerikassa varattu fiktiolle. Espanjassa ei ole vastaavaa aluetta, joten espanjalainen data käyttää samaa.",
       "ip": "IP-osoitteet tulevat dokumentaatiota varten varatuista alueista (RFC 5737).",
       "names": "Nimet, kadut ja yritykset ovat satunnaisia yhdistelmiä: kaikki yhtäläisyydet todellisiin henkilöihin tai yrityksiin ovat sattumaa."
+    }
+  },
+  "barcody": {
+    "symbology": "Viivakoodin tyyppi",
+    "data": "Sisältö",
+    "placeholders": {
+      "ean13": "12 tai 13 numeroa",
+      "ean8": "7 tai 8 numeroa",
+      "upca": "11 tai 12 numeroa",
+      "code128": "Tekstiä, numeroita tai symboleja",
+      "code39": "Isoja kirjaimia ja numeroita"
+    },
+    "hints": {
+      "ean13": "Vähittäiskaupan vakioviivakoodi kaikkialla maailmassa. Syötä 12 numeroa, niin tarkistusnumero lasketaan, tai kaikki 13 sen tarkistamiseksi. Välilyönnit ja yhdysmerkit ohitetaan.",
+      "ean8": "Pieniin pakkauksiin, joissa on vähän tilaa. Syötä 7 numeroa, niin tarkistusnumero lasketaan, tai kaikki 8 sen tarkistamiseksi.",
+      "upca": "Yhdysvaltojen ja Kanadan vähittäiskaupan viivakoodi. Syötä 11 numeroa, niin tarkistusnumero lasketaan, tai kaikki 12 sen tarkistamiseksi.",
+      "code128": "Mitä tahansa ASCII-tekstiä. Tiivein vaihtoehto pitkille numeroille, yleinen lähetystarroissa ja logistiikassa. Merkistöt valitaan automaattisesti.",
+      "code39": "Isot kirjaimet, numerot, välilyönti ja {symbols}. Pienet kirjaimet muutetaan isoiksi. Yleinen teollisuustarroissa ja henkilökorteissa."
+    },
+    "code39Check": "Lisää modulo 43 -tarkistusmerkki",
+    "code128Escapes": "Tulkitse escape-sekvenssit ({list}) ohjausmerkkien kirjoittamiseksi",
+    "empty": "Syötä koodattava sisältö.",
+    "moduleWidth": "Moduulin leveys (px)",
+    "barHeight": "Viivojen korkeus (px)",
+    "quietZone": "Hiljainen alue (moduuleina)",
+    "sizeHint": "Moduuli on kapein viiva. Jokainen viiva ja väli on kokonaisen moduulimäärän levyinen, joten reunat pysyvät terävinä. Hiljainen alue on tyhjä marginaali, jonka lukijat tarvitsevat kummallekin puolelle.",
+    "showText": "Näytä teksti viivojen alla",
+    "fgColor": "Viivojen väri",
+    "bgColor": "Taustaväri",
+    "info": {
+      "checkComputed": "Tarkistusnumero {digit} (laskettu)",
+      "checkVerified": "Tarkistusnumero {digit} (tarkistettu)",
+      "checkChar": "Tarkistusmerkki: {char}",
+      "codeSets": "Merkistöt: {sets}",
+      "checksum": "Tarkistussumma: {value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "Symbologia {name} vaatii vähintään {min} moduulin hiljaisen alueen. Pienemmällä jotkin lukijat eivät ehkä tunnista koodia.",
+      "contrast": "Lukijat tarvitsevat tummat viivat vaalealla taustalla ja voimakkaan kontrastin. Näitä värejä ei ehkä voi lukea."
+    },
+    "actions": {
+      "example": "Esimerkki",
+      "copySvg": "Kopioi SVG",
+      "copied": "Kopioitu!",
+      "downloadSvg": "Lataa SVG",
+      "downloadPng": "Lataa PNG"
+    },
+    "errors": {
+      "digitsOnly": "Vain numerot ovat sallittuja (välilyönnit ja yhdysmerkit ohitetaan).",
+      "length": "{name}: tarvitaan {short} numeroa tai {full} tarkistusnumeron kanssa. Syötetty määrä: {count}.",
+      "checkDigit": "Tarkistusnumeron pitäisi olla {expected}, ei {given}. Korjaa se tai poista se, niin se lasketaan.",
+      "nonAscii": "Merkkiä ”{char}” ei voi koodata: Code 128 hyväksyy vain ASCII-merkit (ei tarkkeita eikä emojeja).",
+      "badEscape": "Tuntematon escape-sekvenssi ”{seq}”. Kelvolliset: {list}.",
+      "code39Char": "Merkkiä ”{char}” ei voi koodata Code 39 -koodiin. Sallittuja ovat A–Z, 0–9, välilyönti ja {symbols}.",
+      "png": "PNG-tiedostoa ei voitu luoda."
     }
   },
   "dropzone": {

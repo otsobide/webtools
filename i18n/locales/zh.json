@@ -260,6 +260,11 @@
       "name": "Mocky",
       "tagline": "生成虚构测试数据",
       "description": "以 JSON、CSV 或 SQL INSERT 格式生成姓名、邮箱、地址、数字、日期、UUID 等。可用种子复现，并且安全：邮箱和电话号码使用保留范围。所有处理都在您的浏览器中完成。"
+    },
+    "barcody": {
+      "name": "Barcody",
+      "tagline": "生成条形码",
+      "description": "支持 EAN-13、EAN-8、UPC-A、Code 128 和 Code 39，自动计算校验位。可调整尺寸、边距和颜色，并下载为 SVG 或 PNG。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -2178,6 +2183,62 @@
       "phone": "电话号码只使用 555-0100 至 555-0199，这是北美为虚构作品保留的号段。西班牙没有类似号段，因此西班牙数据也使用它。",
       "ip": "IP 地址来自为文档保留的地址段（RFC 5737）。",
       "names": "姓名、街道和公司都是随机组合：与真实人物或公司的任何雷同纯属巧合。"
+    }
+  },
+  "barcody": {
+    "symbology": "条码类型",
+    "data": "数据",
+    "placeholders": {
+      "ean13": "12 或 13 位数字",
+      "ean8": "7 或 8 位数字",
+      "upca": "11 或 12 位数字",
+      "code128": "文本、数字或符号",
+      "code39": "大写字母和数字"
+    },
+    "hints": {
+      "ean13": "全球零售商品通用的标准条码。输入 12 位数字将自动计算校验位，输入全部 13 位则会验证校验位。空格和连字符会被忽略。",
+      "ean8": "适用于空间有限的小包装。输入 7 位数字将自动计算校验位，输入全部 8 位则会验证校验位。",
+      "upca": "美国和加拿大的零售商品条码。输入 11 位数字将自动计算校验位，输入全部 12 位则会验证校验位。",
+      "code128": "支持任意 ASCII 文本。编码长数字时最紧凑，广泛用于物流和快递面单。代码集会自动选择。",
+      "code39": "支持大写字母、数字、空格和 {symbols}。小写字母会转换为大写。常用于工业标签和工牌。"
+    },
+    "code39Check": "添加模 43 校验字符",
+    "code128Escapes": "解析转义序列（{list}）以输入控制字符",
+    "empty": "请输入要编码的数据。",
+    "moduleWidth": "模块宽度 (px)",
+    "barHeight": "条高 (px)",
+    "quietZone": "空白区（模块）",
+    "sizeHint": "模块是最窄条的宽度。每个条和空都是模块的整数倍，因此边缘保持清晰。空白区是扫描器在两侧所需的空白边距。",
+    "showText": "在条下方显示文字",
+    "fgColor": "条颜色",
+    "bgColor": "背景颜色",
+    "info": {
+      "checkComputed": "校验位 {digit}（已计算）",
+      "checkVerified": "校验位 {digit}（已验证）",
+      "checkChar": "校验字符：{char}",
+      "codeSets": "代码集：{sets}",
+      "checksum": "校验和：{value}",
+      "size": "{width} × {height} px"
+    },
+    "warnings": {
+      "quietZone": "{name} 需要至少 {min} 个模块的空白区。小于此值时，部分扫描器可能无法识读。",
+      "contrast": "扫描器需要浅色背景上的深色条，并且对比度要足够高。这些颜色可能无法被识读。"
+    },
+    "actions": {
+      "example": "示例",
+      "copySvg": "复制 SVG",
+      "copied": "已复制！",
+      "downloadSvg": "下载 SVG",
+      "downloadPng": "下载 PNG"
+    },
+    "errors": {
+      "digitsOnly": "只允许输入数字（空格和连字符会被忽略）。",
+      "length": "{name} 需要 {short} 位数字，或包含校验位的 {full} 位。您输入了 {count} 位。",
+      "checkDigit": "校验位应为 {expected}，而不是 {given}。请更正，或将其删除以自动计算。",
+      "nonAscii": "无法编码“{char}”：Code 128 只支持 ASCII 字符（不支持重音字母或表情符号）。",
+      "badEscape": "未知的转义序列“{seq}”。有效的序列为 {list}。",
+      "code39Char": "无法用 Code 39 编码“{char}”。支持 A–Z、0–9、空格和 {symbols}。",
+      "png": "无法生成 PNG。"
     }
   },
   "dropzone": {

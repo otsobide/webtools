@@ -18,23 +18,30 @@ using:
 
 - **Canvas API** — Mochi (resize), Convy (format conversion), Pixely
   (pixelate), Picky (color eyedropper), Albumy (image-to-PDF rendering),
-  Inky (redaction boxes and tiled watermark).
+  Inky (redaction boxes and tiled watermark), Flippy (rotate/flip),
+  Typewriter (ASCII art), Snappy (PDF pages to images), Signy (signature
+  pad), Barcody (PNG export).
 - **Web Crypto** — Hashy (digests), Createpass (random), Idkun (UUID
-  v4/v7/NIL, ULID, NanoID).
+  v4/v7/NIL, ULID, NanoID), Padlock (AES-256-GCM + PBKDF2), Totpy (HMAC
+  for TOTP codes).
 - **File API + `ArrayBuffer`** — every tool that takes a file.
 - **`pdf-lib`** — Stapler (merge), Scissor (split), PdfSpinner (rotate),
   Albumy (image-to-PDF), Metapdf (metadata), Markpdf (watermark),
-  Inky (rebuilds the PDF from rasterized pages).
-- **`pdfjs-dist`** — Inky (renders PDF pages to canvas). Its cmaps,
+  Inky (rebuilds the PDF from rasterized pages), Signy (draws signature
+  images onto the original pages).
+- **`pdfjs-dist`** — Inky, Snappy and Signy (render PDF pages to canvas),
+  loaded through the shared `utils/pdfjs.ts`. Its cmaps,
   standard fonts, wasm decoders and ICC profiles are served from
   `/pdfjs/` straight out of `node_modules` via `nitro.publicAssets` in
   `nuxt.config.ts`.
 - **`piexifjs`** — Metaimg (EXIF read/write), Inky (writes the user's
   metadata into exported JPEGs; PNGs get iTXt chunks written by hand).
 - **`js-yaml`** — YamlJson (YAML ↔ JSON).
-- **`qrcode`** — Qrgen (QR codes, SVG/PNG).
+- **`qrcode`** — Qrgen (QR codes, SVG/PNG), Totpy (otpauth QR codes).
+- **`DOMParser`** — XmlJson (XML ↔ JSON).
 - **`diff`** — Diffy (text diff: line / word / char).
-- **`Intl` + `BigInt`** — Timely, Lapsy, Basey, Codecpad.
+- **`Intl` + `BigInt`** — Timely, Lapsy, Basey, Codecpad, Subby (IPv4/IPv6
+  subnets).
 
 This is the **load-bearing constraint of the whole project**: any new tool
 proposal must answer "can this run entirely client-side?" first. If it
@@ -119,9 +126,10 @@ const toolPaths: Record<string, string> = {
 - Heavy single-use libraries should be `import()`ed dynamically inside
   the composable if possible — keeps the landing page snappy. Currently
   `pdf-lib`, `piexifjs`, `js-yaml`, `qrcode` and `diff` are imported
-  statically; all are small enough that it doesn't matter. `pdfjs-dist`
-  (~500 KB gzipped with its worker) is the exception: `useInky` imports
-  it dynamically when a PDF is opened.
+  statically by most tools; all are small enough that it doesn't matter
+  (Totpy loads `qrcode` dynamically, only when it draws a QR). `pdfjs-dist`
+  (~500 KB gzipped with its worker) is the exception: `utils/pdfjs.ts`
+  imports it dynamically the first time a PDF is opened.
 - The 25 locale JSON files are lazy-loaded by `@nuxtjs/i18n` (`lazy: true`).
 
 ## Routing and i18n strategy

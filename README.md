@@ -128,11 +128,11 @@ to brief an LLM on the project:
   pt, ro, ru, sv, th, tr, vi, zh). Default `es`, fallback `en`.
 - **No runtime backend.** Browser APIs (Canvas, Web Crypto, File,
   Web Audio, `Intl`, `BigInt`) plus a handful of small client libraries:
-  - `pdf-lib` — Stapler, Scissor, PdfSpinner, Albumy, Metapdf, Markpdf, Inky
-  - `pdfjs-dist` — Inky (renders PDF pages; loaded only when a PDF is opened)
+  - `pdf-lib` — Stapler, Scissor, PdfSpinner, Albumy, Metapdf, Markpdf, Inky, Signy
+  - `pdfjs-dist` — Inky, Snappy, Signy (renders PDF pages; loaded only when a PDF is opened)
   - `piexifjs` — Metaimg, Inky
   - `js-yaml` — YamlJson
-  - `qrcode` — Qrgen
+  - `qrcode` — Qrgen, Totpy
   - `diff` — Diffy
 - **Vercel** auto-deploys from the `main` branch (`npm run generate` →
   `dist/`), configured in `vercel.json`.

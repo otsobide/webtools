@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Chuyển đổi chữ hoa và chữ thường",
       "description": "CHỮ HOA, chữ thường, Kiểu Tiêu Đề, camelCase, snake_case, kebab-case, slug và hơn thế nữa, tất cả cùng lúc. Hiểu từ viết tắt và mọi bảng chữ cái. Tất cả trong trình duyệt của bạn."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Làm lộ ký tự ẩn trong văn bản",
+      "description": "Tìm ký tự độ rộng bằng không, ký tự điều khiển hướng, văn bản giấu trong thẻ Unicode và chữ cái giả mạo, rồi loại bỏ chúng. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Xóa",
       "copy": "Sao chép",
       "copied": "Đã sao chép!"
+    }
+  },
+  "ghosty": {
+    "input": "Văn bản cần kiểm tra",
+    "inputPlaceholder": "Dán văn bản vào đây hoặc kéo thả tệp văn bản…",
+    "actions": {
+      "example": "Ví dụ",
+      "open": "Mở tệp",
+      "clear": "Xóa",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!",
+      "download": "Tải về"
+    },
+    "errors": {
+      "read": "Không thể đọc tệp dưới dạng văn bản UTF-8.",
+      "tooLarge": "Tệp quá lớn (tối đa 5 MB)."
+    },
+    "summary": {
+      "title": "Kết quả kiểm tra",
+      "empty": "Dán văn bản để tìm ký tự ẩn.",
+      "none": "Không tìm thấy ký tự vô hình hay gây nhầm lẫn.",
+      "total": "Ký tự đáng ngờ: {count}",
+      "notNfc": "Văn bản chưa ở dạng NFC: một số dấu được lưu thành dấu kết hợp riêng. Chuẩn hóa NFC sẽ sửa điều này mà không đổi hình thức."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Ký tự thẻ",
+        "desc": "Bản sao vô hình của chữ ASCII, dùng để giấu chỉ thị cho mô hình AI"
+      },
+      "bidi": {
+        "name": "Điều khiển hai chiều",
+        "desc": "Thay đổi thứ tự hiển thị văn bản"
+      },
+      "variation": {
+        "name": "Bộ chọn biến thể",
+        "desc": "Có thể mang byte ẩn sau một ký tự nhìn thấy được"
+      },
+      "zeroWidth": {
+        "name": "Ký tự độ rộng bằng không",
+        "desc": "Vô hình và không chiếm chỗ"
+      },
+      "filler": {
+        "name": "Ký tự lấp chỗ trống",
+        "desc": "Chữ cái hiển thị như khoảng trống"
+      },
+      "control": {
+        "name": "Ký tự điều khiển",
+        "desc": "Mã không in được từ thiết bị đầu cuối và tệp cũ"
+      },
+      "softHyphen": {
+        "name": "Gạch nối mềm",
+        "desc": "Chỉ hiện khi một từ bị ngắt ở cuối dòng"
+      },
+      "space": {
+        "name": "Khoảng trắng bất thường",
+        "desc": "Trông như dấu cách hoặc xuống dòng bình thường nhưng không phải"
+      },
+      "homoglyph": {
+        "name": "Chữ cái giả mạo",
+        "desc": "Chữ Kirin, Hy Lạp hoặc chữ cách điệu giả làm chữ Latinh"
+      }
+    },
+    "hidden": {
+      "title": "Phát hiện văn bản ẩn",
+      "tag": "Giải mã từ ký tự thẻ Unicode",
+      "variation": "Giải mã từ bộ chọn biến thể"
+    },
+    "revealed": {
+      "title": "Văn bản đã làm lộ",
+      "hint": "Mỗi ký tự ẩn hiện thành một nhãn có tên và chữ cái giả mạo được gạch chân. Di chuột lên nhãn để xem điểm mã."
+    },
+    "clean": {
+      "title": "Văn bản đã làm sạch",
+      "removeInvisible": "Xóa ký tự vô hình",
+      "normalizeSpaces": "Thay khoảng trắng bất thường bằng dấu cách thường",
+      "replaceHomoglyphs": "Thay chữ giả mạo bằng chữ Latinh",
+      "normalization": {
+        "label": "Chuẩn hóa Unicode",
+        "none": "Không",
+        "nfc": "NFC (chính tắc)",
+        "nfkc": "NFKC (tương thích)",
+        "hint": "NFC ghép chữ cái và dấu được lưu riêng. NFKC còn làm phẳng chữ ghép, chỉ số trên và chữ toàn độ rộng hoặc cách điệu."
+      },
+      "stats": "{before} → {after} ký tự",
+      "unchanged": "Không có gì để thay đổi với các tùy chọn này."
+    },
+    "why": {
+      "title": "Vì sao điều này quan trọng",
+      "fingerprint": "Các mẫu ký tự độ rộng bằng không có thể đánh dấu từng bản sao của tài liệu, nên khi rò rỉ sẽ lộ ra người đã nhận.",
+      "spoofing": "Chữ cái giả mạo và ký tự điều khiển hướng khiến liên kết, tên người dùng và tên tệp giả trông như thật.",
+      "injection": "Ký tự thẻ và bộ chọn biến thể có thể giấu chỉ thị trong văn bản bạn dán vào trợ lý AI: mô hình đọc được, còn bạn thì không.",
+      "trojan": "Điều khiển hai chiều có thể khiến mã nguồn hiển thị khác với cách trình biên dịch đọc (Trojan Source).",
+      "legit": "Chuỗi emoji và các ký tự nối mà những hệ chữ như Ả Rập hay Devanagari cần được giữ nguyên."
     }
   },
   "dropzone": {

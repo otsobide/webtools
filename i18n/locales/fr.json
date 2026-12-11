@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Changer la casse d’un texte",
       "description": "MAJUSCULES, minuscules, Casse De Titre, camelCase, snake_case, kebab-case, slugs et plus, tout à la fois. Comprend les sigles et tous les alphabets. Le tout dans votre navigateur."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Révéler les caractères cachés d’un texte",
+      "description": "Détecte les caractères de largeur nulle, les contrôles de direction, le texte caché dans des balises Unicode et les lettres sosies, puis les supprime. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Effacer",
       "copy": "Copier",
       "copied": "Copié !"
+    }
+  },
+  "ghosty": {
+    "input": "Texte à inspecter",
+    "inputPlaceholder": "Collez le texte ici ou déposez un fichier texte…",
+    "actions": {
+      "example": "Exemple",
+      "open": "Ouvrir un fichier",
+      "clear": "Effacer",
+      "copy": "Copier",
+      "copied": "Copié !",
+      "download": "Télécharger"
+    },
+    "errors": {
+      "read": "Impossible de lire le fichier comme texte UTF-8.",
+      "tooLarge": "Le fichier est trop volumineux (5 Mo maximum)."
+    },
+    "summary": {
+      "title": "Résultats",
+      "empty": "Collez un texte pour y chercher des caractères cachés.",
+      "none": "Aucun caractère invisible ou trompeur trouvé.",
+      "total": "Caractères suspects : {count}",
+      "notNfc": "Le texte n’est pas en forme NFC : certains accents sont stockés comme des signes combinants séparés. La normalisation NFC corrige cela sans changer son apparence."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Caractères d’étiquette",
+        "desc": "Copies invisibles de lettres ASCII, utilisées pour cacher des instructions aux modèles d’IA"
+      },
+      "bidi": {
+        "name": "Contrôles bidirectionnels",
+        "desc": "Changent l’ordre d’affichage du texte"
+      },
+      "variation": {
+        "name": "Sélecteurs de variante",
+        "desc": "Peuvent transporter des octets cachés après un caractère visible"
+      },
+      "zeroWidth": {
+        "name": "Caractères de largeur nulle",
+        "desc": "Invisibles et sans largeur"
+      },
+      "filler": {
+        "name": "Remplissages vides",
+        "desc": "Lettres qui s’affichent comme un espace vide"
+      },
+      "control": {
+        "name": "Caractères de contrôle",
+        "desc": "Codes non imprimables hérités des anciens terminaux et fichiers"
+      },
+      "softHyphen": {
+        "name": "Traits d’union conditionnels",
+        "desc": "Visibles seulement quand un mot est coupé en fin de ligne"
+      },
+      "space": {
+        "name": "Espaces inhabituelles",
+        "desc": "Ressemblent à une espace ou à un saut de ligne ordinaire, mais n’en sont pas"
+      },
+      "homoglyph": {
+        "name": "Lettres sosies",
+        "desc": "Lettres cyrilliques, grecques ou stylisées qui se font passer pour des latines"
+      }
+    },
+    "hidden": {
+      "title": "Texte caché trouvé",
+      "tag": "Décodé à partir de caractères d’étiquette Unicode",
+      "variation": "Décodé à partir de sélecteurs de variante"
+    },
+    "revealed": {
+      "title": "Texte révélé",
+      "hint": "Chaque caractère caché apparaît comme une marque nommée et les lettres sosies sont soulignées. Survolez une marque pour voir son point de code."
+    },
+    "clean": {
+      "title": "Texte nettoyé",
+      "removeInvisible": "Supprimer les caractères invisibles",
+      "normalizeSpaces": "Remplacer les espaces inhabituelles par des espaces normales",
+      "replaceHomoglyphs": "Remplacer les lettres sosies par des latines",
+      "normalization": {
+        "label": "Normalisation Unicode",
+        "none": "Aucune",
+        "nfc": "NFC (canonique)",
+        "nfkc": "NFKC (compatibilité)",
+        "hint": "NFC réunit les lettres et les accents stockés séparément. NFKC aplatit aussi les ligatures, les exposants et les lettres pleine chasse ou stylisées."
+      },
+      "stats": "{before} → {after} caractères",
+      "unchanged": "Rien à modifier avec ces options."
+    },
+    "why": {
+      "title": "Pourquoi c’est important",
+      "fingerprint": "Des motifs de largeur nulle peuvent marquer chaque copie d’un document, si bien qu’une fuite désigne la personne qui l’a reçue.",
+      "spoofing": "Les lettres sosies et les contrôles de direction font passer des liens, noms d’utilisateur et noms de fichier falsifiés pour authentiques.",
+      "injection": "Les caractères d’étiquette et les sélecteurs de variante peuvent cacher des instructions dans un texte collé dans un assistant d’IA : le modèle les lit, vous non.",
+      "trojan": "Les contrôles bidirectionnels peuvent afficher le code source autrement que le compilateur ne le lit (Trojan Source).",
+      "legit": "Les séquences d’emoji et les liants dont ont besoin des écritures comme l’arabe ou la devanagari sont laissés intacts."
     }
   },
   "dropzone": {

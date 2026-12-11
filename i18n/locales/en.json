@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Convert text between letter cases",
       "description": "UPPER, lower, Title Case, camelCase, snake_case, kebab-case, slugs and more, all at once. Understands acronyms and any alphabet. All in your browser."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Reveal hidden characters in text",
+      "description": "Find zero-width characters, direction overrides, hidden tag text and lookalike letters, then clean them out. All in your browser."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Clear",
       "copy": "Copy",
       "copied": "Copied!"
+    }
+  },
+  "ghosty": {
+    "input": "Text to inspect",
+    "inputPlaceholder": "Paste text here, or drop a text file…",
+    "actions": {
+      "example": "Example",
+      "open": "Open file",
+      "clear": "Clear",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "download": "Download"
+    },
+    "errors": {
+      "read": "Could not read the file as UTF-8 text.",
+      "tooLarge": "The file is too large (maximum 5 MB)."
+    },
+    "summary": {
+      "title": "Findings",
+      "empty": "Paste some text to look for hidden characters.",
+      "none": "No invisible or deceptive characters found.",
+      "total": "Suspicious characters: {count}",
+      "notNfc": "The text is not in NFC form: some accents are stored as separate combining marks. NFC normalization fixes this without changing how it looks."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Tag characters",
+        "desc": "Invisible copies of ASCII letters, used to hide instructions for AI models"
+      },
+      "bidi": {
+        "name": "Bidirectional controls",
+        "desc": "Change the order in which text is displayed"
+      },
+      "variation": {
+        "name": "Variation selectors",
+        "desc": "Can carry hidden bytes after a visible character"
+      },
+      "zeroWidth": {
+        "name": "Zero-width characters",
+        "desc": "Invisible and take up no space"
+      },
+      "filler": {
+        "name": "Blank fillers",
+        "desc": "Letters that render as empty space"
+      },
+      "control": {
+        "name": "Control characters",
+        "desc": "Non-printing codes from old terminals and files"
+      },
+      "softHyphen": {
+        "name": "Soft hyphens",
+        "desc": "Only visible when a word breaks at the end of a line"
+      },
+      "space": {
+        "name": "Unusual spaces",
+        "desc": "Look like an ordinary space or line break but aren’t"
+      },
+      "homoglyph": {
+        "name": "Lookalike letters",
+        "desc": "Cyrillic, Greek or styled letters posing as Latin ones"
+      }
+    },
+    "hidden": {
+      "title": "Hidden text found",
+      "tag": "Decoded from Unicode tag characters",
+      "variation": "Decoded from variation selectors"
+    },
+    "revealed": {
+      "title": "Revealed text",
+      "hint": "Each hidden character is shown as a labelled mark and lookalike letters are underlined. Hover a mark to see its code point."
+    },
+    "clean": {
+      "title": "Cleaned text",
+      "removeInvisible": "Remove invisible characters",
+      "normalizeSpaces": "Replace unusual spaces with normal ones",
+      "replaceHomoglyphs": "Replace lookalike letters with Latin ones",
+      "normalization": {
+        "label": "Unicode normalization",
+        "none": "None",
+        "nfc": "NFC (canonical)",
+        "nfkc": "NFKC (compatibility)",
+        "hint": "NFC joins letters and accents stored separately. NFKC also flattens ligatures, superscripts, and full-width or styled letters."
+      },
+      "stats": "{before} → {after} characters",
+      "unchanged": "Nothing to change with these options."
+    },
+    "why": {
+      "title": "Why it matters",
+      "fingerprint": "Zero-width patterns can fingerprint each copy of a document, so a leak points back to whoever received it.",
+      "spoofing": "Lookalike letters and direction overrides make fake links, usernames and file names look genuine.",
+      "injection": "Tag characters and variation selectors can hide instructions in text you paste into an AI assistant: the model reads them, you don’t.",
+      "trojan": "Bidirectional controls can make source code display differently from how the compiler reads it (Trojan Source).",
+      "legit": "Emoji sequences and the joiners that scripts such as Arabic or Devanagari need are left alone."
     }
   },
   "dropzone": {

@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Metnin büyük/küçük harflerini dönüştür",
       "description": "BÜYÜK HARF, küçük harf, Başlık Biçimi, camelCase, snake_case, kebab-case, slug ve daha fazlası, hepsi bir arada. Kısaltmaları ve her alfabeyi anlar. Hepsi tarayıcınızda."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Metindeki gizli karakterleri ortaya çıkar",
+      "description": "Sıfır genişlikli karakterleri, yön denetim karakterlerini, Unicode etiketlerine gizlenmiş metni ve benzer görünen harfleri bulur, sonra temizler. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Temizle",
       "copy": "Kopyala",
       "copied": "Kopyalandı!"
+    }
+  },
+  "ghosty": {
+    "input": "İncelenecek metin",
+    "inputPlaceholder": "Metni buraya yapıştırın veya bir metin dosyası sürükleyin…",
+    "actions": {
+      "example": "Örnek",
+      "open": "Dosya aç",
+      "clear": "Temizle",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!",
+      "download": "İndir"
+    },
+    "errors": {
+      "read": "Dosya UTF-8 metin olarak okunamadı.",
+      "tooLarge": "Dosya çok büyük (en fazla 5 MB)."
+    },
+    "summary": {
+      "title": "Bulgular",
+      "empty": "Gizli karakterleri aramak için bir metin yapıştırın.",
+      "none": "Görünmez veya yanıltıcı karakter bulunamadı.",
+      "total": "Şüpheli karakter: {count}",
+      "notNfc": "Metin NFC biçiminde değil: bazı aksanlar ayrı birleşen işaretler olarak saklanıyor. NFC normalleştirmesi görünümü değiştirmeden bunu düzeltir."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Etiket karakterleri",
+        "desc": "ASCII harflerinin görünmez kopyaları; yapay zekâ modellerine talimat gizlemek için kullanılır"
+      },
+      "bidi": {
+        "name": "Çift yönlü denetim karakterleri",
+        "desc": "Metnin görüntülenme sırasını değiştirir"
+      },
+      "variation": {
+        "name": "Varyasyon seçicileri",
+        "desc": "Görünür bir karakterin ardında gizli baytlar taşıyabilir"
+      },
+      "zeroWidth": {
+        "name": "Sıfır genişlikli karakterler",
+        "desc": "Görünmezdir ve yer kaplamaz"
+      },
+      "filler": {
+        "name": "Boş dolgu karakterleri",
+        "desc": "Boş alan gibi görünen harfler"
+      },
+      "control": {
+        "name": "Denetim karakterleri",
+        "desc": "Eski terminallerden ve dosyalardan kalma yazdırılamayan kodlar"
+      },
+      "softHyphen": {
+        "name": "Yumuşak tireler",
+        "desc": "Yalnızca bir kelime satır sonunda bölündüğünde görünür"
+      },
+      "space": {
+        "name": "Olağandışı boşluklar",
+        "desc": "Normal bir boşluk veya satır sonu gibi görünür ama değildir"
+      },
+      "homoglyph": {
+        "name": "Benzer harfler",
+        "desc": "Latin harfi kılığındaki Kiril, Yunan veya süslü harfler"
+      }
+    },
+    "hidden": {
+      "title": "Gizli metin bulundu",
+      "tag": "Unicode etiket karakterlerinden çözüldü",
+      "variation": "Varyasyon seçicilerinden çözüldü"
+    },
+    "revealed": {
+      "title": "Ortaya çıkarılan metin",
+      "hint": "Her gizli karakter adlı bir işaret olarak gösterilir, benzer harflerin altı çizilir. Kod noktasını görmek için imleci bir işaretin üzerine getirin."
+    },
+    "clean": {
+      "title": "Temizlenmiş metin",
+      "removeInvisible": "Görünmez karakterleri kaldır",
+      "normalizeSpaces": "Olağandışı boşlukları normal boşlukla değiştir",
+      "replaceHomoglyphs": "Benzer harfleri Latin harfleriyle değiştir",
+      "normalization": {
+        "label": "Unicode normalleştirme",
+        "none": "Yok",
+        "nfc": "NFC (kanonik)",
+        "nfkc": "NFKC (uyumluluk)",
+        "hint": "NFC ayrı saklanan harfleri ve aksanları birleştirir. NFKC ayrıca bitişik harfleri, üst simgeleri, tam genişlikli ve süslü harfleri sadeleştirir."
+      },
+      "stats": "{before} → {after} karakter",
+      "unchanged": "Bu seçeneklerle değiştirilecek bir şey yok."
+    },
+    "why": {
+      "title": "Neden önemli",
+      "fingerprint": "Sıfır genişlikli desenler bir belgenin her kopyasını işaretleyebilir; böylece bir sızıntı onu alan kişiyi gösterir.",
+      "spoofing": "Benzer harfler ve yön denetimleri sahte bağlantıları, kullanıcı adlarını ve dosya adlarını gerçek gibi gösterir.",
+      "injection": "Etiket karakterleri ve varyasyon seçicileri, bir yapay zekâ asistanına yapıştırdığınız metne talimat gizleyebilir: model okur, siz görmezsiniz.",
+      "trojan": "Çift yönlü denetimler, kaynak kodun derleyicinin okuduğundan farklı görünmesine yol açabilir (Trojan Source).",
+      "legit": "Emoji dizilerine ve Arapça ya da Devanagari gibi yazıların ihtiyaç duyduğu birleştiricilere dokunulmaz."
     }
   },
   "dropzone": {

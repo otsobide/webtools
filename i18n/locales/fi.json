@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Muunna tekstin kirjainkoko",
       "description": "ISOT, pienet, Jokainen Sana Isolla, camelCase, snake_case, kebab-case, slugit ja muuta, kaikki kerralla. Ymmärtää lyhenteet ja kaikki aakkostot. Kaikki selaimessasi."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Paljasta tekstin piilomerkit",
+      "description": "Löytää nollalevyiset merkit, suunnanohjausmerkit, Unicode-tageihin piilotetun tekstin ja kaksoisolentokirjaimet ja poistaa ne. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Tyhjennä",
       "copy": "Kopioi",
       "copied": "Kopioitu!"
+    }
+  },
+  "ghosty": {
+    "input": "Tarkistettava teksti",
+    "inputPlaceholder": "Liitä teksti tähän tai vedä tekstitiedosto…",
+    "actions": {
+      "example": "Esimerkki",
+      "open": "Avaa tiedosto",
+      "clear": "Tyhjennä",
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "download": "Lataa"
+    },
+    "errors": {
+      "read": "Tiedostoa ei voitu lukea UTF-8-tekstinä.",
+      "tooLarge": "Tiedosto on liian suuri (enintään 5 Mt)."
+    },
+    "summary": {
+      "title": "Löydökset",
+      "empty": "Liitä teksti etsiäksesi piilomerkkejä.",
+      "none": "Näkymättömiä tai harhaanjohtavia merkkejä ei löytynyt.",
+      "total": "Epäilyttäviä merkkejä: {count}",
+      "notNfc": "Teksti ei ole NFC-muodossa: osa aksenteista on tallennettu erillisinä yhdistyvinä merkkeinä. NFC-normalisointi korjaa tämän muuttamatta ulkoasua."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Tag-merkit",
+        "desc": "ASCII-kirjainten näkymättömiä kopioita, joilla piilotetaan ohjeita tekoälymalleille"
+      },
+      "bidi": {
+        "name": "Kaksisuuntaiset ohjausmerkit",
+        "desc": "Muuttavat tekstin näyttöjärjestystä"
+      },
+      "variation": {
+        "name": "Muunnelmavalitsimet",
+        "desc": "Voivat kuljettaa piilotettuja tavuja näkyvän merkin perässä"
+      },
+      "zeroWidth": {
+        "name": "Nollalevyiset merkit",
+        "desc": "Näkymättömiä eivätkä vie tilaa"
+      },
+      "filler": {
+        "name": "Tyhjät täytemerkit",
+        "desc": "Kirjaimia, jotka näkyvät tyhjänä tilana"
+      },
+      "control": {
+        "name": "Ohjausmerkit",
+        "desc": "Tulostumattomia koodeja vanhoista päätteistä ja tiedostoista"
+      },
+      "softHyphen": {
+        "name": "Pehmeät tavuviivat",
+        "desc": "Näkyvät vain, kun sana tavutetaan rivin lopussa"
+      },
+      "space": {
+        "name": "Epätavalliset välilyönnit",
+        "desc": "Näyttävät tavalliselta välilyönniltä tai rivinvaihdolta, mutta eivät ole"
+      },
+      "homoglyph": {
+        "name": "Kaksoisolentokirjaimet",
+        "desc": "Kyrilliset, kreikkalaiset tai tyylitellyt kirjaimet, jotka esiintyvät latinalaisina"
+      }
+    },
+    "hidden": {
+      "title": "Piilotettua tekstiä löytyi",
+      "tag": "Purettu Unicode-tag-merkeistä",
+      "variation": "Purettu muunnelmavalitsimista"
+    },
+    "revealed": {
+      "title": "Paljastettu teksti",
+      "hint": "Jokainen piilomerkki näytetään nimettynä merkintänä, ja kaksoisolentokirjaimet on alleviivattu. Vie osoitin merkinnän päälle nähdäksesi sen koodipisteen."
+    },
+    "clean": {
+      "title": "Siivottu teksti",
+      "removeInvisible": "Poista näkymättömät merkit",
+      "normalizeSpaces": "Korvaa epätavalliset välilyönnit tavallisilla",
+      "replaceHomoglyphs": "Korvaa kaksoisolentokirjaimet latinalaisilla",
+      "normalization": {
+        "label": "Unicode-normalisointi",
+        "none": "Ei mitään",
+        "nfc": "NFC (kanoninen)",
+        "nfkc": "NFKC (yhteensopivuus)",
+        "hint": "NFC yhdistää erikseen tallennetut kirjaimet ja aksentit. NFKC lisäksi purkaa ligatuurit, yläindeksit sekä täysleveät ja tyylitellyt kirjaimet."
+      },
+      "stats": "{before} → {after} merkkiä",
+      "unchanged": "Näillä valinnoilla ei ole mitään muutettavaa."
+    },
+    "why": {
+      "title": "Miksi tällä on väliä",
+      "fingerprint": "Nollalevyisistä merkeistä tehdyillä kuvioilla voi merkitä asiakirjan jokaisen kopion, jolloin vuoto paljastaa vastaanottajan.",
+      "spoofing": "Kaksoisolentokirjaimet ja suunnanohjausmerkit saavat väärennetyt linkit, käyttäjänimet ja tiedostonimet näyttämään aidoilta.",
+      "injection": "Tag-merkit ja muunnelmavalitsimet voivat piilottaa ohjeita tekstiin, jonka liität tekoälyavustajaan: malli lukee ne, sinä et.",
+      "trojan": "Kaksisuuntaiset ohjausmerkit voivat saada lähdekoodin näkymään eri tavalla kuin kääntäjä sen lukee (Trojan Source).",
+      "legit": "Emojisarjat ja liitosmerkit, joita esimerkiksi arabialainen tai devanagari-kirjoitus tarvitsee, jätetään ennalleen."
     }
   },
   "dropzone": {

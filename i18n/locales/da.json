@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Skift mellem store og små bogstaver",
       "description": "STORE, små, Hvert Ord Med Stort, camelCase, snake_case, kebab-case, slugs og mere, alt på én gang. Forstår forkortelser og ethvert alfabet. Alt i din browser."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Afslør skjulte tegn i tekst",
+      "description": "Finder tegn med nulbredde, retningskontroltegn, tekst skjult i Unicode-tags og forvekslelige bogstaver, og fjerner dem. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Ryd",
       "copy": "Kopiér",
       "copied": "Kopieret!"
+    }
+  },
+  "ghosty": {
+    "input": "Tekst, der skal undersøges",
+    "inputPlaceholder": "Indsæt tekst her, eller træk en tekstfil hertil…",
+    "actions": {
+      "example": "Eksempel",
+      "open": "Åbn fil",
+      "clear": "Ryd",
+      "copy": "Kopiér",
+      "copied": "Kopieret!",
+      "download": "Hent"
+    },
+    "errors": {
+      "read": "Filen kunne ikke læses som UTF-8-tekst.",
+      "tooLarge": "Filen er for stor (højst 5 MB)."
+    },
+    "summary": {
+      "title": "Fund",
+      "empty": "Indsæt en tekst for at lede efter skjulte tegn.",
+      "none": "Ingen usynlige eller vildledende tegn fundet.",
+      "total": "Mistænkelige tegn: {count}",
+      "notNfc": "Teksten er ikke i NFC-form: nogle accenter er gemt som separate kombinerende tegn. NFC-normalisering retter det uden at ændre udseendet."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Tag-tegn",
+        "desc": "Usynlige kopier af ASCII-bogstaver, der bruges til at skjule instruktioner til AI-modeller"
+      },
+      "bidi": {
+        "name": "Tovejs-kontroltegn",
+        "desc": "Ændrer den rækkefølge, teksten vises i"
+      },
+      "variation": {
+        "name": "Variantvælgere",
+        "desc": "Kan bære skjulte bytes efter et synligt tegn"
+      },
+      "zeroWidth": {
+        "name": "Tegn med nulbredde",
+        "desc": "Usynlige og uden bredde"
+      },
+      "filler": {
+        "name": "Tomme fyldtegn",
+        "desc": "Bogstaver, der vises som tomt mellemrum"
+      },
+      "control": {
+        "name": "Kontroltegn",
+        "desc": "Ikke-udskrivbare koder fra gamle terminaler og filer"
+      },
+      "softHyphen": {
+        "name": "Bløde bindestreger",
+        "desc": "Kun synlige, når et ord deles ved linjeskift"
+      },
+      "space": {
+        "name": "Usædvanlige mellemrum",
+        "desc": "Ligner et almindeligt mellemrum eller linjeskift, men er det ikke"
+      },
+      "homoglyph": {
+        "name": "Forvekslelige bogstaver",
+        "desc": "Kyrilliske, græske eller stiliserede bogstaver, der udgiver sig for at være latinske"
+      }
+    },
+    "hidden": {
+      "title": "Skjult tekst fundet",
+      "tag": "Afkodet fra Unicode-tag-tegn",
+      "variation": "Afkodet fra variantvælgere"
+    },
+    "revealed": {
+      "title": "Afsløret tekst",
+      "hint": "Hvert skjult tegn vises som en navngiven markering, og forvekslelige bogstaver er understreget. Hold musen over en markering for at se dens kodepunkt."
+    },
+    "clean": {
+      "title": "Renset tekst",
+      "removeInvisible": "Fjern usynlige tegn",
+      "normalizeSpaces": "Erstat usædvanlige mellemrum med almindelige",
+      "replaceHomoglyphs": "Erstat forvekslelige bogstaver med latinske",
+      "normalization": {
+        "label": "Unicode-normalisering",
+        "none": "Ingen",
+        "nfc": "NFC (kanonisk)",
+        "nfkc": "NFKC (kompatibilitet)",
+        "hint": "NFC samler bogstaver og accenter, der er gemt hver for sig. NFKC udjævner desuden ligaturer, hævet skrift og bogstaver i fuld bredde eller stiliseret form."
+      },
+      "stats": "{before} → {after} tegn",
+      "unchanged": "Intet at ændre med disse indstillinger."
+    },
+    "why": {
+      "title": "Derfor er det vigtigt",
+      "fingerprint": "Mønstre af nulbredde-tegn kan mærke hver kopi af et dokument, så et læk peger tilbage på den, der modtog den.",
+      "spoofing": "Forvekslelige bogstaver og retningskontroltegn får falske links, brugernavne og filnavne til at se ægte ud.",
+      "injection": "Tag-tegn og variantvælgere kan skjule instruktioner i tekst, du indsætter i en AI-assistent: modellen læser dem, du gør ikke.",
+      "trojan": "Tovejs-kontroltegn kan få kildekode til at blive vist anderledes, end compileren læser den (Trojan Source).",
+      "legit": "Emoji-sekvenser og de bindetegn, som skriftsystemer som arabisk eller devanagari har brug for, bliver ikke rørt."
     }
   },
   "dropzone": {

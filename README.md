@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**41 tools** across **7 categories**, available in **25 languages**.
+**42 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -38,6 +38,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Documents | `/stapler` | Stapler | Merge several PDFs into one |
 | Documents | `/wordy` | Wordy | Word/character counter + reading time |
 | Privacy | `/createpass` | Createpass | Generate strong passwords |
+| Privacy | `/ghosty` | Ghosty | Reveal and remove invisible characters and lookalike letters |
 | Privacy | `/hashy` | Hashy | Hashes (SHA-1/256/384/512) + integrity check |
 | Privacy | `/inky` | Inky | Redact sensitive areas, add a text watermark and custom metadata to images and PDFs |
 | Privacy | `/metaimg` | Metaimg | Read, edit or strip EXIF metadata |
@@ -53,6 +54,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Development | `/cronpad` | Cronpad | Explain cron expressions + preview next runs |
 | Development | `/csvjson` | CsvJson | Convert between CSV and JSON |
 | Development | `/diffy` | Diffy | Diff two texts (line / word / char) |
+| Development | `/ghosty` | Ghosty | Reveal and remove invisible characters and lookalike letters |
 | Development | `/idkun` | Idkun | UUID v4/v7/NIL, ULID, NanoID |
 | Development | `/jsonpad` | Jsonpad | Format and validate JSON |
 | Development | `/jwtdecoder` | JwtDecoder | Decode JSON Web Tokens |

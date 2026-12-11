@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Ubah huruf besar dan kecil pada teks",
       "description": "HURUF BESAR, huruf kecil, Gaya Judul, camelCase, snake_case, kebab-case, slug, dan lainnya sekaligus. Memahami singkatan dan alfabet apa pun. Semua di peramban Anda."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Ungkap karakter tersembunyi dalam teks",
+      "description": "Menemukan karakter lebar nol, kontrol arah, teks yang disembunyikan dalam tag Unicode, dan huruf kembar, lalu membersihkannya. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Bersihkan",
       "copy": "Salin",
       "copied": "Tersalin!"
+    }
+  },
+  "ghosty": {
+    "input": "Teks yang diperiksa",
+    "inputPlaceholder": "Tempel teks di sini atau seret file teks…",
+    "actions": {
+      "example": "Contoh",
+      "open": "Buka file",
+      "clear": "Bersihkan",
+      "copy": "Salin",
+      "copied": "Tersalin!",
+      "download": "Unduh"
+    },
+    "errors": {
+      "read": "File tidak dapat dibaca sebagai teks UTF-8.",
+      "tooLarge": "File terlalu besar (maksimum 5 MB)."
+    },
+    "summary": {
+      "title": "Temuan",
+      "empty": "Tempel teks untuk mencari karakter tersembunyi.",
+      "none": "Tidak ditemukan karakter tak terlihat atau menipu.",
+      "total": "Karakter mencurigakan: {count}",
+      "notNfc": "Teks tidak dalam bentuk NFC: beberapa aksen disimpan sebagai tanda gabung terpisah. Normalisasi NFC memperbaikinya tanpa mengubah tampilannya."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Karakter tag",
+        "desc": "Salinan tak terlihat dari huruf ASCII, dipakai untuk menyembunyikan instruksi bagi model AI"
+      },
+      "bidi": {
+        "name": "Kontrol dua arah",
+        "desc": "Mengubah urutan tampilan teks"
+      },
+      "variation": {
+        "name": "Pemilih variasi",
+        "desc": "Dapat membawa byte tersembunyi setelah karakter yang terlihat"
+      },
+      "zeroWidth": {
+        "name": "Karakter lebar nol",
+        "desc": "Tak terlihat dan tidak memakan tempat"
+      },
+      "filler": {
+        "name": "Pengisi kosong",
+        "desc": "Huruf yang tampil sebagai ruang kosong"
+      },
+      "control": {
+        "name": "Karakter kontrol",
+        "desc": "Kode tak tercetak dari terminal dan file lama"
+      },
+      "softHyphen": {
+        "name": "Tanda hubung lunak",
+        "desc": "Hanya terlihat saat kata dipenggal di akhir baris"
+      },
+      "space": {
+        "name": "Spasi tak lazim",
+        "desc": "Tampak seperti spasi atau ganti baris biasa, padahal bukan"
+      },
+      "homoglyph": {
+        "name": "Huruf kembar",
+        "desc": "Huruf Kiril, Yunani, atau bergaya yang menyamar sebagai huruf Latin"
+      }
+    },
+    "hidden": {
+      "title": "Teks tersembunyi ditemukan",
+      "tag": "Didekode dari karakter tag Unicode",
+      "variation": "Didekode dari pemilih variasi"
+    },
+    "revealed": {
+      "title": "Teks yang terungkap",
+      "hint": "Setiap karakter tersembunyi ditampilkan sebagai penanda bernama dan huruf kembar diberi garis bawah. Arahkan kursor ke penanda untuk melihat titik kodenya."
+    },
+    "clean": {
+      "title": "Teks bersih",
+      "removeInvisible": "Hapus karakter tak terlihat",
+      "normalizeSpaces": "Ganti spasi tak lazim dengan spasi biasa",
+      "replaceHomoglyphs": "Ganti huruf kembar dengan huruf Latin",
+      "normalization": {
+        "label": "Normalisasi Unicode",
+        "none": "Tidak ada",
+        "nfc": "NFC (kanonis)",
+        "nfkc": "NFKC (kompatibilitas)",
+        "hint": "NFC menggabungkan huruf dan aksen yang disimpan terpisah. NFKC juga meratakan ligatur, superskrip, serta huruf lebar penuh atau bergaya."
+      },
+      "stats": "{before} → {after} karakter",
+      "unchanged": "Tidak ada yang perlu diubah dengan opsi ini."
+    },
+    "why": {
+      "title": "Mengapa ini penting",
+      "fingerprint": "Pola karakter lebar nol dapat menandai setiap salinan dokumen, sehingga kebocoran menunjuk ke penerimanya.",
+      "spoofing": "Huruf kembar dan kontrol arah membuat tautan, nama pengguna, dan nama file palsu tampak asli.",
+      "injection": "Karakter tag dan pemilih variasi dapat menyembunyikan instruksi dalam teks yang Anda tempel ke asisten AI: model membacanya, Anda tidak.",
+      "trojan": "Kontrol dua arah dapat membuat kode sumber tampil berbeda dari cara kompiler membacanya (Trojan Source).",
+      "legit": "Urutan emoji dan penyambung yang dibutuhkan aksara seperti Arab atau Dewanagari dibiarkan apa adanya."
     }
   },
   "dropzone": {

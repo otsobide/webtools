@@ -215,6 +215,11 @@
       "name": "Casey",
       "tagline": "Converta texto entre maiúsculas e minúsculas",
       "description": "MAIÚSCULAS, minúsculas, Iniciais Maiúsculas, camelCase, snake_case, kebab-case, slugs e mais, tudo de uma vez. Entende siglas e qualquer alfabeto. Tudo no seu navegador."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Revele caracteres ocultos em um texto",
+      "description": "Encontre caracteres de largura zero, controles de direção, texto oculto em tags Unicode e letras sósias, e remova-os. Tudo no seu navegador."
     }
   },
   "gradienty": {
@@ -1502,6 +1507,99 @@
       "clear": "Limpar",
       "copy": "Copiar",
       "copied": "Copiado!"
+    }
+  },
+  "ghosty": {
+    "input": "Texto a inspecionar",
+    "inputPlaceholder": "Cole o texto aqui ou arraste um arquivo de texto…",
+    "actions": {
+      "example": "Exemplo",
+      "open": "Abrir arquivo",
+      "clear": "Limpar",
+      "copy": "Copiar",
+      "copied": "Copiado!",
+      "download": "Baixar"
+    },
+    "errors": {
+      "read": "Não foi possível ler o arquivo como texto UTF-8.",
+      "tooLarge": "O arquivo é grande demais (máximo de 5 MB)."
+    },
+    "summary": {
+      "title": "Resultados",
+      "empty": "Cole um texto para procurar caracteres ocultos.",
+      "none": "Nenhum caractere invisível ou enganoso encontrado.",
+      "total": "Caracteres suspeitos: {count}",
+      "notNfc": "O texto não está na forma NFC: alguns acentos estão armazenados como marcas combinantes separadas. A normalização NFC corrige isso sem mudar a aparência."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Caracteres de tag",
+        "desc": "Cópias invisíveis de letras ASCII, usadas para esconder instruções para modelos de IA"
+      },
+      "bidi": {
+        "name": "Controles bidirecionais",
+        "desc": "Mudam a ordem em que o texto é exibido"
+      },
+      "variation": {
+        "name": "Seletores de variação",
+        "desc": "Podem carregar bytes ocultos após um caractere visível"
+      },
+      "zeroWidth": {
+        "name": "Caracteres de largura zero",
+        "desc": "Invisíveis e sem largura"
+      },
+      "filler": {
+        "name": "Preenchimentos vazios",
+        "desc": "Letras que aparecem como espaço vazio"
+      },
+      "control": {
+        "name": "Caracteres de controle",
+        "desc": "Códigos não imprimíveis de terminais e arquivos antigos"
+      },
+      "softHyphen": {
+        "name": "Hifens suaves",
+        "desc": "Só aparecem quando uma palavra é quebrada no fim da linha"
+      },
+      "space": {
+        "name": "Espaços incomuns",
+        "desc": "Parecem um espaço ou uma quebra de linha comum, mas não são"
+      },
+      "homoglyph": {
+        "name": "Letras sósias",
+        "desc": "Letras cirílicas, gregas ou estilizadas que se passam por latinas"
+      }
+    },
+    "hidden": {
+      "title": "Texto oculto encontrado",
+      "tag": "Decodificado de caracteres de tag Unicode",
+      "variation": "Decodificado de seletores de variação"
+    },
+    "revealed": {
+      "title": "Texto revelado",
+      "hint": "Cada caractere oculto aparece como uma marca com nome e as letras sósias ficam sublinhadas. Passe o mouse sobre uma marca para ver seu ponto de código."
+    },
+    "clean": {
+      "title": "Texto limpo",
+      "removeInvisible": "Remover caracteres invisíveis",
+      "normalizeSpaces": "Trocar espaços incomuns por espaços normais",
+      "replaceHomoglyphs": "Trocar letras sósias por latinas",
+      "normalization": {
+        "label": "Normalização Unicode",
+        "none": "Nenhuma",
+        "nfc": "NFC (canônica)",
+        "nfkc": "NFKC (compatibilidade)",
+        "hint": "NFC junta letras e acentos armazenados separadamente. NFKC também achata ligaduras, sobrescritos e letras de largura total ou estilizadas."
+      },
+      "stats": "{before} → {after} caracteres",
+      "unchanged": "Nada a mudar com estas opções."
+    },
+    "why": {
+      "title": "Por que isso importa",
+      "fingerprint": "Padrões de largura zero podem marcar cada cópia de um documento, de modo que um vazamento aponta para quem a recebeu.",
+      "spoofing": "Letras sósias e controles de direção fazem links, nomes de usuário e nomes de arquivo falsos parecerem legítimos.",
+      "injection": "Caracteres de tag e seletores de variação podem esconder instruções em um texto colado em um assistente de IA: o modelo as lê, você não.",
+      "trojan": "Controles bidirecionais podem fazer o código-fonte aparecer diferente de como o compilador o lê (Trojan Source).",
+      "legit": "Sequências de emoji e os conectores de que escritas como o árabe ou o devanágari precisam são preservados."
     }
   },
   "dropzone": {

@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Zmień wielkość liter w tekście",
       "description": "WIELKIE, małe, Jak W Tytule, camelCase, snake_case, kebab-case, slugi i więcej, wszystko naraz. Rozumie skrótowce i każdy alfabet. Wszystko w Twojej przeglądarce."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Odkryj ukryte znaki w tekście",
+      "description": "Wykrywa znaki o zerowej szerokości, znaki sterujące kierunkiem, tekst ukryty w znacznikach Unicode i litery sobowtóry, a potem je usuwa. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Wyczyść",
       "copy": "Kopiuj",
       "copied": "Skopiowano!"
+    }
+  },
+  "ghosty": {
+    "input": "Tekst do sprawdzenia",
+    "inputPlaceholder": "Wklej tu tekst lub przeciągnij plik tekstowy…",
+    "actions": {
+      "example": "Przykład",
+      "open": "Otwórz plik",
+      "clear": "Wyczyść",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!",
+      "download": "Pobierz"
+    },
+    "errors": {
+      "read": "Nie udało się odczytać pliku jako tekstu UTF-8.",
+      "tooLarge": "Plik jest za duży (maksymalnie 5 MB)."
+    },
+    "summary": {
+      "title": "Wyniki",
+      "empty": "Wklej tekst, aby poszukać ukrytych znaków.",
+      "none": "Nie znaleziono niewidocznych ani zwodniczych znaków.",
+      "total": "Podejrzane znaki: {count}",
+      "notNfc": "Tekst nie jest w postaci NFC: niektóre akcenty są zapisane jako osobne znaki łączące. Normalizacja NFC naprawia to bez zmiany wyglądu."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Znaki znaczników",
+        "desc": "Niewidoczne kopie liter ASCII, używane do ukrywania poleceń dla modeli AI"
+      },
+      "bidi": {
+        "name": "Znaki sterujące kierunkiem",
+        "desc": "Zmieniają kolejność wyświetlania tekstu"
+      },
+      "variation": {
+        "name": "Selektory wariantów",
+        "desc": "Mogą przenosić ukryte bajty po widocznym znaku"
+      },
+      "zeroWidth": {
+        "name": "Znaki o zerowej szerokości",
+        "desc": "Niewidoczne i bez szerokości"
+      },
+      "filler": {
+        "name": "Puste wypełniacze",
+        "desc": "Litery wyświetlane jako puste miejsce"
+      },
+      "control": {
+        "name": "Znaki sterujące",
+        "desc": "Niedrukowalne kody ze starych terminali i plików"
+      },
+      "softHyphen": {
+        "name": "Miękkie łączniki",
+        "desc": "Widoczne tylko, gdy słowo jest dzielone na końcu wiersza"
+      },
+      "space": {
+        "name": "Nietypowe spacje",
+        "desc": "Wyglądają jak zwykła spacja lub koniec wiersza, ale nimi nie są"
+      },
+      "homoglyph": {
+        "name": "Litery sobowtóry",
+        "desc": "Litery cyrylickie, greckie lub stylizowane udające łacińskie"
+      }
+    },
+    "hidden": {
+      "title": "Znaleziono ukryty tekst",
+      "tag": "Odkodowano ze znaków znaczników Unicode",
+      "variation": "Odkodowano z selektorów wariantów"
+    },
+    "revealed": {
+      "title": "Odkryty tekst",
+      "hint": "Każdy ukryty znak jest pokazany jako opisany znacznik, a litery sobowtóry są podkreślone. Najedź na znacznik, aby zobaczyć jego punkt kodowy."
+    },
+    "clean": {
+      "title": "Oczyszczony tekst",
+      "removeInvisible": "Usuń niewidoczne znaki",
+      "normalizeSpaces": "Zamień nietypowe spacje na zwykłe",
+      "replaceHomoglyphs": "Zamień litery sobowtóry na łacińskie",
+      "normalization": {
+        "label": "Normalizacja Unicode",
+        "none": "Brak",
+        "nfc": "NFC (kanoniczna)",
+        "nfkc": "NFKC (zgodności)",
+        "hint": "NFC łączy litery i akcenty zapisane osobno. NFKC dodatkowo spłaszcza ligatury, indeksy górne oraz litery pełnej szerokości i stylizowane."
+      },
+      "stats": "{before} → {after} znaków",
+      "unchanged": "Przy tych opcjach nie ma nic do zmiany."
+    },
+    "why": {
+      "title": "Dlaczego to ważne",
+      "fingerprint": "Wzory ze znaków o zerowej szerokości mogą oznaczyć każdą kopię dokumentu, więc wyciek wskaże osobę, która ją otrzymała.",
+      "spoofing": "Litery sobowtóry i znaki sterujące kierunkiem sprawiają, że fałszywe linki, nazwy użytkowników i nazwy plików wyglądają na prawdziwe.",
+      "injection": "Znaki znaczników i selektory wariantów mogą ukryć polecenia w tekście wklejanym do asystenta AI: model je czyta, Ty nie.",
+      "trojan": "Znaki sterujące kierunkiem mogą sprawić, że kod źródłowy wyświetla się inaczej, niż czyta go kompilator (Trojan Source).",
+      "legit": "Sekwencje emoji i łączniki potrzebne pismom takim jak arabskie czy dewanagari pozostają nietknięte."
     }
   },
   "dropzone": {

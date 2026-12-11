@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Změňte velikost písmen v textu",
       "description": "VELKÁ, malá, Velká Na Začátku Slov, camelCase, snake_case, kebab-case, slugy a další, vše najednou. Rozumí zkratkám a jakékoli abecedě. Vše ve vašem prohlížeči."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Odhalte skryté znaky v textu",
+      "description": "Najde znaky nulové šířky, řídicí znaky směru, text skrytý ve značkách Unicode a podobně vypadající písmena a odstraní je. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Vymazat",
       "copy": "Kopírovat",
       "copied": "Zkopírováno!"
+    }
+  },
+  "ghosty": {
+    "input": "Text ke kontrole",
+    "inputPlaceholder": "Vložte sem text nebo přetáhněte textový soubor…",
+    "actions": {
+      "example": "Příklad",
+      "open": "Otevřít soubor",
+      "clear": "Vymazat",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!",
+      "download": "Stáhnout"
+    },
+    "errors": {
+      "read": "Soubor nelze přečíst jako text v UTF-8.",
+      "tooLarge": "Soubor je příliš velký (maximálně 5 MB)."
+    },
+    "summary": {
+      "title": "Nálezy",
+      "empty": "Vložte text a vyhledejte skryté znaky.",
+      "none": "Nebyly nalezeny žádné neviditelné ani klamavé znaky.",
+      "total": "Podezřelé znaky: {count}",
+      "notNfc": "Text není ve tvaru NFC: některá diakritická znaménka jsou uložena jako samostatné kombinující znaky. Normalizace NFC to opraví beze změny vzhledu."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Znaky značek",
+        "desc": "Neviditelné kopie písmen ASCII, používané ke skrytí pokynů pro modely AI"
+      },
+      "bidi": {
+        "name": "Obousměrné řídicí znaky",
+        "desc": "Mění pořadí, v jakém se text zobrazuje"
+      },
+      "variation": {
+        "name": "Selektory variant",
+        "desc": "Mohou za viditelným znakem nést skryté bajty"
+      },
+      "zeroWidth": {
+        "name": "Znaky nulové šířky",
+        "desc": "Neviditelné a bez šířky"
+      },
+      "filler": {
+        "name": "Prázdné výplně",
+        "desc": "Písmena, která se zobrazují jako prázdné místo"
+      },
+      "control": {
+        "name": "Řídicí znaky",
+        "desc": "Netisknutelné kódy ze starých terminálů a souborů"
+      },
+      "softHyphen": {
+        "name": "Měkké spojovníky",
+        "desc": "Viditelné jen při rozdělení slova na konci řádku"
+      },
+      "space": {
+        "name": "Neobvyklé mezery",
+        "desc": "Vypadají jako běžná mezera nebo konec řádku, ale nejsou"
+      },
+      "homoglyph": {
+        "name": "Dvojnická písmena",
+        "desc": "Cyrilská, řecká nebo stylizovaná písmena vydávající se za latinská"
+      }
+    },
+    "hidden": {
+      "title": "Nalezen skrytý text",
+      "tag": "Dekódováno ze znaků značek Unicode",
+      "variation": "Dekódováno ze selektorů variant"
+    },
+    "revealed": {
+      "title": "Odhalený text",
+      "hint": "Každý skrytý znak je zobrazen jako pojmenovaná značka a dvojnická písmena jsou podtržena. Najetím na značku zobrazíte její kódový bod."
+    },
+    "clean": {
+      "title": "Vyčištěný text",
+      "removeInvisible": "Odstranit neviditelné znaky",
+      "normalizeSpaces": "Nahradit neobvyklé mezery běžnými",
+      "replaceHomoglyphs": "Nahradit dvojnická písmena latinskými",
+      "normalization": {
+        "label": "Normalizace Unicode",
+        "none": "Žádná",
+        "nfc": "NFC (kanonická)",
+        "nfkc": "NFKC (kompatibilní)",
+        "hint": "NFC spojí písmena a diakritiku uložené zvlášť. NFKC navíc zploští ligatury, horní indexy a písmena plné šířky či stylizovaná."
+      },
+      "stats": "{before} → {after} znaků",
+      "unchanged": "S těmito možnostmi není co měnit."
+    },
+    "why": {
+      "title": "Proč na tom záleží",
+      "fingerprint": "Vzory ze znaků nulové šířky mohou označit každou kopii dokumentu, takže únik ukáže na toho, kdo ji dostal.",
+      "spoofing": "Dvojnická písmena a řídicí znaky směru dodají falešným odkazům, uživatelským jménům a názvům souborů pravý vzhled.",
+      "injection": "Znaky značek a selektory variant mohou skrýt pokyny v textu, který vložíte do asistenta AI: model je přečte, vy ne.",
+      "trojan": "Obousměrné řídicí znaky mohou zobrazit zdrojový kód jinak, než jak ho čte kompilátor (Trojan Source).",
+      "legit": "Sekvence emoji a spojovače, které potřebují písma jako arabské nebo dévanágarí, zůstávají nedotčeny."
     }
   },
   "dropzone": {

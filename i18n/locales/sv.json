@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Växla mellan versaler och gemener",
       "description": "VERSALER, gemener, Varje Ord Med Versal, camelCase, snake_case, kebab-case, slugs och mer, allt på en gång. Förstår förkortningar och alla alfabet. Allt i din webbläsare."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Avslöja dolda tecken i text",
+      "description": "Hittar tecken med nollbredd, riktningstecken, text gömd i Unicode-taggar och förväxlingsbara bokstäver, och tar bort dem. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Rensa",
       "copy": "Kopiera",
       "copied": "Kopierat!"
+    }
+  },
+  "ghosty": {
+    "input": "Text att granska",
+    "inputPlaceholder": "Klistra in text här eller dra hit en textfil…",
+    "actions": {
+      "example": "Exempel",
+      "open": "Öppna fil",
+      "clear": "Rensa",
+      "copy": "Kopiera",
+      "copied": "Kopierat!",
+      "download": "Ladda ner"
+    },
+    "errors": {
+      "read": "Filen kunde inte läsas som UTF-8-text.",
+      "tooLarge": "Filen är för stor (högst 5 MB)."
+    },
+    "summary": {
+      "title": "Fynd",
+      "empty": "Klistra in en text för att leta efter dolda tecken.",
+      "none": "Inga osynliga eller vilseledande tecken hittades.",
+      "total": "Misstänkta tecken: {count}",
+      "notNfc": "Texten är inte i NFC-form: vissa accenter är lagrade som separata kombinerande tecken. NFC-normalisering rättar det utan att ändra utseendet."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Taggtecken",
+        "desc": "Osynliga kopior av ASCII-bokstäver som används för att gömma instruktioner till AI-modeller"
+      },
+      "bidi": {
+        "name": "Dubbelriktade styrtecken",
+        "desc": "Ändrar ordningen som texten visas i"
+      },
+      "variation": {
+        "name": "Variantväljare",
+        "desc": "Kan bära dolda byte efter ett synligt tecken"
+      },
+      "zeroWidth": {
+        "name": "Tecken med nollbredd",
+        "desc": "Osynliga och utan bredd"
+      },
+      "filler": {
+        "name": "Tomma utfyllnadstecken",
+        "desc": "Bokstäver som visas som tomt utrymme"
+      },
+      "control": {
+        "name": "Styrtecken",
+        "desc": "Icke utskrivbara koder från gamla terminaler och filer"
+      },
+      "softHyphen": {
+        "name": "Mjuka bindestreck",
+        "desc": "Syns bara när ett ord avstavas i slutet av en rad"
+      },
+      "space": {
+        "name": "Ovanliga mellanslag",
+        "desc": "Ser ut som ett vanligt mellanslag eller en radbrytning men är det inte"
+      },
+      "homoglyph": {
+        "name": "Förväxlingsbara bokstäver",
+        "desc": "Kyrilliska, grekiska eller stiliserade bokstäver som utger sig för att vara latinska"
+      }
+    },
+    "hidden": {
+      "title": "Dold text hittad",
+      "tag": "Avkodad från Unicode-taggtecken",
+      "variation": "Avkodad från variantväljare"
+    },
+    "revealed": {
+      "title": "Avslöjad text",
+      "hint": "Varje dolt tecken visas som en namngiven markering och förväxlingsbara bokstäver är understrukna. Håll pekaren över en markering för att se dess kodpunkt."
+    },
+    "clean": {
+      "title": "Rensad text",
+      "removeInvisible": "Ta bort osynliga tecken",
+      "normalizeSpaces": "Ersätt ovanliga mellanslag med vanliga",
+      "replaceHomoglyphs": "Ersätt förväxlingsbara bokstäver med latinska",
+      "normalization": {
+        "label": "Unicode-normalisering",
+        "none": "Ingen",
+        "nfc": "NFC (kanonisk)",
+        "nfkc": "NFKC (kompatibilitet)",
+        "hint": "NFC slår ihop bokstäver och accenter som lagrats var för sig. NFKC plattar dessutom till ligaturer, upphöjda tecken och bokstäver i full bredd eller stiliserad form."
+      },
+      "stats": "{before} → {after} tecken",
+      "unchanged": "Inget att ändra med de här alternativen."
+    },
+    "why": {
+      "title": "Varför det spelar roll",
+      "fingerprint": "Mönster av nollbreddstecken kan märka varje kopia av ett dokument, så att en läcka pekar tillbaka på den som fick den.",
+      "spoofing": "Förväxlingsbara bokstäver och riktningstecken får falska länkar, användarnamn och filnamn att se äkta ut.",
+      "injection": "Taggtecken och variantväljare kan gömma instruktioner i text som du klistrar in i en AI-assistent: modellen läser dem, du gör det inte.",
+      "trojan": "Dubbelriktade styrtecken kan få källkod att visas annorlunda än kompilatorn läser den (Trojan Source).",
+      "legit": "Emojisekvenser och de sammanfogningstecken som skriftsystem som arabiska eller devanagari behöver lämnas orörda."
     }
   },
   "dropzone": {

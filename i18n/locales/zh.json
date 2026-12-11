@@ -215,6 +215,11 @@
       "name": "Casey",
       "tagline": "转换文本的大小写",
       "description": "全部大写、全部小写、标题格式、camelCase、snake_case、kebab-case、slug 等一次全部显示。能识别缩写，支持任何文字。所有处理都在您的浏览器中完成。"
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "揭示文本中的隐藏字符",
+      "description": "查找零宽字符、方向控制字符、隐藏在 Unicode 标签中的文本以及冒充的形似字母，并将其清除。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1502,6 +1507,99 @@
       "clear": "清除",
       "copy": "复制",
       "copied": "已复制！"
+    }
+  },
+  "ghosty": {
+    "input": "要检查的文本",
+    "inputPlaceholder": "在此粘贴文本，或拖入文本文件…",
+    "actions": {
+      "example": "示例",
+      "open": "打开文件",
+      "clear": "清除",
+      "copy": "复制",
+      "copied": "已复制！",
+      "download": "下载"
+    },
+    "errors": {
+      "read": "无法将文件读取为 UTF-8 文本。",
+      "tooLarge": "文件过大（最大 5 MB）。"
+    },
+    "summary": {
+      "title": "检查结果",
+      "empty": "粘贴文本以查找隐藏字符。",
+      "none": "未发现不可见或具有欺骗性的字符。",
+      "total": "可疑字符：{count}",
+      "notNfc": "该文本不是 NFC 形式：部分重音以单独的组合符号存储。NFC 规范化可以在不改变外观的情况下修复此问题。"
+    },
+    "kinds": {
+      "tag": {
+        "name": "标签字符",
+        "desc": "ASCII 字母的不可见副本，用于向 AI 模型隐藏指令"
+      },
+      "bidi": {
+        "name": "双向控制字符",
+        "desc": "改变文本的显示顺序"
+      },
+      "variation": {
+        "name": "变体选择符",
+        "desc": "可在可见字符后携带隐藏字节"
+      },
+      "zeroWidth": {
+        "name": "零宽字符",
+        "desc": "不可见且不占宽度"
+      },
+      "filler": {
+        "name": "空白填充字符",
+        "desc": "显示为空白的字母"
+      },
+      "control": {
+        "name": "控制字符",
+        "desc": "来自旧终端和文件的不可打印代码"
+      },
+      "softHyphen": {
+        "name": "软连字符",
+        "desc": "仅在单词于行尾断开时显示"
+      },
+      "space": {
+        "name": "异常空格",
+        "desc": "看起来像普通空格或换行，实际却不是"
+      },
+      "homoglyph": {
+        "name": "形似字母",
+        "desc": "冒充拉丁字母的西里尔字母、希腊字母或花式字母"
+      }
+    },
+    "hidden": {
+      "title": "发现隐藏文本",
+      "tag": "从 Unicode 标签字符解码",
+      "variation": "从变体选择符解码"
+    },
+    "revealed": {
+      "title": "显形后的文本",
+      "hint": "每个隐藏字符都显示为带名称的标记，形似字母带有下划线。将鼠标悬停在标记上可查看其码位。"
+    },
+    "clean": {
+      "title": "清理后的文本",
+      "removeInvisible": "删除不可见字符",
+      "normalizeSpaces": "将异常空格替换为普通空格",
+      "replaceHomoglyphs": "将形似字母替换为拉丁字母",
+      "normalization": {
+        "label": "Unicode 规范化",
+        "none": "无",
+        "nfc": "NFC（标准等价）",
+        "nfkc": "NFKC（兼容等价）",
+        "hint": "NFC 会合并分开存储的字母和重音。NFKC 还会展开连字、上标以及全角或花式字母。"
+      },
+      "stats": "{before} → {after} 个字符",
+      "unchanged": "使用这些选项无需更改。"
+    },
+    "why": {
+      "title": "为什么重要",
+      "fingerprint": "零宽字符组成的图案可以给文档的每个副本做标记，一旦泄露就能追溯到接收者。",
+      "spoofing": "形似字母和方向控制字符能让伪造的链接、用户名和文件名看起来像真的。",
+      "injection": "标签字符和变体选择符可以在您粘贴给 AI 助手的文本中隐藏指令：模型能读到，您却看不到。",
+      "trojan": "双向控制字符可以让源代码的显示顺序与编译器读取的顺序不同（Trojan Source）。",
+      "legit": "表情符号序列以及阿拉伯文、天城文等文字所需的连接符会保持不变。"
     }
   },
   "dropzone": {

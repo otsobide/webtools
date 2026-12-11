@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Kis- és nagybetűk átalakítása",
       "description": "NAGYBETŰS, kisbetűs, Minden Szó Nagybetűs, camelCase, snake_case, kebab-case, slugok és még több, egyszerre. Felismeri a rövidítéseket és bármilyen ábécét. Mindez az Ön böngészőjében."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Rejtett karakterek feltárása a szövegben",
+      "description": "Megtalálja a nulla szélességű karaktereket, az irányvezérlőket, a Unicode-címkékbe rejtett szöveget és a hasonmás betűket, majd eltávolítja őket. Mindez az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Törlés",
       "copy": "Másolás",
       "copied": "Másolva!"
+    }
+  },
+  "ghosty": {
+    "input": "Vizsgálandó szöveg",
+    "inputPlaceholder": "Illessze be ide a szöveget, vagy húzzon ide egy szövegfájlt…",
+    "actions": {
+      "example": "Példa",
+      "open": "Fájl megnyitása",
+      "clear": "Törlés",
+      "copy": "Másolás",
+      "copied": "Másolva!",
+      "download": "Letöltés"
+    },
+    "errors": {
+      "read": "A fájl nem olvasható UTF-8 szövegként.",
+      "tooLarge": "A fájl túl nagy (legfeljebb 5 MB)."
+    },
+    "summary": {
+      "title": "Találatok",
+      "empty": "Illesszen be egy szöveget a rejtett karakterek kereséséhez.",
+      "none": "Nem található láthatatlan vagy megtévesztő karakter.",
+      "total": "Gyanús karakterek: {count}",
+      "notNfc": "A szöveg nem NFC formájú: néhány ékezet külön kombináló jelként van tárolva. Az NFC normalizálás ezt a megjelenés megváltoztatása nélkül javítja."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Címkekarakterek",
+        "desc": "ASCII betűk láthatatlan másolatai, amelyekkel MI-modelleknek szóló utasításokat rejtenek el"
+      },
+      "bidi": {
+        "name": "Kétirányú vezérlőkarakterek",
+        "desc": "Megváltoztatják a szöveg megjelenítési sorrendjét"
+      },
+      "variation": {
+        "name": "Változatválasztók",
+        "desc": "Rejtett bájtokat hordozhatnak egy látható karakter után"
+      },
+      "zeroWidth": {
+        "name": "Nulla szélességű karakterek",
+        "desc": "Láthatatlanok és nem foglalnak helyet"
+      },
+      "filler": {
+        "name": "Üres kitöltők",
+        "desc": "Üres helyként megjelenő betűk"
+      },
+      "control": {
+        "name": "Vezérlőkarakterek",
+        "desc": "Régi terminálokból és fájlokból származó, nem nyomtatható kódok"
+      },
+      "softHyphen": {
+        "name": "Feltételes kötőjelek",
+        "desc": "Csak akkor láthatók, ha a szó a sor végén elválik"
+      },
+      "space": {
+        "name": "Szokatlan szóközök",
+        "desc": "Szokásos szóköznek vagy sortörésnek tűnnek, de nem azok"
+      },
+      "homoglyph": {
+        "name": "Hasonmás betűk",
+        "desc": "Latinnak álcázott cirill, görög vagy díszített betűk"
+      }
+    },
+    "hidden": {
+      "title": "Rejtett szöveg található",
+      "tag": "Unicode-címkekarakterekből dekódolva",
+      "variation": "Változatválasztókból dekódolva"
+    },
+    "revealed": {
+      "title": "Feltárt szöveg",
+      "hint": "Minden rejtett karakter névvel ellátott jelölésként jelenik meg, a hasonmás betűk alá vannak húzva. Vigye az egeret egy jelölés fölé a kódpont megtekintéséhez."
+    },
+    "clean": {
+      "title": "Megtisztított szöveg",
+      "removeInvisible": "Láthatatlan karakterek eltávolítása",
+      "normalizeSpaces": "Szokatlan szóközök cseréje normálra",
+      "replaceHomoglyphs": "Hasonmás betűk cseréje latin betűkre",
+      "normalization": {
+        "label": "Unicode-normalizálás",
+        "none": "Nincs",
+        "nfc": "NFC (kanonikus)",
+        "nfkc": "NFKC (kompatibilitási)",
+        "hint": "Az NFC egyesíti a külön tárolt betűket és ékezeteket. Az NFKC ezenfelül kibontja a ligatúrákat, a felső indexeket, valamint a teljes szélességű és díszített betűket."
+      },
+      "stats": "{before} → {after} karakter",
+      "unchanged": "Ezekkel a beállításokkal nincs mit módosítani."
+    },
+    "why": {
+      "title": "Miért fontos",
+      "fingerprint": "Nulla szélességű mintákkal egy dokumentum minden példánya megjelölhető, így egy kiszivárgás visszavezet a címzetthez.",
+      "spoofing": "A hasonmás betűk és az irányvezérlők hitelesnek mutatják a hamis linkeket, felhasználóneveket és fájlneveket.",
+      "injection": "A címkekarakterek és a változatválasztók utasításokat rejthetnek egy MI-asszisztensbe beillesztett szövegben: a modell elolvassa őket, Ön nem látja.",
+      "trojan": "A kétirányú vezérlőkarakterek miatt a forráskód másképp jelenhet meg, mint ahogy a fordító olvassa (Trojan Source).",
+      "legit": "Az emojisorozatokat és az olyan írásrendszerek, mint az arab vagy a dévanágari, számára szükséges összekötő karaktereket érintetlenül hagyja."
     }
   },
   "dropzone": {

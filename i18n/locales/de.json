@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Groß- und Kleinschreibung umwandeln",
       "description": "GROSSBUCHSTABEN, kleinbuchstaben, Jedes Wort Groß, camelCase, snake_case, kebab-case, Slugs und mehr, alles auf einmal. Versteht Abkürzungen und jedes Alphabet. Alles in Ihrem Browser."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Versteckte Zeichen in Texten aufdecken",
+      "description": "Findet Nullbreitenzeichen, Richtungssteuerzeichen, in Unicode-Tags versteckten Text und Doppelgänger-Buchstaben und entfernt sie. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Leeren",
       "copy": "Kopieren",
       "copied": "Kopiert!"
+    }
+  },
+  "ghosty": {
+    "input": "Zu prüfender Text",
+    "inputPlaceholder": "Text hier einfügen oder eine Textdatei hierher ziehen…",
+    "actions": {
+      "example": "Beispiel",
+      "open": "Datei öffnen",
+      "clear": "Leeren",
+      "copy": "Kopieren",
+      "copied": "Kopiert!",
+      "download": "Herunterladen"
+    },
+    "errors": {
+      "read": "Die Datei konnte nicht als UTF-8-Text gelesen werden.",
+      "tooLarge": "Die Datei ist zu groß (maximal 5 MB)."
+    },
+    "summary": {
+      "title": "Funde",
+      "empty": "Fügen Sie einen Text ein, um nach versteckten Zeichen zu suchen.",
+      "none": "Keine unsichtbaren oder täuschenden Zeichen gefunden.",
+      "total": "Verdächtige Zeichen: {count}",
+      "notNfc": "Der Text ist nicht in NFC-Form: Einige Akzente sind als separate kombinierende Zeichen gespeichert. Die NFC-Normalisierung behebt das, ohne das Aussehen zu ändern."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Tag-Zeichen",
+        "desc": "Unsichtbare Kopien von ASCII-Buchstaben, mit denen Anweisungen für KI-Modelle versteckt werden"
+      },
+      "bidi": {
+        "name": "Bidirektionale Steuerzeichen",
+        "desc": "Ändern die Reihenfolge, in der Text angezeigt wird"
+      },
+      "variation": {
+        "name": "Variantenselektoren",
+        "desc": "Können nach einem sichtbaren Zeichen versteckte Bytes tragen"
+      },
+      "zeroWidth": {
+        "name": "Nullbreitenzeichen",
+        "desc": "Unsichtbar und ohne Breite"
+      },
+      "filler": {
+        "name": "Leere Füllzeichen",
+        "desc": "Buchstaben, die als Leerraum erscheinen"
+      },
+      "control": {
+        "name": "Steuerzeichen",
+        "desc": "Nicht druckbare Codes aus alten Terminals und Dateien"
+      },
+      "softHyphen": {
+        "name": "Weiche Trennstriche",
+        "desc": "Nur sichtbar, wenn ein Wort am Zeilenende getrennt wird"
+      },
+      "space": {
+        "name": "Ungewöhnliche Leerzeichen",
+        "desc": "Sehen aus wie ein normales Leerzeichen oder ein Zeilenumbruch, sind es aber nicht"
+      },
+      "homoglyph": {
+        "name": "Doppelgänger-Buchstaben",
+        "desc": "Kyrillische, griechische oder gestylte Buchstaben, die sich als lateinische ausgeben"
+      }
+    },
+    "hidden": {
+      "title": "Versteckter Text gefunden",
+      "tag": "Aus Unicode-Tag-Zeichen dekodiert",
+      "variation": "Aus Variantenselektoren dekodiert"
+    },
+    "revealed": {
+      "title": "Aufgedeckter Text",
+      "hint": "Jedes versteckte Zeichen erscheint als beschriftete Markierung, Doppelgänger-Buchstaben sind unterstrichen. Fahren Sie über eine Markierung, um ihren Codepunkt zu sehen."
+    },
+    "clean": {
+      "title": "Bereinigter Text",
+      "removeInvisible": "Unsichtbare Zeichen entfernen",
+      "normalizeSpaces": "Ungewöhnliche Leerzeichen durch normale ersetzen",
+      "replaceHomoglyphs": "Doppelgänger durch lateinische Buchstaben ersetzen",
+      "normalization": {
+        "label": "Unicode-Normalisierung",
+        "none": "Keine",
+        "nfc": "NFC (kanonisch)",
+        "nfkc": "NFKC (Kompatibilität)",
+        "hint": "NFC fügt getrennt gespeicherte Buchstaben und Akzente zusammen. NFKC löst außerdem Ligaturen, Hochstellungen sowie vollbreite und gestylte Buchstaben auf."
+      },
+      "stats": "{before} → {after} Zeichen",
+      "unchanged": "Mit diesen Optionen gibt es nichts zu ändern."
+    },
+    "why": {
+      "title": "Warum das wichtig ist",
+      "fingerprint": "Muster aus Nullbreitenzeichen können jede Kopie eines Dokuments kennzeichnen, sodass ein Leak auf den Empfänger zurückführt.",
+      "spoofing": "Doppelgänger-Buchstaben und Richtungssteuerzeichen lassen gefälschte Links, Benutzernamen und Dateinamen echt aussehen.",
+      "injection": "Tag-Zeichen und Variantenselektoren können Anweisungen in Text verstecken, den Sie in einen KI-Assistenten einfügen: Das Modell liest sie, Sie nicht.",
+      "trojan": "Bidirektionale Steuerzeichen können Quellcode anders anzeigen, als der Compiler ihn liest (Trojan Source).",
+      "legit": "Emoji-Sequenzen und die Verbinder, die Schriften wie Arabisch oder Devanagari brauchen, bleiben unangetastet."
     }
   },
   "dropzone": {

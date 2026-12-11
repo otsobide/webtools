@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Schimbă majusculele și minusculele unui text",
       "description": "MAJUSCULE, minuscule, Fiecare Cuvânt Cu Majusculă, camelCase, snake_case, kebab-case, slug-uri și altele, toate deodată. Înțelege acronimele și orice alfabet. Totul în browserul tău."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Dezvăluie caracterele ascunse dintr-un text",
+      "description": "Găsește caractere de lățime zero, controale de direcție, text ascuns în etichete Unicode și litere sosii, apoi le elimină. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Șterge",
       "copy": "Copiază",
       "copied": "Copiat!"
+    }
+  },
+  "ghosty": {
+    "input": "Text de verificat",
+    "inputPlaceholder": "Lipește textul aici sau trage un fișier text…",
+    "actions": {
+      "example": "Exemplu",
+      "open": "Deschide fișier",
+      "clear": "Șterge",
+      "copy": "Copiază",
+      "copied": "Copiat!",
+      "download": "Descarcă"
+    },
+    "errors": {
+      "read": "Fișierul nu a putut fi citit ca text UTF-8.",
+      "tooLarge": "Fișierul este prea mare (maximum 5 MB)."
+    },
+    "summary": {
+      "title": "Rezultate",
+      "empty": "Lipește un text pentru a căuta caractere ascunse.",
+      "none": "Nu s-au găsit caractere invizibile sau înșelătoare.",
+      "total": "Caractere suspecte: {count}",
+      "notNfc": "Textul nu este în forma NFC: unele accente sunt stocate ca semne combinate separate. Normalizarea NFC corectează asta fără a schimba aspectul."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Caractere etichetă",
+        "desc": "Copii invizibile ale literelor ASCII, folosite pentru a ascunde instrucțiuni pentru modelele de IA"
+      },
+      "bidi": {
+        "name": "Controale bidirecționale",
+        "desc": "Schimbă ordinea în care este afișat textul"
+      },
+      "variation": {
+        "name": "Selectoare de variantă",
+        "desc": "Pot transporta octeți ascunși după un caracter vizibil"
+      },
+      "zeroWidth": {
+        "name": "Caractere de lățime zero",
+        "desc": "Invizibile și fără lățime"
+      },
+      "filler": {
+        "name": "Umpluturi goale",
+        "desc": "Litere afișate ca spațiu gol"
+      },
+      "control": {
+        "name": "Caractere de control",
+        "desc": "Coduri netipăribile din terminale și fișiere vechi"
+      },
+      "softHyphen": {
+        "name": "Cratime moi",
+        "desc": "Vizibile doar când un cuvânt se desparte la capăt de rând"
+      },
+      "space": {
+        "name": "Spații neobișnuite",
+        "desc": "Arată ca un spațiu sau un sfârșit de rând obișnuit, dar nu sunt"
+      },
+      "homoglyph": {
+        "name": "Litere sosii",
+        "desc": "Litere chirilice, grecești sau stilizate care se dau drept latine"
+      }
+    },
+    "hidden": {
+      "title": "Text ascuns găsit",
+      "tag": "Decodat din caractere etichetă Unicode",
+      "variation": "Decodat din selectoare de variantă"
+    },
+    "revealed": {
+      "title": "Text dezvăluit",
+      "hint": "Fiecare caracter ascuns apare ca un marcaj cu nume, iar literele sosii sunt subliniate. Treci cu mouse-ul peste un marcaj pentru a-i vedea punctul de cod."
+    },
+    "clean": {
+      "title": "Text curățat",
+      "removeInvisible": "Elimină caracterele invizibile",
+      "normalizeSpaces": "Înlocuiește spațiile neobișnuite cu spații normale",
+      "replaceHomoglyphs": "Înlocuiește literele sosii cu litere latine",
+      "normalization": {
+        "label": "Normalizare Unicode",
+        "none": "Niciuna",
+        "nfc": "NFC (canonică)",
+        "nfkc": "NFKC (compatibilitate)",
+        "hint": "NFC unește literele și accentele stocate separat. NFKC aplatizează în plus ligaturile, exponenții și literele de lățime completă sau stilizate."
+      },
+      "stats": "{before} → {after} caractere",
+      "unchanged": "Nimic de schimbat cu aceste opțiuni."
+    },
+    "why": {
+      "title": "De ce contează",
+      "fingerprint": "Modelele de caractere de lățime zero pot marca fiecare copie a unui document, astfel încât o scurgere indică persoana care a primit-o.",
+      "spoofing": "Literele sosii și controalele de direcție fac ca linkurile, numele de utilizator și numele de fișiere false să pară autentice.",
+      "injection": "Caracterele etichetă și selectoarele de variantă pot ascunde instrucțiuni într-un text lipit într-un asistent IA: modelul le citește, tu nu.",
+      "trojan": "Controalele bidirecționale pot face ca codul sursă să fie afișat altfel decât îl citește compilatorul (Trojan Source).",
+      "legit": "Secvențele emoji și caracterele de legătură de care au nevoie scrieri precum araba sau devanagari rămân neatinse."
     }
   },
   "dropzone": {

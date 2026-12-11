@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Hoofdletters en kleine letters omzetten",
       "description": "HOOFDLETTERS, kleine letters, Elk Woord Een Hoofdletter, camelCase, snake_case, kebab-case, slugs en meer, alles tegelijk. Begrijpt afkortingen en elk alfabet. Alles in uw browser."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Verborgen tekens in tekst onthullen",
+      "description": "Vindt tekens zonder breedte, richtingscodes, tekst verstopt in Unicode-tags en dubbelgangerletters, en verwijdert ze. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Wissen",
       "copy": "Kopiëren",
       "copied": "Gekopieerd!"
+    }
+  },
+  "ghosty": {
+    "input": "Te controleren tekst",
+    "inputPlaceholder": "Plak hier tekst of sleep een tekstbestand hierheen…",
+    "actions": {
+      "example": "Voorbeeld",
+      "open": "Bestand openen",
+      "clear": "Wissen",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!",
+      "download": "Downloaden"
+    },
+    "errors": {
+      "read": "Het bestand kon niet als UTF-8-tekst worden gelezen.",
+      "tooLarge": "Het bestand is te groot (maximaal 5 MB)."
+    },
+    "summary": {
+      "title": "Bevindingen",
+      "empty": "Plak een tekst om naar verborgen tekens te zoeken.",
+      "none": "Geen onzichtbare of misleidende tekens gevonden.",
+      "total": "Verdachte tekens: {count}",
+      "notNfc": "De tekst staat niet in NFC-vorm: sommige accenten zijn als losse combinerende tekens opgeslagen. NFC-normalisatie lost dat op zonder het uiterlijk te veranderen."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Tag-tekens",
+        "desc": "Onzichtbare kopieën van ASCII-letters, gebruikt om instructies voor AI-modellen te verbergen"
+      },
+      "bidi": {
+        "name": "Bidirectionele stuurtekens",
+        "desc": "Veranderen de volgorde waarin tekst wordt weergegeven"
+      },
+      "variation": {
+        "name": "Variantkiezers",
+        "desc": "Kunnen verborgen bytes meedragen na een zichtbaar teken"
+      },
+      "zeroWidth": {
+        "name": "Tekens zonder breedte",
+        "desc": "Onzichtbaar en nemen geen ruimte in"
+      },
+      "filler": {
+        "name": "Lege opvultekens",
+        "desc": "Letters die als lege ruimte worden weergegeven"
+      },
+      "control": {
+        "name": "Stuurtekens",
+        "desc": "Niet-afdrukbare codes uit oude terminals en bestanden"
+      },
+      "softHyphen": {
+        "name": "Zachte afbreekstreepjes",
+        "desc": "Alleen zichtbaar als een woord aan het eind van een regel wordt afgebroken"
+      },
+      "space": {
+        "name": "Ongebruikelijke spaties",
+        "desc": "Lijken op een gewone spatie of regeleinde, maar zijn het niet"
+      },
+      "homoglyph": {
+        "name": "Dubbelgangerletters",
+        "desc": "Cyrillische, Griekse of gestileerde letters die zich voordoen als Latijnse"
+      }
+    },
+    "hidden": {
+      "title": "Verborgen tekst gevonden",
+      "tag": "Gedecodeerd uit Unicode-tag-tekens",
+      "variation": "Gedecodeerd uit variantkiezers"
+    },
+    "revealed": {
+      "title": "Onthulde tekst",
+      "hint": "Elk verborgen teken wordt als benoemde markering getoond en dubbelgangerletters zijn onderstreept. Houd de muis boven een markering om het codepunt te zien."
+    },
+    "clean": {
+      "title": "Opgeschoonde tekst",
+      "removeInvisible": "Onzichtbare tekens verwijderen",
+      "normalizeSpaces": "Ongebruikelijke spaties door gewone vervangen",
+      "replaceHomoglyphs": "Dubbelgangerletters door Latijnse vervangen",
+      "normalization": {
+        "label": "Unicode-normalisatie",
+        "none": "Geen",
+        "nfc": "NFC (canoniek)",
+        "nfkc": "NFKC (compatibiliteit)",
+        "hint": "NFC voegt los opgeslagen letters en accenten samen. NFKC vlakt daarnaast ligaturen, superscripts en letters op volle breedte of in gestileerde vorm af."
+      },
+      "stats": "{before} → {after} tekens",
+      "unchanged": "Met deze opties valt er niets te veranderen."
+    },
+    "why": {
+      "title": "Waarom dit belangrijk is",
+      "fingerprint": "Patronen van tekens zonder breedte kunnen elke kopie van een document markeren, zodat een lek terugwijst naar wie die kopie kreeg.",
+      "spoofing": "Dubbelgangerletters en richtingscodes laten nepkoppelingen, gebruikersnamen en bestandsnamen echt lijken.",
+      "injection": "Tag-tekens en variantkiezers kunnen instructies verbergen in tekst die u in een AI-assistent plakt: het model leest ze, u niet.",
+      "trojan": "Bidirectionele stuurtekens kunnen broncode anders laten weergeven dan de compiler hem leest (Trojan Source).",
+      "legit": "Emojireeksen en de verbindingstekens die schriften als het Arabisch of Devanagari nodig hebben, blijven ongemoeid."
     }
   },
   "dropzone": {

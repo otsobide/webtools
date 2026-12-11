@@ -220,6 +220,11 @@
       "name": "Casey",
       "tagline": "Convierte texto entre mayúsculas, minúsculas y más",
       "description": "MAYÚSCULAS, minúsculas, Tipo Título, camelCase, snake_case, kebab-case, slugs y más, todo a la vez. Entiende siglas y cualquier alfabeto. Todo en tu navegador."
+    },
+    "ghosty": {
+      "name": "Ghosty",
+      "tagline": "Revela caracteres ocultos en un texto",
+      "description": "Detecta caracteres de ancho cero, controles de dirección, texto oculto en etiquetas Unicode y letras que imitan a otras, y límpialos. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -1537,6 +1542,99 @@
       "clear": "Limpiar",
       "copy": "Copiar",
       "copied": "¡Copiado!"
+    }
+  },
+  "ghosty": {
+    "input": "Texto a inspeccionar",
+    "inputPlaceholder": "Pega aquí el texto o arrastra un archivo de texto…",
+    "actions": {
+      "example": "Ejemplo",
+      "open": "Abrir archivo",
+      "clear": "Limpiar",
+      "copy": "Copiar",
+      "copied": "¡Copiado!",
+      "download": "Descargar"
+    },
+    "errors": {
+      "read": "No se pudo leer el archivo como texto UTF-8.",
+      "tooLarge": "El archivo es demasiado grande (máximo 5 MB)."
+    },
+    "summary": {
+      "title": "Hallazgos",
+      "empty": "Pega un texto para buscar caracteres ocultos.",
+      "none": "No se han encontrado caracteres invisibles ni engañosos.",
+      "total": "Caracteres sospechosos: {count}",
+      "notNfc": "El texto no está en forma NFC: algunos acentos se guardan como marcas combinables separadas. La normalización NFC lo corrige sin cambiar su aspecto."
+    },
+    "kinds": {
+      "tag": {
+        "name": "Caracteres de etiqueta",
+        "desc": "Copias invisibles de letras ASCII, usadas para ocultar instrucciones a modelos de IA"
+      },
+      "bidi": {
+        "name": "Controles bidireccionales",
+        "desc": "Cambian el orden en que se muestra el texto"
+      },
+      "variation": {
+        "name": "Selectores de variación",
+        "desc": "Pueden llevar bytes ocultos tras un carácter visible"
+      },
+      "zeroWidth": {
+        "name": "Caracteres de ancho cero",
+        "desc": "Invisibles y sin ancho"
+      },
+      "filler": {
+        "name": "Rellenos en blanco",
+        "desc": "Letras que se ven como un espacio vacío"
+      },
+      "control": {
+        "name": "Caracteres de control",
+        "desc": "Códigos no imprimibles de terminales y archivos antiguos"
+      },
+      "softHyphen": {
+        "name": "Guiones suaves",
+        "desc": "Solo se ven cuando una palabra se parte al final de una línea"
+      },
+      "space": {
+        "name": "Espacios inusuales",
+        "desc": "Parecen un espacio o un salto de línea normal, pero no lo son"
+      },
+      "homoglyph": {
+        "name": "Letras imitadoras",
+        "desc": "Letras cirílicas, griegas o estilizadas que se hacen pasar por latinas"
+      }
+    },
+    "hidden": {
+      "title": "Texto oculto encontrado",
+      "tag": "Decodificado de caracteres de etiqueta Unicode",
+      "variation": "Decodificado de selectores de variación"
+    },
+    "revealed": {
+      "title": "Texto revelado",
+      "hint": "Cada carácter oculto aparece como una marca con su nombre y las letras imitadoras van subrayadas. Pasa el ratón por una marca para ver su punto de código."
+    },
+    "clean": {
+      "title": "Texto limpio",
+      "removeInvisible": "Eliminar caracteres invisibles",
+      "normalizeSpaces": "Sustituir espacios inusuales por normales",
+      "replaceHomoglyphs": "Sustituir letras imitadoras por latinas",
+      "normalization": {
+        "label": "Normalización Unicode",
+        "none": "Ninguna",
+        "nfc": "NFC (canónica)",
+        "nfkc": "NFKC (compatibilidad)",
+        "hint": "NFC une letras y acentos guardados por separado. NFKC además aplana ligaduras, superíndices y letras de ancho completo o estilizadas."
+      },
+      "stats": "{before} → {after} caracteres",
+      "unchanged": "No hay nada que cambiar con estas opciones."
+    },
+    "why": {
+      "title": "Por qué importa",
+      "fingerprint": "Los patrones de ancho cero pueden marcar cada copia de un documento, de modo que una filtración señala a quien la recibió.",
+      "spoofing": "Las letras imitadoras y los controles de dirección hacen que enlaces, nombres de usuario y nombres de archivo falsos parezcan auténticos.",
+      "injection": "Los caracteres de etiqueta y los selectores de variación pueden esconder instrucciones en un texto que pegas en un asistente de IA: el modelo las lee y tú no.",
+      "trojan": "Los controles bidireccionales pueden hacer que el código fuente se muestre distinto de como lo lee el compilador (Trojan Source).",
+      "legit": "Las secuencias de emoji y los caracteres de unión que necesitan escrituras como el árabe o el devanagari se respetan."
     }
   },
   "dropzone": {

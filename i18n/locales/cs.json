@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Odhalte skryté znaky v textu",
       "description": "Najde znaky nulové šířky, řídicí znaky směru, text skrytý ve značkách Unicode a podobně vypadající písmena a odstraní je. Vše ve vašem prohlížeči."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Otáčení a překlápění obrázků",
+      "description": "Otáčejte po 90° nebo o libovolný úhel a překlápějte vodorovně či svisle, jeden obrázek nebo celou dávku najednou. Zachovejte formát, nebo uložte jako PNG, JPG či WebP. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Znaky značek a selektory variant mohou skrýt pokyny v textu, který vložíte do asistenta AI: model je přečte, vy ne.",
       "trojan": "Obousměrné řídicí znaky mohou zobrazit zdrojový kód jinak, než jak ho čte kompilátor (Trojan Source).",
       "legit": "Sekvence emoji a spojovače, které potřebují písma jako arabské nebo dévanágarí, zůstávají nedotčeny."
+    }
+  },
+  "flippy": {
+    "dropzone": "Přetáhněte sem obrázky nebo klikněte pro výběr",
+    "dropzoneHint": "Jeden obrázek nebo více: všechny dostanou stejné otočení i překlopení.",
+    "actions": {
+      "loading": "Načítání…",
+      "add": "Přidat obrázky",
+      "clear": "Odstranit vše",
+      "remove": "Odstranit",
+      "download": "Stáhnout",
+      "downloadAll": "Stáhnout vše ({count})",
+      "downloadOne": "Stáhnout tento obrázek",
+      "processing": "Zpracovává se…",
+      "saving": "Ukládání {current} z {total}…"
+    },
+    "list": {
+      "title": "Obrázky: {count}",
+      "preview": "Zobrazit náhled tohoto obrázku",
+      "hint": "Klepnutím na obrázek zobrazíte jeho náhled. Prohlížeč se může zeptat na povolení stáhnout více souborů najednou."
+    },
+    "preview": {
+      "size": "Výsledek: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Otočit doleva",
+      "rotateRight": "Otočit doprava",
+      "flipH": "Překlopit vodorovně",
+      "flipV": "Překlopit svisle",
+      "reset": "Obnovit",
+      "angle": "Volný úhel",
+      "angleHint": "K narovnání nakloněného horizontu. Kladné hodnoty otáčejí po směru hodinových ručiček. Plátno se zvětší, aby se neořízl žádný roh."
+    },
+    "format": {
+      "label": "Formát",
+      "original": "Stejný jako originál",
+      "png": "PNG (bezeztrátový)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Kvalita",
+      "originalHint": "Formáty, které zde nelze uložit, například GIF, BMP nebo AVIF, se uloží jako PNG.",
+      "lossless": "PNG zachová každý pixel: otočení o 90° a překlopení nic neztratí.",
+      "lossy": "JPG a WebP se znovu zkomprimují, což přinese malou ztrátu kvality. Chcete-li zachovat každý pixel, zvolte PNG."
+    },
+    "background": {
+      "label": "Pozadí",
+      "transparent": "Průhledné (PNG a WebP)",
+      "hint": "Vyplní rohy, které odkryje volný úhel, a průhledné oblasti při ukládání do JPG, který průhlednost nepodporuje."
+    },
+    "exifNote": "Nový soubor nezachová metadata originálu (fotoaparát, poloha, datum). Fotky uložené na boku se otočí tak, jak se zobrazují, takže zůstanou správně otočené.",
+    "downscaled": "Soubor {name} byl pro tento prohlížeč příliš velký a uložil se ve velikosti {width}×{height} px.",
+    "errors": {
+      "notImage": "Nelze otevřít jako obrázek: {names}",
+      "preview": "Náhled tohoto obrázku nelze zobrazit.",
+      "export": "Nelze uložit: {names}"
     }
   },
   "dropzone": {

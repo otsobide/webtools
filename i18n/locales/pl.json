@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Odkryj ukryte znaki w tekście",
       "description": "Wykrywa znaki o zerowej szerokości, znaki sterujące kierunkiem, tekst ukryty w znacznikach Unicode i litery sobowtóry, a potem je usuwa. Wszystko w Twojej przeglądarce."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Obracaj i odbijaj obrazy",
+      "description": "Obracaj o 90° lub o dowolny kąt i odbijaj w poziomie lub w pionie, jeden obraz albo całą partię naraz. Zachowaj format lub zapisz jako PNG, JPG albo WebP. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Znaki znaczników i selektory wariantów mogą ukryć polecenia w tekście wklejanym do asystenta AI: model je czyta, Ty nie.",
       "trojan": "Znaki sterujące kierunkiem mogą sprawić, że kod źródłowy wyświetla się inaczej, niż czyta go kompilator (Trojan Source).",
       "legit": "Sekwencje emoji i łączniki potrzebne pismom takim jak arabskie czy dewanagari pozostają nietknięte."
+    }
+  },
+  "flippy": {
+    "dropzone": "Przeciągnij obrazy tutaj lub kliknij, aby je wybrać",
+    "dropzoneHint": "Jeden obraz czy wiele: wszystkie dostają ten sam obrót i odbicie.",
+    "actions": {
+      "loading": "Wczytywanie…",
+      "add": "Dodaj obrazy",
+      "clear": "Usuń wszystko",
+      "remove": "Usuń",
+      "download": "Pobierz",
+      "downloadAll": "Pobierz wszystkie ({count})",
+      "downloadOne": "Pobierz ten obraz",
+      "processing": "Przetwarzanie…",
+      "saving": "Zapisywanie {current} z {total}…"
+    },
+    "list": {
+      "title": "Obrazy: {count}",
+      "preview": "Pokaż podgląd tego obrazu",
+      "hint": "Dotknij obrazu, aby zobaczyć podgląd. Przeglądarka może poprosić o zgodę na pobranie kilku plików naraz."
+    },
+    "preview": {
+      "size": "Wynik: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Obróć w lewo",
+      "rotateRight": "Obróć w prawo",
+      "flipH": "Odbij w poziomie",
+      "flipV": "Odbij w pionie",
+      "reset": "Resetuj",
+      "angle": "Dowolny kąt",
+      "angleHint": "Do prostowania krzywego horyzontu. Wartości dodatnie obracają zgodnie z ruchem wskazówek zegara. Płótno się powiększa, aby żaden róg nie został obcięty."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Jak oryginał",
+      "png": "PNG (bezstratny)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Jakość",
+      "originalHint": "Formaty, których nie można tu zapisać, np. GIF, BMP lub AVIF, są zapisywane jako PNG.",
+      "lossless": "PNG zachowuje każdy piksel: obroty o 90° i odbicia niczego nie tracą.",
+      "lossy": "JPG i WebP są kompresowane ponownie, co daje niewielką utratę jakości. Wybierz PNG, aby zachować każdy piksel."
+    },
+    "background": {
+      "label": "Tło",
+      "transparent": "Przezroczyste (PNG i WebP)",
+      "hint": "Wypełnia rogi odsłonięte przez dowolny kąt oraz przezroczyste obszary przy zapisie do JPG, który nie obsługuje przezroczystości."
+    },
+    "exifNote": "Nowy plik nie zachowuje metadanych oryginału (aparat, lokalizacja, data). Zdjęcia zapisane bokiem są obracane tak, jak są wyświetlane, więc pozostają prosto.",
+    "downscaled": "Plik {name} był za duży dla tej przeglądarki i został zapisany w rozmiarze {width}×{height} px.",
+    "errors": {
+      "notImage": "Nie udało się otworzyć jako obrazu: {names}",
+      "preview": "Nie udało się wyświetlić podglądu tego obrazu.",
+      "export": "Nie udało się zapisać: {names}"
     }
   },
   "dropzone": {

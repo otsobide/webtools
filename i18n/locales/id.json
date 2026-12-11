@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Ungkap karakter tersembunyi dalam teks",
       "description": "Menemukan karakter lebar nol, kontrol arah, teks yang disembunyikan dalam tag Unicode, dan huruf kembar, lalu membersihkannya. Semua di peramban Anda."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Putar dan balik gambar",
+      "description": "Putar per 90° atau ke sudut mana pun dan balik secara horizontal atau vertikal, satu gambar atau satu kumpulan sekaligus. Pertahankan formatnya atau simpan sebagai PNG, JPG, atau WebP. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Karakter tag dan pemilih variasi dapat menyembunyikan instruksi dalam teks yang Anda tempel ke asisten AI: model membacanya, Anda tidak.",
       "trojan": "Kontrol dua arah dapat membuat kode sumber tampil berbeda dari cara kompiler membacanya (Trojan Source).",
       "legit": "Urutan emoji dan penyambung yang dibutuhkan aksara seperti Arab atau Dewanagari dibiarkan apa adanya."
+    }
+  },
+  "flippy": {
+    "dropzone": "Seret gambar ke sini atau klik untuk memilih",
+    "dropzoneHint": "Satu gambar atau banyak: semuanya mendapat putaran dan pembalikan yang sama.",
+    "actions": {
+      "loading": "Memuat…",
+      "add": "Tambah gambar",
+      "clear": "Hapus semua",
+      "remove": "Hapus",
+      "download": "Unduh",
+      "downloadAll": "Unduh semua ({count})",
+      "downloadOne": "Unduh gambar ini",
+      "processing": "Memproses…",
+      "saving": "Menyimpan {current} dari {total}…"
+    },
+    "list": {
+      "title": "Gambar ({count})",
+      "preview": "Pratinjau gambar ini",
+      "hint": "Ketuk gambar untuk melihat pratinjaunya. Peramban Anda mungkin meminta izin untuk mengunduh beberapa file sekaligus."
+    },
+    "preview": {
+      "size": "Hasil: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Putar ke kiri",
+      "rotateRight": "Putar ke kanan",
+      "flipH": "Balik horizontal",
+      "flipV": "Balik vertikal",
+      "reset": "Atur ulang",
+      "angle": "Sudut bebas",
+      "angleHint": "Untuk meluruskan cakrawala yang miring. Nilai positif memutar searah jarum jam. Kanvas membesar agar tidak ada sudut yang terpotong."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Sama seperti aslinya",
+      "png": "PNG (tanpa kehilangan)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Kualitas",
+      "originalHint": "Format yang tidak dapat disimpan di sini, seperti GIF, BMP, atau AVIF, disimpan sebagai PNG.",
+      "lossless": "PNG mempertahankan setiap piksel: putaran 90° dan pembalikan tidak kehilangan apa pun.",
+      "lossy": "JPG dan WebP dikompresi ulang, sehingga kualitas sedikit menurun. Pilih PNG untuk mempertahankan setiap piksel."
+    },
+    "background": {
+      "label": "Latar belakang",
+      "transparent": "Transparan (PNG dan WebP)",
+      "hint": "Mengisi sudut-sudut yang terbuka akibat sudut bebas, serta area transparan saat menyimpan sebagai JPG, yang tidak mendukung transparansi."
+    },
+    "exifNote": "File baru tidak menyimpan metadata asli (kamera, lokasi, tanggal). Foto yang tersimpan menyamping diputar sesuai tampilannya, jadi tetap tegak.",
+    "downscaled": "{name} terlalu besar untuk peramban ini dan disimpan dengan ukuran {width}×{height} px.",
+    "errors": {
+      "notImage": "Tidak dapat dibuka sebagai gambar: {names}",
+      "preview": "Tidak dapat menampilkan pratinjau gambar ini.",
+      "export": "Tidak dapat menyimpan: {names}"
     }
   },
   "dropzone": {

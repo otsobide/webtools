@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Làm lộ ký tự ẩn trong văn bản",
       "description": "Tìm ký tự độ rộng bằng không, ký tự điều khiển hướng, văn bản giấu trong thẻ Unicode và chữ cái giả mạo, rồi loại bỏ chúng. Tất cả trong trình duyệt của bạn."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Xoay và lật ảnh",
+      "description": "Xoay theo từng bước 90° hoặc theo góc bất kỳ và lật ngang hoặc lật dọc, một ảnh hay cả loạt ảnh cùng lúc. Giữ nguyên định dạng hoặc lưu dưới dạng PNG, JPG hay WebP. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Ký tự thẻ và bộ chọn biến thể có thể giấu chỉ thị trong văn bản bạn dán vào trợ lý AI: mô hình đọc được, còn bạn thì không.",
       "trojan": "Điều khiển hai chiều có thể khiến mã nguồn hiển thị khác với cách trình biên dịch đọc (Trojan Source).",
       "legit": "Chuỗi emoji và các ký tự nối mà những hệ chữ như Ả Rập hay Devanagari cần được giữ nguyên."
+    }
+  },
+  "flippy": {
+    "dropzone": "Kéo ảnh vào đây hoặc nhấp để chọn",
+    "dropzoneHint": "Một ảnh hay nhiều ảnh: tất cả đều được xoay và lật giống nhau.",
+    "actions": {
+      "loading": "Đang tải…",
+      "add": "Thêm ảnh",
+      "clear": "Xóa tất cả",
+      "remove": "Xóa",
+      "download": "Tải xuống",
+      "downloadAll": "Tải xuống tất cả ({count})",
+      "downloadOne": "Tải xuống ảnh này",
+      "processing": "Đang xử lý…",
+      "saving": "Đang lưu {current}/{total}…"
+    },
+    "list": {
+      "title": "Ảnh ({count})",
+      "preview": "Xem trước ảnh này",
+      "hint": "Chạm vào một ảnh để xem trước. Trình duyệt có thể xin phép khi tải xuống nhiều tệp cùng lúc."
+    },
+    "preview": {
+      "size": "Kết quả: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Xoay trái",
+      "rotateRight": "Xoay phải",
+      "flipH": "Lật ngang",
+      "flipV": "Lật dọc",
+      "reset": "Đặt lại",
+      "angle": "Góc tự do",
+      "angleHint": "Dùng để chỉnh thẳng đường chân trời bị nghiêng. Giá trị dương xoay theo chiều kim đồng hồ. Khung vẽ được mở rộng để không góc nào bị cắt."
+    },
+    "format": {
+      "label": "Định dạng",
+      "original": "Giống bản gốc",
+      "png": "PNG (không mất dữ liệu)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Chất lượng",
+      "originalHint": "Các định dạng không thể lưu ở đây, như GIF, BMP hoặc AVIF, sẽ được lưu dưới dạng PNG.",
+      "lossless": "PNG giữ nguyên từng điểm ảnh: xoay 90° và lật không làm mất gì cả.",
+      "lossy": "JPG và WebP được nén lại, làm giảm chất lượng một chút. Chọn PNG để giữ nguyên từng điểm ảnh."
+    },
+    "background": {
+      "label": "Nền",
+      "transparent": "Trong suốt (PNG và WebP)",
+      "hint": "Tô kín các góc bị hở do góc tự do, cùng các vùng trong suốt khi lưu dưới dạng JPG, vốn không hỗ trợ trong suốt."
+    },
+    "exifNote": "Tệp mới không giữ siêu dữ liệu của bản gốc (máy ảnh, vị trí, ngày chụp). Ảnh được lưu nằm nghiêng sẽ được xoay đúng như khi hiển thị, nên vẫn đứng thẳng.",
+    "downscaled": "{name} quá lớn đối với trình duyệt này nên đã được lưu ở kích thước {width}×{height} px.",
+    "errors": {
+      "notImage": "Không thể mở dưới dạng ảnh: {names}",
+      "preview": "Không thể hiển thị bản xem trước của ảnh này.",
+      "export": "Không thể lưu: {names}"
     }
   },
   "dropzone": {

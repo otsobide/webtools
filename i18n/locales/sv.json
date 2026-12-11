@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Avslöja dolda tecken i text",
       "description": "Hittar tecken med nollbredd, riktningstecken, text gömd i Unicode-taggar och förväxlingsbara bokstäver, och tar bort dem. Allt i din webbläsare."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Rotera och spegelvänd bilder",
+      "description": "Rotera i steg om 90° eller i valfri vinkel och spegelvänd vågrätt eller lodrätt, en bild eller en hel bunt på en gång. Behåll formatet eller spara som PNG, JPG eller WebP. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Taggtecken och variantväljare kan gömma instruktioner i text som du klistrar in i en AI-assistent: modellen läser dem, du gör det inte.",
       "trojan": "Dubbelriktade styrtecken kan få källkod att visas annorlunda än kompilatorn läser den (Trojan Source).",
       "legit": "Emojisekvenser och de sammanfogningstecken som skriftsystem som arabiska eller devanagari behöver lämnas orörda."
+    }
+  },
+  "flippy": {
+    "dropzone": "Dra bilder hit eller klicka för att välja dem",
+    "dropzoneHint": "En bild eller många: alla får samma rotation och spegelvändning.",
+    "actions": {
+      "loading": "Läser in…",
+      "add": "Lägg till bilder",
+      "clear": "Ta bort alla",
+      "remove": "Ta bort",
+      "download": "Ladda ner",
+      "downloadAll": "Ladda ner alla ({count})",
+      "downloadOne": "Ladda ner den här bilden",
+      "processing": "Bearbetar…",
+      "saving": "Sparar {current} av {total}…"
+    },
+    "list": {
+      "title": "Bilder ({count})",
+      "preview": "Förhandsgranska den här bilden",
+      "hint": "Tryck på en bild för att förhandsgranska den. Din webbläsare kan be om tillåtelse att ladda ner flera filer på en gång."
+    },
+    "preview": {
+      "size": "Resultat: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Rotera åt vänster",
+      "rotateRight": "Rotera åt höger",
+      "flipH": "Spegelvänd vågrätt",
+      "flipV": "Spegelvänd lodrätt",
+      "reset": "Återställ",
+      "angle": "Fri vinkel",
+      "angleHint": "För att räta upp en sned horisont. Positiva värden roterar medurs. Arbetsytan växer så att inget hörn skärs av."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Samma som originalet",
+      "png": "PNG (förlustfritt)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Kvalitet",
+      "originalHint": "Format som inte kan sparas här, till exempel GIF, BMP eller AVIF, sparas som PNG.",
+      "lossless": "PNG behåller varje pixel: 90°-rotationer och spegelvändningar förlorar ingenting.",
+      "lossy": "JPG och WebP komprimeras om, vilket ger en liten kvalitetsförlust. Välj PNG för att behålla varje pixel."
+    },
+    "background": {
+      "label": "Bakgrund",
+      "transparent": "Genomskinlig (PNG och WebP)",
+      "hint": "Fyller hörnen som en fri vinkel lämnar tomma, och genomskinliga ytor när du sparar som JPG, som inte stöder genomskinlighet."
+    },
+    "exifNote": "Den nya filen behåller inte originalets metadata (kamera, plats, datum). Foton som sparats liggande roteras som de visas, så de förblir upprätta.",
+    "downscaled": "{name} var för stor för den här webbläsaren och sparades i {width}×{height} px.",
+    "errors": {
+      "notImage": "Kunde inte öppnas som bild: {names}",
+      "preview": "Kunde inte visa förhandsgranskningen av den här bilden.",
+      "export": "Kunde inte sparas: {names}"
     }
   },
   "dropzone": {

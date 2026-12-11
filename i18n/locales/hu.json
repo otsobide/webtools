@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Rejtett karakterek feltárása a szövegben",
       "description": "Megtalálja a nulla szélességű karaktereket, az irányvezérlőket, a Unicode-címkékbe rejtett szöveget és a hasonmás betűket, majd eltávolítja őket. Mindez az Ön böngészőjében."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Képek forgatása és tükrözése",
+      "description": "Forgatás 90°-os lépésekben vagy tetszőleges szögben, tükrözés vízszintesen vagy függőlegesen, egy képen vagy egy egész csomagon egyszerre. Megtarthatja a formátumot, vagy menthet PNG, JPG vagy WebP formátumban. Mindezt az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "A címkekarakterek és a változatválasztók utasításokat rejthetnek egy MI-asszisztensbe beillesztett szövegben: a modell elolvassa őket, Ön nem látja.",
       "trojan": "A kétirányú vezérlőkarakterek miatt a forráskód másképp jelenhet meg, mint ahogy a fordító olvassa (Trojan Source).",
       "legit": "Az emojisorozatokat és az olyan írásrendszerek, mint az arab vagy a dévanágari, számára szükséges összekötő karaktereket érintetlenül hagyja."
+    }
+  },
+  "flippy": {
+    "dropzone": "Húzzon ide képeket, vagy kattintson a kiválasztásukhoz",
+    "dropzoneHint": "Egy kép vagy sok: mindegyik ugyanazt a forgatást és tükrözést kapja.",
+    "actions": {
+      "loading": "Betöltés…",
+      "add": "Képek hozzáadása",
+      "clear": "Mind eltávolítása",
+      "remove": "Eltávolítás",
+      "download": "Letöltés",
+      "downloadAll": "Összes letöltése ({count})",
+      "downloadOne": "Kép letöltése",
+      "processing": "Feldolgozás…",
+      "saving": "Mentés: {current}/{total}…"
+    },
+    "list": {
+      "title": "Képek ({count})",
+      "preview": "Kép előnézete",
+      "hint": "Koppintson egy képre az előnézethez. A böngésző engedélyt kérhet több fájl egyszerre történő letöltéséhez."
+    },
+    "preview": {
+      "size": "Eredmény: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Forgatás balra",
+      "rotateRight": "Forgatás jobbra",
+      "flipH": "Vízszintes tükrözés",
+      "flipV": "Függőleges tükrözés",
+      "reset": "Visszaállítás",
+      "angle": "Szabad szög",
+      "angleHint": "Ferde horizont kiegyenesítéséhez. A pozitív értékek az óramutató járásával megegyezően forgatnak. A vászon megnő, így egyik sarok sem vágódik le."
+    },
+    "format": {
+      "label": "Formátum",
+      "original": "Mint az eredeti",
+      "png": "PNG (veszteségmentes)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Minőség",
+      "originalHint": "Az itt nem menthető formátumok, például a GIF, a BMP vagy az AVIF, PNG-ként kerülnek mentésre.",
+      "lossless": "A PNG minden képpontot megőriz: a 90°-os forgatás és a tükrözés semmit sem veszít.",
+      "lossy": "A JPG és a WebP újra tömörítésre kerül, ami kis minőségromlással jár. Válassza a PNG-t, ha minden képpontot meg szeretne őrizni."
+    },
+    "background": {
+      "label": "Háttér",
+      "transparent": "Átlátszó (PNG és WebP)",
+      "hint": "Kitölti a szabad szög által szabadon hagyott sarkokat, valamint az átlátszó területeket JPG-mentéskor, mivel a JPG nem támogatja az átlátszóságot."
+    },
+    "exifNote": "Az új fájl nem őrzi meg az eredeti metaadatait (fényképezőgép, hely, dátum). Az oldalra fordítva tárolt fotók a megjelenítésnek megfelelően lesznek elforgatva, így helyes állásban maradnak.",
+    "downscaled": "A(z) {name} túl nagy volt ehhez a böngészőhöz, ezért {width}×{height} px méretben lett mentve.",
+    "errors": {
+      "notImage": "Nem nyitható meg képként: {names}",
+      "preview": "A kép előnézete nem jeleníthető meg.",
+      "export": "Nem sikerült menteni: {names}"
     }
   },
   "dropzone": {

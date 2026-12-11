@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Reveal hidden characters in text",
       "description": "Find zero-width characters, direction overrides, hidden tag text and lookalike letters, then clean them out. All in your browser."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Rotate and flip images",
+      "description": "Rotate in 90° steps or by any angle and mirror horizontally or vertically, one image or a whole batch at once. Keep the format or save as PNG, JPG or WebP. All in your browser."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Tag characters and variation selectors can hide instructions in text you paste into an AI assistant: the model reads them, you don’t.",
       "trojan": "Bidirectional controls can make source code display differently from how the compiler reads it (Trojan Source).",
       "legit": "Emoji sequences and the joiners that scripts such as Arabic or Devanagari need are left alone."
+    }
+  },
+  "flippy": {
+    "dropzone": "Drag images here or click to select them",
+    "dropzoneHint": "One image or many: they all get the same rotation and flip.",
+    "actions": {
+      "loading": "Loading…",
+      "add": "Add images",
+      "clear": "Remove all",
+      "remove": "Remove",
+      "download": "Download",
+      "downloadAll": "Download all ({count})",
+      "downloadOne": "Download this image",
+      "processing": "Processing…",
+      "saving": "Saving {current} of {total}…"
+    },
+    "list": {
+      "title": "Images ({count})",
+      "preview": "Preview this image",
+      "hint": "Tap an image to preview it. Your browser may ask for permission to download several files at once."
+    },
+    "preview": {
+      "size": "Result: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Rotate left",
+      "rotateRight": "Rotate right",
+      "flipH": "Flip horizontally",
+      "flipV": "Flip vertically",
+      "reset": "Reset",
+      "angle": "Free angle",
+      "angleHint": "For straightening a tilted horizon. Positive values turn clockwise. The canvas grows so no corner is cut off."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Same as original",
+      "png": "PNG (lossless)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Quality",
+      "originalHint": "Formats that can't be saved here, such as GIF, BMP or AVIF, are saved as PNG.",
+      "lossless": "PNG keeps every pixel: 90° turns and flips lose nothing.",
+      "lossy": "JPG and WebP are compressed again, which adds a small quality loss. Choose PNG to keep every pixel."
+    },
+    "background": {
+      "label": "Background",
+      "transparent": "Transparent (PNG and WebP)",
+      "hint": "Fills the corners a free angle leaves uncovered, and any transparent areas when saving as JPG, which can't store transparency."
+    },
+    "exifNote": "The new file doesn't keep the original's metadata (camera, location, date). Photos taken sideways are turned the way they're displayed, so they stay upright.",
+    "downscaled": "{name} was too large for this browser and was saved at {width}×{height} px.",
+    "errors": {
+      "notImage": "Couldn't open as an image: {names}",
+      "preview": "Couldn't show the preview of this image.",
+      "export": "Couldn't save: {names}"
     }
   },
   "dropzone": {

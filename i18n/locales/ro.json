@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Dezvăluie caracterele ascunse dintr-un text",
       "description": "Găsește caractere de lățime zero, controale de direcție, text ascuns în etichete Unicode și litere sosii, apoi le elimină. Totul în browserul tău."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Rotește și oglindește imagini",
+      "description": "Rotește în pași de 90° sau la orice unghi și oglindește pe orizontală sau pe verticală, o singură imagine sau un lot întreg deodată. Păstrează formatul sau salvează ca PNG, JPG sau WebP. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Caracterele etichetă și selectoarele de variantă pot ascunde instrucțiuni într-un text lipit într-un asistent IA: modelul le citește, tu nu.",
       "trojan": "Controalele bidirecționale pot face ca codul sursă să fie afișat altfel decât îl citește compilatorul (Trojan Source).",
       "legit": "Secvențele emoji și caracterele de legătură de care au nevoie scrieri precum araba sau devanagari rămân neatinse."
+    }
+  },
+  "flippy": {
+    "dropzone": "Trage imagini aici sau dă clic pentru a le selecta",
+    "dropzoneHint": "O imagine sau mai multe: toate primesc aceeași rotire și oglindire.",
+    "actions": {
+      "loading": "Se încarcă…",
+      "add": "Adaugă imagini",
+      "clear": "Elimină tot",
+      "remove": "Elimină",
+      "download": "Descarcă",
+      "downloadAll": "Descarcă tot ({count})",
+      "downloadOne": "Descarcă această imagine",
+      "processing": "Se procesează…",
+      "saving": "Se salvează {current} din {total}…"
+    },
+    "list": {
+      "title": "Imagini ({count})",
+      "preview": "Previzualizează această imagine",
+      "hint": "Atinge o imagine pentru a o previzualiza. Browserul poate cere permisiunea de a descărca mai multe fișiere deodată."
+    },
+    "preview": {
+      "size": "Rezultat: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Rotește la stânga",
+      "rotateRight": "Rotește la dreapta",
+      "flipH": "Oglindește pe orizontală",
+      "flipV": "Oglindește pe verticală",
+      "reset": "Resetează",
+      "angle": "Unghi liber",
+      "angleHint": "Pentru a îndrepta un orizont strâmb. Valorile pozitive rotesc în sensul acelor de ceasornic. Pânza se mărește ca niciun colț să nu fie tăiat."
+    },
+    "format": {
+      "label": "Format",
+      "original": "La fel ca originalul",
+      "png": "PNG (fără pierderi)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Calitate",
+      "originalHint": "Formatele care nu pot fi salvate aici, precum GIF, BMP sau AVIF, se salvează ca PNG.",
+      "lossless": "PNG păstrează fiecare pixel: rotirile de 90° și oglindirile nu pierd nimic.",
+      "lossy": "JPG și WebP sunt recomprimate, ceea ce aduce o mică pierdere de calitate. Alege PNG pentru a păstra fiecare pixel."
+    },
+    "background": {
+      "label": "Fundal",
+      "transparent": "Transparent (PNG și WebP)",
+      "hint": "Umple colțurile lăsate libere de un unghi liber, precum și zonele transparente la salvarea ca JPG, care nu acceptă transparența."
+    },
+    "exifNote": "Fișierul nou nu păstrează metadatele originalului (cameră, locație, dată). Fotografiile salvate culcat sunt rotite așa cum sunt afișate, deci rămân drepte.",
+    "downscaled": "Imaginea {name} era prea mare pentru acest browser și a fost salvată la {width}×{height} px.",
+    "errors": {
+      "notImage": "Nu s-a putut deschide ca imagine: {names}",
+      "preview": "Nu s-a putut afișa previzualizarea acestei imagini.",
+      "export": "Nu s-a putut salva: {names}"
     }
   },
   "dropzone": {

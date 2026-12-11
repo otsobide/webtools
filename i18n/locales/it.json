@@ -220,6 +220,11 @@
       "name": "Ghosty",
       "tagline": "Rivela i caratteri nascosti in un testo",
       "description": "Trova caratteri a larghezza zero, controlli di direzione, testo nascosto nei tag Unicode e lettere sosia, poi li rimuove. Tutto nel tuo browser."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Ruota e capovolgi immagini",
+      "description": "Ruota a scatti di 90° o di qualsiasi angolo e capovolgi in orizzontale o in verticale, un'immagine o un intero gruppo in una volta. Mantieni il formato o salva in PNG, JPG o WebP. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -1600,6 +1605,61 @@
       "injection": "Caratteri tag e selettori di variante possono nascondere istruzioni nel testo che incolli in un assistente IA: il modello le legge, tu no.",
       "trojan": "I controlli bidirezionali possono mostrare il codice sorgente in modo diverso da come lo legge il compilatore (Trojan Source).",
       "legit": "Le sequenze emoji e i caratteri di unione necessari a scritture come l’arabo o il devanagari restano intatti."
+    }
+  },
+  "flippy": {
+    "dropzone": "Trascina qui le immagini o clicca per selezionarle",
+    "dropzoneHint": "Una o tante immagini: ricevono tutte la stessa rotazione e lo stesso capovolgimento.",
+    "actions": {
+      "loading": "Caricamento…",
+      "add": "Aggiungi immagini",
+      "clear": "Rimuovi tutte",
+      "remove": "Rimuovi",
+      "download": "Scarica",
+      "downloadAll": "Scarica tutte ({count})",
+      "downloadOne": "Scarica questa immagine",
+      "processing": "Elaborazione…",
+      "saving": "Salvataggio {current} di {total}…"
+    },
+    "list": {
+      "title": "Immagini ({count})",
+      "preview": "Visualizza questa immagine",
+      "hint": "Tocca un'immagine per vederla nell'anteprima. Il browser potrebbe chiederti il permesso di scaricare più file insieme."
+    },
+    "preview": {
+      "size": "Risultato: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Ruota a sinistra",
+      "rotateRight": "Ruota a destra",
+      "flipH": "Capovolgi in orizzontale",
+      "flipV": "Capovolgi in verticale",
+      "reset": "Ripristina",
+      "angle": "Angolo libero",
+      "angleHint": "Per raddrizzare un orizzonte storto. I valori positivi ruotano in senso orario. La tela si allarga perché nessun angolo venga tagliato."
+    },
+    "format": {
+      "label": "Formato",
+      "original": "Come l'originale",
+      "png": "PNG (senza perdita)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Qualità",
+      "originalHint": "I formati che non si possono salvare qui, come GIF, BMP o AVIF, vengono salvati in PNG.",
+      "lossless": "PNG conserva ogni pixel: rotazioni di 90° e capovolgimenti non perdono nulla.",
+      "lossy": "JPG e WebP vengono ricompressi, con una piccola perdita di qualità. Scegli PNG per conservare ogni pixel."
+    },
+    "background": {
+      "label": "Sfondo",
+      "transparent": "Trasparente (PNG e WebP)",
+      "hint": "Riempie gli angoli lasciati scoperti da un angolo libero e le zone trasparenti quando salvi in JPG, che non supporta la trasparenza."
+    },
+    "exifNote": "Il nuovo file non conserva i metadati dell'originale (fotocamera, posizione, data). Le foto scattate di lato vengono ruotate come vengono mostrate, quindi restano dritte.",
+    "downscaled": "{name} era troppo grande per questo browser ed è stata salvata a {width}×{height} px.",
+    "errors": {
+      "notImage": "Impossibile aprire come immagine: {names}",
+      "preview": "Impossibile mostrare l'anteprima di questa immagine.",
+      "export": "Impossibile salvare: {names}"
     }
   },
   "dropzone": {

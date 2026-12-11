@@ -12,7 +12,7 @@ const { t, locale } = useI18n()
 const localePath = useLocalePath()
 
 const categoriesRaw = [
-  { id: 'imageEdit', tools: ['mochi', 'metaimg', 'convy', 'pixely', 'brandy', 'croppy'] },
+  { id: 'imageEdit', tools: ['mochi', 'metaimg', 'convy', 'pixely', 'brandy', 'croppy', 'flippy'] },
   { id: 'documents', tools: ['stapler', 'scissor', 'pdfspinner', 'albumy', 'metapdf', 'markpdf', 'wordy', 'inky', 'casey'] },
   { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky', 'ghosty'] },
   { id: 'generators', tools: ['createpass', 'idkun', 'combiny', 'lorempad', 'mdtably', 'qrgen', 'randy'] },
@@ -64,6 +64,7 @@ const toolPaths: Record<string, string> = {
   inky: '/inky',
   casey: '/casey',
   ghosty: '/ghosty',
+  flippy: '/flippy',
 }
 
 const categories = computed(() =>

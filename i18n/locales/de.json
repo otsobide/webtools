@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Versteckte Zeichen in Texten aufdecken",
       "description": "Findet Nullbreitenzeichen, Richtungssteuerzeichen, in Unicode-Tags versteckten Text und Doppelgänger-Buchstaben und entfernt sie. Alles in Ihrem Browser."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Bilder drehen und spiegeln",
+      "description": "Drehen Sie in 90°-Schritten oder um einen beliebigen Winkel und spiegeln Sie horizontal oder vertikal, ein Bild oder einen ganzen Stapel auf einmal. Behalten Sie das Format bei oder speichern Sie als PNG, JPG oder WebP. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Tag-Zeichen und Variantenselektoren können Anweisungen in Text verstecken, den Sie in einen KI-Assistenten einfügen: Das Modell liest sie, Sie nicht.",
       "trojan": "Bidirektionale Steuerzeichen können Quellcode anders anzeigen, als der Compiler ihn liest (Trojan Source).",
       "legit": "Emoji-Sequenzen und die Verbinder, die Schriften wie Arabisch oder Devanagari brauchen, bleiben unangetastet."
+    }
+  },
+  "flippy": {
+    "dropzone": "Ziehen Sie Bilder hierher oder klicken Sie, um sie auszuwählen",
+    "dropzoneHint": "Ein Bild oder viele: Alle erhalten dieselbe Drehung und Spiegelung.",
+    "actions": {
+      "loading": "Wird geladen…",
+      "add": "Bilder hinzufügen",
+      "clear": "Alle entfernen",
+      "remove": "Entfernen",
+      "download": "Herunterladen",
+      "downloadAll": "Alle herunterladen ({count})",
+      "downloadOne": "Dieses Bild herunterladen",
+      "processing": "Verarbeitung…",
+      "saving": "Speichern {current} von {total}…"
+    },
+    "list": {
+      "title": "Bilder ({count})",
+      "preview": "Dieses Bild anzeigen",
+      "hint": "Tippen Sie auf ein Bild, um es in der Vorschau zu sehen. Ihr Browser fragt möglicherweise nach der Erlaubnis, mehrere Dateien auf einmal herunterzuladen."
+    },
+    "preview": {
+      "size": "Ergebnis: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Nach links drehen",
+      "rotateRight": "Nach rechts drehen",
+      "flipH": "Horizontal spiegeln",
+      "flipV": "Vertikal spiegeln",
+      "reset": "Zurücksetzen",
+      "angle": "Freier Winkel",
+      "angleHint": "Zum Begradigen eines schiefen Horizonts. Positive Werte drehen im Uhrzeigersinn. Die Arbeitsfläche wächst mit, damit keine Ecke abgeschnitten wird."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Wie das Original",
+      "png": "PNG (verlustfrei)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Qualität",
+      "originalHint": "Formate, die hier nicht gespeichert werden können, etwa GIF, BMP oder AVIF, werden als PNG gespeichert.",
+      "lossless": "PNG behält jedes Pixel: 90°-Drehungen und Spiegelungen verlieren nichts.",
+      "lossy": "JPG und WebP werden erneut komprimiert, was einen kleinen Qualitätsverlust bedeutet. Wählen Sie PNG, um jedes Pixel zu behalten."
+    },
+    "background": {
+      "label": "Hintergrund",
+      "transparent": "Transparent (PNG und WebP)",
+      "hint": "Füllt die Ecken, die ein freier Winkel frei lässt, sowie transparente Bereiche beim Speichern als JPG, das keine Transparenz kennt."
+    },
+    "exifNote": "Die neue Datei enthält die Metadaten des Originals nicht (Kamera, Ort, Datum). Gedreht gespeicherte Fotos werden so ausgerichtet, wie sie angezeigt werden, und bleiben daher aufrecht.",
+    "downscaled": "{name} war für diesen Browser zu groß und wurde mit {width}×{height} px gespeichert.",
+    "errors": {
+      "notImage": "Konnte nicht als Bild geöffnet werden: {names}",
+      "preview": "Die Vorschau dieses Bildes konnte nicht angezeigt werden.",
+      "export": "Konnte nicht gespeichert werden: {names}"
     }
   },
   "dropzone": {

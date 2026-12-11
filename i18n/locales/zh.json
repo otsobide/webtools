@@ -220,6 +220,11 @@
       "name": "Ghosty",
       "tagline": "揭示文本中的隐藏字符",
       "description": "查找零宽字符、方向控制字符、隐藏在 Unicode 标签中的文本以及冒充的形似字母，并将其清除。所有处理都在您的浏览器中完成。"
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "旋转和翻转图片",
+      "description": "以 90° 为步进或按任意角度旋转，并水平或垂直翻转，单张或整批一次处理。保留原格式，或保存为 PNG、JPG 或 WebP。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1600,6 +1605,61 @@
       "injection": "标签字符和变体选择符可以在您粘贴给 AI 助手的文本中隐藏指令：模型能读到，您却看不到。",
       "trojan": "双向控制字符可以让源代码的显示顺序与编译器读取的顺序不同（Trojan Source）。",
       "legit": "表情符号序列以及阿拉伯文、天城文等文字所需的连接符会保持不变。"
+    }
+  },
+  "flippy": {
+    "dropzone": "将图片拖到此处或点击选择",
+    "dropzoneHint": "一张或多张图片：全部应用相同的旋转和翻转。",
+    "actions": {
+      "loading": "加载中…",
+      "add": "添加图片",
+      "clear": "全部移除",
+      "remove": "移除",
+      "download": "下载",
+      "downloadAll": "全部下载（{count}）",
+      "downloadOne": "下载此图片",
+      "processing": "处理中…",
+      "saving": "正在保存 {current} / {total}…"
+    },
+    "list": {
+      "title": "图片（{count}）",
+      "preview": "预览此图片",
+      "hint": "点击图片即可预览。浏览器可能会请求同时下载多个文件的权限。"
+    },
+    "preview": {
+      "size": "结果：{width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "向左旋转",
+      "rotateRight": "向右旋转",
+      "flipH": "水平翻转",
+      "flipV": "垂直翻转",
+      "reset": "重置",
+      "angle": "自由角度",
+      "angleHint": "用于校正倾斜的地平线。正值为顺时针旋转。画布会自动扩大，不会裁掉任何角。"
+    },
+    "format": {
+      "label": "格式",
+      "original": "与原图相同",
+      "png": "PNG（无损）",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "质量",
+      "originalHint": "无法在此保存的格式（如 GIF、BMP 或 AVIF）将保存为 PNG。",
+      "lossless": "PNG 保留每一个像素：90° 旋转和翻转不会有任何损失。",
+      "lossy": "JPG 和 WebP 会重新压缩，带来轻微的质量损失。选择 PNG 可保留每一个像素。"
+    },
+    "background": {
+      "label": "背景",
+      "transparent": "透明（PNG 和 WebP）",
+      "hint": "填充自由角度露出的四角；保存为不支持透明的 JPG 时，也会填充透明区域。"
+    },
+    "exifNote": "新文件不会保留原图的元数据（相机、位置、日期）。横着存储的照片会按显示方向旋转，因此保持正向。",
+    "downscaled": "{name} 对此浏览器来说太大，已按 {width}×{height} px 保存。",
+    "errors": {
+      "notImage": "无法作为图片打开：{names}",
+      "preview": "无法显示此图片的预览。",
+      "export": "无法保存：{names}"
     }
   },
   "dropzone": {

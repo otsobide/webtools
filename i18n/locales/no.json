@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Avslør skjulte tegn i tekst",
       "description": "Finner tegn med nullbredde, retningskontrolltegn, tekst skjult i Unicode-tagger og forvekslbare bokstaver, og fjerner dem. Alt i nettleseren din."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Roter og speilvend bilder",
+      "description": "Roter i trinn på 90° eller i hvilken som helst vinkel, og speilvend vannrett eller loddrett, ett bilde eller en hel bunke på én gang. Behold formatet eller lagre som PNG, JPG eller WebP. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Tagg-tegn og variantvelgere kan skjule instruksjoner i tekst du limer inn i en KI-assistent: modellen leser dem, du gjør ikke.",
       "trojan": "Toveis kontrolltegn kan få kildekode til å vises annerledes enn kompilatoren leser den (Trojan Source).",
       "legit": "Emoji-sekvenser og bindetegnene som skriftsystemer som arabisk eller devanagari trenger, blir latt i fred."
+    }
+  },
+  "flippy": {
+    "dropzone": "Dra bilder hit eller klikk for å velge dem",
+    "dropzoneHint": "Ett bilde eller mange: alle får samme rotasjon og speilvending.",
+    "actions": {
+      "loading": "Laster inn…",
+      "add": "Legg til bilder",
+      "clear": "Fjern alle",
+      "remove": "Fjern",
+      "download": "Last ned",
+      "downloadAll": "Last ned alle ({count})",
+      "downloadOne": "Last ned dette bildet",
+      "processing": "Behandler…",
+      "saving": "Lagrer {current} av {total}…"
+    },
+    "list": {
+      "title": "Bilder ({count})",
+      "preview": "Forhåndsvis dette bildet",
+      "hint": "Trykk på et bilde for å forhåndsvise det. Nettleseren kan be om tillatelse til å laste ned flere filer samtidig."
+    },
+    "preview": {
+      "size": "Resultat: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Roter mot venstre",
+      "rotateRight": "Roter mot høyre",
+      "flipH": "Speilvend vannrett",
+      "flipV": "Speilvend loddrett",
+      "reset": "Tilbakestill",
+      "angle": "Fri vinkel",
+      "angleHint": "For å rette opp en skjev horisont. Positive verdier roterer med klokken. Lerretet vokser slik at ingen hjørner blir kuttet."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Samme som originalen",
+      "png": "PNG (tapsfri)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Kvalitet",
+      "originalHint": "Formater som ikke kan lagres her, som GIF, BMP eller AVIF, lagres som PNG.",
+      "lossless": "PNG beholder hver piksel: 90°-rotasjoner og speilvendinger mister ingenting.",
+      "lossy": "JPG og WebP komprimeres på nytt, noe som gir et lite kvalitetstap. Velg PNG for å beholde hver piksel."
+    },
+    "background": {
+      "label": "Bakgrunn",
+      "transparent": "Gjennomsiktig (PNG og WebP)",
+      "hint": "Fyller hjørnene en fri vinkel etterlater tomme, og gjennomsiktige områder når du lagrer som JPG, som ikke støtter gjennomsiktighet."
+    },
+    "exifNote": "Den nye filen beholder ikke metadataene fra originalen (kamera, sted, dato). Bilder som er lagret liggende, roteres slik de vises, så de står riktig vei.",
+    "downscaled": "{name} var for stort for denne nettleseren og ble lagret i {width}×{height} px.",
+    "errors": {
+      "notImage": "Kunne ikke åpnes som bilde: {names}",
+      "preview": "Kunne ikke vise forhåndsvisningen av dette bildet.",
+      "export": "Kunne ikke lagres: {names}"
     }
   },
   "dropzone": {

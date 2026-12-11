@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Metindeki gizli karakterleri ortaya çıkar",
       "description": "Sıfır genişlikli karakterleri, yön denetim karakterlerini, Unicode etiketlerine gizlenmiş metni ve benzer görünen harfleri bulur, sonra temizler. Hepsi tarayıcınızda."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Görselleri döndürün ve çevirin",
+      "description": "90° adımlarla veya istediğiniz açıyla döndürün, yatay ya da dikey çevirin; tek bir görseli veya bütün bir grubu tek seferde. Formatı koruyun ya da PNG, JPG veya WebP olarak kaydedin. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Etiket karakterleri ve varyasyon seçicileri, bir yapay zekâ asistanına yapıştırdığınız metne talimat gizleyebilir: model okur, siz görmezsiniz.",
       "trojan": "Çift yönlü denetimler, kaynak kodun derleyicinin okuduğundan farklı görünmesine yol açabilir (Trojan Source).",
       "legit": "Emoji dizilerine ve Arapça ya da Devanagari gibi yazıların ihtiyaç duyduğu birleştiricilere dokunulmaz."
+    }
+  },
+  "flippy": {
+    "dropzone": "Görselleri buraya sürükleyin veya seçmek için tıklayın",
+    "dropzoneHint": "Tek görsel ya da çok sayıda: hepsine aynı döndürme ve çevirme uygulanır.",
+    "actions": {
+      "loading": "Yükleniyor…",
+      "add": "Görsel ekle",
+      "clear": "Tümünü kaldır",
+      "remove": "Kaldır",
+      "download": "İndir",
+      "downloadAll": "Tümünü indir ({count})",
+      "downloadOne": "Bu görseli indir",
+      "processing": "İşleniyor…",
+      "saving": "Kaydediliyor {current}/{total}…"
+    },
+    "list": {
+      "title": "Görseller ({count})",
+      "preview": "Bu görseli önizle",
+      "hint": "Önizlemek için bir görsele dokunun. Tarayıcınız birden fazla dosyayı aynı anda indirmek için izin isteyebilir."
+    },
+    "preview": {
+      "size": "Sonuç: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Sola döndür",
+      "rotateRight": "Sağa döndür",
+      "flipH": "Yatay çevir",
+      "flipV": "Dikey çevir",
+      "reset": "Sıfırla",
+      "angle": "Serbest açı",
+      "angleHint": "Eğik bir ufku düzeltmek için. Pozitif değerler saat yönünde döndürür. Hiçbir köşe kesilmesin diye tuval büyür."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Orijinaliyle aynı",
+      "png": "PNG (kayıpsız)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Kalite",
+      "originalHint": "Burada kaydedilemeyen GIF, BMP veya AVIF gibi formatlar PNG olarak kaydedilir.",
+      "lossless": "PNG her pikseli korur: 90° döndürme ve çevirmede hiçbir şey kaybolmaz.",
+      "lossy": "JPG ve WebP yeniden sıkıştırılır, bu da küçük bir kalite kaybına yol açar. Her pikseli korumak için PNG'yi seçin."
+    },
+    "background": {
+      "label": "Arka plan",
+      "transparent": "Şeffaf (PNG ve WebP)",
+      "hint": "Serbest açının açıkta bıraktığı köşeleri ve şeffaflığı desteklemeyen JPG olarak kaydederken şeffaf alanları doldurur."
+    },
+    "exifNote": "Yeni dosya orijinalin meta verilerini (kamera, konum, tarih) korumaz. Yan kaydedilmiş fotoğraflar göründükleri gibi döndürülür, böylece dik kalır.",
+    "downscaled": "{name} bu tarayıcı için çok büyüktü ve {width}×{height} px boyutunda kaydedildi.",
+    "errors": {
+      "notImage": "Görsel olarak açılamadı: {names}",
+      "preview": "Bu görselin önizlemesi gösterilemedi.",
+      "export": "Kaydedilemedi: {names}"
     }
   },
   "dropzone": {

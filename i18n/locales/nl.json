@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Verborgen tekens in tekst onthullen",
       "description": "Vindt tekens zonder breedte, richtingscodes, tekst verstopt in Unicode-tags en dubbelgangerletters, en verwijdert ze. Alles in uw browser."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Afbeeldingen draaien en spiegelen",
+      "description": "Draai in stappen van 90° of onder elke hoek en spiegel horizontaal of verticaal, één afbeelding of een hele reeks tegelijk. Behoud het formaat of sla op als PNG, JPG of WebP. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Tag-tekens en variantkiezers kunnen instructies verbergen in tekst die u in een AI-assistent plakt: het model leest ze, u niet.",
       "trojan": "Bidirectionele stuurtekens kunnen broncode anders laten weergeven dan de compiler hem leest (Trojan Source).",
       "legit": "Emojireeksen en de verbindingstekens die schriften als het Arabisch of Devanagari nodig hebben, blijven ongemoeid."
+    }
+  },
+  "flippy": {
+    "dropzone": "Sleep afbeeldingen hierheen of klik om ze te selecteren",
+    "dropzoneHint": "Eén afbeelding of meerdere: ze krijgen allemaal dezelfde draaiing en spiegeling.",
+    "actions": {
+      "loading": "Bezig met laden…",
+      "add": "Afbeeldingen toevoegen",
+      "clear": "Alles verwijderen",
+      "remove": "Verwijderen",
+      "download": "Downloaden",
+      "downloadAll": "Alles downloaden ({count})",
+      "downloadOne": "Deze afbeelding downloaden",
+      "processing": "Bezig met verwerken…",
+      "saving": "Opslaan {current} van {total}…"
+    },
+    "list": {
+      "title": "Afbeeldingen ({count})",
+      "preview": "Deze afbeelding bekijken",
+      "hint": "Tik op een afbeelding om haar te bekijken. Uw browser kan om toestemming vragen om meerdere bestanden tegelijk te downloaden."
+    },
+    "preview": {
+      "size": "Resultaat: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Linksom draaien",
+      "rotateRight": "Rechtsom draaien",
+      "flipH": "Horizontaal spiegelen",
+      "flipV": "Verticaal spiegelen",
+      "reset": "Herstellen",
+      "angle": "Vrije hoek",
+      "angleHint": "Om een scheve horizon recht te zetten. Positieve waarden draaien met de klok mee. Het canvas wordt groter zodat er geen hoek wordt afgesneden."
+    },
+    "format": {
+      "label": "Formaat",
+      "original": "Zelfde als origineel",
+      "png": "PNG (verliesvrij)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Kwaliteit",
+      "originalHint": "Formaten die hier niet kunnen worden opgeslagen, zoals GIF, BMP of AVIF, worden als PNG opgeslagen.",
+      "lossless": "PNG behoudt elke pixel: draaiingen van 90° en spiegelingen verliezen niets.",
+      "lossy": "JPG en WebP worden opnieuw gecomprimeerd, met een klein kwaliteitsverlies. Kies PNG om elke pixel te behouden."
+    },
+    "background": {
+      "label": "Achtergrond",
+      "transparent": "Transparant (PNG en WebP)",
+      "hint": "Vult de hoeken die een vrije hoek blootlegt, en transparante delen bij opslaan als JPG, dat geen transparantie ondersteunt."
+    },
+    "exifNote": "Het nieuwe bestand bewaart de metadata van het origineel niet (camera, locatie, datum). Foto's die gekanteld zijn opgeslagen, worden gedraaid zoals ze worden weergegeven en blijven dus rechtop.",
+    "downscaled": "{name} was te groot voor deze browser en is opgeslagen op {width}×{height} px.",
+    "errors": {
+      "notImage": "Kon niet als afbeelding worden geopend: {names}",
+      "preview": "Kon de voorvertoning van deze afbeelding niet tonen.",
+      "export": "Kon niet worden opgeslagen: {names}"
     }
   },
   "dropzone": {

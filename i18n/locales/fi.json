@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Paljasta tekstin piilomerkit",
       "description": "Löytää nollalevyiset merkit, suunnanohjausmerkit, Unicode-tageihin piilotetun tekstin ja kaksoisolentokirjaimet ja poistaa ne. Kaikki selaimessasi."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Kierrä ja peilaa kuvia",
+      "description": "Kierrä 90° askelin tai mihin tahansa kulmaan ja peilaa vaaka- tai pystysuunnassa, yksi kuva tai koko erä kerralla. Säilytä muoto tai tallenna PNG-, JPG- tai WebP-muodossa. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Tag-merkit ja muunnelmavalitsimet voivat piilottaa ohjeita tekstiin, jonka liität tekoälyavustajaan: malli lukee ne, sinä et.",
       "trojan": "Kaksisuuntaiset ohjausmerkit voivat saada lähdekoodin näkymään eri tavalla kuin kääntäjä sen lukee (Trojan Source).",
       "legit": "Emojisarjat ja liitosmerkit, joita esimerkiksi arabialainen tai devanagari-kirjoitus tarvitsee, jätetään ennalleen."
+    }
+  },
+  "flippy": {
+    "dropzone": "Vedä kuvat tähän tai napsauta valitaksesi",
+    "dropzoneHint": "Yksi kuva tai monta: kaikki saavat saman kierron ja peilauksen.",
+    "actions": {
+      "loading": "Ladataan…",
+      "add": "Lisää kuvia",
+      "clear": "Poista kaikki",
+      "remove": "Poista",
+      "download": "Lataa",
+      "downloadAll": "Lataa kaikki ({count})",
+      "downloadOne": "Lataa tämä kuva",
+      "processing": "Käsitellään…",
+      "saving": "Tallennetaan {current}/{total}…"
+    },
+    "list": {
+      "title": "Kuvat ({count})",
+      "preview": "Esikatsele tätä kuvaa",
+      "hint": "Napauta kuvaa esikatsellaksesi sitä. Selain voi pyytää lupaa ladata useita tiedostoja kerralla."
+    },
+    "preview": {
+      "size": "Tulos: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Kierrä vasemmalle",
+      "rotateRight": "Kierrä oikealle",
+      "flipH": "Peilaa vaakasuunnassa",
+      "flipV": "Peilaa pystysuunnassa",
+      "reset": "Palauta",
+      "angle": "Vapaa kulma",
+      "angleHint": "Vinon horisontin suoristamiseen. Positiiviset arvot kiertävät myötäpäivään. Kangas kasvaa, jotta mikään kulma ei leikkaudu pois."
+    },
+    "format": {
+      "label": "Muoto",
+      "original": "Sama kuin alkuperäinen",
+      "png": "PNG (häviötön)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Laatu",
+      "originalHint": "Muodot, joita ei voi tallentaa täällä, kuten GIF, BMP tai AVIF, tallennetaan PNG-muodossa.",
+      "lossless": "PNG säilyttää jokaisen pikselin: 90° kierrot ja peilaukset eivät hävitä mitään.",
+      "lossy": "JPG ja WebP pakataan uudelleen, mikä heikentää laatua hieman. Valitse PNG säilyttääksesi jokaisen pikselin."
+    },
+    "background": {
+      "label": "Tausta",
+      "transparent": "Läpinäkyvä (PNG ja WebP)",
+      "hint": "Täyttää kulmat, jotka vapaa kulma jättää tyhjiksi, sekä läpinäkyvät alueet, kun tallennat JPG-muodossa, joka ei tue läpinäkyvyyttä."
+    },
+    "exifNote": "Uusi tiedosto ei säilytä alkuperäisen metatietoja (kamera, sijainti, päivämäärä). Kyljelleen tallennetut kuvat käännetään niin kuin ne näytetään, joten ne pysyvät oikein päin.",
+    "downscaled": "{name} oli liian suuri tälle selaimelle, joten se tallennettiin kokoon {width}×{height} px.",
+    "errors": {
+      "notImage": "Ei voitu avata kuvana: {names}",
+      "preview": "Tämän kuvan esikatselua ei voitu näyttää.",
+      "export": "Ei voitu tallentaa: {names}"
     }
   },
   "dropzone": {

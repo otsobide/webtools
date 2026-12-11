@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Révéler les caractères cachés d’un texte",
       "description": "Détecte les caractères de largeur nulle, les contrôles de direction, le texte caché dans des balises Unicode et les lettres sosies, puis les supprime. Le tout dans votre navigateur."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Faire pivoter et retourner des images",
+      "description": "Faites pivoter par pas de 90° ou selon n'importe quel angle, et retournez horizontalement ou verticalement, une image ou tout un lot d'un coup. Gardez le format ou enregistrez en PNG, JPG ou WebP. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Les caractères d’étiquette et les sélecteurs de variante peuvent cacher des instructions dans un texte collé dans un assistant d’IA : le modèle les lit, vous non.",
       "trojan": "Les contrôles bidirectionnels peuvent afficher le code source autrement que le compilateur ne le lit (Trojan Source).",
       "legit": "Les séquences d’emoji et les liants dont ont besoin des écritures comme l’arabe ou la devanagari sont laissés intacts."
+    }
+  },
+  "flippy": {
+    "dropzone": "Glissez des images ici ou cliquez pour les sélectionner",
+    "dropzoneHint": "Une image ou plusieurs : toutes reçoivent la même rotation et le même retournement.",
+    "actions": {
+      "loading": "Chargement…",
+      "add": "Ajouter des images",
+      "clear": "Tout supprimer",
+      "remove": "Supprimer",
+      "download": "Télécharger",
+      "downloadAll": "Tout télécharger ({count})",
+      "downloadOne": "Télécharger cette image",
+      "processing": "Traitement…",
+      "saving": "Enregistrement {current} sur {total}…"
+    },
+    "list": {
+      "title": "Images ({count})",
+      "preview": "Afficher cette image",
+      "hint": "Touchez une image pour l'afficher en aperçu. Votre navigateur peut demander l'autorisation de télécharger plusieurs fichiers à la fois."
+    },
+    "preview": {
+      "size": "Résultat : {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Pivoter à gauche",
+      "rotateRight": "Pivoter à droite",
+      "flipH": "Retourner horizontalement",
+      "flipV": "Retourner verticalement",
+      "reset": "Réinitialiser",
+      "angle": "Angle libre",
+      "angleHint": "Pour redresser un horizon penché. Les valeurs positives tournent dans le sens horaire. Le canevas s'agrandit pour qu'aucun coin ne soit coupé."
+    },
+    "format": {
+      "label": "Format",
+      "original": "Comme l'original",
+      "png": "PNG (sans perte)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Qualité",
+      "originalHint": "Les formats qui ne peuvent pas être enregistrés ici, comme GIF, BMP ou AVIF, sont enregistrés en PNG.",
+      "lossless": "Le PNG conserve chaque pixel : les rotations de 90° et les retournements ne perdent rien.",
+      "lossy": "Le JPG et le WebP sont recompressés, avec une légère perte de qualité. Choisissez PNG pour conserver chaque pixel."
+    },
+    "background": {
+      "label": "Arrière-plan",
+      "transparent": "Transparent (PNG et WebP)",
+      "hint": "Remplit les coins laissés vides par un angle libre, ainsi que les zones transparentes lors d'un enregistrement en JPG, qui ne gère pas la transparence."
+    },
+    "exifNote": "Le nouveau fichier ne conserve pas les métadonnées de l'original (appareil, lieu, date). Les photos prises de côté sont tournées comme elles s'affichent, elles restent donc droites.",
+    "downscaled": "L'image {name} était trop grande pour ce navigateur et a été enregistrée en {width}×{height} px.",
+    "errors": {
+      "notImage": "Impossible d'ouvrir comme image : {names}",
+      "preview": "Impossible d'afficher l'aperçu de cette image.",
+      "export": "Impossible d'enregistrer : {names}"
     }
   },
   "dropzone": {

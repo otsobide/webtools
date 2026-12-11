@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**42 tools** across **7 categories**, available in **25 languages**.
+**43 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -25,6 +25,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Image editing | `/brandy` | Brandy | Stamp a text or image watermark on photos |
 | Image editing | `/convy` | Convy | Convert images between PNG, JPG and WebP |
 | Image editing | `/croppy` | Croppy | Crop images (drag or exact pixels, locked ratios) |
+| Image editing | `/flippy` | Flippy | Rotate and flip images (single or batch) |
 | Image editing | `/metaimg` | Metaimg | Read, edit or strip EXIF metadata |
 | Image editing | `/mochi` | Mochi | Resize images |
 | Image editing | `/pixely` | Pixely | Pixelate an image (full or selected area) |

@@ -225,6 +225,11 @@
       "name": "Ghosty",
       "tagline": "Revela caracteres ocultos en un texto",
       "description": "Detecta caracteres de ancho cero, controles de dirección, texto oculto en etiquetas Unicode y letras que imitan a otras, y límpialos. Todo en tu navegador."
+    },
+    "flippy": {
+      "name": "Flippy",
+      "tagline": "Gira y voltea imágenes",
+      "description": "Gira en pasos de 90° o con cualquier ángulo y voltea en horizontal o en vertical, una imagen o un lote entero a la vez. Mantén el formato o guarda en PNG, JPG o WebP. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -1635,6 +1640,61 @@
       "injection": "Los caracteres de etiqueta y los selectores de variación pueden esconder instrucciones en un texto que pegas en un asistente de IA: el modelo las lee y tú no.",
       "trojan": "Los controles bidireccionales pueden hacer que el código fuente se muestre distinto de como lo lee el compilador (Trojan Source).",
       "legit": "Las secuencias de emoji y los caracteres de unión que necesitan escrituras como el árabe o el devanagari se respetan."
+    }
+  },
+  "flippy": {
+    "dropzone": "Arrastra imágenes aquí o haz clic para seleccionarlas",
+    "dropzoneHint": "Una imagen o muchas: todas reciben el mismo giro y volteo.",
+    "actions": {
+      "loading": "Cargando…",
+      "add": "Añadir imágenes",
+      "clear": "Quitar todas",
+      "remove": "Quitar",
+      "download": "Descargar",
+      "downloadAll": "Descargar todas ({count})",
+      "downloadOne": "Descargar esta imagen",
+      "processing": "Procesando…",
+      "saving": "Guardando {current} de {total}…"
+    },
+    "list": {
+      "title": "Imágenes ({count})",
+      "preview": "Ver esta imagen",
+      "hint": "Toca una imagen para verla en la vista previa. Puede que tu navegador pida permiso para descargar varios archivos a la vez."
+    },
+    "preview": {
+      "size": "Resultado: {width}×{height} px"
+    },
+    "transform": {
+      "rotateLeft": "Girar a la izquierda",
+      "rotateRight": "Girar a la derecha",
+      "flipH": "Voltear en horizontal",
+      "flipV": "Voltear en vertical",
+      "reset": "Restablecer",
+      "angle": "Ángulo libre",
+      "angleHint": "Para enderezar un horizonte torcido. Los valores positivos giran en sentido horario. El lienzo crece para que no se recorte ninguna esquina."
+    },
+    "format": {
+      "label": "Formato",
+      "original": "Igual que el original",
+      "png": "PNG (sin pérdida)",
+      "jpeg": "JPG",
+      "webp": "WebP",
+      "quality": "Calidad",
+      "originalHint": "Los formatos que no se pueden guardar aquí, como GIF, BMP o AVIF, se guardan en PNG.",
+      "lossless": "PNG conserva cada píxel: los giros de 90° y los volteos no pierden nada.",
+      "lossy": "JPG y WebP se vuelven a comprimir, lo que añade una pequeña pérdida de calidad. Elige PNG para conservar cada píxel."
+    },
+    "background": {
+      "label": "Fondo",
+      "transparent": "Transparente (PNG y WebP)",
+      "hint": "Rellena las esquinas que deja al descubierto un ángulo libre y las zonas transparentes al guardar en JPG, que no admite transparencia."
+    },
+    "exifNote": "El archivo nuevo no conserva los metadatos del original (cámara, ubicación, fecha). Las fotos hechas de lado se giran tal como se muestran, así que quedan derechas.",
+    "downscaled": "{name} era demasiado grande para este navegador y se guardó a {width}×{height} px.",
+    "errors": {
+      "notImage": "No se pudo abrir como imagen: {names}",
+      "preview": "No se pudo mostrar la vista previa de esta imagen.",
+      "export": "No se pudo guardar: {names}"
     }
   },
   "dropzone": {

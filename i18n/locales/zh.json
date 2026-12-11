@@ -275,6 +275,11 @@
       "name": "XmlJson",
       "tagline": "在 XML 和 JSON 之间转换",
       "description": "粘贴 XML 或 JSON，立即获得另一种格式。支持属性、命名空间、CDATA 段和注释，并显示带行列号的错误。所有处理都在您的浏览器中完成。"
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "计算 Unix 文件权限",
+      "description": "勾选权限或输入 755、rwxr-xr-x，即可得到 chmod 命令、通俗易懂的说明以及 umask 处理后的结果。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -2395,6 +2400,91 @@
       "badName": "“{name}”（位于 {path}）不是有效的 XML 名称。名称须以字母或下划线开头，不能包含空格和大多数符号。",
       "badRootName": "“{name}”不是有效的根元素名称。",
       "badChar": "{path} 处的值包含 XML 无法表示的控制字符。"
+    }
+  },
+  "chmody": {
+    "octal": "八进制",
+    "symbolic": "符号表示",
+    "classes": {
+      "owner": "所有者",
+      "group": "组",
+      "others": "其他人"
+    },
+    "perms": {
+      "read": "读取",
+      "write": "写入",
+      "execute": "执行"
+    },
+    "specialsTitle": "特殊",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "常用模式",
+      "p644": "普通文件：所有者可编辑，所有人可读",
+      "p755": "程序和目录：所有人都能运行或进入",
+      "p600": "私密文件，例如 SSH 密钥",
+      "p700": "私密目录和脚本",
+      "p1777": "共享目录，例如 /tmp",
+      "p777": "所有人都能做任何事：应避免"
+    },
+    "commands": {
+      "title": "命令",
+      "target": "文件或目录",
+      "defaultTarget": "文件",
+      "dirNote": "对于目录，GNU chmod 收到数字模式时会保留已有的 setuid 和 setgid 位。要清除它们，请使用 00755 或 g-s。"
+    },
+    "explain": {
+      "title": "允许的操作"
+    },
+    "combos": {
+      "none": "无权访问",
+      "r": "只能读取",
+      "w": "只能写入",
+      "x": "只能执行",
+      "rw": "可以读取和写入",
+      "rx": "可以读取和执行",
+      "wx": "可以写入和执行",
+      "rwx": "可以读取、写入和执行"
+    },
+    "specialNotes": {
+      "setuid": "Setuid：无论由谁启动，程序都以其所有者的权限运行（passwd 就是这样工作的）。Linux 对脚本和目录忽略此位。",
+      "setgid": "Setgid：程序以其所属组的权限运行。在目录上，其中新建的文件会继承该目录的组。",
+      "sticky": "Sticky：在目录中，只有文件的所有者、目录的所有者或 root 才能删除或重命名文件，就像 /tmp 一样。"
+    },
+    "inactive": {
+      "setuid": "所有者处的大写 S：已设置 setuid，但所有者没有执行权限，因此不起作用。",
+      "setgid": "组处的大写 S：设置了 setgid 但组没有执行权限。对目录仍会决定新文件的组；对文件在当前系统上不起作用。",
+      "sticky": "大写 T：已设置 sticky 位，但其他人没有执行权限。对目录仍会保护每个用户的文件。"
+    },
+    "warnings": {
+      "worldWritable": "安全风险：系统上的任何用户都可以修改此文件，或在此目录中创建、删除和重命名文件。",
+      "worldWritableSticky": "系统上的任何用户都可以写入。在目录中，sticky 位可防止用户删除彼此的文件，但普通文件仍可被任何人修改。",
+      "setidWritable": "危险：其他用户可以修改这个 setuid 或 setgid 程序，并以它的权限运行自己的代码。"
+    },
+    "legend": {
+      "read": "读取：查看文件内容；列出目录中的内容。",
+      "write": "写入：修改文件；在目录中创建、删除和重命名文件。",
+      "execute": "执行：将文件作为程序运行；进入目录并访问其中的文件。"
+    },
+    "umask": {
+      "title": "默认权限（umask）",
+      "label": "umask",
+      "files": "新文件",
+      "dirs": "新目录",
+      "hint": "程序通常以 666 创建文件、以 777 创建目录，umask 会从中去掉一些位。常用值：022（大多数系统）、002（共享组）、077（私有）。"
+    },
+    "errors": {
+      "octal": "请使用 1 到 4 位八进制数字（0 到 7），例如 755 或 4755。",
+      "symbolic": "请使用 9 个字符，例如 rwxr-xr-x：每个位置为 r、w、x 或连字符，特殊位用 s、S、t 或 T。",
+      "umask": "请输入 000 到 777 之间的八进制 umask，例如 022。"
+    },
+    "actions": {
+      "copy": "复制",
+      "copied": "已复制！",
+      "use": "使用"
     }
   },
   "dropzone": {

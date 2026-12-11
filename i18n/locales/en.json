@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Convert between XML and JSON",
       "description": "Paste XML or JSON and get the other format instantly. Handles attributes, namespaces, CDATA and comments, and shows errors with line and column. All in your browser."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Calculate Unix file permissions",
+      "description": "Tick the permissions or type 755 or rwxr-xr-x, and get the chmod command, a plain-language explanation and what your umask leaves. All in your browser."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "“{name}” (at {path}) is not a valid XML name. Names start with a letter or an underscore and can't contain spaces or most symbols.",
       "badRootName": "“{name}” is not a valid name for the root element.",
       "badChar": "The value at {path} contains a control character that XML can't represent."
+    }
+  },
+  "chmody": {
+    "octal": "Octal",
+    "symbolic": "Symbolic",
+    "classes": {
+      "owner": "Owner",
+      "group": "Group",
+      "others": "Others"
+    },
+    "perms": {
+      "read": "Read",
+      "write": "Write",
+      "execute": "Execute"
+    },
+    "specialsTitle": "Special",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Common modes",
+      "p644": "Regular files: the owner edits, everyone reads",
+      "p755": "Programs and directories: everyone can run or enter",
+      "p600": "Private files, such as SSH keys",
+      "p700": "Private directories and scripts",
+      "p1777": "Shared directories such as /tmp",
+      "p777": "Everyone can do everything: avoid it"
+    },
+    "commands": {
+      "title": "Commands",
+      "target": "File or directory",
+      "defaultTarget": "file",
+      "dirNote": "On directories, GNU chmod keeps existing setuid and setgid bits when given a number. To clear them, use 00755 or g-s."
+    },
+    "explain": {
+      "title": "What it allows"
+    },
+    "combos": {
+      "none": "no access",
+      "r": "can only read",
+      "w": "can only write",
+      "x": "can only execute",
+      "rw": "can read and write",
+      "rx": "can read and execute",
+      "wx": "can write and execute",
+      "rwx": "can read, write and execute"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: the program runs with its owner's privileges, whoever starts it (this is how passwd works). Linux ignores it on scripts and directories.",
+      "setgid": "Setgid: the program runs with its group's privileges. On a directory, new files inside get the directory's group.",
+      "sticky": "Sticky: in a directory, only the owner of a file, the owner of the directory or root can delete or rename it, as in /tmp."
+    },
+    "inactive": {
+      "setuid": "Capital S for the owner: setuid is set but the owner can't execute, so it has no effect.",
+      "setgid": "Capital S for the group: setgid without group execute. On directories it still sets the group of new files; on files it does nothing on current systems.",
+      "sticky": "Capital T: the sticky bit is set but others can't execute. On directories it still protects each user's files."
+    },
+    "warnings": {
+      "worldWritable": "Security risk: anyone on the system can modify this file, or create, delete and rename files in this directory.",
+      "worldWritableSticky": "Anyone on the system can write. In a directory, the sticky bit stops users deleting each other's files, but a regular file can still be changed by anyone.",
+      "setidWritable": "Dangerous: other users can modify this setuid or setgid program and run their own code with its privileges."
+    },
+    "legend": {
+      "read": "Read: see a file's contents; list what a directory holds.",
+      "write": "Write: change a file; create, delete and rename files in a directory.",
+      "execute": "Execute: run a file as a program; enter a directory and reach the files inside."
+    },
+    "umask": {
+      "title": "Default permissions (umask)",
+      "label": "umask",
+      "files": "New files",
+      "dirs": "New directories",
+      "hint": "Programs usually create files with 666 and directories with 777, and the umask removes bits from those. Common values: 022 (most systems), 002 (shared groups), 077 (private)."
+    },
+    "errors": {
+      "octal": "Use 1 to 4 octal digits (0 to 7), such as 755 or 4755.",
+      "symbolic": "Use 9 characters such as rwxr-xr-x: r, w, x or a hyphen in each position, with s, S, t or T for the special bits.",
+      "umask": "Enter an octal umask from 000 to 777, such as 022."
+    },
+    "actions": {
+      "copy": "Copy",
+      "copied": "Copied!",
+      "use": "Use"
     }
   },
   "dropzone": {

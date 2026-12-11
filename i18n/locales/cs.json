@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Převod mezi XML a JSON",
       "description": "Vložte XML nebo JSON a okamžitě získáte druhý formát. Zvládá atributy, jmenné prostory, sekce CDATA i komentáře a zobrazuje chyby s řádkem a sloupcem. Vše ve vašem prohlížeči."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Spočítejte oprávnění souborů v Unixu",
+      "description": "Zaškrtněte oprávnění nebo napište 755 či rwxr-xr-x a získáte příkaz chmod, srozumitelné vysvětlení a to, co ponechá vaše umask. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "„{name}“ (v {path}) není platný název XML. Názvy začínají písmenem nebo podtržítkem a nesmí obsahovat mezery ani většinu symbolů.",
       "badRootName": "„{name}“ není platný název kořenového prvku.",
       "badChar": "Hodnota v {path} obsahuje řídicí znak, který XML nedokáže vyjádřit."
+    }
+  },
+  "chmody": {
+    "octal": "Osmičkově",
+    "symbolic": "Symbolicky",
+    "classes": {
+      "owner": "Vlastník",
+      "group": "Skupina",
+      "others": "Ostatní"
+    },
+    "perms": {
+      "read": "Čtení",
+      "write": "Zápis",
+      "execute": "Spuštění"
+    },
+    "specialsTitle": "Speciální",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Běžné režimy",
+      "p644": "Běžné soubory: vlastník upravuje, všichni čtou",
+      "p755": "Programy a adresáře: všichni mohou spouštět nebo vstoupit",
+      "p600": "Soukromé soubory, například klíče SSH",
+      "p700": "Soukromé adresáře a skripty",
+      "p1777": "Sdílené adresáře jako /tmp",
+      "p777": "Všichni smějí všechno: raději se vyhněte"
+    },
+    "commands": {
+      "title": "Příkazy",
+      "target": "Soubor nebo adresář",
+      "defaultTarget": "soubor",
+      "dirNote": "U adresářů GNU chmod při zadání čísla ponechá existující bity setuid a setgid. K jejich odstranění použijte 00755 nebo g-s."
+    },
+    "explain": {
+      "title": "Co to umožňuje"
+    },
+    "combos": {
+      "none": "žádný přístup",
+      "r": "může jen číst",
+      "w": "může jen zapisovat",
+      "x": "může jen spouštět",
+      "rw": "může číst a zapisovat",
+      "rx": "může číst a spouštět",
+      "wx": "může zapisovat a spouštět",
+      "rwx": "může číst, zapisovat a spouštět"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: program běží s oprávněními svého vlastníka, ať ho spustí kdokoli (tak funguje passwd). Linux ho u skriptů a adresářů ignoruje.",
+      "setgid": "Setgid: program běží s oprávněními své skupiny. V adresáři dostanou nové soubory skupinu adresáře.",
+      "sticky": "Sticky: v adresáři může soubor smazat nebo přejmenovat jen jeho vlastník, vlastník adresáře nebo root, jako v /tmp."
+    },
+    "inactive": {
+      "setuid": "Velké S u vlastníka: setuid je nastaven, ale vlastník nemůže spouštět, takže nemá žádný účinek.",
+      "setgid": "Velké S u skupiny: setgid bez práva spouštění pro skupinu. U adresářů stále určuje skupinu nových souborů; u souborů na současných systémech nic nedělá.",
+      "sticky": "Velké T: bit sticky je nastaven, ale ostatní nemohou spouštět. U adresářů přesto chrání soubory každého uživatele."
+    },
+    "warnings": {
+      "worldWritable": "Bezpečnostní riziko: kterýkoli uživatel systému může tento soubor změnit nebo v tomto adresáři vytvářet, mazat a přejmenovávat soubory.",
+      "worldWritableSticky": "Zapisovat může kterýkoli uživatel systému. V adresáři bit sticky brání uživatelům mazat si navzájem soubory, ale běžný soubor může dál měnit kdokoli.",
+      "setidWritable": "Nebezpečné: jiní uživatelé mohou tento program se setuid nebo setgid upravit a spouštět vlastní kód s jeho oprávněními."
+    },
+    "legend": {
+      "read": "Čtení: zobrazit obsah souboru; vypsat, co adresář obsahuje.",
+      "write": "Zápis: měnit soubor; vytvářet, mazat a přejmenovávat soubory v adresáři.",
+      "execute": "Spuštění: spustit soubor jako program; vstoupit do adresáře a dostat se k souborům v něm."
+    },
+    "umask": {
+      "title": "Výchozí oprávnění (umask)",
+      "label": "umask",
+      "files": "Nové soubory",
+      "dirs": "Nové adresáře",
+      "hint": "Programy obvykle vytvářejí soubory s 666 a adresáře se 777 a umask z nich odebírá bity. Běžné hodnoty: 022 (většina systémů), 002 (sdílené skupiny), 077 (soukromé)."
+    },
+    "errors": {
+      "octal": "Použijte 1 až 4 osmičkové číslice (0 až 7), například 755 nebo 4755.",
+      "symbolic": "Použijte 9 znaků jako rwxr-xr-x: na každé pozici r, w, x nebo pomlčku, pro speciální bity s, S, t nebo T.",
+      "umask": "Zadejte osmičkovou umask od 000 do 777, například 022."
+    },
+    "actions": {
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!",
+      "use": "Použít"
     }
   },
   "dropzone": {

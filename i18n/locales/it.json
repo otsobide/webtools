@@ -275,6 +275,11 @@
       "name": "XmlJson",
       "tagline": "Converti tra XML e JSON",
       "description": "Incolla XML o JSON e ottieni l'altro formato all'istante. Gestisce attributi, namespace, sezioni CDATA e commenti, e mostra gli errori con riga e colonna. Tutto nel tuo browser."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Calcola i permessi dei file Unix",
+      "description": "Spunta i permessi o scrivi 755 o rwxr-xr-x, e ottieni il comando chmod, una spiegazione in parole semplici e cosa lascia la tua umask. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -2395,6 +2400,91 @@
       "badName": "«{name}» (in {path}) non è un nome XML valido. I nomi iniziano con una lettera o un trattino basso e non possono contenere spazi né la maggior parte dei simboli.",
       "badRootName": "«{name}» non è un nome valido per l'elemento radice.",
       "badChar": "Il valore in {path} contiene un carattere di controllo che XML non può rappresentare."
+    }
+  },
+  "chmody": {
+    "octal": "Ottale",
+    "symbolic": "Simbolica",
+    "classes": {
+      "owner": "Proprietario",
+      "group": "Gruppo",
+      "others": "Altri"
+    },
+    "perms": {
+      "read": "Lettura",
+      "write": "Scrittura",
+      "execute": "Esecuzione"
+    },
+    "specialsTitle": "Speciali",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Modalità comuni",
+      "p644": "File normali: il proprietario modifica, tutti leggono",
+      "p755": "Programmi e directory: tutti possono eseguire o entrare",
+      "p600": "File privati, come le chiavi SSH",
+      "p700": "Directory e script privati",
+      "p1777": "Directory condivise come /tmp",
+      "p777": "Tutti possono fare tutto: meglio evitarlo"
+    },
+    "commands": {
+      "title": "Comandi",
+      "target": "File o directory",
+      "defaultTarget": "file",
+      "dirNote": "Sulle directory, chmod di GNU mantiene i bit setuid e setgid esistenti quando riceve un numero. Per toglierli, usa 00755 o g-s."
+    },
+    "explain": {
+      "title": "Cosa consente"
+    },
+    "combos": {
+      "none": "nessun accesso",
+      "r": "può solo leggere",
+      "w": "può solo scrivere",
+      "x": "può solo eseguire",
+      "rw": "può leggere e scrivere",
+      "rx": "può leggere ed eseguire",
+      "wx": "può scrivere ed eseguire",
+      "rwx": "può leggere, scrivere ed eseguire"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: il programma viene eseguito con i privilegi del suo proprietario, chiunque lo avvii (così funziona passwd). Linux lo ignora su script e directory.",
+      "setgid": "Setgid: il programma viene eseguito con i privilegi del suo gruppo. Su una directory, i nuovi file creati al suo interno ricevono il gruppo della directory.",
+      "sticky": "Sticky: in una directory, solo il proprietario di un file, quello della directory o root possono eliminarlo o rinominarlo, come in /tmp."
+    },
+    "inactive": {
+      "setuid": "S maiuscola per il proprietario: setuid è attivo ma il proprietario non può eseguire, quindi non ha alcun effetto.",
+      "setgid": "S maiuscola per il gruppo: setgid senza permesso di esecuzione per il gruppo. Sulle directory imposta comunque il gruppo dei nuovi file; sui file non fa nulla nei sistemi attuali.",
+      "sticky": "T maiuscola: il bit sticky è attivo ma gli altri non possono eseguire. Sulle directory protegge comunque i file di ogni utente."
+    },
+    "warnings": {
+      "worldWritable": "Rischio di sicurezza: qualsiasi utente del sistema può modificare questo file, oppure creare, eliminare e rinominare file in questa directory.",
+      "worldWritableSticky": "Qualsiasi utente del sistema può scrivere. In una directory il bit sticky impedisce agli utenti di eliminare i file degli altri, ma un file normale può comunque essere modificato da chiunque.",
+      "setidWritable": "Pericoloso: altri utenti possono modificare questo programma setuid o setgid ed eseguire il proprio codice con i suoi privilegi."
+    },
+    "legend": {
+      "read": "Lettura: vedere il contenuto di un file; elencare ciò che contiene una directory.",
+      "write": "Scrittura: modificare un file; creare, eliminare e rinominare file in una directory.",
+      "execute": "Esecuzione: eseguire un file come programma; entrare in una directory e raggiungerne i file."
+    },
+    "umask": {
+      "title": "Permessi predefiniti (umask)",
+      "label": "umask",
+      "files": "Nuovi file",
+      "dirs": "Nuove directory",
+      "hint": "Di solito i programmi creano i file con 666 e le directory con 777, e la umask toglie dei bit. Valori comuni: 022 (la maggior parte dei sistemi), 002 (gruppi condivisi), 077 (privato)."
+    },
+    "errors": {
+      "octal": "Usa da 1 a 4 cifre ottali (da 0 a 7), come 755 o 4755.",
+      "symbolic": "Usa 9 caratteri come rwxr-xr-x: r, w, x o un trattino in ogni posizione, con s, S, t o T per i bit speciali.",
+      "umask": "Inserisci una umask ottale tra 000 e 777, come 022."
+    },
+    "actions": {
+      "copy": "Copia",
+      "copied": "Copiato!",
+      "use": "Usa"
     }
   },
   "dropzone": {

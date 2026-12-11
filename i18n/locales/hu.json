@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Konvertálás XML és JSON között",
       "description": "Illesszen be XML-t vagy JSON-t, és azonnal megkapja a másik formátumot. Kezeli az attribútumokat, névtereket, CDATA-szakaszokat és megjegyzéseket, és sor- és oszlopszámmal jelzi a hibákat. Mindez a böngészőben."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Unix-fájljogosultságok kiszámítása",
+      "description": "Jelölje be a jogosultságokat, vagy írja be: 755 vagy rwxr-xr-x, és megkapja a chmod parancsot, egy közérthető magyarázatot és azt, amit az umask meghagy. Mindez a böngészőben."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "„{name}” (itt: {path}) nem érvényes XML-név. A nevek betűvel vagy aláhúzásjellel kezdődnek, és nem tartalmazhatnak szóközt vagy a legtöbb szimbólumot.",
       "badRootName": "„{name}” nem érvényes név a gyökérelemhez.",
       "badChar": "A(z) {path} helyen lévő érték olyan vezérlőkaraktert tartalmaz, amelyet az XML nem tud ábrázolni."
+    }
+  },
+  "chmody": {
+    "octal": "Oktális",
+    "symbolic": "Szimbolikus",
+    "classes": {
+      "owner": "Tulajdonos",
+      "group": "Csoport",
+      "others": "Mások"
+    },
+    "perms": {
+      "read": "Olvasás",
+      "write": "Írás",
+      "execute": "Futtatás"
+    },
+    "specialsTitle": "Speciális",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Gyakori módok",
+      "p644": "Normál fájlok: a tulajdonos szerkeszt, mindenki olvas",
+      "p755": "Programok és könyvtárak: mindenki futtathatja vagy beléphet",
+      "p600": "Privát fájlok, például SSH-kulcsok",
+      "p700": "Privát könyvtárak és szkriptek",
+      "p1777": "Megosztott könyvtárak, például /tmp",
+      "p777": "Mindenki mindent megtehet: kerülendő"
+    },
+    "commands": {
+      "title": "Parancsok",
+      "target": "Fájl vagy könyvtár",
+      "defaultTarget": "fájl",
+      "dirNote": "Könyvtáraknál a GNU chmod szám megadásakor megtartja a meglévő setuid és setgid biteket. Törlésükhöz használja a 00755 vagy a g-s formát."
+    },
+    "explain": {
+      "title": "Mit enged meg"
+    },
+    "combos": {
+      "none": "nincs hozzáférése",
+      "r": "csak olvashat",
+      "w": "csak írhat",
+      "x": "csak futtathat",
+      "rw": "olvashat és írhat",
+      "rx": "olvashat és futtathat",
+      "wx": "írhat és futtathat",
+      "rwx": "olvashat, írhat és futtathat"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: a program a tulajdonosa jogosultságaival fut, bárki indítja is (így működik a passwd). A Linux szkripteknél és könyvtáraknál figyelmen kívül hagyja.",
+      "setgid": "Setgid: a program a csoportja jogosultságaival fut. Könyvtárban az újonnan létrehozott fájlok a könyvtár csoportját kapják.",
+      "sticky": "Sticky: könyvtárban egy fájlt csak a fájl tulajdonosa, a könyvtár tulajdonosa vagy a root törölhet vagy nevezhet át, mint a /tmp-ben."
+    },
+    "inactive": {
+      "setuid": "Nagy S a tulajdonosnál: a setuid be van állítva, de a tulajdonos nem futtathat, így nincs hatása.",
+      "setgid": "Nagy S a csoportnál: setgid a csoport futtatási joga nélkül. Könyvtáraknál továbbra is meghatározza az új fájlok csoportját; fájloknál a mai rendszereken semmit sem tesz.",
+      "sticky": "Nagy T: a sticky bit be van állítva, de mások nem futtathatnak. Könyvtáraknál így is védi minden felhasználó fájljait."
+    },
+    "warnings": {
+      "worldWritable": "Biztonsági kockázat: a rendszer bármely felhasználója módosíthatja ezt a fájlt, illetve fájlokat hozhat létre, törölhet és nevezhet át ebben a könyvtárban.",
+      "worldWritableSticky": "A rendszer bármely felhasználója írhat. Könyvtárban a sticky bit megakadályozza, hogy a felhasználók egymás fájljait töröljék, de egy normál fájlt továbbra is bárki módosíthat.",
+      "setidWritable": "Veszélyes: más felhasználók módosíthatják ezt a setuid vagy setgid programot, és a saját kódjukat futtathatják a jogosultságaival."
+    },
+    "legend": {
+      "read": "Olvasás: egy fájl tartalmának megtekintése; egy könyvtár tartalmának listázása.",
+      "write": "Írás: egy fájl módosítása; fájlok létrehozása, törlése és átnevezése egy könyvtárban.",
+      "execute": "Futtatás: egy fájl programként való indítása; belépés egy könyvtárba és a benne lévő fájlok elérése."
+    },
+    "umask": {
+      "title": "Alapértelmezett jogosultságok (umask)",
+      "label": "umask",
+      "files": "Új fájlok",
+      "dirs": "Új könyvtárak",
+      "hint": "A programok általában 666-tal hozzák létre a fájlokat és 777-tel a könyvtárakat, az umask pedig ezekből vesz el biteket. Gyakori értékek: 022 (a legtöbb rendszer), 002 (megosztott csoportok), 077 (privát)."
+    },
+    "errors": {
+      "octal": "Adjon meg 1–4 oktális számjegyet (0–7), például 755 vagy 4755.",
+      "symbolic": "Adjon meg 9 karaktert, például rwxr-xr-x: minden helyen r, w, x vagy kötőjel, a speciális bitekhez s, S, t vagy T.",
+      "umask": "Adjon meg egy oktális umaskot 000 és 777 között, például 022."
+    },
+    "actions": {
+      "copy": "Másolás",
+      "copied": "Másolva!",
+      "use": "Használat"
     }
   },
   "dropzone": {

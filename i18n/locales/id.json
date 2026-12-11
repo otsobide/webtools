@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Konversi antara XML dan JSON",
       "description": "Tempel XML atau JSON dan dapatkan format lainnya secara instan. Menangani atribut, namespace, bagian CDATA, dan komentar, serta menampilkan kesalahan dengan baris dan kolom. Semua di peramban Anda."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Hitung izin berkas Unix",
+      "description": "Centang izin atau ketik 755 atau rwxr-xr-x, lalu dapatkan perintah chmod, penjelasan dalam bahasa sederhana, dan hasil setelah umask Anda. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "“{name}” (di {path}) bukan nama XML yang valid. Nama diawali huruf atau garis bawah dan tidak boleh berisi spasi atau sebagian besar simbol.",
       "badRootName": "“{name}” bukan nama yang valid untuk elemen akar.",
       "badChar": "Nilai di {path} berisi karakter kontrol yang tidak dapat direpresentasikan oleh XML."
+    }
+  },
+  "chmody": {
+    "octal": "Oktal",
+    "symbolic": "Simbolik",
+    "classes": {
+      "owner": "Pemilik",
+      "group": "Grup",
+      "others": "Lainnya"
+    },
+    "perms": {
+      "read": "Baca",
+      "write": "Tulis",
+      "execute": "Jalankan"
+    },
+    "specialsTitle": "Khusus",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Mode umum",
+      "p644": "Berkas biasa: pemilik mengedit, semua membaca",
+      "p755": "Program dan direktori: semua bisa menjalankan atau masuk",
+      "p600": "Berkas pribadi, seperti kunci SSH",
+      "p700": "Direktori dan skrip pribadi",
+      "p1777": "Direktori bersama seperti /tmp",
+      "p777": "Semua boleh melakukan apa saja: hindari"
+    },
+    "commands": {
+      "title": "Perintah",
+      "target": "Berkas atau direktori",
+      "defaultTarget": "berkas",
+      "dirNote": "Pada direktori, chmod GNU mempertahankan bit setuid dan setgid yang ada saat diberi angka. Untuk menghapusnya, gunakan 00755 atau g-s."
+    },
+    "explain": {
+      "title": "Apa yang diizinkan"
+    },
+    "combos": {
+      "none": "tidak ada akses",
+      "r": "hanya bisa membaca",
+      "w": "hanya bisa menulis",
+      "x": "hanya bisa menjalankan",
+      "rw": "bisa membaca dan menulis",
+      "rx": "bisa membaca dan menjalankan",
+      "wx": "bisa menulis dan menjalankan",
+      "rwx": "bisa membaca, menulis, dan menjalankan"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: program berjalan dengan hak istimewa pemiliknya, siapa pun yang memulainya (begitulah cara passwd bekerja). Linux mengabaikannya pada skrip dan direktori.",
+      "setgid": "Setgid: program berjalan dengan hak istimewa grupnya. Pada direktori, berkas baru di dalamnya mendapat grup direktori tersebut.",
+      "sticky": "Sticky: di dalam direktori, hanya pemilik berkas, pemilik direktori, atau root yang dapat menghapus atau mengganti nama berkas, seperti di /tmp."
+    },
+    "inactive": {
+      "setuid": "S kapital pada pemilik: setuid aktif tetapi pemilik tidak bisa menjalankan, jadi tidak berpengaruh.",
+      "setgid": "S kapital pada grup: setgid tanpa izin jalankan untuk grup. Pada direktori tetap menentukan grup berkas baru; pada berkas tidak berpengaruh di sistem saat ini.",
+      "sticky": "T kapital: bit sticky aktif tetapi pengguna lain tidak bisa menjalankan. Pada direktori tetap melindungi berkas setiap pengguna."
+    },
+    "warnings": {
+      "worldWritable": "Risiko keamanan: pengguna mana pun di sistem dapat mengubah berkas ini, atau membuat, menghapus, dan mengganti nama berkas di direktori ini.",
+      "worldWritableSticky": "Pengguna mana pun di sistem dapat menulis. Di direktori, bit sticky mencegah pengguna menghapus berkas milik orang lain, tetapi berkas biasa tetap dapat diubah siapa saja.",
+      "setidWritable": "Berbahaya: pengguna lain dapat mengubah program setuid atau setgid ini dan menjalankan kode mereka sendiri dengan hak istimewanya."
+    },
+    "legend": {
+      "read": "Baca: melihat isi berkas; menampilkan daftar isi direktori.",
+      "write": "Tulis: mengubah berkas; membuat, menghapus, dan mengganti nama berkas di direktori.",
+      "execute": "Jalankan: menjalankan berkas sebagai program; masuk ke direktori dan mengakses berkas di dalamnya."
+    },
+    "umask": {
+      "title": "Izin bawaan (umask)",
+      "label": "umask",
+      "files": "Berkas baru",
+      "dirs": "Direktori baru",
+      "hint": "Program biasanya membuat berkas dengan 666 dan direktori dengan 777, lalu umask menghapus sebagian bit darinya. Nilai umum: 022 (sebagian besar sistem), 002 (grup bersama), 077 (pribadi)."
+    },
+    "errors": {
+      "octal": "Gunakan 1 sampai 4 digit oktal (0 sampai 7), seperti 755 atau 4755.",
+      "symbolic": "Gunakan 9 karakter seperti rwxr-xr-x: r, w, x, atau tanda hubung di setiap posisi, dengan s, S, t, atau T untuk bit khusus.",
+      "umask": "Masukkan umask oktal antara 000 dan 777, seperti 022."
+    },
+    "actions": {
+      "copy": "Salin",
+      "copied": "Tersalin!",
+      "use": "Gunakan"
     }
   },
   "dropzone": {

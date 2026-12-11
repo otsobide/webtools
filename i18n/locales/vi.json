@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Chuyển đổi giữa XML và JSON",
       "description": "Dán XML hoặc JSON và nhận định dạng còn lại ngay lập tức. Xử lý thuộc tính, không gian tên, phần CDATA và chú thích, đồng thời hiển thị lỗi với dòng và cột. Tất cả trong trình duyệt."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Tính quyền truy cập tệp Unix",
+      "description": "Đánh dấu quyền hoặc gõ 755 hay rwxr-xr-x để nhận lệnh chmod, lời giải thích dễ hiểu và những quyền còn lại sau umask. Tất cả trong trình duyệt."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "“{name}” (tại {path}) không phải là tên XML hợp lệ. Tên phải bắt đầu bằng chữ cái hoặc dấu gạch dưới và không được chứa khoảng trắng hay hầu hết các ký hiệu.",
       "badRootName": "“{name}” không phải là tên hợp lệ cho phần tử gốc.",
       "badChar": "Giá trị tại {path} chứa ký tự điều khiển mà XML không thể biểu diễn."
+    }
+  },
+  "chmody": {
+    "octal": "Bát phân",
+    "symbolic": "Ký hiệu",
+    "classes": {
+      "owner": "Chủ sở hữu",
+      "group": "Nhóm",
+      "others": "Người khác"
+    },
+    "perms": {
+      "read": "Đọc",
+      "write": "Ghi",
+      "execute": "Thực thi"
+    },
+    "specialsTitle": "Đặc biệt",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Chế độ thường dùng",
+      "p644": "Tệp thông thường: chủ sở hữu sửa, mọi người đọc",
+      "p755": "Chương trình và thư mục: mọi người đều chạy hoặc vào được",
+      "p600": "Tệp riêng tư, như khóa SSH",
+      "p700": "Thư mục và script riêng tư",
+      "p1777": "Thư mục dùng chung như /tmp",
+      "p777": "Ai cũng làm được mọi thứ: nên tránh"
+    },
+    "commands": {
+      "title": "Lệnh",
+      "target": "Tệp hoặc thư mục",
+      "defaultTarget": "tệp",
+      "dirNote": "Với thư mục, chmod của GNU giữ nguyên các bit setuid và setgid hiện có khi nhận một số. Để xóa chúng, hãy dùng 00755 hoặc g-s."
+    },
+    "explain": {
+      "title": "Những gì được phép"
+    },
+    "combos": {
+      "none": "không có quyền truy cập",
+      "r": "chỉ được đọc",
+      "w": "chỉ được ghi",
+      "x": "chỉ được thực thi",
+      "rw": "được đọc và ghi",
+      "rx": "được đọc và thực thi",
+      "wx": "được ghi và thực thi",
+      "rwx": "được đọc, ghi và thực thi"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: chương trình chạy với đặc quyền của chủ sở hữu, bất kể ai khởi chạy (passwd hoạt động theo cách này). Linux bỏ qua bit này với script và thư mục.",
+      "setgid": "Setgid: chương trình chạy với đặc quyền của nhóm. Trên thư mục, các tệp mới tạo bên trong sẽ nhận nhóm của thư mục.",
+      "sticky": "Sticky: trong thư mục, chỉ chủ sở hữu tệp, chủ sở hữu thư mục hoặc root mới xóa hay đổi tên được tệp, như trong /tmp."
+    },
+    "inactive": {
+      "setuid": "Chữ S hoa ở chủ sở hữu: setuid đã bật nhưng chủ sở hữu không có quyền thực thi, nên không có tác dụng.",
+      "setgid": "Chữ S hoa ở nhóm: setgid mà nhóm không có quyền thực thi. Trên thư mục vẫn quy định nhóm của tệp mới; trên tệp thì không có tác dụng ở các hệ thống hiện nay.",
+      "sticky": "Chữ T hoa: bit sticky đã bật nhưng người khác không có quyền thực thi. Trên thư mục, nó vẫn bảo vệ tệp của từng người dùng."
+    },
+    "warnings": {
+      "worldWritable": "Rủi ro bảo mật: bất kỳ người dùng nào trên hệ thống cũng có thể sửa tệp này, hoặc tạo, xóa và đổi tên tệp trong thư mục này.",
+      "worldWritableSticky": "Bất kỳ người dùng nào trên hệ thống cũng có thể ghi. Trong thư mục, bit sticky ngăn người dùng xóa tệp của nhau, nhưng tệp thông thường vẫn có thể bị bất kỳ ai sửa.",
+      "setidWritable": "Nguy hiểm: người dùng khác có thể sửa chương trình setuid hoặc setgid này và chạy mã của họ với đặc quyền của nó."
+    },
+    "legend": {
+      "read": "Đọc: xem nội dung tệp; liệt kê những gì có trong thư mục.",
+      "write": "Ghi: thay đổi tệp; tạo, xóa và đổi tên tệp trong thư mục.",
+      "execute": "Thực thi: chạy tệp như một chương trình; vào thư mục và truy cập các tệp bên trong."
+    },
+    "umask": {
+      "title": "Quyền mặc định (umask)",
+      "label": "umask",
+      "files": "Tệp mới",
+      "dirs": "Thư mục mới",
+      "hint": "Các chương trình thường tạo tệp với 666 và thư mục với 777, rồi umask bỏ bớt bit khỏi đó. Giá trị thường gặp: 022 (hầu hết hệ thống), 002 (nhóm dùng chung), 077 (riêng tư)."
+    },
+    "errors": {
+      "octal": "Dùng từ 1 đến 4 chữ số bát phân (0 đến 7), như 755 hoặc 4755.",
+      "symbolic": "Dùng 9 ký tự như rwxr-xr-x: mỗi vị trí là r, w, x hoặc dấu gạch nối, với s, S, t hoặc T cho các bit đặc biệt.",
+      "umask": "Nhập umask bát phân từ 000 đến 777, như 022."
+    },
+    "actions": {
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!",
+      "use": "Dùng"
     }
   },
   "dropzone": {

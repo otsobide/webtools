@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Converteren tussen XML en JSON",
       "description": "Plak XML of JSON en krijg direct het andere formaat. Ondersteunt attributen, namespaces, CDATA-secties en commentaar, en toont fouten met regel en kolom. Alles in uw browser."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Unix-bestandsrechten berekenen",
+      "description": "Vink de rechten aan of typ 755 of rwxr-xr-x, en krijg het chmod-commando, een uitleg in gewone taal en wat uw umask overlaat. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "‘{name}’ (bij {path}) is geen geldige XML-naam. Namen beginnen met een letter of een underscore en mogen geen spaties of de meeste symbolen bevatten.",
       "badRootName": "‘{name}’ is geen geldige naam voor het rootelement.",
       "badChar": "De waarde bij {path} bevat een stuurteken dat XML niet kan weergeven."
+    }
+  },
+  "chmody": {
+    "octal": "Octaal",
+    "symbolic": "Symbolisch",
+    "classes": {
+      "owner": "Eigenaar",
+      "group": "Groep",
+      "others": "Anderen"
+    },
+    "perms": {
+      "read": "Lezen",
+      "write": "Schrijven",
+      "execute": "Uitvoeren"
+    },
+    "specialsTitle": "Speciaal",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Gangbare modi",
+      "p644": "Gewone bestanden: de eigenaar bewerkt, iedereen leest",
+      "p755": "Programma's en mappen: iedereen kan uitvoeren of openen",
+      "p600": "Privébestanden, zoals SSH-sleutels",
+      "p700": "Privémappen en -scripts",
+      "p1777": "Gedeelde mappen zoals /tmp",
+      "p777": "Iedereen mag alles: liever vermijden"
+    },
+    "commands": {
+      "title": "Commando's",
+      "target": "Bestand of map",
+      "defaultTarget": "bestand",
+      "dirNote": "Bij mappen behoudt GNU chmod bestaande setuid- en setgid-bits als het een getal krijgt. Gebruik 00755 of g-s om ze te wissen."
+    },
+    "explain": {
+      "title": "Wat het toestaat"
+    },
+    "combos": {
+      "none": "geen toegang",
+      "r": "mag alleen lezen",
+      "w": "mag alleen schrijven",
+      "x": "mag alleen uitvoeren",
+      "rw": "mag lezen en schrijven",
+      "rx": "mag lezen en uitvoeren",
+      "wx": "mag schrijven en uitvoeren",
+      "rwx": "mag lezen, schrijven en uitvoeren"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: het programma draait met de rechten van de eigenaar, wie het ook start (zo werkt passwd). Linux negeert het bij scripts en mappen.",
+      "setgid": "Setgid: het programma draait met de rechten van zijn groep. In een map krijgen nieuwe bestanden de groep van de map.",
+      "sticky": "Sticky: in een map kunnen alleen de eigenaar van een bestand, de eigenaar van de map of root het verwijderen of hernoemen, zoals in /tmp."
+    },
+    "inactive": {
+      "setuid": "Hoofdletter S bij de eigenaar: setuid staat aan maar de eigenaar mag niet uitvoeren, dus het heeft geen effect.",
+      "setgid": "Hoofdletter S bij de groep: setgid zonder uitvoerrecht voor de groep. Bij mappen bepaalt het nog steeds de groep van nieuwe bestanden; bij bestanden doet het op huidige systemen niets.",
+      "sticky": "Hoofdletter T: de sticky-bit staat aan maar anderen mogen niet uitvoeren. Bij mappen beschermt hij nog steeds de bestanden van elke gebruiker."
+    },
+    "warnings": {
+      "worldWritable": "Beveiligingsrisico: iedere gebruiker van het systeem kan dit bestand wijzigen, of bestanden in deze map aanmaken, verwijderen en hernoemen.",
+      "worldWritableSticky": "Iedere gebruiker van het systeem mag schrijven. In een map voorkomt de sticky-bit dat gebruikers elkaars bestanden verwijderen, maar een gewoon bestand kan nog steeds door iedereen worden gewijzigd.",
+      "setidWritable": "Gevaarlijk: andere gebruikers kunnen dit setuid- of setgid-programma wijzigen en hun eigen code met zijn rechten uitvoeren."
+    },
+    "legend": {
+      "read": "Lezen: de inhoud van een bestand bekijken; tonen wat er in een map staat.",
+      "write": "Schrijven: een bestand wijzigen; bestanden in een map aanmaken, verwijderen en hernoemen.",
+      "execute": "Uitvoeren: een bestand als programma starten; een map openen en bij de bestanden erin komen."
+    },
+    "umask": {
+      "title": "Standaardrechten (umask)",
+      "label": "umask",
+      "files": "Nieuwe bestanden",
+      "dirs": "Nieuwe mappen",
+      "hint": "Programma's maken bestanden meestal aan met 666 en mappen met 777, en de umask haalt daar bits vanaf. Gangbare waarden: 022 (de meeste systemen), 002 (gedeelde groepen), 077 (privé)."
+    },
+    "errors": {
+      "octal": "Gebruik 1 tot 4 octale cijfers (0 tot 7), zoals 755 of 4755.",
+      "symbolic": "Gebruik 9 tekens zoals rwxr-xr-x: r, w, x of een streepje op elke positie, met s, S, t of T voor de speciale bits.",
+      "umask": "Voer een octale umask tussen 000 en 777 in, zoals 022."
+    },
+    "actions": {
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!",
+      "use": "Gebruiken"
     }
   },
   "dropzone": {

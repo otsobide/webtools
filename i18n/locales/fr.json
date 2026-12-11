@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Convertir entre XML et JSON",
       "description": "Collez du XML ou du JSON et obtenez l'autre format instantanément. Gère les attributs, les espaces de noms, les sections CDATA et les commentaires, et signale les erreurs avec ligne et colonne. Le tout dans votre navigateur."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Calculer les permissions de fichiers Unix",
+      "description": "Cochez les permissions ou tapez 755 ou rwxr-xr-x, et obtenez la commande chmod, une explication en langage clair et ce que laisse votre umask. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "« {name} » (dans {path}) n'est pas un nom XML valide. Les noms commencent par une lettre ou un tiret bas et ne peuvent contenir ni espaces ni la plupart des symboles.",
       "badRootName": "« {name} » n'est pas un nom valide pour l'élément racine.",
       "badChar": "La valeur de {path} contient un caractère de contrôle que XML ne peut pas représenter."
+    }
+  },
+  "chmody": {
+    "octal": "Octal",
+    "symbolic": "Symbolique",
+    "classes": {
+      "owner": "Propriétaire",
+      "group": "Groupe",
+      "others": "Autres"
+    },
+    "perms": {
+      "read": "Lecture",
+      "write": "Écriture",
+      "execute": "Exécution"
+    },
+    "specialsTitle": "Spéciaux",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Modes courants",
+      "p644": "Fichiers ordinaires : le propriétaire modifie, tout le monde lit",
+      "p755": "Programmes et répertoires : tout le monde peut exécuter ou entrer",
+      "p600": "Fichiers privés, comme les clés SSH",
+      "p700": "Répertoires et scripts privés",
+      "p1777": "Répertoires partagés comme /tmp",
+      "p777": "Tout le monde peut tout faire : à éviter"
+    },
+    "commands": {
+      "title": "Commandes",
+      "target": "Fichier ou répertoire",
+      "defaultTarget": "fichier",
+      "dirNote": "Sur les répertoires, chmod de GNU conserve les bits setuid et setgid existants quand on lui donne un nombre. Pour les retirer, utilisez 00755 ou g-s."
+    },
+    "explain": {
+      "title": "Ce que cela permet"
+    },
+    "combos": {
+      "none": "aucun accès",
+      "r": "peut seulement lire",
+      "w": "peut seulement écrire",
+      "x": "peut seulement exécuter",
+      "rw": "peut lire et écrire",
+      "rx": "peut lire et exécuter",
+      "wx": "peut écrire et exécuter",
+      "rwx": "peut lire, écrire et exécuter"
+    },
+    "specialNotes": {
+      "setuid": "Setuid : le programme s'exécute avec les privilèges de son propriétaire, quel que soit l'utilisateur qui le lance (c'est ainsi que fonctionne passwd). Linux l'ignore sur les scripts et les répertoires.",
+      "setgid": "Setgid : le programme s'exécute avec les privilèges de son groupe. Sur un répertoire, les nouveaux fichiers créés dedans reçoivent le groupe du répertoire.",
+      "sticky": "Sticky : dans un répertoire, seuls le propriétaire d'un fichier, celui du répertoire ou root peuvent le supprimer ou le renommer, comme dans /tmp."
+    },
+    "inactive": {
+      "setuid": "S majuscule pour le propriétaire : setuid est activé mais le propriétaire ne peut pas exécuter, il n'a donc aucun effet.",
+      "setgid": "S majuscule pour le groupe : setgid sans droit d'exécution pour le groupe. Sur les répertoires, il fixe toujours le groupe des nouveaux fichiers ; sur les fichiers, il n'a aucun effet sur les systèmes actuels.",
+      "sticky": "T majuscule : le bit sticky est activé mais les autres ne peuvent pas exécuter. Sur les répertoires, il protège toujours les fichiers de chaque utilisateur."
+    },
+    "warnings": {
+      "worldWritable": "Risque de sécurité : n'importe quel utilisateur du système peut modifier ce fichier, ou créer, supprimer et renommer des fichiers dans ce répertoire.",
+      "worldWritableSticky": "N'importe quel utilisateur du système peut écrire. Dans un répertoire, le bit sticky empêche les utilisateurs de supprimer les fichiers des autres, mais un fichier ordinaire reste modifiable par tous.",
+      "setidWritable": "Dangereux : d'autres utilisateurs peuvent modifier ce programme setuid ou setgid et exécuter leur propre code avec ses privilèges."
+    },
+    "legend": {
+      "read": "Lecture : voir le contenu d'un fichier ; lister ce que contient un répertoire.",
+      "write": "Écriture : modifier un fichier ; créer, supprimer et renommer des fichiers dans un répertoire.",
+      "execute": "Exécution : lancer un fichier comme programme ; entrer dans un répertoire et accéder à ses fichiers."
+    },
+    "umask": {
+      "title": "Permissions par défaut (umask)",
+      "label": "umask",
+      "files": "Nouveaux fichiers",
+      "dirs": "Nouveaux répertoires",
+      "hint": "Les programmes créent généralement les fichiers avec 666 et les répertoires avec 777, et l'umask leur retire des bits. Valeurs courantes : 022 (la plupart des systèmes), 002 (groupes partagés), 077 (privé)."
+    },
+    "errors": {
+      "octal": "Utilisez de 1 à 4 chiffres octaux (de 0 à 7), comme 755 ou 4755.",
+      "symbolic": "Utilisez 9 caractères comme rwxr-xr-x : r, w, x ou un tiret à chaque position, avec s, S, t ou T pour les bits spéciaux.",
+      "umask": "Saisissez un umask octal entre 000 et 777, comme 022."
+    },
+    "actions": {
+      "copy": "Copier",
+      "copied": "Copié !",
+      "use": "Utiliser"
     }
   },
   "dropzone": {

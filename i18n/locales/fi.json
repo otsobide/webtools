@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Muunna XML:n ja JSONin välillä",
       "description": "Liitä XML tai JSON ja saat toisen muodon välittömästi. Käsittelee attribuutit, nimiavaruudet, CDATA-osiot ja kommentit ja näyttää virheet rivin ja sarakkeen kanssa. Kaikki selaimessasi."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Laske Unix-tiedostojen oikeudet",
+      "description": "Valitse oikeudet tai kirjoita 755 tai rwxr-xr-x, niin saat chmod-komennon, selkokielisen selityksen ja sen, mitä umask jättää jäljelle. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "”{name}” (kohdassa {path}) ei ole kelvollinen XML-nimi. Nimet alkavat kirjaimella tai alaviivalla, eivätkä ne voi sisältää välilyöntejä tai useimpia symboleja.",
       "badRootName": "”{name}” ei kelpaa juurielementin nimeksi.",
       "badChar": "Kohdan {path} arvo sisältää ohjausmerkin, jota XML ei pysty esittämään."
+    }
+  },
+  "chmody": {
+    "octal": "Oktaali",
+    "symbolic": "Symbolinen",
+    "classes": {
+      "owner": "Omistaja",
+      "group": "Ryhmä",
+      "others": "Muut"
+    },
+    "perms": {
+      "read": "Luku",
+      "write": "Kirjoitus",
+      "execute": "Suoritus"
+    },
+    "specialsTitle": "Erikois",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Yleiset tilat",
+      "p644": "Tavalliset tiedostot: omistaja muokkaa, kaikki lukevat",
+      "p755": "Ohjelmat ja hakemistot: kaikki voivat suorittaa tai avata",
+      "p600": "Yksityiset tiedostot, kuten SSH-avaimet",
+      "p700": "Yksityiset hakemistot ja skriptit",
+      "p1777": "Jaetut hakemistot, kuten /tmp",
+      "p777": "Kaikki saavat tehdä kaiken: vältä"
+    },
+    "commands": {
+      "title": "Komennot",
+      "target": "Tiedosto tai hakemisto",
+      "defaultTarget": "tiedosto",
+      "dirNote": "Hakemistoissa GNU chmod säilyttää olemassa olevat setuid- ja setgid-bitit, kun sille annetaan luku. Poista ne käyttämällä 00755 tai g-s."
+    },
+    "explain": {
+      "title": "Mitä se sallii"
+    },
+    "combos": {
+      "none": "ei pääsyä",
+      "r": "voi vain lukea",
+      "w": "voi vain kirjoittaa",
+      "x": "voi vain suorittaa",
+      "rw": "voi lukea ja kirjoittaa",
+      "rx": "voi lukea ja suorittaa",
+      "wx": "voi kirjoittaa ja suorittaa",
+      "rwx": "voi lukea, kirjoittaa ja suorittaa"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: ohjelma toimii omistajansa oikeuksin riippumatta siitä, kuka sen käynnistää (näin passwd toimii). Linux ei huomioi sitä skripteissä eikä hakemistoissa.",
+      "setgid": "Setgid: ohjelma toimii ryhmänsä oikeuksin. Hakemistossa sinne luodut uudet tiedostot saavat hakemiston ryhmän.",
+      "sticky": "Sticky: hakemistossa vain tiedoston omistaja, hakemiston omistaja tai root voi poistaa tiedoston tai nimetä sen uudelleen, kuten hakemistossa /tmp."
+    },
+    "inactive": {
+      "setuid": "Iso S omistajalla: setuid on asetettu, mutta omistaja ei voi suorittaa, joten sillä ei ole vaikutusta.",
+      "setgid": "Iso S ryhmällä: setgid ilman ryhmän suoritusoikeutta. Hakemistoissa se määrää silti uusien tiedostojen ryhmän; tiedostoissa se ei nykyjärjestelmissä tee mitään.",
+      "sticky": "Iso T: sticky-bitti on asetettu, mutta muut eivät voi suorittaa. Hakemistoissa se suojaa silti jokaisen käyttäjän tiedostoja."
+    },
+    "warnings": {
+      "worldWritable": "Tietoturvariski: kuka tahansa järjestelmän käyttäjä voi muokata tätä tiedostoa tai luoda, poistaa ja nimetä uudelleen tiedostoja tässä hakemistossa.",
+      "worldWritableSticky": "Kuka tahansa järjestelmän käyttäjä voi kirjoittaa. Hakemistossa sticky-bitti estää käyttäjiä poistamasta toistensa tiedostoja, mutta tavallista tiedostoa voi silti muuttaa kuka tahansa.",
+      "setidWritable": "Vaarallista: muut käyttäjät voivat muokata tätä setuid- tai setgid-ohjelmaa ja ajaa omaa koodiaan sen oikeuksin."
+    },
+    "legend": {
+      "read": "Luku: nähdä tiedoston sisältö; listata hakemiston sisältö.",
+      "write": "Kirjoitus: muuttaa tiedostoa; luoda, poistaa ja nimetä uudelleen tiedostoja hakemistossa.",
+      "execute": "Suoritus: ajaa tiedosto ohjelmana; siirtyä hakemistoon ja päästä sen tiedostoihin."
+    },
+    "umask": {
+      "title": "Oletusoikeudet (umask)",
+      "label": "umask",
+      "files": "Uudet tiedostot",
+      "dirs": "Uudet hakemistot",
+      "hint": "Ohjelmat luovat tiedostot yleensä oikeuksin 666 ja hakemistot oikeuksin 777, ja umask poistaa niistä bittejä. Yleiset arvot: 022 (useimmat järjestelmät), 002 (jaetut ryhmät), 077 (yksityinen)."
+    },
+    "errors": {
+      "octal": "Käytä 1–4 oktaalinumeroa (0–7), esimerkiksi 755 tai 4755.",
+      "symbolic": "Käytä 9 merkkiä, esimerkiksi rwxr-xr-x: jokaisessa kohdassa r, w, x tai yhdysmerkki, ja erikoisbiteille s, S, t tai T.",
+      "umask": "Anna oktaalinen umask väliltä 000–777, esimerkiksi 022."
+    },
+    "actions": {
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "use": "Käytä"
     }
   },
   "dropzone": {

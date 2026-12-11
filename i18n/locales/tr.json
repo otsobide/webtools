@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "XML ve JSON arasında dönüştür",
       "description": "XML veya JSON yapıştırın ve diğer formatı anında alın. Öznitelikleri, ad alanlarını, CDATA bölümlerini ve yorumları işler, hataları satır ve sütun ile gösterir. Hepsi tarayıcınızda."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Unix dosya izinlerini hesapla",
+      "description": "İzinleri işaretleyin ya da 755 veya rwxr-xr-x yazın; chmod komutunu, sade bir açıklamayı ve umask değerinizin geriye bıraktığını görün. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "“{name}” ({path} konumunda) geçerli bir XML adı değil. Adlar bir harf veya alt çizgiyle başlar; boşluk ve çoğu simgeyi içeremez.",
       "badRootName": "“{name}” kök öğe için geçerli bir ad değil.",
       "badChar": "{path} konumundaki değer, XML'in gösteremeyeceği bir denetim karakteri içeriyor."
+    }
+  },
+  "chmody": {
+    "octal": "Sekizlik",
+    "symbolic": "Sembolik",
+    "classes": {
+      "owner": "Sahip",
+      "group": "Grup",
+      "others": "Diğerleri"
+    },
+    "perms": {
+      "read": "Okuma",
+      "write": "Yazma",
+      "execute": "Çalıştırma"
+    },
+    "specialsTitle": "Özel",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Yaygın modlar",
+      "p644": "Normal dosyalar: sahibi düzenler, herkes okur",
+      "p755": "Programlar ve dizinler: herkes çalıştırabilir veya girebilir",
+      "p600": "Özel dosyalar, örneğin SSH anahtarları",
+      "p700": "Özel dizinler ve betikler",
+      "p1777": "/tmp gibi paylaşılan dizinler",
+      "p777": "Herkes her şeyi yapabilir: kaçının"
+    },
+    "commands": {
+      "title": "Komutlar",
+      "target": "Dosya veya dizin",
+      "defaultTarget": "dosya",
+      "dirNote": "Dizinlerde GNU chmod, bir sayı verildiğinde mevcut setuid ve setgid bitlerini korur. Bunları kaldırmak için 00755 veya g-s kullanın."
+    },
+    "explain": {
+      "title": "Neye izin verir"
+    },
+    "combos": {
+      "none": "erişimi yok",
+      "r": "yalnızca okuyabilir",
+      "w": "yalnızca yazabilir",
+      "x": "yalnızca çalıştırabilir",
+      "rw": "okuyabilir ve yazabilir",
+      "rx": "okuyabilir ve çalıştırabilir",
+      "wx": "yazabilir ve çalıştırabilir",
+      "rwx": "okuyabilir, yazabilir ve çalıştırabilir"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: program, kimin başlattığına bakılmaksızın sahibinin yetkileriyle çalışır (passwd böyle çalışır). Linux betiklerde ve dizinlerde bunu yok sayar.",
+      "setgid": "Setgid: program, grubunun yetkileriyle çalışır. Bir dizinde, içinde oluşturulan yeni dosyalar dizinin grubunu alır.",
+      "sticky": "Sticky: bir dizinde bir dosyayı yalnızca dosyanın sahibi, dizinin sahibi veya root silebilir ya da yeniden adlandırabilir; /tmp'de olduğu gibi."
+    },
+    "inactive": {
+      "setuid": "Sahipte büyük S: setuid ayarlı ama sahip çalıştıramıyor, bu yüzden hiçbir etkisi yok.",
+      "setgid": "Grupta büyük S: grup için çalıştırma izni olmadan setgid. Dizinlerde yeni dosyaların grubunu yine belirler; dosyalarda güncel sistemlerde hiçbir şey yapmaz.",
+      "sticky": "Büyük T: sticky biti ayarlı ama diğerleri çalıştıramıyor. Dizinlerde yine de her kullanıcının dosyalarını korur."
+    },
+    "warnings": {
+      "worldWritable": "Güvenlik riski: sistemdeki herhangi bir kullanıcı bu dosyayı değiştirebilir ya da bu dizinde dosya oluşturabilir, silebilir ve yeniden adlandırabilir.",
+      "worldWritableSticky": "Sistemdeki herhangi bir kullanıcı yazabilir. Bir dizinde sticky biti kullanıcıların birbirinin dosyalarını silmesini engeller, ancak normal bir dosyayı yine herkes değiştirebilir.",
+      "setidWritable": "Tehlikeli: başka kullanıcılar bu setuid veya setgid programını değiştirip kendi kodlarını onun yetkileriyle çalıştırabilir."
+    },
+    "legend": {
+      "read": "Okuma: bir dosyanın içeriğini görmek; bir dizinin içinde ne olduğunu listelemek.",
+      "write": "Yazma: bir dosyayı değiştirmek; bir dizinde dosya oluşturmak, silmek ve yeniden adlandırmak.",
+      "execute": "Çalıştırma: bir dosyayı program olarak çalıştırmak; bir dizine girip içindeki dosyalara ulaşmak."
+    },
+    "umask": {
+      "title": "Varsayılan izinler (umask)",
+      "label": "umask",
+      "files": "Yeni dosyalar",
+      "dirs": "Yeni dizinler",
+      "hint": "Programlar genellikle dosyaları 666, dizinleri 777 ile oluşturur ve umask bunlardan bit çıkarır. Yaygın değerler: 022 (çoğu sistem), 002 (paylaşılan gruplar), 077 (özel)."
+    },
+    "errors": {
+      "octal": "1 ile 4 arasında sekizlik rakam (0 ile 7 arası) kullanın, örneğin 755 veya 4755.",
+      "symbolic": "rwxr-xr-x gibi 9 karakter kullanın: her konumda r, w, x veya kısa çizgi; özel bitler için s, S, t veya T.",
+      "umask": "000 ile 777 arasında sekizlik bir umask girin, örneğin 022."
+    },
+    "actions": {
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!",
+      "use": "Kullan"
     }
   },
   "dropzone": {

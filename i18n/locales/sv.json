@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Konvertera mellan XML och JSON",
       "description": "Klistra in XML eller JSON och få det andra formatet direkt. Hanterar attribut, namnrymder, CDATA-sektioner och kommentarer och visar fel med rad och kolumn. Allt i din webbläsare."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Beräkna Unix-filbehörigheter",
+      "description": "Kryssa i behörigheterna eller skriv 755 eller rwxr-xr-x, och få chmod-kommandot, en förklaring på vanlig svenska och vad din umask lämnar kvar. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "”{name}” (vid {path}) är inte ett giltigt XML-namn. Namn börjar med en bokstav eller ett understreck och får inte innehålla mellanslag eller de flesta symboler.",
       "badRootName": "”{name}” är inte ett giltigt namn på rotelementet.",
       "badChar": "Värdet vid {path} innehåller ett styrtecken som XML inte kan representera."
+    }
+  },
+  "chmody": {
+    "octal": "Oktal",
+    "symbolic": "Symbolisk",
+    "classes": {
+      "owner": "Ägare",
+      "group": "Grupp",
+      "others": "Övriga"
+    },
+    "perms": {
+      "read": "Läsa",
+      "write": "Skriva",
+      "execute": "Köra"
+    },
+    "specialsTitle": "Särskilda",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Vanliga lägen",
+      "p644": "Vanliga filer: ägaren redigerar, alla läser",
+      "p755": "Program och kataloger: alla kan köra eller gå in",
+      "p600": "Privata filer, till exempel SSH-nycklar",
+      "p700": "Privata kataloger och skript",
+      "p1777": "Delade kataloger som /tmp",
+      "p777": "Alla får göra allt: undvik det"
+    },
+    "commands": {
+      "title": "Kommandon",
+      "target": "Fil eller katalog",
+      "defaultTarget": "fil",
+      "dirNote": "På kataloger behåller GNU chmod befintliga setuid- och setgid-bitar när den får ett tal. Använd 00755 eller g-s för att ta bort dem."
+    },
+    "explain": {
+      "title": "Vad det tillåter"
+    },
+    "combos": {
+      "none": "ingen åtkomst",
+      "r": "kan bara läsa",
+      "w": "kan bara skriva",
+      "x": "kan bara köra",
+      "rw": "kan läsa och skriva",
+      "rx": "kan läsa och köra",
+      "wx": "kan skriva och köra",
+      "rwx": "kan läsa, skriva och köra"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: programmet körs med ägarens behörigheter, oavsett vem som startar det (så fungerar passwd). Linux ignorerar det för skript och kataloger.",
+      "setgid": "Setgid: programmet körs med gruppens behörigheter. I en katalog får nya filer katalogens grupp.",
+      "sticky": "Sticky: i en katalog kan bara filens ägare, katalogens ägare eller root ta bort eller byta namn på en fil, som i /tmp."
+    },
+    "inactive": {
+      "setuid": "Stort S för ägaren: setuid är satt men ägaren kan inte köra, så det har ingen effekt.",
+      "setgid": "Stort S för gruppen: setgid utan körbehörighet för gruppen. På kataloger bestämmer det fortfarande nya filers grupp; på filer gör det ingenting på dagens system.",
+      "sticky": "Stort T: sticky-biten är satt men övriga kan inte köra. På kataloger skyddar den ändå varje användares filer."
+    },
+    "warnings": {
+      "worldWritable": "Säkerhetsrisk: vilken användare som helst på systemet kan ändra den här filen, eller skapa, ta bort och byta namn på filer i den här katalogen.",
+      "worldWritableSticky": "Alla användare på systemet kan skriva. I en katalog hindrar sticky-biten användare från att ta bort varandras filer, men en vanlig fil kan fortfarande ändras av vem som helst.",
+      "setidWritable": "Farligt: andra användare kan ändra det här setuid- eller setgid-programmet och köra sin egen kod med dess behörigheter."
+    },
+    "legend": {
+      "read": "Läsa: se innehållet i en fil; lista vad en katalog innehåller.",
+      "write": "Skriva: ändra en fil; skapa, ta bort och byta namn på filer i en katalog.",
+      "execute": "Köra: starta en fil som program; gå in i en katalog och nå filerna i den."
+    },
+    "umask": {
+      "title": "Standardbehörigheter (umask)",
+      "label": "umask",
+      "files": "Nya filer",
+      "dirs": "Nya kataloger",
+      "hint": "Program skapar oftast filer med 666 och kataloger med 777, och umask tar bort bitar från dem. Vanliga värden: 022 (de flesta system), 002 (delade grupper), 077 (privat)."
+    },
+    "errors": {
+      "octal": "Använd 1 till 4 oktala siffror (0 till 7), till exempel 755 eller 4755.",
+      "symbolic": "Använd 9 tecken som rwxr-xr-x: r, w, x eller ett bindestreck på varje plats, med s, S, t eller T för de särskilda bitarna.",
+      "umask": "Ange en oktal umask mellan 000 och 777, till exempel 022."
+    },
+    "actions": {
+      "copy": "Kopiera",
+      "copied": "Kopierat!",
+      "use": "Använd"
     }
   },
   "dropzone": {

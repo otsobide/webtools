@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Convertește între XML și JSON",
       "description": "Lipește XML sau JSON și obține instantaneu celălalt format. Gestionează atribute, spații de nume, secțiuni CDATA și comentarii și afișează erorile cu linie și coloană. Totul în browserul tău."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Calculează permisiunile fișierelor Unix",
+      "description": "Bifează permisiunile sau scrie 755 ori rwxr-xr-x și obține comanda chmod, o explicație pe înțelesul tuturor și ce lasă umask-ul tău. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "„{name}” (la {path}) nu este un nume XML valid. Numele încep cu o literă sau o liniuță de subliniere și nu pot conține spații sau majoritatea simbolurilor.",
       "badRootName": "„{name}” nu este un nume valid pentru elementul rădăcină.",
       "badChar": "Valoarea de la {path} conține un caracter de control pe care XML nu îl poate reprezenta."
+    }
+  },
+  "chmody": {
+    "octal": "Octal",
+    "symbolic": "Simbolic",
+    "classes": {
+      "owner": "Proprietar",
+      "group": "Grup",
+      "others": "Alții"
+    },
+    "perms": {
+      "read": "Citire",
+      "write": "Scriere",
+      "execute": "Execuție"
+    },
+    "specialsTitle": "Speciali",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Moduri uzuale",
+      "p644": "Fișiere obișnuite: proprietarul editează, toți citesc",
+      "p755": "Programe și directoare: toți pot rula sau intra",
+      "p600": "Fișiere private, precum cheile SSH",
+      "p700": "Directoare și scripturi private",
+      "p1777": "Directoare partajate precum /tmp",
+      "p777": "Oricine poate face orice: de evitat"
+    },
+    "commands": {
+      "title": "Comenzi",
+      "target": "Fișier sau director",
+      "defaultTarget": "fișier",
+      "dirNote": "Pe directoare, chmod din GNU păstrează biții setuid și setgid existenți când primește un număr. Ca să-i elimini, folosește 00755 sau g-s."
+    },
+    "explain": {
+      "title": "Ce permite"
+    },
+    "combos": {
+      "none": "fără acces",
+      "r": "poate doar să citească",
+      "w": "poate doar să scrie",
+      "x": "poate doar să execute",
+      "rw": "poate citi și scrie",
+      "rx": "poate citi și executa",
+      "wx": "poate scrie și executa",
+      "rwx": "poate citi, scrie și executa"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: programul rulează cu privilegiile proprietarului său, indiferent cine îl pornește (așa funcționează passwd). Linux îl ignoră pe scripturi și directoare.",
+      "setgid": "Setgid: programul rulează cu privilegiile grupului său. Pe un director, fișierele noi create în el primesc grupul directorului.",
+      "sticky": "Sticky: într-un director, doar proprietarul unui fișier, proprietarul directorului sau root îl pot șterge sau redenumi, ca în /tmp."
+    },
+    "inactive": {
+      "setuid": "S mare la proprietar: setuid este activ, dar proprietarul nu poate executa, deci nu are niciun efect.",
+      "setgid": "S mare la grup: setgid fără drept de execuție pentru grup. Pe directoare tot stabilește grupul fișierelor noi; pe fișiere nu face nimic în sistemele actuale.",
+      "sticky": "T mare: bitul sticky este activ, dar ceilalți nu pot executa. Pe directoare tot protejează fișierele fiecărui utilizator."
+    },
+    "warnings": {
+      "worldWritable": "Risc de securitate: orice utilizator din sistem poate modifica acest fișier sau poate crea, șterge și redenumi fișiere în acest director.",
+      "worldWritableSticky": "Orice utilizator din sistem poate scrie. Într-un director, bitul sticky îi împiedică pe utilizatori să șteargă fișierele altora, dar un fișier obișnuit poate fi modificat în continuare de oricine.",
+      "setidWritable": "Periculos: alți utilizatori pot modifica acest program setuid sau setgid și își pot rula propriul cod cu privilegiile lui."
+    },
+    "legend": {
+      "read": "Citire: vezi conținutul unui fișier; listezi ce conține un director.",
+      "write": "Scriere: modifici un fișier; creezi, ștergi și redenumești fișiere într-un director.",
+      "execute": "Execuție: rulezi un fișier ca program; intri într-un director și ajungi la fișierele din el."
+    },
+    "umask": {
+      "title": "Permisiuni implicite (umask)",
+      "label": "umask",
+      "files": "Fișiere noi",
+      "dirs": "Directoare noi",
+      "hint": "De obicei programele creează fișierele cu 666 și directoarele cu 777, iar umask-ul elimină biți din acestea. Valori uzuale: 022 (majoritatea sistemelor), 002 (grupuri partajate), 077 (privat)."
+    },
+    "errors": {
+      "octal": "Folosește între 1 și 4 cifre octale (de la 0 la 7), de exemplu 755 sau 4755.",
+      "symbolic": "Folosește 9 caractere, de exemplu rwxr-xr-x: r, w, x sau o cratimă pe fiecare poziție, cu s, S, t sau T pentru biții speciali.",
+      "umask": "Introdu un umask octal între 000 și 777, de exemplu 022."
+    },
+    "actions": {
+      "copy": "Copiază",
+      "copied": "Copiat!",
+      "use": "Folosește"
     }
   },
   "dropzone": {

@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Konwertuj między XML a JSON",
       "description": "Wklej XML lub JSON i natychmiast otrzymaj drugi format. Obsługuje atrybuty, przestrzenie nazw, sekcje CDATA i komentarze oraz pokazuje błędy z numerem wiersza i kolumny. Wszystko w Twojej przeglądarce."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Oblicz uprawnienia plików w Uniksie",
+      "description": "Zaznacz uprawnienia albo wpisz 755 lub rwxr-xr-x i otrzymaj polecenie chmod, wyjaśnienie prostym językiem oraz to, co zostawia Twoja umask. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "„{name}” (w {path}) nie jest prawidłową nazwą XML. Nazwy zaczynają się od litery lub podkreślenia i nie mogą zawierać spacji ani większości symboli.",
       "badRootName": "„{name}” nie jest prawidłową nazwą elementu głównego.",
       "badChar": "Wartość w {path} zawiera znak sterujący, którego XML nie potrafi zapisać."
+    }
+  },
+  "chmody": {
+    "octal": "Ósemkowo",
+    "symbolic": "Symbolicznie",
+    "classes": {
+      "owner": "Właściciel",
+      "group": "Grupa",
+      "others": "Pozostali"
+    },
+    "perms": {
+      "read": "Odczyt",
+      "write": "Zapis",
+      "execute": "Wykonanie"
+    },
+    "specialsTitle": "Specjalne",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Typowe tryby",
+      "p644": "Zwykłe pliki: właściciel edytuje, wszyscy czytają",
+      "p755": "Programy i katalogi: każdy może uruchomić lub wejść",
+      "p600": "Prywatne pliki, np. klucze SSH",
+      "p700": "Prywatne katalogi i skrypty",
+      "p1777": "Katalogi współdzielone, takie jak /tmp",
+      "p777": "Wszyscy mogą wszystko: lepiej unikać"
+    },
+    "commands": {
+      "title": "Polecenia",
+      "target": "Plik lub katalog",
+      "defaultTarget": "plik",
+      "dirNote": "W katalogach GNU chmod zachowuje istniejące bity setuid i setgid, gdy dostaje liczbę. Aby je usunąć, użyj 00755 lub g-s."
+    },
+    "explain": {
+      "title": "Na co pozwala"
+    },
+    "combos": {
+      "none": "brak dostępu",
+      "r": "może tylko czytać",
+      "w": "może tylko zapisywać",
+      "x": "może tylko wykonywać",
+      "rw": "może czytać i zapisywać",
+      "rx": "może czytać i wykonywać",
+      "wx": "może zapisywać i wykonywać",
+      "rwx": "może czytać, zapisywać i wykonywać"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: program działa z uprawnieniami swojego właściciela, niezależnie od tego, kto go uruchomi (tak działa passwd). Linux ignoruje go w skryptach i katalogach.",
+      "setgid": "Setgid: program działa z uprawnieniami swojej grupy. W katalogu nowe pliki dostają grupę katalogu.",
+      "sticky": "Sticky: w katalogu tylko właściciel pliku, właściciel katalogu lub root mogą go usunąć albo zmienić jego nazwę, jak w /tmp."
+    },
+    "inactive": {
+      "setuid": "Wielkie S u właściciela: setuid jest ustawiony, ale właściciel nie może wykonywać, więc nie działa.",
+      "setgid": "Wielkie S u grupy: setgid bez prawa wykonywania dla grupy. W katalogach nadal ustala grupę nowych plików; w plikach na obecnych systemach nic nie robi.",
+      "sticky": "Wielkie T: bit sticky jest ustawiony, ale pozostali nie mogą wykonywać. W katalogach nadal chroni pliki każdego użytkownika."
+    },
+    "warnings": {
+      "worldWritable": "Zagrożenie bezpieczeństwa: każdy użytkownik systemu może zmienić ten plik albo tworzyć, usuwać i zmieniać nazwy plików w tym katalogu.",
+      "worldWritableSticky": "Każdy użytkownik systemu może zapisywać. W katalogu bit sticky nie pozwala użytkownikom usuwać cudzych plików, ale zwykły plik nadal może zmienić każdy.",
+      "setidWritable": "Niebezpieczne: inni użytkownicy mogą zmienić ten program z setuid lub setgid i uruchomić własny kod z jego uprawnieniami."
+    },
+    "legend": {
+      "read": "Odczyt: zobaczyć zawartość pliku; wyświetlić, co zawiera katalog.",
+      "write": "Zapis: zmienić plik; tworzyć, usuwać i zmieniać nazwy plików w katalogu.",
+      "execute": "Wykonanie: uruchomić plik jako program; wejść do katalogu i dostać się do plików w nim."
+    },
+    "umask": {
+      "title": "Domyślne uprawnienia (umask)",
+      "label": "umask",
+      "files": "Nowe pliki",
+      "dirs": "Nowe katalogi",
+      "hint": "Programy zwykle tworzą pliki z 666, a katalogi z 777, a umask usuwa z nich bity. Typowe wartości: 022 (większość systemów), 002 (współdzielone grupy), 077 (prywatne)."
+    },
+    "errors": {
+      "octal": "Użyj od 1 do 4 cyfr ósemkowych (od 0 do 7), np. 755 lub 4755.",
+      "symbolic": "Użyj 9 znaków, np. rwxr-xr-x: na każdej pozycji r, w, x lub łącznik, a dla bitów specjalnych s, S, t lub T.",
+      "umask": "Wpisz ósemkową umask od 000 do 777, np. 022."
+    },
+    "actions": {
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!",
+      "use": "Użyj"
     }
   },
   "dropzone": {

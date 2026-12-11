@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Konverter mellom XML og JSON",
       "description": "Lim inn XML eller JSON og få det andre formatet umiddelbart. Håndterer attributter, navnerom, CDATA-seksjoner og kommentarer, og viser feil med linje og kolonne. Alt i nettleseren din."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Beregn Unix-filtillatelser",
+      "description": "Kryss av tillatelsene eller skriv 755 eller rwxr-xr-x, og få chmod-kommandoen, en forklaring på vanlig norsk og hva umasken din lar stå igjen. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "«{name}» (ved {path}) er ikke et gyldig XML-navn. Navn starter med en bokstav eller et understrek og kan ikke inneholde mellomrom eller de fleste symboler.",
       "badRootName": "«{name}» er ikke et gyldig navn på rotelementet.",
       "badChar": "Verdien ved {path} inneholder et kontrolltegn som XML ikke kan representere."
+    }
+  },
+  "chmody": {
+    "octal": "Oktal",
+    "symbolic": "Symbolsk",
+    "classes": {
+      "owner": "Eier",
+      "group": "Gruppe",
+      "others": "Andre"
+    },
+    "perms": {
+      "read": "Lese",
+      "write": "Skrive",
+      "execute": "Kjøre"
+    },
+    "specialsTitle": "Spesielle",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Vanlige moduser",
+      "p644": "Vanlige filer: eieren redigerer, alle leser",
+      "p755": "Programmer og mapper: alle kan kjøre eller gå inn",
+      "p600": "Private filer, for eksempel SSH-nøkler",
+      "p700": "Private mapper og skript",
+      "p1777": "Delte mapper som /tmp",
+      "p777": "Alle kan gjøre alt: unngå det"
+    },
+    "commands": {
+      "title": "Kommandoer",
+      "target": "Fil eller mappe",
+      "defaultTarget": "fil",
+      "dirNote": "På mapper beholder GNU chmod eksisterende setuid- og setgid-biter når den får et tall. Bruk 00755 eller g-s for å fjerne dem."
+    },
+    "explain": {
+      "title": "Hva det tillater"
+    },
+    "combos": {
+      "none": "ingen tilgang",
+      "r": "kan bare lese",
+      "w": "kan bare skrive",
+      "x": "kan bare kjøre",
+      "rw": "kan lese og skrive",
+      "rx": "kan lese og kjøre",
+      "wx": "kan skrive og kjøre",
+      "rwx": "kan lese, skrive og kjøre"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: programmet kjører med eierens rettigheter, uansett hvem som starter det (slik fungerer passwd). Linux ignorerer det på skript og mapper.",
+      "setgid": "Setgid: programmet kjører med gruppens rettigheter. I en mappe får nye filer mappens gruppe.",
+      "sticky": "Sticky: i en mappe kan bare eieren av filen, eieren av mappen eller root slette eller gi nytt navn til en fil, som i /tmp."
+    },
+    "inactive": {
+      "setuid": "Stor S hos eieren: setuid er satt, men eieren kan ikke kjøre, så det har ingen effekt.",
+      "setgid": "Stor S hos gruppen: setgid uten kjøretillatelse for gruppen. På mapper bestemmer det fortsatt gruppen til nye filer; på filer gjør det ingenting på dagens systemer.",
+      "sticky": "Stor T: sticky-biten er satt, men andre kan ikke kjøre. På mapper beskytter den fortsatt hver brukers filer."
+    },
+    "warnings": {
+      "worldWritable": "Sikkerhetsrisiko: hvilken som helst bruker på systemet kan endre denne filen, eller opprette, slette og gi nytt navn til filer i denne mappen.",
+      "worldWritableSticky": "Alle brukere på systemet kan skrive. I en mappe hindrer sticky-biten brukere i å slette hverandres filer, men en vanlig fil kan fortsatt endres av hvem som helst.",
+      "setidWritable": "Farlig: andre brukere kan endre dette setuid- eller setgid-programmet og kjøre sin egen kode med dets rettigheter."
+    },
+    "legend": {
+      "read": "Lese: se innholdet i en fil; vise hva en mappe inneholder.",
+      "write": "Skrive: endre en fil; opprette, slette og gi nytt navn til filer i en mappe.",
+      "execute": "Kjøre: starte en fil som program; gå inn i en mappe og nå filene i den."
+    },
+    "umask": {
+      "title": "Standardtillatelser (umask)",
+      "label": "umask",
+      "files": "Nye filer",
+      "dirs": "Nye mapper",
+      "hint": "Programmer oppretter vanligvis filer med 666 og mapper med 777, og umask fjerner biter fra dem. Vanlige verdier: 022 (de fleste systemer), 002 (delte grupper), 077 (privat)."
+    },
+    "errors": {
+      "octal": "Bruk 1 til 4 oktale sifre (0 til 7), for eksempel 755 eller 4755.",
+      "symbolic": "Bruk 9 tegn som rwxr-xr-x: r, w, x eller en bindestrek på hver plass, med s, S, t eller T for de spesielle bitene.",
+      "umask": "Skriv inn en oktal umask mellom 000 og 777, for eksempel 022."
+    },
+    "actions": {
+      "copy": "Kopier",
+      "copied": "Kopiert!",
+      "use": "Bruk"
     }
   },
   "dropzone": {

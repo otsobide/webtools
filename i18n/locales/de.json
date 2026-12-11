@@ -280,6 +280,11 @@
       "name": "XmlJson",
       "tagline": "Zwischen XML und JSON konvertieren",
       "description": "Fügen Sie XML oder JSON ein und erhalten Sie das andere Format sofort. Unterstützt Attribute, Namensräume, CDATA-Abschnitte und Kommentare und zeigt Fehler mit Zeile und Spalte. Alles in Ihrem Browser."
+    },
+    "chmody": {
+      "name": "Chmody",
+      "tagline": "Unix-Dateirechte berechnen",
+      "description": "Haken Sie die Rechte an oder tippen Sie 755 oder rwxr-xr-x ein und erhalten Sie den chmod-Befehl, eine verständliche Erklärung und das, was Ihre umask übrig lässt. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -2430,6 +2435,91 @@
       "badName": "„{name}“ (bei {path}) ist kein gültiger XML-Name. Namen beginnen mit einem Buchstaben oder Unterstrich und dürfen weder Leerzeichen noch die meisten Sonderzeichen enthalten.",
       "badRootName": "„{name}“ ist kein gültiger Name für das Wurzelelement.",
       "badChar": "Der Wert bei {path} enthält ein Steuerzeichen, das XML nicht darstellen kann."
+    }
+  },
+  "chmody": {
+    "octal": "Oktal",
+    "symbolic": "Symbolisch",
+    "classes": {
+      "owner": "Besitzer",
+      "group": "Gruppe",
+      "others": "Andere"
+    },
+    "perms": {
+      "read": "Lesen",
+      "write": "Schreiben",
+      "execute": "Ausführen"
+    },
+    "specialsTitle": "Spezial",
+    "specials": {
+      "setuid": "setuid",
+      "setgid": "setgid",
+      "sticky": "sticky"
+    },
+    "presets": {
+      "title": "Gängige Modi",
+      "p644": "Normale Dateien: Besitzer bearbeitet, alle lesen",
+      "p755": "Programme und Verzeichnisse: alle dürfen ausführen oder betreten",
+      "p600": "Private Dateien, etwa SSH-Schlüssel",
+      "p700": "Private Verzeichnisse und Skripte",
+      "p1777": "Gemeinsame Verzeichnisse wie /tmp",
+      "p777": "Alle dürfen alles: besser vermeiden"
+    },
+    "commands": {
+      "title": "Befehle",
+      "target": "Datei oder Verzeichnis",
+      "defaultTarget": "datei",
+      "dirNote": "Bei Verzeichnissen behält GNU chmod vorhandene setuid- und setgid-Bits, wenn es eine Zahl bekommt. Zum Entfernen 00755 oder g-s verwenden."
+    },
+    "explain": {
+      "title": "Was erlaubt ist"
+    },
+    "combos": {
+      "none": "kein Zugriff",
+      "r": "darf nur lesen",
+      "w": "darf nur schreiben",
+      "x": "darf nur ausführen",
+      "rw": "darf lesen und schreiben",
+      "rx": "darf lesen und ausführen",
+      "wx": "darf schreiben und ausführen",
+      "rwx": "darf lesen, schreiben und ausführen"
+    },
+    "specialNotes": {
+      "setuid": "Setuid: Das Programm läuft mit den Rechten seines Besitzers, egal wer es startet (so funktioniert passwd). Linux ignoriert es bei Skripten und Verzeichnissen.",
+      "setgid": "Setgid: Das Programm läuft mit den Rechten seiner Gruppe. In einem Verzeichnis erhalten neu angelegte Dateien die Gruppe des Verzeichnisses.",
+      "sticky": "Sticky: In einem Verzeichnis dürfen nur der Besitzer einer Datei, der Besitzer des Verzeichnisses oder root sie löschen oder umbenennen, wie in /tmp."
+    },
+    "inactive": {
+      "setuid": "Großes S beim Besitzer: setuid ist gesetzt, aber der Besitzer darf nicht ausführen, daher hat es keine Wirkung.",
+      "setgid": "Großes S bei der Gruppe: setgid ohne Ausführungsrecht für die Gruppe. Bei Verzeichnissen legt es weiterhin die Gruppe neuer Dateien fest; bei Dateien bewirkt es auf aktuellen Systemen nichts.",
+      "sticky": "Großes T: Das Sticky-Bit ist gesetzt, aber andere dürfen nicht ausführen. Bei Verzeichnissen schützt es trotzdem die Dateien jedes Benutzers."
+    },
+    "warnings": {
+      "worldWritable": "Sicherheitsrisiko: Jeder Benutzer des Systems kann diese Datei ändern oder in diesem Verzeichnis Dateien anlegen, löschen und umbenennen.",
+      "worldWritableSticky": "Jeder Benutzer des Systems darf schreiben. In einem Verzeichnis verhindert das Sticky-Bit, dass Benutzer fremde Dateien löschen, aber eine normale Datei kann trotzdem jeder ändern.",
+      "setidWritable": "Gefährlich: Andere Benutzer können dieses setuid- oder setgid-Programm ändern und eigenen Code mit seinen Rechten ausführen."
+    },
+    "legend": {
+      "read": "Lesen: den Inhalt einer Datei ansehen; auflisten, was ein Verzeichnis enthält.",
+      "write": "Schreiben: eine Datei ändern; in einem Verzeichnis Dateien anlegen, löschen und umbenennen.",
+      "execute": "Ausführen: eine Datei als Programm starten; ein Verzeichnis betreten und auf die Dateien darin zugreifen."
+    },
+    "umask": {
+      "title": "Standardrechte (umask)",
+      "label": "umask",
+      "files": "Neue Dateien",
+      "dirs": "Neue Verzeichnisse",
+      "hint": "Programme legen Dateien meist mit 666 und Verzeichnisse mit 777 an, und die umask entfernt davon Bits. Übliche Werte: 022 (die meisten Systeme), 002 (gemeinsame Gruppen), 077 (privat)."
+    },
+    "errors": {
+      "octal": "Verwenden Sie 1 bis 4 Oktalziffern (0 bis 7), etwa 755 oder 4755.",
+      "symbolic": "Verwenden Sie 9 Zeichen wie rwxr-xr-x: r, w, x oder einen Bindestrich an jeder Stelle, mit s, S, t oder T für die Spezialbits.",
+      "umask": "Geben Sie eine oktale umask zwischen 000 und 777 ein, etwa 022."
+    },
+    "actions": {
+      "copy": "Kopieren",
+      "copied": "Kopiert!",
+      "use": "Übernehmen"
     }
   },
   "dropzone": {

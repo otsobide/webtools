@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Generuj kody kreskowe",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 i Code 39 z automatyczną cyfrą kontrolną. Dostosuj rozmiar, marginesy i kolory, a potem pobierz jako SVG lub PNG. Wszystko w Twojej przeglądarce."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Obliczaj podsieci IP",
+      "description": "Sieć, adres rozgłoszeniowy, zakres dostępnych hostów, maski i typ adresu dla dowolnego CIDR IPv4 lub IPv6. Podziel ją na podsieci i sprawdź, czy adres do niej należy. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Nieznana sekwencja ucieczki „{seq}”. Prawidłowe to {list}.",
       "code39Char": "Nie można zakodować „{char}” w Code 39. Dozwolone są A–Z, 0–9, spacja oraz {symbols}.",
       "png": "Nie udało się utworzyć pliku PNG."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "Adres IP i prefiks",
+      "placeholder": "192.168.1.10/24 lub 2001:db8::1/64",
+      "examples": "Przykłady:",
+      "hint": "Wpisz adres/prefiks, użyj maski z kropkami dla IPv4 (10.0.0.1/255.255.255.0) albo podaj sam adres dla pojedynczego hosta."
+    },
+    "empty": "Wpisz adres IPv4 lub IPv6, aby zobaczyć jego sieć.",
+    "results": {
+      "title": "Sieć"
+    },
+    "fields": {
+      "address": "Adres",
+      "expanded": "Pełna postać",
+      "network": "Sieć",
+      "netmask": "Maska sieci",
+      "wildcard": "Maska wildcard",
+      "broadcast": "Adres rozgłoszeniowy",
+      "firstUsable": "Pierwszy dostępny host",
+      "lastUsable": "Ostatni dostępny host",
+      "total": "Liczba adresów",
+      "usable": "Dostępne hosty",
+      "type": "Typ adresu"
+    },
+    "notes": {
+      "hostBits": "{address} to adres hosta; jego sieć to {network}.",
+      "p2p4": "/31 to łącze punkt-punkt (RFC 3021): oba adresy są dostępne i nie ma adresu sieci ani adresu rozgłoszeniowego.",
+      "p2p6": "/127 to łącze punkt-punkt (RFC 6164): oba adresy są dostępne.",
+      "single": "Pojedynczy adres: sieć, pierwszy i ostatni host są takie same.",
+      "anycast6": "IPv6 nie ma rozgłaszania. Pierwszy adres to adres anycast Subnet-Router (RFC 4291), więc dostępne hosty zaczynają się zaraz po nim."
+    },
+    "binary": {
+      "title": "Postać binarna",
+      "network": "Bity sieci",
+      "host": "Bity hosta"
+    },
+    "split": {
+      "title": "Podziel na podsieci",
+      "single": "Pojedynczego adresu nie da się dalej podzielić.",
+      "prefix": "Nowa długość prefiksu",
+      "summary": "Podsieci: {count} · Adresów w każdej: {size}",
+      "subnet": "Podsieć",
+      "range": "Dostępne hosty",
+      "capped": "Wyświetlono pierwsze {shown} z {total} podsieci."
+    },
+    "check": {
+      "title": "Czy należy do tej sieci?",
+      "label": "Adres lub podsieć",
+      "inside": "Tak: {target} należy do {network}.",
+      "outside": "Nie: {target} nie należy do {network}.",
+      "versionMismatch": "Sieć to IPv{network}, a to jest adres IPv{other}.",
+      "roles": {
+        "network": "To adres sieci, którego nie można przypisać hostowi.",
+        "broadcast": "To adres rozgłoszeniowy, którego nie można przypisać hostowi.",
+        "anycast": "To adres anycast Subnet-Router, zarezerwowany dla routerów.",
+        "host": "To dostępny adres hosta.",
+        "subnet": "Cała podsieć mieści się w sieci."
+      }
+    },
+    "types": {
+      "unspecified": "Nieokreślony",
+      "thisNetwork": "„Ta sieć” (tylko jako źródło)",
+      "private": "Prywatny",
+      "cgnat": "NAT operatorski (współdzielona przestrzeń adresowa)",
+      "loopback": "Pętla zwrotna (loopback)",
+      "linkLocal": "Lokalny dla łącza (link-local)",
+      "ietf": "Przydziały protokołów IETF",
+      "documentation": "Dokumentacja (tylko przykłady)",
+      "benchmarking": "Testy wydajności",
+      "multicast": "Multicast",
+      "reserved": "Zarezerwowany",
+      "broadcast": "Ograniczone rozgłaszanie",
+      "ipv4Mapped": "Mapowany IPv4",
+      "nat64": "NAT64 (translacja IPv4/IPv6)",
+      "discard": "Tylko odrzucanie (discard)",
+      "teredo": "Tunel Teredo",
+      "sixToFour": "6to4",
+      "ula": "Unikalny lokalny (ULA)",
+      "siteLocal": "Lokalny dla witryny (przestarzały)",
+      "global": "Publiczny (globalny unicast)"
+    },
+    "errors": {
+      "format": "Wpisz jeden adres, opcjonalnie z ukośnikiem i prefiksem.",
+      "ipv4Format": "To nie jest prawidłowy adres IP. Adres IPv4 to cztery liczby od 0 do 255 oddzielone kropkami, np. 192.168.1.10.",
+      "ipv4Octet": "„{octet}” jest poza zakresem: każda część adresu IPv4 mieści się w przedziale od 0 do 255.",
+      "ipv4LeadingZero": "„{octet}” ma wiodące zero. Niektóre systemy odczytują to jako liczbę ósemkową (010 = 8), więc zapisz ją bez zera.",
+      "ipv6Format": "To nie jest prawidłowy adres IPv6. Użyj grup cyfr szesnastkowych oddzielonych dwukropkami, np. 2001:db8::1.",
+      "ipv6DoubleColon": "„::” może wystąpić w adresie IPv6 tylko raz.",
+      "ipv6Group": "„{group}” nie jest prawidłową grupą: każda ma od 1 do 4 cyfr szesnastkowych.",
+      "ipv6Count": "Adres IPv6 ma 8 grup lub mniej, jeśli używa ::. Liczba grup w tym adresie: {count}.",
+      "ipv6Zone": "Usuń identyfikator strefy (np. %eth0): wskazuje on interfejs sieciowy i nie jest częścią adresu.",
+      "prefixFormat": "Po ukośniku wpisz długość prefiksu od 0 do {max} lub, dla IPv4, maskę z kropkami (255.255.255.0).",
+      "prefixRange": "Długość prefiksu mieści się w przedziale od 0 do {max}.",
+      "maskNotContiguous": "{mask} nie jest prawidłową maską sieci: jej bity 1 muszą następować po sobie od lewej.",
+      "splitRange": "Wpisz długość prefiksu od {min} do {max}."
+    },
+    "actions": {
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!"
     }
   },
   "dropzone": {

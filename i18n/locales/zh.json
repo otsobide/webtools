@@ -265,6 +265,11 @@
       "name": "Barcody",
       "tagline": "生成条形码",
       "description": "支持 EAN-13、EAN-8、UPC-A、Code 128 和 Code 39，自动计算校验位。可调整尺寸、边距和颜色，并下载为 SVG 或 PNG。所有处理都在您的浏览器中完成。"
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "计算 IP 子网",
+      "description": "显示任意 IPv4 或 IPv6 CIDR 的网络地址、广播地址、可用主机范围、掩码和地址类型。还可以划分子网，并检查某个地址是否在网络内。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -2239,6 +2244,107 @@
       "badEscape": "未知的转义序列“{seq}”。有效的序列为 {list}。",
       "code39Char": "无法用 Code 39 编码“{char}”。支持 A–Z、0–9、空格和 {symbols}。",
       "png": "无法生成 PNG。"
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP 地址和前缀",
+      "placeholder": "192.168.1.10/24 或 2001:db8::1/64",
+      "examples": "示例：",
+      "hint": "按“地址/前缀”的格式输入；IPv4 也可使用点分掩码（10.0.0.1/255.255.255.0）；只输入地址则视为单个主机。"
+    },
+    "empty": "输入 IPv4 或 IPv6 地址即可查看其所在网络。",
+    "results": {
+      "title": "网络"
+    },
+    "fields": {
+      "address": "地址",
+      "expanded": "完整形式",
+      "network": "网络",
+      "netmask": "子网掩码",
+      "wildcard": "通配符掩码",
+      "broadcast": "广播地址",
+      "firstUsable": "第一个可用主机",
+      "lastUsable": "最后一个可用主机",
+      "total": "地址总数",
+      "usable": "可用主机数",
+      "type": "地址类型"
+    },
+    "notes": {
+      "hostBits": "{address} 是主机地址，其所在网络为 {network}。",
+      "p2p4": "/31 是点对点链路（RFC 3021）：两个地址都可用，没有网络地址和广播地址。",
+      "p2p6": "/127 是点对点链路（RFC 6164）：两个地址都可用。",
+      "single": "单个地址：网络、第一个主机和最后一个主机相同。",
+      "anycast6": "IPv6 没有广播。第一个地址是子网路由器任播地址（RFC 4291），因此可用主机从其后一个地址开始。"
+    },
+    "binary": {
+      "title": "二进制",
+      "network": "网络位",
+      "host": "主机位"
+    },
+    "split": {
+      "title": "划分子网",
+      "single": "单个地址无法再划分。",
+      "prefix": "新的前缀长度",
+      "summary": "子网数：{count} · 每个子网的地址数：{size}",
+      "subnet": "子网",
+      "range": "可用主机",
+      "capped": "显示 {total} 个子网中的前 {shown} 个。"
+    },
+    "check": {
+      "title": "是否在此网络内？",
+      "label": "地址或子网",
+      "inside": "是：{target} 在 {network} 内。",
+      "outside": "否：{target} 不在 {network} 内。",
+      "versionMismatch": "该网络是 IPv{network}，但这是一个 IPv{other} 地址。",
+      "roles": {
+        "network": "这是网络地址，不能分配给主机。",
+        "broadcast": "这是广播地址，不能分配给主机。",
+        "anycast": "这是子网路由器任播地址，保留给路由器使用。",
+        "host": "这是可用的主机地址。",
+        "subnet": "整个子网都在其中。"
+      }
+    },
+    "types": {
+      "unspecified": "未指定",
+      "thisNetwork": "“本网络”（仅用作源地址）",
+      "private": "私有",
+      "cgnat": "运营商级 NAT（共享地址空间）",
+      "loopback": "环回",
+      "linkLocal": "链路本地",
+      "ietf": "IETF 协议分配",
+      "documentation": "文档用途（仅用于示例）",
+      "benchmarking": "基准测试",
+      "multicast": "组播",
+      "reserved": "保留",
+      "broadcast": "受限广播",
+      "ipv4Mapped": "IPv4 映射",
+      "nat64": "NAT64（IPv4/IPv6 转换）",
+      "discard": "仅丢弃",
+      "teredo": "Teredo 隧道",
+      "sixToFour": "6to4",
+      "ula": "唯一本地（ULA）",
+      "siteLocal": "站点本地（已弃用）",
+      "global": "公网（全球单播）"
+    },
+    "errors": {
+      "format": "请输入一个地址，可在其后加上斜杠和前缀。",
+      "ipv4Format": "不是有效的 IP 地址。IPv4 地址由 4 个 0 到 255 之间的数字组成，用点分隔，例如 192.168.1.10。",
+      "ipv4Octet": "“{octet}”超出范围：IPv4 地址的每一部分都在 0 到 255 之间。",
+      "ipv4LeadingZero": "“{octet}”带有前导零。某些系统会将其按八进制解析（010 = 8），请去掉前导零。",
+      "ipv6Format": "不是有效的 IPv6 地址。请使用以冒号分隔的十六进制数字组，例如 2001:db8::1。",
+      "ipv6DoubleColon": "“::”在 IPv6 地址中只能出现一次。",
+      "ipv6Group": "“{group}”不是有效的组：每组为 1 到 4 位十六进制数字。",
+      "ipv6Count": "IPv6 地址有 8 组（使用 :: 时可以更少）。此地址有 {count} 组。",
+      "ipv6Zone": "请删除区域 ID（例如 %eth0）：它表示网络接口，不属于地址的一部分。",
+      "prefixFormat": "斜杠后请输入 0 到 {max} 之间的前缀长度；IPv4 也可输入点分掩码（255.255.255.0）。",
+      "prefixRange": "前缀长度范围为 0 到 {max}。",
+      "maskNotContiguous": "{mask} 不是有效的子网掩码：其中为 1 的位必须从左侧开始连续。",
+      "splitRange": "请输入 {min} 到 {max} 之间的前缀长度。"
+    },
+    "actions": {
+      "copy": "复制",
+      "copied": "已复制！"
     }
   },
   "dropzone": {

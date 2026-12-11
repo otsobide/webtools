@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Generer strekkoder",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 og Code 39 med automatisk kontrollsiffer. Juster størrelse, marger og farger, og last ned som SVG eller PNG. Alt i nettleseren din."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Beregn IP-subnett",
+      "description": "Nettverk, kringkasting, område med brukbare verter, masker og adressetype for enhver IPv4- eller IPv6-CIDR. Del det opp i subnett og sjekk om en adresse ligger i det. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Ukjent escape-sekvens «{seq}». Gyldige er {list}.",
       "code39Char": "«{char}» kan ikke kodes i Code 39. Tillatt er A–Z, 0–9, mellomrom og {symbols}.",
       "png": "Kunne ikke lage PNG-filen."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-adresse og prefiks",
+      "placeholder": "192.168.1.10/24 eller 2001:db8::1/64",
+      "examples": "Eksempler:",
+      "hint": "Skriv adresse/prefiks, bruk en punktumsmaske for IPv4 (10.0.0.1/255.255.255.0), eller skriv bare en adresse for én enkelt vert."
+    },
+    "empty": "Skriv inn en IPv4- eller IPv6-adresse for å se nettverket.",
+    "results": {
+      "title": "Nettverk"
+    },
+    "fields": {
+      "address": "Adresse",
+      "expanded": "Utskrevet form",
+      "network": "Nettverk",
+      "netmask": "Nettmaske",
+      "wildcard": "Wildcard-maske",
+      "broadcast": "Kringkasting (broadcast)",
+      "firstUsable": "Første brukbare vert",
+      "lastUsable": "Siste brukbare vert",
+      "total": "Adresser totalt",
+      "usable": "Brukbare verter",
+      "type": "Adressetype"
+    },
+    "notes": {
+      "hostBits": "{address} er en vertsadresse; nettverket er {network}.",
+      "p2p4": "Et /31 er en punkt-til-punkt-lenke (RFC 3021): begge adressene kan brukes, og det finnes ingen nettverks- eller kringkastingsadresse.",
+      "p2p6": "Et /127 er en punkt-til-punkt-lenke (RFC 6164): begge adressene kan brukes.",
+      "single": "Én enkelt adresse: nettverket, første og siste vert er den samme.",
+      "anycast6": "IPv6 har ingen kringkasting. Den første adressen er Subnet-Router-anycastadressen (RFC 4291), så de brukbare vertene starter rett etter den."
+    },
+    "binary": {
+      "title": "Binært",
+      "network": "Nettverksbiter",
+      "host": "Vertsbiter"
+    },
+    "split": {
+      "title": "Del opp i subnett",
+      "single": "Én enkelt adresse kan ikke deles opp mer.",
+      "prefix": "Ny prefikslengde",
+      "summary": "Subnett: {count} · Adresser i hvert: {size}",
+      "subnet": "Subnett",
+      "range": "Brukbare verter",
+      "capped": "Viser de første {shown} av {total} subnett."
+    },
+    "check": {
+      "title": "Ligger den i dette nettverket?",
+      "label": "Adresse eller subnett",
+      "inside": "Ja: {target} ligger i {network}.",
+      "outside": "Nei: {target} ligger utenfor {network}.",
+      "versionMismatch": "Nettverket er IPv{network}, men dette er en IPv{other}-adresse.",
+      "roles": {
+        "network": "Det er nettverksadressen, som ikke kan tildeles en vert.",
+        "broadcast": "Det er kringkastingsadressen, som ikke kan tildeles en vert.",
+        "anycast": "Det er Subnet-Router-anycastadressen, reservert for rutere.",
+        "host": "Det er en brukbar vertsadresse.",
+        "subnet": "Hele subnettet ligger innenfor."
+      }
+    },
+    "types": {
+      "unspecified": "Uspesifisert",
+      "thisNetwork": "«Dette nettverket» (bare som avsender)",
+      "private": "Privat",
+      "cgnat": "Operatør-NAT (delt adresserom)",
+      "loopback": "Tilbakekobling (loopback)",
+      "linkLocal": "Lenkelokal",
+      "ietf": "IETF-protokolltildelinger",
+      "documentation": "Dokumentasjon (bare eksempler)",
+      "benchmarking": "Ytelsestesting",
+      "multicast": "Multicast",
+      "reserved": "Reservert",
+      "broadcast": "Begrenset kringkasting",
+      "ipv4Mapped": "IPv4-tilordnet",
+      "nat64": "NAT64 (IPv4/IPv6-oversettelse)",
+      "discard": "Bare forkasting (discard)",
+      "teredo": "Teredo-tunnel",
+      "sixToFour": "6to4",
+      "ula": "Unik lokal (ULA)",
+      "siteLocal": "Stedslokal (foreldet)",
+      "global": "Offentlig (global unicast)"
+    },
+    "errors": {
+      "format": "Skriv inn én adresse, eventuelt etterfulgt av en skråstrek og et prefiks.",
+      "ipv4Format": "Ikke en gyldig IP-adresse. En IPv4-adresse består av fire tall fra 0 til 255 skilt med punktum, for eksempel 192.168.1.10.",
+      "ipv4Octet": "«{octet}» er utenfor området: hver del av en IPv4-adresse går fra 0 til 255.",
+      "ipv4LeadingZero": "«{octet}» har en innledende null. Enkelte systemer leser det som oktalt (010 = 8), så skriv det uten nullen.",
+      "ipv6Format": "Ikke en gyldig IPv6-adresse. Bruk grupper av heksadesimale sifre skilt med kolon, for eksempel 2001:db8::1.",
+      "ipv6DoubleColon": "«::» kan bare forekomme én gang i en IPv6-adresse.",
+      "ipv6Group": "«{group}» er ikke en gyldig gruppe: hver gruppe har 1 til 4 heksadesimale sifre.",
+      "ipv6Count": "En IPv6-adresse har 8 grupper, eller færre hvis den bruker ::. Denne har {count}.",
+      "ipv6Zone": "Fjern sone-ID-en (for eksempel %eth0): den angir et nettverksgrensesnitt og er ikke en del av adressen.",
+      "prefixFormat": "Skriv etter skråstreken en prefikslengde fra 0 til {max}, eller for IPv4 en punktumsmaske (255.255.255.0).",
+      "prefixRange": "Prefikslengden går fra 0 til {max}.",
+      "maskNotContiguous": "{mask} er ikke en gyldig nettmaske: 1-bitene må komme sammenhengende fra venstre.",
+      "splitRange": "Skriv inn en prefikslengde fra {min} til {max}."
+    },
+    "actions": {
+      "copy": "Kopier",
+      "copied": "Kopiert!"
     }
   },
   "dropzone": {

@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Skapa streckkoder",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 och Code 39 med automatisk kontrollsiffra. Justera storlek, marginaler och färger och ladda ner som SVG eller PNG. Allt i din webbläsare."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Beräkna IP-subnät",
+      "description": "Nätverk, broadcast, intervall med användbara värdar, masker och adresstyp för valfri IPv4- eller IPv6-CIDR. Dela upp det i subnät och kontrollera om en adress ingår. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Okänd escape-sekvens ”{seq}”. Giltiga är {list}.",
       "code39Char": "”{char}” kan inte kodas i Code 39. Tillåtna är A–Z, 0–9, mellanslag och {symbols}.",
       "png": "Det gick inte att skapa PNG-filen."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-adress och prefix",
+      "placeholder": "192.168.1.10/24 eller 2001:db8::1/64",
+      "examples": "Exempel:",
+      "hint": "Skriv adress/prefix, använd en punktad mask för IPv4 (10.0.0.1/255.255.255.0) eller ange bara en adress för en enskild värd."
+    },
+    "empty": "Ange en IPv4- eller IPv6-adress för att se dess nätverk.",
+    "results": {
+      "title": "Nätverk"
+    },
+    "fields": {
+      "address": "Adress",
+      "expanded": "Utskriven form",
+      "network": "Nätverk",
+      "netmask": "Nätmask",
+      "wildcard": "Wildcard-mask",
+      "broadcast": "Broadcast",
+      "firstUsable": "Första användbara värd",
+      "lastUsable": "Sista användbara värd",
+      "total": "Totalt antal adresser",
+      "usable": "Användbara värdar",
+      "type": "Adresstyp"
+    },
+    "notes": {
+      "hostBits": "{address} är en värdadress; dess nätverk är {network}.",
+      "p2p4": "Ett /31 är en punkt-till-punkt-länk (RFC 3021): båda adresserna är användbara och det finns ingen nätverks- eller broadcastadress.",
+      "p2p6": "Ett /127 är en punkt-till-punkt-länk (RFC 6164): båda adresserna är användbara.",
+      "single": "En enda adress: nätverket, den första och den sista värden är samma.",
+      "anycast6": "IPv6 har ingen broadcast. Den första adressen är Subnet-Router-anycastadressen (RFC 4291), så de användbara värdarna börjar direkt efter den."
+    },
+    "binary": {
+      "title": "Binärt",
+      "network": "Nätverksbitar",
+      "host": "Värdbitar"
+    },
+    "split": {
+      "title": "Dela upp i subnät",
+      "single": "En enda adress kan inte delas upp mer.",
+      "prefix": "Ny prefixlängd",
+      "summary": "Subnät: {count} · Adresser i varje: {size}",
+      "subnet": "Subnät",
+      "range": "Användbara värdar",
+      "capped": "Visar de första {shown} av {total} subnät."
+    },
+    "check": {
+      "title": "Ingår den i det här nätverket?",
+      "label": "Adress eller subnät",
+      "inside": "Ja: {target} ingår i {network}.",
+      "outside": "Nej: {target} ingår inte i {network}.",
+      "versionMismatch": "Nätverket är IPv{network}, men det här är en IPv{other}-adress.",
+      "roles": {
+        "network": "Det är nätverksadressen, som inte kan tilldelas en värd.",
+        "broadcast": "Det är broadcastadressen, som inte kan tilldelas en värd.",
+        "anycast": "Det är Subnet-Router-anycastadressen, reserverad för routrar.",
+        "host": "Det är en användbar värdadress.",
+        "subnet": "Hela subnätet ingår."
+      }
+    },
+    "types": {
+      "unspecified": "Ospecificerad",
+      "thisNetwork": "”Det här nätverket” (endast som källa)",
+      "private": "Privat",
+      "cgnat": "Operatörs-NAT (delat adressutrymme)",
+      "loopback": "Loopback",
+      "linkLocal": "Länklokal",
+      "ietf": "IETF-protokolltilldelningar",
+      "documentation": "Dokumentation (endast exempel)",
+      "benchmarking": "Prestandatester",
+      "multicast": "Multicast",
+      "reserved": "Reserverad",
+      "broadcast": "Begränsad broadcast",
+      "ipv4Mapped": "IPv4-mappad",
+      "nat64": "NAT64 (IPv4/IPv6-översättning)",
+      "discard": "Endast kassering (discard)",
+      "teredo": "Teredo-tunnel",
+      "sixToFour": "6to4",
+      "ula": "Unik lokal (ULA)",
+      "siteLocal": "Platslokal (föråldrad)",
+      "global": "Publik (global unicast)"
+    },
+    "errors": {
+      "format": "Ange en enda adress, eventuellt följd av ett snedstreck och ett prefix.",
+      "ipv4Format": "Ingen giltig IP-adress. En IPv4-adress består av fyra tal från 0 till 255 åtskilda av punkter, till exempel 192.168.1.10.",
+      "ipv4Octet": "”{octet}” ligger utanför intervallet: varje del av en IPv4-adress går från 0 till 255.",
+      "ipv4LeadingZero": "”{octet}” har en inledande nolla. Vissa system läser det som oktalt (010 = 8), så skriv det utan nollan.",
+      "ipv6Format": "Ingen giltig IPv6-adress. Använd grupper av hexadecimala siffror åtskilda av kolon, till exempel 2001:db8::1.",
+      "ipv6DoubleColon": "”::” får bara förekomma en gång i en IPv6-adress.",
+      "ipv6Group": "”{group}” är ingen giltig grupp: varje grupp har 1 till 4 hexadecimala siffror.",
+      "ipv6Count": "En IPv6-adress har 8 grupper, eller färre om den använder ::. Den här har {count}.",
+      "ipv6Zone": "Ta bort zon-id:t (till exempel %eth0): det anger ett nätverksgränssnitt och är inte en del av adressen.",
+      "prefixFormat": "Skriv efter snedstrecket en prefixlängd från 0 till {max}, eller för IPv4 en punktad mask (255.255.255.0).",
+      "prefixRange": "Prefixlängden går från 0 till {max}.",
+      "maskNotContiguous": "{mask} är ingen giltig nätmask: dess 1-bitar måste komma i en följd från vänster.",
+      "splitRange": "Ange en prefixlängd från {min} till {max}."
+    },
+    "actions": {
+      "copy": "Kopiera",
+      "copied": "Kopierat!"
     }
   },
   "dropzone": {

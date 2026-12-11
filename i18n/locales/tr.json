@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Barkod oluştur",
       "description": "Otomatik kontrol basamaklı EAN-13, EAN-8, UPC-A, Code 128 ve Code 39. Boyutu, kenar boşluklarını ve renkleri ayarlayın, SVG veya PNG olarak indirin. Hepsi tarayıcınızda."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "IP alt ağlarını hesapla",
+      "description": "Her IPv4 veya IPv6 CIDR için ağ, yayın adresi, kullanılabilir ana makine aralığı, maskeler ve adres türü. Alt ağlara bölün ve bir adresin içinde olup olmadığını kontrol edin. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Bilinmeyen kaçış dizisi “{seq}”. Geçerli olanlar: {list}.",
       "code39Char": "“{char}” Code 39 ile kodlanamaz. Kabul edilenler: A–Z, 0–9, boşluk ve {symbols}.",
       "png": "PNG oluşturulamadı."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP adresi ve önek",
+      "placeholder": "192.168.1.10/24 veya 2001:db8::1/64",
+      "examples": "Örnekler:",
+      "hint": "Adres/önek biçiminde yazın; IPv4 için noktalı maske de kullanabilirsiniz (10.0.0.1/255.255.255.0) ya da tek bir ana makine için yalnızca adresi girin."
+    },
+    "empty": "Ağını görmek için bir IPv4 veya IPv6 adresi girin.",
+    "results": {
+      "title": "Ağ"
+    },
+    "fields": {
+      "address": "Adres",
+      "expanded": "Açık biçim",
+      "network": "Ağ",
+      "netmask": "Ağ maskesi",
+      "wildcard": "Joker maske (wildcard)",
+      "broadcast": "Yayın adresi",
+      "firstUsable": "İlk kullanılabilir ana makine",
+      "lastUsable": "Son kullanılabilir ana makine",
+      "total": "Toplam adres",
+      "usable": "Kullanılabilir ana makine",
+      "type": "Adres türü"
+    },
+    "notes": {
+      "hostBits": "{address} bir ana makine adresidir; ağı {network}.",
+      "p2p4": "/31 noktadan noktaya bir bağlantıdır (RFC 3021): iki adres de kullanılabilir; ağ adresi veya yayın adresi yoktur.",
+      "p2p6": "/127 noktadan noktaya bir bağlantıdır (RFC 6164): iki adres de kullanılabilir.",
+      "single": "Tek bir adres: ağ, ilk ve son ana makine aynıdır.",
+      "anycast6": "IPv6'da yayın yoktur. İlk adres Subnet-Router anycast adresidir (RFC 4291), bu yüzden kullanılabilir ana makineler hemen ardından başlar."
+    },
+    "binary": {
+      "title": "İkili",
+      "network": "Ağ bitleri",
+      "host": "Ana makine bitleri"
+    },
+    "split": {
+      "title": "Alt ağlara böl",
+      "single": "Tek bir adres daha fazla bölünemez.",
+      "prefix": "Yeni önek uzunluğu",
+      "summary": "Alt ağ sayısı: {count} · Her birindeki adres: {size}",
+      "subnet": "Alt ağ",
+      "range": "Kullanılabilir ana makineler",
+      "capped": "{total} alt ağın ilk {shown} tanesi gösteriliyor."
+    },
+    "check": {
+      "title": "Bu ağın içinde mi?",
+      "label": "Adres veya alt ağ",
+      "inside": "Evet: {target}, {network} içinde.",
+      "outside": "Hayır: {target}, {network} dışında.",
+      "versionMismatch": "Ağ IPv{network}, ancak bu bir IPv{other} adresi.",
+      "roles": {
+        "network": "Bu ağ adresidir; bir ana makineye atanamaz.",
+        "broadcast": "Bu yayın adresidir; bir ana makineye atanamaz.",
+        "anycast": "Bu Subnet-Router anycast adresidir; yönlendiriciler için ayrılmıştır.",
+        "host": "Bu kullanılabilir bir ana makine adresidir.",
+        "subnet": "Alt ağın tamamı içinde."
+      }
+    },
+    "types": {
+      "unspecified": "Belirtilmemiş",
+      "thisNetwork": "“Bu ağ” (yalnızca kaynak olarak)",
+      "private": "Özel",
+      "cgnat": "Operatör düzeyi NAT (paylaşılan adres alanı)",
+      "loopback": "Geri döngü (loopback)",
+      "linkLocal": "Bağlantı yerel (link-local)",
+      "ietf": "IETF protokol atamaları",
+      "documentation": "Belgeleme (yalnızca örnekler)",
+      "benchmarking": "Performans testi",
+      "multicast": "Çok noktaya yayın (multicast)",
+      "reserved": "Ayrılmış",
+      "broadcast": "Sınırlı yayın",
+      "ipv4Mapped": "IPv4 eşlemeli",
+      "nat64": "NAT64 (IPv4/IPv6 çevirisi)",
+      "discard": "Yalnızca atma (discard)",
+      "teredo": "Teredo tüneli",
+      "sixToFour": "6to4",
+      "ula": "Benzersiz yerel (ULA)",
+      "siteLocal": "Site yerel (kullanımdan kalktı)",
+      "global": "Genel (küresel unicast)"
+    },
+    "errors": {
+      "format": "Tek bir adres girin; isterseniz ardından eğik çizgi ve önek ekleyin.",
+      "ipv4Format": "Geçerli bir IP adresi değil. IPv4 adresi, noktalarla ayrılmış 0 ile 255 arasında dört sayıdır; örneğin 192.168.1.10.",
+      "ipv4Octet": "“{octet}” aralık dışında: IPv4 adresinin her bölümü 0 ile 255 arasındadır.",
+      "ipv4LeadingZero": "“{octet}” sıfırla başlıyor. Bazı sistemler bunu sekizlik sayı olarak okur (010 = 8), bu yüzden sıfır olmadan yazın.",
+      "ipv6Format": "Geçerli bir IPv6 adresi değil. İki nokta üst üste ile ayrılmış onaltılık basamak grupları kullanın; örneğin 2001:db8::1.",
+      "ipv6DoubleColon": "“::” bir IPv6 adresinde yalnızca bir kez kullanılabilir.",
+      "ipv6Group": "“{group}” geçerli bir grup değil: her grup 1 ila 4 onaltılık basamaktan oluşur.",
+      "ipv6Count": "Bir IPv6 adresi 8 gruptan oluşur; :: kullanılırsa daha az olabilir. Bu adresteki grup sayısı: {count}.",
+      "ipv6Zone": "Bölge kimliğini (örneğin %eth0) kaldırın: bir ağ arayüzünü belirtir ve adresin parçası değildir.",
+      "prefixFormat": "Eğik çizgiden sonra 0 ile {max} arasında bir önek uzunluğu ya da IPv4 için noktalı bir maske (255.255.255.0) yazın.",
+      "prefixRange": "Önek uzunluğu 0 ile {max} arasındadır.",
+      "maskNotContiguous": "{mask} geçerli bir ağ maskesi değil: 1 bitleri soldan kesintisiz gelmelidir.",
+      "splitRange": "{min} ile {max} arasında bir önek uzunluğu girin."
+    },
+    "actions": {
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!"
     }
   },
   "dropzone": {

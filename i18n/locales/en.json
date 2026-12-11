@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Generate barcodes",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 and Code 39 with automatic check digits. Adjust size, margins and colors and download as SVG or PNG. All in your browser."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Calculate IP subnets",
+      "description": "Network, broadcast, usable host range, masks and address type for any IPv4 or IPv6 CIDR. Split it into subnets and check whether an address is inside. All in your browser."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Unknown escape sequence “{seq}”. The valid ones are {list}.",
       "code39Char": "“{char}” can't be encoded in Code 39. It accepts A–Z, 0–9, space and {symbols}.",
       "png": "Couldn't create the PNG."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP address and prefix",
+      "placeholder": "192.168.1.10/24 or 2001:db8::1/64",
+      "examples": "Examples:",
+      "hint": "Write address/prefix, use a dotted mask for IPv4 (10.0.0.1/255.255.255.0), or enter a bare address for a single host."
+    },
+    "empty": "Enter an IPv4 or IPv6 address to see its network.",
+    "results": {
+      "title": "Network"
+    },
+    "fields": {
+      "address": "Address",
+      "expanded": "Expanded form",
+      "network": "Network",
+      "netmask": "Netmask",
+      "wildcard": "Wildcard mask",
+      "broadcast": "Broadcast",
+      "firstUsable": "First usable host",
+      "lastUsable": "Last usable host",
+      "total": "Total addresses",
+      "usable": "Usable hosts",
+      "type": "Address type"
+    },
+    "notes": {
+      "hostBits": "{address} is a host address; its network is {network}.",
+      "p2p4": "A /31 is a point-to-point link (RFC 3021): both addresses are usable and there's no network or broadcast address.",
+      "p2p6": "A /127 is a point-to-point link (RFC 6164): both addresses are usable.",
+      "single": "A single address: the network, the first host and the last host are the same.",
+      "anycast6": "IPv6 has no broadcast. The first address is the Subnet-Router anycast address (RFC 4291), so usable hosts start right after it."
+    },
+    "binary": {
+      "title": "Binary",
+      "network": "Network bits",
+      "host": "Host bits"
+    },
+    "split": {
+      "title": "Split into subnets",
+      "single": "A single address can't be split any further.",
+      "prefix": "New prefix length",
+      "summary": "Subnets: {count} · Addresses in each: {size}",
+      "subnet": "Subnet",
+      "range": "Usable hosts",
+      "capped": "Showing the first {shown} of {total} subnets."
+    },
+    "check": {
+      "title": "Is it inside this network?",
+      "label": "Address or subnet",
+      "inside": "Yes: {target} is inside {network}.",
+      "outside": "No: {target} is outside {network}.",
+      "versionMismatch": "The network is IPv{network}, but this is an IPv{other} address.",
+      "roles": {
+        "network": "It's the network address, which can't be assigned to a host.",
+        "broadcast": "It's the broadcast address, which can't be assigned to a host.",
+        "anycast": "It's the Subnet-Router anycast address, reserved for routers.",
+        "host": "It's a usable host address.",
+        "subnet": "The whole subnet fits inside."
+      }
+    },
+    "types": {
+      "unspecified": "Unspecified",
+      "thisNetwork": "“This network” (source only)",
+      "private": "Private",
+      "cgnat": "Carrier-grade NAT (shared address space)",
+      "loopback": "Loopback",
+      "linkLocal": "Link-local",
+      "ietf": "IETF protocol assignments",
+      "documentation": "Documentation (examples only)",
+      "benchmarking": "Benchmarking",
+      "multicast": "Multicast",
+      "reserved": "Reserved",
+      "broadcast": "Limited broadcast",
+      "ipv4Mapped": "IPv4-mapped",
+      "nat64": "NAT64 (IPv4/IPv6 translation)",
+      "discard": "Discard-only",
+      "teredo": "Teredo tunneling",
+      "sixToFour": "6to4",
+      "ula": "Unique local (ULA)",
+      "siteLocal": "Site-local (deprecated)",
+      "global": "Public (global unicast)"
+    },
+    "errors": {
+      "format": "Enter one address, optionally followed by a slash and a prefix.",
+      "ipv4Format": "Not a valid IP address. An IPv4 address is four numbers from 0 to 255 separated by dots, like 192.168.1.10.",
+      "ipv4Octet": "“{octet}” is out of range: each part of an IPv4 address goes from 0 to 255.",
+      "ipv4LeadingZero": "“{octet}” has a leading zero. Some systems read that as octal (010 = 8), so write it without the zero.",
+      "ipv6Format": "Not a valid IPv6 address. Use groups of hexadecimal digits separated by colons, like 2001:db8::1.",
+      "ipv6DoubleColon": "“::” can only appear once in an IPv6 address.",
+      "ipv6Group": "“{group}” isn't a valid group: each one has 1 to 4 hexadecimal digits.",
+      "ipv6Count": "An IPv6 address has 8 groups, or fewer if it uses ::. This one has {count}.",
+      "ipv6Zone": "Remove the zone ID (such as %eth0): it names a network interface and isn't part of the address.",
+      "prefixFormat": "After the slash, write a prefix length from 0 to {max}, or a dotted mask for IPv4 (255.255.255.0).",
+      "prefixRange": "The prefix length goes from 0 to {max}.",
+      "maskNotContiguous": "{mask} isn't a valid netmask: its 1 bits must be contiguous from the left.",
+      "splitRange": "Enter a prefix length from {min} to {max}."
+    },
+    "actions": {
+      "copy": "Copy",
+      "copied": "Copied!"
     }
   },
   "dropzone": {

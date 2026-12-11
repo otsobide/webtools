@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**51 tools** across **7 categories**, available in **25 languages**.
+**52 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -70,6 +70,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Development | `/jwtdecoder` | JwtDecoder | Decode JSON Web Tokens |
 | Development | `/mocky` | Mocky | Fake test data as JSON, CSV or SQL (seeded) |
 | Development | `/regexpad` | Regexpad | Test regex and replace text |
+| Development | `/subby` | Subby | IPv4/IPv6 subnet calculator (CIDR, ranges, splits) |
 | Development | `/totpy` | Totpy | TOTP 2FA codes from a secret or otpauth URI |
 | Development | `/urlpad` | Urlpad | URL-encode / decode |
 | Development | `/yamljson` | YamlJson | Convert between YAML and JSON |
@@ -80,6 +81,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Design | `/unity` | Unity | CSS unit converter (px/rem/em/pt/%) |
 | Calculators | `/basey` | Basey | Convert between number bases (BigInt) |
 | Calculators | `/lapsy` | Lapsy | Time between two dates (live) |
+| Calculators | `/subby` | Subby | IPv4/IPv6 subnet calculator (CIDR, ranges, splits) |
 | Calculators | `/timely` | Timely | Convert timestamps and dates |
 | Calculators | `/yieldy` | Yieldy | Compound interest with regular contributions |
 | Legal | `/privacy` `/terms` `/cookies` | — | Legal pages |

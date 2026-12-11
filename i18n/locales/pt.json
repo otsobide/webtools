@@ -265,6 +265,11 @@
       "name": "Barcody",
       "tagline": "Gere códigos de barras",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 e Code 39 com dígito verificador automático. Ajuste tamanho, margens e cores e baixe em SVG ou PNG. Tudo no seu navegador."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Calcule sub-redes IP",
+      "description": "Rede, broadcast, faixa de hosts utilizáveis, máscaras e tipo de endereço para qualquer CIDR IPv4 ou IPv6. Divida-a em sub-redes e verifique se um endereço está dentro dela. Tudo no seu navegador."
     }
   },
   "gradienty": {
@@ -2239,6 +2244,107 @@
       "badEscape": "Sequência de escape desconhecida “{seq}”. As válidas são {list}.",
       "code39Char": "Não é possível codificar “{char}” em Code 39. Ele aceita A–Z, 0–9, espaço e {symbols}.",
       "png": "Não foi possível criar o PNG."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "Endereço IP e prefixo",
+      "placeholder": "192.168.1.10/24 ou 2001:db8::1/64",
+      "examples": "Exemplos:",
+      "hint": "Escreva endereço/prefixo, use uma máscara com pontos no IPv4 (10.0.0.1/255.255.255.0) ou digite só um endereço para um único host."
+    },
+    "empty": "Digite um endereço IPv4 ou IPv6 para ver sua rede.",
+    "results": {
+      "title": "Rede"
+    },
+    "fields": {
+      "address": "Endereço",
+      "expanded": "Forma expandida",
+      "network": "Rede",
+      "netmask": "Máscara de rede",
+      "wildcard": "Máscara curinga (wildcard)",
+      "broadcast": "Broadcast",
+      "firstUsable": "Primeiro host utilizável",
+      "lastUsable": "Último host utilizável",
+      "total": "Total de endereços",
+      "usable": "Hosts utilizáveis",
+      "type": "Tipo de endereço"
+    },
+    "notes": {
+      "hostBits": "{address} é um endereço de host; sua rede é {network}.",
+      "p2p4": "Uma /31 é um enlace ponto a ponto (RFC 3021): os dois endereços são utilizáveis e não há endereço de rede nem de broadcast.",
+      "p2p6": "Uma /127 é um enlace ponto a ponto (RFC 6164): os dois endereços são utilizáveis.",
+      "single": "Um único endereço: a rede, o primeiro host e o último host são o mesmo.",
+      "anycast6": "O IPv6 não tem broadcast. O primeiro endereço é o anycast Subnet-Router (RFC 4291), então os hosts utilizáveis começam logo depois dele."
+    },
+    "binary": {
+      "title": "Binário",
+      "network": "Bits de rede",
+      "host": "Bits de host"
+    },
+    "split": {
+      "title": "Dividir em sub-redes",
+      "single": "Um único endereço não pode ser dividido mais.",
+      "prefix": "Novo comprimento de prefixo",
+      "summary": "Sub-redes: {count} · Endereços em cada uma: {size}",
+      "subnet": "Sub-rede",
+      "range": "Hosts utilizáveis",
+      "capped": "Mostrando as primeiras {shown} de {total} sub-redes."
+    },
+    "check": {
+      "title": "Está dentro desta rede?",
+      "label": "Endereço ou sub-rede",
+      "inside": "Sim: {target} está dentro de {network}.",
+      "outside": "Não: {target} está fora de {network}.",
+      "versionMismatch": "A rede é IPv{network}, mas este é um endereço IPv{other}.",
+      "roles": {
+        "network": "É o endereço de rede, que não pode ser atribuído a um host.",
+        "broadcast": "É o endereço de broadcast, que não pode ser atribuído a um host.",
+        "anycast": "É o endereço anycast Subnet-Router, reservado para roteadores.",
+        "host": "É um endereço de host utilizável.",
+        "subnet": "A sub-rede inteira cabe dentro."
+      }
+    },
+    "types": {
+      "unspecified": "Não especificado",
+      "thisNetwork": "“Esta rede” (só como origem)",
+      "private": "Privado",
+      "cgnat": "NAT de operadora (espaço compartilhado)",
+      "loopback": "Loopback",
+      "linkLocal": "Link-local (enlace local)",
+      "ietf": "Atribuições de protocolos da IETF",
+      "documentation": "Documentação (só exemplos)",
+      "benchmarking": "Testes de desempenho (benchmarking)",
+      "multicast": "Multicast",
+      "reserved": "Reservado",
+      "broadcast": "Broadcast limitado",
+      "ipv4Mapped": "IPv4 mapeado",
+      "nat64": "NAT64 (tradução IPv4/IPv6)",
+      "discard": "Somente descarte (discard)",
+      "teredo": "Túnel Teredo",
+      "sixToFour": "6to4",
+      "ula": "Local único (ULA)",
+      "siteLocal": "Site-local (obsoleto)",
+      "global": "Público (unicast global)"
+    },
+    "errors": {
+      "format": "Digite um único endereço, opcionalmente seguido de uma barra e um prefixo.",
+      "ipv4Format": "Não é um endereço IP válido. Um endereço IPv4 tem quatro números de 0 a 255 separados por pontos, como 192.168.1.10.",
+      "ipv4Octet": "“{octet}” está fora do intervalo: cada parte de um endereço IPv4 vai de 0 a 255.",
+      "ipv4LeadingZero": "“{octet}” tem um zero à esquerda. Alguns sistemas leem isso como octal (010 = 8), então escreva sem o zero.",
+      "ipv6Format": "Não é um endereço IPv6 válido. Use grupos de dígitos hexadecimais separados por dois-pontos, como 2001:db8::1.",
+      "ipv6DoubleColon": "“::” só pode aparecer uma vez em um endereço IPv6.",
+      "ipv6Group": "“{group}” não é um grupo válido: cada um tem de 1 a 4 dígitos hexadecimais.",
+      "ipv6Count": "Um endereço IPv6 tem 8 grupos, ou menos se usar ::. Este tem {count}.",
+      "ipv6Zone": "Remova o identificador de zona (como %eth0): ele indica uma interface de rede e não faz parte do endereço.",
+      "prefixFormat": "Depois da barra, escreva um comprimento de prefixo de 0 a {max} ou, no IPv4, uma máscara com pontos (255.255.255.0).",
+      "prefixRange": "O comprimento do prefixo vai de 0 a {max}.",
+      "maskNotContiguous": "{mask} não é uma máscara de rede válida: seus bits 1 devem ser contíguos a partir da esquerda.",
+      "splitRange": "Digite um comprimento de prefixo de {min} a {max}."
+    },
+    "actions": {
+      "copy": "Copiar",
+      "copied": "Copiado!"
     }
   },
   "dropzone": {

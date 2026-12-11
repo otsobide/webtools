@@ -16,9 +16,9 @@ const categoriesRaw = [
   { id: 'documents', tools: ['stapler', 'scissor', 'pdfspinner', 'albumy', 'metapdf', 'markpdf', 'wordy', 'inky', 'casey', 'snappy', 'signy'] },
   { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky', 'ghosty', 'signy', 'padlock', 'totpy', 'checkpass'] },
   { id: 'generators', tools: ['createpass', 'idkun', 'combiny', 'lorempad', 'mdtably', 'qrgen', 'randy', 'mocky', 'barcody'] },
-  { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun', 'casey', 'ghosty', 'totpy', 'mocky'] },
+  { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun', 'casey', 'ghosty', 'totpy', 'mocky', 'subby'] },
   { id: 'design', tools: ['gradienty', 'shadowy', 'colory', 'picky', 'unity'] },
-  { id: 'calculators', tools: ['timely', 'basey', 'lapsy', 'yieldy'] },
+  { id: 'calculators', tools: ['timely', 'basey', 'lapsy', 'yieldy', 'subby'] },
 ] as const
 
 const toolPaths: Record<string, string> = {
@@ -73,6 +73,7 @@ const toolPaths: Record<string, string> = {
   checkpass: '/checkpass',
   mocky: '/mocky',
   barcody: '/barcody',
+  subby: '/subby',
 }
 
 const categories = computed(() =>

@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Generování čárových kódů",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 a Code 39 s automatickou kontrolní číslicí. Upravte velikost, okraje a barvy a stáhněte jako SVG nebo PNG. Vše ve vašem prohlížeči."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Výpočet IP podsítí",
+      "description": "Síť, broadcast, rozsah použitelných hostů, masky a typ adresy pro libovolný CIDR IPv4 nebo IPv6. Rozdělte ji na podsítě a ověřte, zda do ní adresa patří. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Neznámá escape sekvence „{seq}“. Platné jsou {list}.",
       "code39Char": "„{char}“ nelze v Code 39 zakódovat. Povoleny jsou A–Z, 0–9, mezera a {symbols}.",
       "png": "PNG se nepodařilo vytvořit."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP adresa a prefix",
+      "placeholder": "192.168.1.10/24 nebo 2001:db8::1/64",
+      "examples": "Příklady:",
+      "hint": "Napište adresa/prefix, pro IPv4 použijte masku s tečkami (10.0.0.1/255.255.255.0), nebo zadejte jen adresu pro jediný host."
+    },
+    "empty": "Zadejte adresu IPv4 nebo IPv6 a zobrazí se její síť.",
+    "results": {
+      "title": "Síť"
+    },
+    "fields": {
+      "address": "Adresa",
+      "expanded": "Plný zápis",
+      "network": "Síť",
+      "netmask": "Maska sítě",
+      "wildcard": "Wildcard maska",
+      "broadcast": "Broadcast",
+      "firstUsable": "První použitelný host",
+      "lastUsable": "Poslední použitelný host",
+      "total": "Celkem adres",
+      "usable": "Použitelné hosty",
+      "type": "Typ adresy"
+    },
+    "notes": {
+      "hostBits": "{address} je adresa hostu; jeho síť je {network}.",
+      "p2p4": "/31 je spoj typu bod–bod (RFC 3021): obě adresy jsou použitelné a neexistuje adresa sítě ani broadcast.",
+      "p2p6": "/127 je spoj typu bod–bod (RFC 6164): obě adresy jsou použitelné.",
+      "single": "Jediná adresa: síť, první i poslední host jsou totožné.",
+      "anycast6": "IPv6 nemá broadcast. První adresa je anycastová adresa Subnet-Router (RFC 4291), takže použitelné hosty začínají hned za ní."
+    },
+    "binary": {
+      "title": "Binárně",
+      "network": "Bity sítě",
+      "host": "Bity hostu"
+    },
+    "split": {
+      "title": "Rozdělit na podsítě",
+      "single": "Jedinou adresu už nelze dále rozdělit.",
+      "prefix": "Nová délka prefixu",
+      "summary": "Podsítě: {count} · Adres v každé: {size}",
+      "subnet": "Podsíť",
+      "range": "Použitelné hosty",
+      "capped": "Zobrazeno prvních {shown} z {total} podsítí."
+    },
+    "check": {
+      "title": "Patří do této sítě?",
+      "label": "Adresa nebo podsíť",
+      "inside": "Ano: {target} patří do {network}.",
+      "outside": "Ne: {target} nepatří do {network}.",
+      "versionMismatch": "Síť je IPv{network}, ale toto je adresa IPv{other}.",
+      "roles": {
+        "network": "Je to adresa sítě, kterou nelze přidělit hostu.",
+        "broadcast": "Je to broadcastová adresa, kterou nelze přidělit hostu.",
+        "anycast": "Je to anycastová adresa Subnet-Router, vyhrazená pro routery.",
+        "host": "Je to použitelná adresa hostu.",
+        "subnet": "Celá podsíť patří dovnitř."
+      }
+    },
+    "types": {
+      "unspecified": "Nespecifikovaná",
+      "thisNetwork": "„Tato síť“ (jen jako zdroj)",
+      "private": "Soukromá",
+      "cgnat": "NAT operátora (sdílený adresní prostor)",
+      "loopback": "Loopback (zpětná smyčka)",
+      "linkLocal": "Lokální linková (link-local)",
+      "ietf": "Přiřazení protokolů IETF",
+      "documentation": "Dokumentace (jen pro příklady)",
+      "benchmarking": "Testování výkonu",
+      "multicast": "Multicast",
+      "reserved": "Rezervovaná",
+      "broadcast": "Omezený broadcast",
+      "ipv4Mapped": "Mapovaná IPv4",
+      "nat64": "NAT64 (překlad IPv4/IPv6)",
+      "discard": "Jen zahazování (discard)",
+      "teredo": "Tunel Teredo",
+      "sixToFour": "6to4",
+      "ula": "Unikátní lokální (ULA)",
+      "siteLocal": "Lokální pro místo (zastaralá)",
+      "global": "Veřejná (globální unicast)"
+    },
+    "errors": {
+      "format": "Zadejte jednu adresu, případně s lomítkem a prefixem.",
+      "ipv4Format": "Neplatná IP adresa. Adresa IPv4 jsou čtyři čísla od 0 do 255 oddělená tečkami, například 192.168.1.10.",
+      "ipv4Octet": "„{octet}“ je mimo rozsah: každá část adresy IPv4 je od 0 do 255.",
+      "ipv4LeadingZero": "„{octet}“ má úvodní nulu. Některé systémy to čtou jako osmičkové číslo (010 = 8), proto ho pište bez nuly.",
+      "ipv6Format": "Neplatná adresa IPv6. Použijte skupiny šestnáctkových číslic oddělené dvojtečkami, například 2001:db8::1.",
+      "ipv6DoubleColon": "„::“ se může v adrese IPv6 objevit jen jednou.",
+      "ipv6Group": "„{group}“ není platná skupina: každá má 1 až 4 šestnáctkové číslice.",
+      "ipv6Count": "Adresa IPv6 má 8 skupin, nebo méně, pokud používá ::. Počet skupin v této adrese: {count}.",
+      "ipv6Zone": "Odstraňte identifikátor zóny (například %eth0): označuje síťové rozhraní a není součástí adresy.",
+      "prefixFormat": "Za lomítko napište délku prefixu od 0 do {max}, nebo pro IPv4 masku s tečkami (255.255.255.0).",
+      "prefixRange": "Délka prefixu je od 0 do {max}.",
+      "maskNotContiguous": "{mask} není platná maska sítě: její jedničkové bity musí jít souvisle zleva.",
+      "splitRange": "Zadejte délku prefixu od {min} do {max}."
+    },
+    "actions": {
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!"
     }
   },
   "dropzone": {

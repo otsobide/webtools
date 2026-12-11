@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Barcodes genereren",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 en Code 39 met automatisch controlecijfer. Pas grootte, marges en kleuren aan en download als SVG of PNG. Alles in uw browser."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "IP-subnetten berekenen",
+      "description": "Netwerk, broadcast, bruikbaar hostbereik, maskers en adrestype voor elke IPv4- of IPv6-CIDR. Splits het op in subnetten en controleer of een adres erbinnen valt. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Onbekende escapereeks „{seq}”. Geldig zijn {list}.",
       "code39Char": "„{char}” kan niet in Code 39 worden gecodeerd. Toegestaan zijn A–Z, 0–9, spatie en {symbols}.",
       "png": "Kan de PNG niet maken."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-adres en prefix",
+      "placeholder": "192.168.1.10/24 of 2001:db8::1/64",
+      "examples": "Voorbeelden:",
+      "hint": "Schrijf adres/prefix, gebruik bij IPv4 een masker met punten (10.0.0.1/255.255.255.0) of voer alleen een adres in voor één host."
+    },
+    "empty": "Voer een IPv4- of IPv6-adres in om het netwerk te zien.",
+    "results": {
+      "title": "Netwerk"
+    },
+    "fields": {
+      "address": "Adres",
+      "expanded": "Uitgeschreven vorm",
+      "network": "Netwerk",
+      "netmask": "Netmasker",
+      "wildcard": "Wildcardmasker",
+      "broadcast": "Broadcast",
+      "firstUsable": "Eerste bruikbare host",
+      "lastUsable": "Laatste bruikbare host",
+      "total": "Totaal aantal adressen",
+      "usable": "Bruikbare hosts",
+      "type": "Adrestype"
+    },
+    "notes": {
+      "hostBits": "{address} is een hostadres; het netwerk is {network}.",
+      "p2p4": "Een /31 is een punt-tot-puntverbinding (RFC 3021): beide adressen zijn bruikbaar en er is geen netwerk- of broadcastadres.",
+      "p2p6": "Een /127 is een punt-tot-puntverbinding (RFC 6164): beide adressen zijn bruikbaar.",
+      "single": "Eén enkel adres: het netwerk, de eerste en de laatste host zijn hetzelfde.",
+      "anycast6": "IPv6 heeft geen broadcast. Het eerste adres is het Subnet-Router-anycastadres (RFC 4291), dus de bruikbare hosts beginnen direct daarna."
+    },
+    "binary": {
+      "title": "Binair",
+      "network": "Netwerkbits",
+      "host": "Hostbits"
+    },
+    "split": {
+      "title": "Opsplitsen in subnetten",
+      "single": "Eén enkel adres kan niet verder worden opgesplitst.",
+      "prefix": "Nieuwe prefixlengte",
+      "summary": "Subnetten: {count} · Adressen per subnet: {size}",
+      "subnet": "Subnet",
+      "range": "Bruikbare hosts",
+      "capped": "De eerste {shown} van {total} subnetten worden getoond."
+    },
+    "check": {
+      "title": "Valt het binnen dit netwerk?",
+      "label": "Adres of subnet",
+      "inside": "Ja: {target} valt binnen {network}.",
+      "outside": "Nee: {target} valt buiten {network}.",
+      "versionMismatch": "Het netwerk is IPv{network}, maar dit is een IPv{other}-adres.",
+      "roles": {
+        "network": "Dit is het netwerkadres, dat niet aan een host kan worden toegewezen.",
+        "broadcast": "Dit is het broadcastadres, dat niet aan een host kan worden toegewezen.",
+        "anycast": "Dit is het Subnet-Router-anycastadres, gereserveerd voor routers.",
+        "host": "Dit is een bruikbaar hostadres.",
+        "subnet": "Het hele subnet valt erbinnen."
+      }
+    },
+    "types": {
+      "unspecified": "Niet gespecificeerd",
+      "thisNetwork": "„Dit netwerk” (alleen als bron)",
+      "private": "Privé",
+      "cgnat": "Carrier-grade NAT (gedeelde adresruimte)",
+      "loopback": "Loopback",
+      "linkLocal": "Link-lokaal",
+      "ietf": "IETF-protocoltoewijzingen",
+      "documentation": "Documentatie (alleen voorbeelden)",
+      "benchmarking": "Prestatietests (benchmarking)",
+      "multicast": "Multicast",
+      "reserved": "Gereserveerd",
+      "broadcast": "Beperkte broadcast",
+      "ipv4Mapped": "IPv4-gemapt",
+      "nat64": "NAT64 (IPv4/IPv6-vertaling)",
+      "discard": "Alleen verwerpen (discard)",
+      "teredo": "Teredo-tunnel",
+      "sixToFour": "6to4",
+      "ula": "Uniek lokaal (ULA)",
+      "siteLocal": "Site-lokaal (verouderd)",
+      "global": "Openbaar (globale unicast)"
+    },
+    "errors": {
+      "format": "Voer één adres in, eventueel gevolgd door een schuine streep en een prefix.",
+      "ipv4Format": "Geen geldig IP-adres. Een IPv4-adres bestaat uit vier getallen van 0 tot 255, gescheiden door punten, zoals 192.168.1.10.",
+      "ipv4Octet": "„{octet}” valt buiten het bereik: elk deel van een IPv4-adres loopt van 0 tot 255.",
+      "ipv4LeadingZero": "„{octet}” begint met een nul. Sommige systemen lezen dat als octaal (010 = 8), dus schrijf het zonder de nul.",
+      "ipv6Format": "Geen geldig IPv6-adres. Gebruik groepen hexadecimale cijfers gescheiden door dubbele punten, zoals 2001:db8::1.",
+      "ipv6DoubleColon": "„::” mag maar één keer voorkomen in een IPv6-adres.",
+      "ipv6Group": "„{group}” is geen geldige groep: elke groep heeft 1 tot 4 hexadecimale cijfers.",
+      "ipv6Count": "Een IPv6-adres heeft 8 groepen, of minder met ::. Dit adres heeft er {count}.",
+      "ipv6Zone": "Verwijder de zone-ID (zoals %eth0): die geeft een netwerkinterface aan en hoort niet bij het adres.",
+      "prefixFormat": "Schrijf na de schuine streep een prefixlengte van 0 tot {max} of, bij IPv4, een masker met punten (255.255.255.0).",
+      "prefixRange": "De prefixlengte loopt van 0 tot {max}.",
+      "maskNotContiguous": "{mask} is geen geldig netmasker: de 1-bits moeten vanaf links aaneengesloten zijn.",
+      "splitRange": "Voer een prefixlengte van {min} tot {max} in."
+    },
+    "actions": {
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!"
     }
   },
   "dropzone": {

@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Generează coduri de bare",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 și Code 39 cu cifră de control automată. Ajustează dimensiunea, marginile și culorile și descarcă în SVG sau PNG. Totul în browserul tău."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Calculează subrețele IP",
+      "description": "Rețea, broadcast, interval de gazde utilizabile, măști și tipul adresei pentru orice CIDR IPv4 sau IPv6. Împarte-o în subrețele și verifică dacă o adresă se află în ea. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Secvență de escape necunoscută „{seq}”. Cele valide sunt {list}.",
       "code39Char": "„{char}” nu poate fi codificat în Code 39. Acceptă A–Z, 0–9, spațiu și {symbols}.",
       "png": "Nu s-a putut crea PNG-ul."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "Adresă IP și prefix",
+      "placeholder": "192.168.1.10/24 sau 2001:db8::1/64",
+      "examples": "Exemple:",
+      "hint": "Scrie adresă/prefix, folosește o mască cu puncte pentru IPv4 (10.0.0.1/255.255.255.0) sau introdu doar o adresă pentru o singură gazdă."
+    },
+    "empty": "Introdu o adresă IPv4 sau IPv6 pentru a-i vedea rețeaua.",
+    "results": {
+      "title": "Rețea"
+    },
+    "fields": {
+      "address": "Adresă",
+      "expanded": "Formă extinsă",
+      "network": "Rețea",
+      "netmask": "Mască de rețea",
+      "wildcard": "Mască wildcard",
+      "broadcast": "Broadcast",
+      "firstUsable": "Prima gazdă utilizabilă",
+      "lastUsable": "Ultima gazdă utilizabilă",
+      "total": "Total adrese",
+      "usable": "Gazde utilizabile",
+      "type": "Tipul adresei"
+    },
+    "notes": {
+      "hostBits": "{address} este o adresă de gazdă; rețeaua ei este {network}.",
+      "p2p4": "Un /31 este o legătură punct la punct (RFC 3021): ambele adrese sunt utilizabile și nu există adresă de rețea sau de broadcast.",
+      "p2p6": "Un /127 este o legătură punct la punct (RFC 6164): ambele adrese sunt utilizabile.",
+      "single": "O singură adresă: rețeaua, prima și ultima gazdă coincid.",
+      "anycast6": "IPv6 nu are broadcast. Prima adresă este adresa anycast Subnet-Router (RFC 4291), așa că gazdele utilizabile încep imediat după ea."
+    },
+    "binary": {
+      "title": "Binar",
+      "network": "Biți de rețea",
+      "host": "Biți de gazdă"
+    },
+    "split": {
+      "title": "Împarte în subrețele",
+      "single": "O singură adresă nu mai poate fi împărțită.",
+      "prefix": "Noua lungime a prefixului",
+      "summary": "Subrețele: {count} · Adrese în fiecare: {size}",
+      "subnet": "Subrețea",
+      "range": "Gazde utilizabile",
+      "capped": "Se afișează primele {shown} din {total} subrețele."
+    },
+    "check": {
+      "title": "Se află în această rețea?",
+      "label": "Adresă sau subrețea",
+      "inside": "Da: {target} se află în {network}.",
+      "outside": "Nu: {target} nu se află în {network}.",
+      "versionMismatch": "Rețeaua este IPv{network}, dar aceasta este o adresă IPv{other}.",
+      "roles": {
+        "network": "Este adresa de rețea, care nu poate fi atribuită unei gazde.",
+        "broadcast": "Este adresa de broadcast, care nu poate fi atribuită unei gazde.",
+        "anycast": "Este adresa anycast Subnet-Router, rezervată routerelor.",
+        "host": "Este o adresă de gazdă utilizabilă.",
+        "subnet": "Întreaga subrețea se află în interior."
+      }
+    },
+    "types": {
+      "unspecified": "Nespecificată",
+      "thisNetwork": "„Această rețea” (doar ca sursă)",
+      "private": "Privată",
+      "cgnat": "NAT de operator (spațiu partajat)",
+      "loopback": "Loopback",
+      "linkLocal": "Link-local (legătură locală)",
+      "ietf": "Alocări de protocoale IETF",
+      "documentation": "Documentație (doar exemple)",
+      "benchmarking": "Teste de performanță (benchmarking)",
+      "multicast": "Multicast",
+      "reserved": "Rezervată",
+      "broadcast": "Broadcast limitat",
+      "ipv4Mapped": "IPv4 mapată",
+      "nat64": "NAT64 (traducere IPv4/IPv6)",
+      "discard": "Doar eliminare (discard)",
+      "teredo": "Tunel Teredo",
+      "sixToFour": "6to4",
+      "ula": "Locală unică (ULA)",
+      "siteLocal": "Site-local (depreciată)",
+      "global": "Publică (unicast global)"
+    },
+    "errors": {
+      "format": "Introdu o singură adresă, urmată opțional de o bară oblică și un prefix.",
+      "ipv4Format": "Nu este o adresă IP validă. O adresă IPv4 are patru numere de la 0 la 255 separate prin puncte, de exemplu 192.168.1.10.",
+      "ipv4Octet": "„{octet}” este în afara intervalului: fiecare parte a unei adrese IPv4 merge de la 0 la 255.",
+      "ipv4LeadingZero": "„{octet}” începe cu zero. Unele sisteme îl citesc ca octal (010 = 8), așa că scrie-l fără zero.",
+      "ipv6Format": "Nu este o adresă IPv6 validă. Folosește grupuri de cifre hexazecimale separate prin două puncte, de exemplu 2001:db8::1.",
+      "ipv6DoubleColon": "„::” poate apărea o singură dată într-o adresă IPv6.",
+      "ipv6Group": "„{group}” nu este un grup valid: fiecare are între 1 și 4 cifre hexazecimale.",
+      "ipv6Count": "O adresă IPv6 are 8 grupuri, sau mai puține dacă folosește ::. Aceasta are {count}.",
+      "ipv6Zone": "Elimină identificatorul de zonă (de exemplu %eth0): el denumește o interfață de rețea și nu face parte din adresă.",
+      "prefixFormat": "După bara oblică, scrie o lungime de prefix de la 0 la {max} sau, pentru IPv4, o mască cu puncte (255.255.255.0).",
+      "prefixRange": "Lungimea prefixului merge de la 0 la {max}.",
+      "maskNotContiguous": "{mask} nu este o mască de rețea validă: biții de 1 trebuie să fie consecutivi de la stânga.",
+      "splitRange": "Introdu o lungime de prefix de la {min} la {max}."
+    },
+    "actions": {
+      "copy": "Copiază",
+      "copied": "Copiat!"
     }
   },
   "dropzone": {

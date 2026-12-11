@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Generér stregkoder",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 og Code 39 med automatisk kontrolciffer. Justér størrelse, margener og farver, og hent som SVG eller PNG. Alt i din browser."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Beregn IP-undernet",
+      "description": "Netværk, broadcast, interval af brugbare værter, masker og adressetype for enhver IPv4- eller IPv6-CIDR. Opdel det i undernet, og tjek om en adresse ligger i det. Alt i din browser."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Ukendt escape-sekvens »{seq}«. Gyldige er {list}.",
       "code39Char": "»{char}« kan ikke kodes i Code 39. Tilladt er A–Z, 0–9, mellemrum og {symbols}.",
       "png": "PNG-filen kunne ikke oprettes."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-adresse og præfiks",
+      "placeholder": "192.168.1.10/24 eller 2001:db8::1/64",
+      "examples": "Eksempler:",
+      "hint": "Skriv adresse/præfiks, brug en punktum-maske til IPv4 (10.0.0.1/255.255.255.0), eller indtast kun en adresse for en enkelt vært."
+    },
+    "empty": "Indtast en IPv4- eller IPv6-adresse for at se dens netværk.",
+    "results": {
+      "title": "Netværk"
+    },
+    "fields": {
+      "address": "Adresse",
+      "expanded": "Udskrevet form",
+      "network": "Netværk",
+      "netmask": "Netmaske",
+      "wildcard": "Wildcard-maske",
+      "broadcast": "Broadcast",
+      "firstUsable": "Første brugbare vært",
+      "lastUsable": "Sidste brugbare vært",
+      "total": "Adresser i alt",
+      "usable": "Brugbare værter",
+      "type": "Adressetype"
+    },
+    "notes": {
+      "hostBits": "{address} er en værtsadresse; dens netværk er {network}.",
+      "p2p4": "Et /31 er en punkt-til-punkt-forbindelse (RFC 3021): begge adresser kan bruges, og der er ingen netværks- eller broadcastadresse.",
+      "p2p6": "Et /127 er en punkt-til-punkt-forbindelse (RFC 6164): begge adresser kan bruges.",
+      "single": "En enkelt adresse: netværket, den første og den sidste vært er den samme.",
+      "anycast6": "IPv6 har ingen broadcast. Den første adresse er Subnet-Router-anycastadressen (RFC 4291), så de brugbare værter starter lige efter den."
+    },
+    "binary": {
+      "title": "Binært",
+      "network": "Netværksbits",
+      "host": "Værtsbits"
+    },
+    "split": {
+      "title": "Opdel i undernet",
+      "single": "En enkelt adresse kan ikke opdeles yderligere.",
+      "prefix": "Ny præfikslængde",
+      "summary": "Undernet: {count} · Adresser i hvert: {size}",
+      "subnet": "Undernet",
+      "range": "Brugbare værter",
+      "capped": "Viser de første {shown} af {total} undernet."
+    },
+    "check": {
+      "title": "Ligger den i dette netværk?",
+      "label": "Adresse eller undernet",
+      "inside": "Ja: {target} ligger i {network}.",
+      "outside": "Nej: {target} ligger uden for {network}.",
+      "versionMismatch": "Netværket er IPv{network}, men dette er en IPv{other}-adresse.",
+      "roles": {
+        "network": "Det er netværksadressen, som ikke kan tildeles en vært.",
+        "broadcast": "Det er broadcastadressen, som ikke kan tildeles en vært.",
+        "anycast": "Det er Subnet-Router-anycastadressen, reserveret til routere.",
+        "host": "Det er en brugbar værtsadresse.",
+        "subnet": "Hele undernettet ligger indenfor."
+      }
+    },
+    "types": {
+      "unspecified": "Uspecificeret",
+      "thisNetwork": "»Dette netværk« (kun som afsender)",
+      "private": "Privat",
+      "cgnat": "Operatør-NAT (delt adresserum)",
+      "loopback": "Loopback",
+      "linkLocal": "Linklokal",
+      "ietf": "IETF-protokoltildelinger",
+      "documentation": "Dokumentation (kun eksempler)",
+      "benchmarking": "Ydelsestest",
+      "multicast": "Multicast",
+      "reserved": "Reserveret",
+      "broadcast": "Begrænset broadcast",
+      "ipv4Mapped": "IPv4-mappet",
+      "nat64": "NAT64 (IPv4/IPv6-oversættelse)",
+      "discard": "Kun bortkastning (discard)",
+      "teredo": "Teredo-tunnel",
+      "sixToFour": "6to4",
+      "ula": "Unik lokal (ULA)",
+      "siteLocal": "Stedlokal (forældet)",
+      "global": "Offentlig (global unicast)"
+    },
+    "errors": {
+      "format": "Indtast én adresse, eventuelt efterfulgt af en skråstreg og et præfiks.",
+      "ipv4Format": "Ikke en gyldig IP-adresse. En IPv4-adresse består af fire tal fra 0 til 255 adskilt af punktummer, for eksempel 192.168.1.10.",
+      "ipv4Octet": "»{octet}« er uden for intervallet: hver del af en IPv4-adresse går fra 0 til 255.",
+      "ipv4LeadingZero": "»{octet}« har et foranstillet nul. Nogle systemer læser det som oktalt (010 = 8), så skriv det uden nullet.",
+      "ipv6Format": "Ikke en gyldig IPv6-adresse. Brug grupper af hexadecimale cifre adskilt af koloner, for eksempel 2001:db8::1.",
+      "ipv6DoubleColon": "»::« må kun forekomme én gang i en IPv6-adresse.",
+      "ipv6Group": "»{group}« er ikke en gyldig gruppe: hver gruppe har 1 til 4 hexadecimale cifre.",
+      "ipv6Count": "En IPv6-adresse har 8 grupper, eller færre hvis den bruger ::. Denne har {count}.",
+      "ipv6Zone": "Fjern zone-id’et (for eksempel %eth0): det angiver en netværksgrænseflade og er ikke en del af adressen.",
+      "prefixFormat": "Skriv efter skråstregen en præfikslængde fra 0 til {max}, eller for IPv4 en punktum-maske (255.255.255.0).",
+      "prefixRange": "Præfikslængden går fra 0 til {max}.",
+      "maskNotContiguous": "{mask} er ikke en gyldig netmaske: dens 1-bits skal følge efter hinanden fra venstre.",
+      "splitRange": "Indtast en præfikslængde fra {min} til {max}."
+    },
+    "actions": {
+      "copy": "Kopiér",
+      "copied": "Kopieret!"
     }
   },
   "dropzone": {

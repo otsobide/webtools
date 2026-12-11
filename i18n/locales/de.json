@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Barcodes generieren",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 und Code 39 mit automatischer Prüfziffer. Passen Sie Größe, Ränder und Farben an und laden Sie das Ergebnis als SVG oder PNG herunter. Alles in Ihrem Browser."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "IP-Subnetze berechnen",
+      "description": "Netzwerk, Broadcast, nutzbarer Hostbereich, Masken und Adresstyp für jedes IPv4- oder IPv6-CIDR. Teilen Sie es in Subnetze auf und prüfen Sie, ob eine Adresse darin liegt. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Unbekannte Escape-Sequenz „{seq}“. Gültig sind {list}.",
       "code39Char": "„{char}“ kann in Code 39 nicht codiert werden. Erlaubt sind A–Z, 0–9, Leerzeichen und {symbols}.",
       "png": "Das PNG konnte nicht erstellt werden."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-Adresse und Präfix",
+      "placeholder": "192.168.1.10/24 oder 2001:db8::1/64",
+      "examples": "Beispiele:",
+      "hint": "Schreiben Sie Adresse/Präfix, nutzen Sie bei IPv4 eine Punktmaske (10.0.0.1/255.255.255.0) oder geben Sie nur eine Adresse für einen einzelnen Host ein."
+    },
+    "empty": "Geben Sie eine IPv4- oder IPv6-Adresse ein, um ihr Netzwerk zu sehen.",
+    "results": {
+      "title": "Netzwerk"
+    },
+    "fields": {
+      "address": "Adresse",
+      "expanded": "Ausgeschriebene Form",
+      "network": "Netzwerk",
+      "netmask": "Netzmaske",
+      "wildcard": "Wildcard-Maske",
+      "broadcast": "Broadcast",
+      "firstUsable": "Erster nutzbarer Host",
+      "lastUsable": "Letzter nutzbarer Host",
+      "total": "Adressen insgesamt",
+      "usable": "Nutzbare Hosts",
+      "type": "Adresstyp"
+    },
+    "notes": {
+      "hostBits": "{address} ist eine Hostadresse; ihr Netzwerk ist {network}.",
+      "p2p4": "Ein /31 ist eine Punkt-zu-Punkt-Verbindung (RFC 3021): Beide Adressen sind nutzbar, es gibt keine Netzwerk- oder Broadcast-Adresse.",
+      "p2p6": "Ein /127 ist eine Punkt-zu-Punkt-Verbindung (RFC 6164): Beide Adressen sind nutzbar.",
+      "single": "Eine einzelne Adresse: Netzwerk, erster und letzter Host sind identisch.",
+      "anycast6": "IPv6 kennt keinen Broadcast. Die erste Adresse ist die Subnet-Router-Anycast-Adresse (RFC 4291), daher beginnen die nutzbaren Hosts direkt danach."
+    },
+    "binary": {
+      "title": "Binär",
+      "network": "Netzwerkbits",
+      "host": "Hostbits"
+    },
+    "split": {
+      "title": "In Subnetze aufteilen",
+      "single": "Eine einzelne Adresse lässt sich nicht weiter aufteilen.",
+      "prefix": "Neue Präfixlänge",
+      "summary": "Subnetze: {count} · Adressen pro Subnetz: {size}",
+      "subnet": "Subnetz",
+      "range": "Nutzbare Hosts",
+      "capped": "Die ersten {shown} von {total} Subnetzen werden angezeigt."
+    },
+    "check": {
+      "title": "Liegt es in diesem Netzwerk?",
+      "label": "Adresse oder Subnetz",
+      "inside": "Ja: {target} liegt in {network}.",
+      "outside": "Nein: {target} liegt außerhalb von {network}.",
+      "versionMismatch": "Das Netzwerk ist IPv{network}, dies ist aber eine IPv{other}-Adresse.",
+      "roles": {
+        "network": "Das ist die Netzwerkadresse, die keinem Host zugewiesen werden kann.",
+        "broadcast": "Das ist die Broadcast-Adresse, die keinem Host zugewiesen werden kann.",
+        "anycast": "Das ist die Subnet-Router-Anycast-Adresse, reserviert für Router.",
+        "host": "Das ist eine nutzbare Hostadresse.",
+        "subnet": "Das gesamte Subnetz liegt darin."
+      }
+    },
+    "types": {
+      "unspecified": "Unspezifiziert",
+      "thisNetwork": "„Dieses Netzwerk“ (nur als Quelle)",
+      "private": "Privat",
+      "cgnat": "Carrier-Grade-NAT (gemeinsamer Adressraum)",
+      "loopback": "Loopback",
+      "linkLocal": "Link-lokal",
+      "ietf": "IETF-Protokollzuweisungen",
+      "documentation": "Dokumentation (nur für Beispiele)",
+      "benchmarking": "Leistungstests (Benchmarking)",
+      "multicast": "Multicast",
+      "reserved": "Reserviert",
+      "broadcast": "Begrenzter Broadcast",
+      "ipv4Mapped": "IPv4-gemappt",
+      "nat64": "NAT64 (IPv4/IPv6-Übersetzung)",
+      "discard": "Nur Verwerfen (Discard)",
+      "teredo": "Teredo-Tunnel",
+      "sixToFour": "6to4",
+      "ula": "Unique Local (ULA)",
+      "siteLocal": "Site-lokal (veraltet)",
+      "global": "Öffentlich (globales Unicast)"
+    },
+    "errors": {
+      "format": "Geben Sie eine Adresse ein, optional gefolgt von einem Schrägstrich und einem Präfix.",
+      "ipv4Format": "Keine gültige IP-Adresse. Eine IPv4-Adresse besteht aus vier Zahlen von 0 bis 255, getrennt durch Punkte, z. B. 192.168.1.10.",
+      "ipv4Octet": "„{octet}“ liegt außerhalb des Bereichs: Jeder Teil einer IPv4-Adresse reicht von 0 bis 255.",
+      "ipv4LeadingZero": "„{octet}“ hat eine führende Null. Manche Systeme lesen das als Oktalzahl (010 = 8), schreiben Sie es daher ohne die Null.",
+      "ipv6Format": "Keine gültige IPv6-Adresse. Verwenden Sie durch Doppelpunkte getrennte Gruppen aus Hexadezimalziffern, z. B. 2001:db8::1.",
+      "ipv6DoubleColon": "„::“ darf in einer IPv6-Adresse nur einmal vorkommen.",
+      "ipv6Group": "„{group}“ ist keine gültige Gruppe: Jede hat 1 bis 4 Hexadezimalziffern.",
+      "ipv6Count": "Eine IPv6-Adresse hat 8 Gruppen, oder weniger mit ::. Diese hat {count}.",
+      "ipv6Zone": "Entfernen Sie die Zonen-ID (z. B. %eth0): Sie bezeichnet eine Netzwerkschnittstelle und gehört nicht zur Adresse.",
+      "prefixFormat": "Schreiben Sie nach dem Schrägstrich eine Präfixlänge von 0 bis {max} oder bei IPv4 eine Punktmaske (255.255.255.0).",
+      "prefixRange": "Die Präfixlänge reicht von 0 bis {max}.",
+      "maskNotContiguous": "{mask} ist keine gültige Netzmaske: Ihre 1-Bits müssen von links lückenlos aufeinanderfolgen.",
+      "splitRange": "Geben Sie eine Präfixlänge von {min} bis {max} ein."
+    },
+    "actions": {
+      "copy": "Kopieren",
+      "copied": "Kopiert!"
     }
   },
   "dropzone": {

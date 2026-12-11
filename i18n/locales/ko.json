@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "바코드 생성",
       "description": "EAN-13, EAN-8, UPC-A, Code 128, Code 39를 지원하며 체크 디지트를 자동으로 계산합니다. 크기, 여백, 색상을 조정하고 SVG 또는 PNG로 다운로드하세요. 모두 브라우저에서 처리됩니다."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "IP 서브넷 계산",
+      "description": "IPv4 또는 IPv6 CIDR의 네트워크, 브로드캐스트, 사용 가능한 호스트 범위, 마스크, 주소 유형을 보여 줍니다. 서브넷으로 나누고 주소가 포함되는지 확인할 수 있습니다. 모두 브라우저에서 처리됩니다."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "알 수 없는 이스케이프 시퀀스입니다: ‘{seq}’. 사용할 수 있는 시퀀스: {list}.",
       "code39Char": "‘{char}’ 문자는 Code 39로 인코딩할 수 없습니다. 사용 가능: A–Z, 0–9, 공백, {symbols}.",
       "png": "PNG를 만들 수 없습니다."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP 주소와 프리픽스",
+      "placeholder": "192.168.1.10/24 또는 2001:db8::1/64",
+      "examples": "예시:",
+      "hint": "주소/프리픽스 형식으로 입력하세요. IPv4에서는 점으로 구분한 마스크(10.0.0.1/255.255.255.0)도 쓸 수 있으며, 주소만 입력하면 단일 호스트로 처리합니다."
+    },
+    "empty": "IPv4 또는 IPv6 주소를 입력하면 해당 네트워크가 표시됩니다.",
+    "results": {
+      "title": "네트워크"
+    },
+    "fields": {
+      "address": "주소",
+      "expanded": "전체 표기",
+      "network": "네트워크",
+      "netmask": "넷마스크",
+      "wildcard": "와일드카드 마스크",
+      "broadcast": "브로드캐스트",
+      "firstUsable": "첫 번째 사용 가능 호스트",
+      "lastUsable": "마지막 사용 가능 호스트",
+      "total": "전체 주소 수",
+      "usable": "사용 가능 호스트 수",
+      "type": "주소 유형"
+    },
+    "notes": {
+      "hostBits": "{address}: 호스트 주소이며 네트워크는 {network}입니다.",
+      "p2p4": "/31은 점대점 링크입니다(RFC 3021). 두 주소 모두 사용할 수 있으며 네트워크 주소와 브로드캐스트 주소가 없습니다.",
+      "p2p6": "/127은 점대점 링크입니다(RFC 6164). 두 주소 모두 사용할 수 있습니다.",
+      "single": "단일 주소입니다. 네트워크, 첫 번째 호스트, 마지막 호스트가 모두 같습니다.",
+      "anycast6": "IPv6에는 브로드캐스트가 없습니다. 첫 번째 주소는 서브넷 라우터 애니캐스트 주소(RFC 4291)이므로 사용 가능한 호스트는 그다음 주소부터 시작합니다."
+    },
+    "binary": {
+      "title": "2진수",
+      "network": "네트워크 비트",
+      "host": "호스트 비트"
+    },
+    "split": {
+      "title": "서브넷으로 나누기",
+      "single": "단일 주소는 더 나눌 수 없습니다.",
+      "prefix": "새 프리픽스 길이",
+      "summary": "서브넷 수: {count} · 서브넷당 주소 수: {size}",
+      "subnet": "서브넷",
+      "range": "사용 가능한 호스트",
+      "capped": "전체 {total}개 서브넷 중 처음 {shown}개를 표시합니다."
+    },
+    "check": {
+      "title": "이 네트워크에 포함되나요?",
+      "label": "주소 또는 서브넷",
+      "inside": "예: {target}은(는) {network} 안에 있습니다.",
+      "outside": "아니요: {target}은(는) {network} 밖에 있습니다.",
+      "versionMismatch": "네트워크는 IPv{network}인데 이 주소는 IPv{other} 주소입니다.",
+      "roles": {
+        "network": "네트워크 주소이므로 호스트에 할당할 수 없습니다.",
+        "broadcast": "브로드캐스트 주소이므로 호스트에 할당할 수 없습니다.",
+        "anycast": "서브넷 라우터 애니캐스트 주소로, 라우터용으로 예약되어 있습니다.",
+        "host": "사용 가능한 호스트 주소입니다.",
+        "subnet": "서브넷 전체가 포함됩니다."
+      }
+    },
+    "types": {
+      "unspecified": "지정되지 않음",
+      "thisNetwork": "‘이 네트워크’(출발지 전용)",
+      "private": "사설",
+      "cgnat": "캐리어급 NAT(공유 주소 공간)",
+      "loopback": "루프백",
+      "linkLocal": "링크 로컬",
+      "ietf": "IETF 프로토콜 할당",
+      "documentation": "문서용(예시 전용)",
+      "benchmarking": "벤치마크용",
+      "multicast": "멀티캐스트",
+      "reserved": "예약됨",
+      "broadcast": "제한된 브로드캐스트",
+      "ipv4Mapped": "IPv4 매핑",
+      "nat64": "NAT64(IPv4/IPv6 변환)",
+      "discard": "폐기 전용",
+      "teredo": "Teredo 터널링",
+      "sixToFour": "6to4",
+      "ula": "고유 로컬(ULA)",
+      "siteLocal": "사이트 로컬(사용 중단)",
+      "global": "공인(글로벌 유니캐스트)"
+    },
+    "errors": {
+      "format": "주소 하나를 입력하세요. 필요하면 뒤에 슬래시와 프리픽스를 붙입니다.",
+      "ipv4Format": "올바른 IP 주소가 아닙니다. IPv4 주소는 0~255 사이의 숫자 4개를 점으로 구분합니다(예: 192.168.1.10).",
+      "ipv4Octet": "‘{octet}’은(는) 범위를 벗어났습니다. IPv4 주소의 각 부분은 0~255입니다.",
+      "ipv4LeadingZero": "‘{octet}’ 앞에 0이 붙어 있습니다. 일부 시스템은 이를 8진수로 읽으므로(010 = 8) 0을 빼고 입력하세요.",
+      "ipv6Format": "올바른 IPv6 주소가 아닙니다. 16진수 그룹을 콜론으로 구분해 입력하세요(예: 2001:db8::1).",
+      "ipv6DoubleColon": "IPv6 주소에서 ‘::’는 한 번만 쓸 수 있습니다.",
+      "ipv6Group": "‘{group}’은(는) 올바른 그룹이 아닙니다. 각 그룹은 1~4자리 16진수입니다.",
+      "ipv6Count": "IPv6 주소는 8개 그룹으로 이루어집니다(::를 쓰면 더 적음). 이 주소의 그룹 수: {count}.",
+      "ipv6Zone": "영역 ID(예: %eth0)를 지우세요. 네트워크 인터페이스를 가리키는 것으로 주소의 일부가 아닙니다.",
+      "prefixFormat": "슬래시 뒤에는 0~{max} 사이의 프리픽스 길이나, IPv4의 경우 점으로 구분한 마스크(255.255.255.0)를 입력하세요.",
+      "prefixRange": "프리픽스 길이는 0~{max}입니다.",
+      "maskNotContiguous": "{mask}은(는) 올바른 넷마스크가 아닙니다. 1 비트가 왼쪽부터 연속되어야 합니다.",
+      "splitRange": "{min}~{max} 사이의 프리픽스 길이를 입력하세요."
+    },
+    "actions": {
+      "copy": "복사",
+      "copied": "복사되었습니다!"
     }
   },
   "dropzone": {

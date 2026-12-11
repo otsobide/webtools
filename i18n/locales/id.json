@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Buat barcode",
       "description": "EAN-13, EAN-8, UPC-A, Code 128, dan Code 39 dengan digit periksa otomatis. Atur ukuran, margin, dan warna, lalu unduh sebagai SVG atau PNG. Semua di peramban Anda."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Hitung subnet IP",
+      "description": "Jaringan, broadcast, rentang host yang dapat dipakai, mask, dan jenis alamat untuk CIDR IPv4 atau IPv6 apa pun. Bagi menjadi subnet dan periksa apakah sebuah alamat ada di dalamnya. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Urutan escape “{seq}” tidak dikenal. Yang valid adalah {list}.",
       "code39Char": "“{char}” tidak dapat dikodekan dalam Code 39. Yang diterima: A–Z, 0–9, spasi, dan {symbols}.",
       "png": "Tidak dapat membuat PNG."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "Alamat IP dan prefiks",
+      "placeholder": "192.168.1.10/24 atau 2001:db8::1/64",
+      "examples": "Contoh:",
+      "hint": "Tulis alamat/prefiks, gunakan mask bertitik untuk IPv4 (10.0.0.1/255.255.255.0), atau masukkan alamat saja untuk satu host."
+    },
+    "empty": "Masukkan alamat IPv4 atau IPv6 untuk melihat jaringannya.",
+    "results": {
+      "title": "Jaringan"
+    },
+    "fields": {
+      "address": "Alamat",
+      "expanded": "Bentuk lengkap",
+      "network": "Jaringan",
+      "netmask": "Mask jaringan",
+      "wildcard": "Mask wildcard",
+      "broadcast": "Broadcast",
+      "firstUsable": "Host pertama yang dapat dipakai",
+      "lastUsable": "Host terakhir yang dapat dipakai",
+      "total": "Total alamat",
+      "usable": "Host yang dapat dipakai",
+      "type": "Jenis alamat"
+    },
+    "notes": {
+      "hostBits": "{address} adalah alamat host; jaringannya adalah {network}.",
+      "p2p4": "/31 adalah tautan point-to-point (RFC 3021): kedua alamat dapat dipakai dan tidak ada alamat jaringan maupun broadcast.",
+      "p2p6": "/127 adalah tautan point-to-point (RFC 6164): kedua alamat dapat dipakai.",
+      "single": "Satu alamat saja: jaringan, host pertama, dan host terakhir sama.",
+      "anycast6": "IPv6 tidak memiliki broadcast. Alamat pertama adalah alamat anycast Subnet-Router (RFC 4291), sehingga host yang dapat dipakai dimulai tepat setelahnya."
+    },
+    "binary": {
+      "title": "Biner",
+      "network": "Bit jaringan",
+      "host": "Bit host"
+    },
+    "split": {
+      "title": "Bagi menjadi subnet",
+      "single": "Satu alamat tidak dapat dibagi lagi.",
+      "prefix": "Panjang prefiks baru",
+      "summary": "Jumlah subnet: {count} · Alamat per subnet: {size}",
+      "subnet": "Subnet",
+      "range": "Host yang dapat dipakai",
+      "capped": "Menampilkan {shown} subnet pertama dari {total}."
+    },
+    "check": {
+      "title": "Apakah ada di dalam jaringan ini?",
+      "label": "Alamat atau subnet",
+      "inside": "Ya: {target} ada di dalam {network}.",
+      "outside": "Tidak: {target} ada di luar {network}.",
+      "versionMismatch": "Jaringannya IPv{network}, tetapi ini alamat IPv{other}.",
+      "roles": {
+        "network": "Ini alamat jaringan, yang tidak dapat diberikan ke host.",
+        "broadcast": "Ini alamat broadcast, yang tidak dapat diberikan ke host.",
+        "anycast": "Ini alamat anycast Subnet-Router, yang dicadangkan untuk router.",
+        "host": "Ini alamat host yang dapat dipakai.",
+        "subnet": "Seluruh subnet ada di dalamnya."
+      }
+    },
+    "types": {
+      "unspecified": "Tidak ditentukan",
+      "thisNetwork": "“Jaringan ini” (hanya sebagai sumber)",
+      "private": "Privat",
+      "cgnat": "NAT tingkat operator (ruang alamat bersama)",
+      "loopback": "Loopback",
+      "linkLocal": "Lokal tautan (link-local)",
+      "ietf": "Alokasi protokol IETF",
+      "documentation": "Dokumentasi (hanya contoh)",
+      "benchmarking": "Pengujian kinerja (benchmarking)",
+      "multicast": "Multicast",
+      "reserved": "Dicadangkan",
+      "broadcast": "Broadcast terbatas",
+      "ipv4Mapped": "Dipetakan IPv4",
+      "nat64": "NAT64 (penerjemahan IPv4/IPv6)",
+      "discard": "Hanya buang (discard)",
+      "teredo": "Tunnel Teredo",
+      "sixToFour": "6to4",
+      "ula": "Lokal unik (ULA)",
+      "siteLocal": "Site-local (usang)",
+      "global": "Publik (unicast global)"
+    },
+    "errors": {
+      "format": "Masukkan satu alamat, opsional diikuti garis miring dan prefiks.",
+      "ipv4Format": "Bukan alamat IP yang valid. Alamat IPv4 terdiri dari empat angka dari 0 sampai 255 yang dipisahkan titik, misalnya 192.168.1.10.",
+      "ipv4Octet": "“{octet}” di luar jangkauan: setiap bagian alamat IPv4 bernilai 0 sampai 255.",
+      "ipv4LeadingZero": "“{octet}” diawali angka nol. Beberapa sistem membacanya sebagai oktal (010 = 8), jadi tulis tanpa angka nol.",
+      "ipv6Format": "Bukan alamat IPv6 yang valid. Gunakan kelompok digit heksadesimal yang dipisahkan titik dua, misalnya 2001:db8::1.",
+      "ipv6DoubleColon": "“::” hanya boleh muncul sekali dalam alamat IPv6.",
+      "ipv6Group": "“{group}” bukan kelompok yang valid: setiap kelompok berisi 1 sampai 4 digit heksadesimal.",
+      "ipv6Count": "Alamat IPv6 memiliki 8 kelompok, atau kurang jika memakai ::. Alamat ini memiliki {count}.",
+      "ipv6Zone": "Hapus ID zona (seperti %eth0): itu menunjuk antarmuka jaringan dan bukan bagian dari alamat.",
+      "prefixFormat": "Setelah garis miring, tulis panjang prefiks dari 0 sampai {max}, atau mask bertitik untuk IPv4 (255.255.255.0).",
+      "prefixRange": "Panjang prefiks bernilai 0 sampai {max}.",
+      "maskNotContiguous": "{mask} bukan netmask yang valid: bit 1-nya harus berurutan dari kiri.",
+      "splitRange": "Masukkan panjang prefiks dari {min} sampai {max}."
+    },
+    "actions": {
+      "copy": "Salin",
+      "copied": "Tersalin!"
     }
   },
   "dropzone": {

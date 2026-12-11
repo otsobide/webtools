@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Vonalkódok generálása",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 és Code 39, automatikus ellenőrző számjeggyel. Állítsa be a méretet, a margókat és a színeket, majd töltse le SVG vagy PNG formátumban. Mindez az Ön böngészőjében."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "IP-alhálózatok számítása",
+      "description": "Hálózat, broadcast, használható hosztok tartománya, maszkok és címtípus bármely IPv4 vagy IPv6 CIDR-hez. Ossza fel alhálózatokra, és ellenőrizze, hogy egy cím beletartozik-e. Mindez az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Ismeretlen escape-szekvencia: „{seq}”. Az érvényesek: {list}.",
       "code39Char": "„{char}” nem kódolható Code 39-ben. Elfogadott: A–Z, 0–9, szóköz és {symbols}.",
       "png": "Nem sikerült létrehozni a PNG-t."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-cím és előtag",
+      "placeholder": "192.168.1.10/24 vagy 2001:db8::1/64",
+      "examples": "Példák:",
+      "hint": "Írja be cím/előtag formában; IPv4 esetén pontozott maszkot is használhat (10.0.0.1/255.255.255.0), vagy csak egy címet egyetlen hoszthoz."
+    },
+    "empty": "Adjon meg egy IPv4 vagy IPv6 címet a hálózata megtekintéséhez.",
+    "results": {
+      "title": "Hálózat"
+    },
+    "fields": {
+      "address": "Cím",
+      "expanded": "Kifejtett alak",
+      "network": "Hálózat",
+      "netmask": "Hálózati maszk",
+      "wildcard": "Wildcard maszk",
+      "broadcast": "Broadcast",
+      "firstUsable": "Első használható hoszt",
+      "lastUsable": "Utolsó használható hoszt",
+      "total": "Összes cím",
+      "usable": "Használható hosztok",
+      "type": "Címtípus"
+    },
+    "notes": {
+      "hostBits": "{address} egy hoszt címe; a hálózata: {network}.",
+      "p2p4": "A /31 pont-pont kapcsolat (RFC 3021): mindkét cím használható, és nincs hálózati vagy broadcast cím.",
+      "p2p6": "A /127 pont-pont kapcsolat (RFC 6164): mindkét cím használható.",
+      "single": "Egyetlen cím: a hálózat, az első és az utolsó hoszt megegyezik.",
+      "anycast6": "Az IPv6-ban nincs broadcast. Az első cím a Subnet-Router anycast cím (RFC 4291), ezért a használható hosztok közvetlenül utána kezdődnek."
+    },
+    "binary": {
+      "title": "Bináris",
+      "network": "Hálózati bitek",
+      "host": "Hosztbitek"
+    },
+    "split": {
+      "title": "Felosztás alhálózatokra",
+      "single": "Egyetlen cím nem osztható tovább.",
+      "prefix": "Új előtaghossz",
+      "summary": "Alhálózatok: {count} · Címek alhálózatonként: {size}",
+      "subnet": "Alhálózat",
+      "range": "Használható hosztok",
+      "capped": "Az első {shown} alhálózat látható, összesen: {total}."
+    },
+    "check": {
+      "title": "Benne van ebben a hálózatban?",
+      "label": "Cím vagy alhálózat",
+      "inside": "Igen: {target} benne van ebben: {network}.",
+      "outside": "Nem: {target} nincs benne ebben: {network}.",
+      "versionMismatch": "A hálózat IPv{network}, ez viszont IPv{other} cím.",
+      "roles": {
+        "network": "Ez a hálózati cím, amely nem rendelhető hoszthoz.",
+        "broadcast": "Ez a broadcast cím, amely nem rendelhető hoszthoz.",
+        "anycast": "Ez a Subnet-Router anycast cím, amely az útválasztóknak van fenntartva.",
+        "host": "Ez egy használható hosztcím.",
+        "subnet": "A teljes alhálózat benne van."
+      }
+    },
+    "types": {
+      "unspecified": "Meghatározatlan",
+      "thisNetwork": "„Ez a hálózat” (csak forrásként)",
+      "private": "Magán",
+      "cgnat": "Szolgáltatói NAT (megosztott címtartomány)",
+      "loopback": "Visszacsatolás (loopback)",
+      "linkLocal": "Kapcsolati helyi (link-local)",
+      "ietf": "IETF protokoll-kiosztások",
+      "documentation": "Dokumentáció (csak példákhoz)",
+      "benchmarking": "Teljesítménymérés",
+      "multicast": "Csoportos (multicast)",
+      "reserved": "Fenntartott",
+      "broadcast": "Korlátozott broadcast",
+      "ipv4Mapped": "IPv4-leképezett",
+      "nat64": "NAT64 (IPv4/IPv6 fordítás)",
+      "discard": "Csak eldobás (discard)",
+      "teredo": "Teredo-alagút",
+      "sixToFour": "6to4",
+      "ula": "Egyedi helyi (ULA)",
+      "siteLocal": "Telephelyi helyi (elavult)",
+      "global": "Nyilvános (globális unicast)"
+    },
+    "errors": {
+      "format": "Adjon meg egyetlen címet, opcionálisan perjellel és előtaggal.",
+      "ipv4Format": "Érvénytelen IP-cím. Az IPv4-cím négy, 0 és 255 közötti szám pontokkal elválasztva, például 192.168.1.10.",
+      "ipv4Octet": "„{octet}” kívül esik a tartományon: az IPv4-cím minden része 0 és 255 közötti.",
+      "ipv4LeadingZero": "„{octet}” vezető nullával kezdődik. Egyes rendszerek ezt oktális számként olvassák (010 = 8), ezért írja nulla nélkül.",
+      "ipv6Format": "Érvénytelen IPv6-cím. Kettősponttal elválasztott hexadecimális számjegycsoportokat használjon, például 2001:db8::1.",
+      "ipv6DoubleColon": "A „::” csak egyszer szerepelhet egy IPv6-címben.",
+      "ipv6Group": "„{group}” nem érvényes csoport: mindegyik 1–4 hexadecimális számjegyből áll.",
+      "ipv6Count": "Az IPv6-cím 8 csoportból áll, vagy kevesebből, ha :: szerepel benne. Csoportok ebben a címben: {count}.",
+      "ipv6Zone": "Távolítsa el a zónaazonosítót (például %eth0): egy hálózati interfészt jelöl, nem része a címnek.",
+      "prefixFormat": "A perjel után adjon meg 0 és {max} közötti előtaghosszt, vagy IPv4 esetén pontozott maszkot (255.255.255.0).",
+      "prefixRange": "Az előtaghossz 0 és {max} közötti.",
+      "maskNotContiguous": "{mask} nem érvényes hálózati maszk: az 1-es biteknek balról folytonosan kell következniük.",
+      "splitRange": "Adjon meg {min} és {max} közötti előtaghosszt."
+    },
+    "actions": {
+      "copy": "Másolás",
+      "copied": "Másolva!"
     }
   },
   "dropzone": {

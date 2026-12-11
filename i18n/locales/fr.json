@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Générer des codes-barres",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 et Code 39 avec chiffre de contrôle automatique. Réglez la taille, les marges et les couleurs, puis téléchargez en SVG ou PNG. Le tout dans votre navigateur."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Calculer des sous-réseaux IP",
+      "description": "Réseau, broadcast, plage d’hôtes utilisables, masques et type d’adresse pour tout CIDR IPv4 ou IPv6. Découpez-le en sous-réseaux et vérifiez si une adresse en fait partie. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Séquence d’échappement inconnue « {seq} ». Les séquences valides sont {list}.",
       "code39Char": "« {char} » ne peut pas être encodé en Code 39. Il accepte A–Z, 0–9, l’espace et {symbols}.",
       "png": "Impossible de créer le PNG."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "Adresse IP et préfixe",
+      "placeholder": "192.168.1.10/24 ou 2001:db8::1/64",
+      "examples": "Exemples :",
+      "hint": "Écrivez adresse/préfixe, utilisez un masque pointé pour l’IPv4 (10.0.0.1/255.255.255.0) ou saisissez une adresse seule pour un hôte unique."
+    },
+    "empty": "Saisissez une adresse IPv4 ou IPv6 pour voir son réseau.",
+    "results": {
+      "title": "Réseau"
+    },
+    "fields": {
+      "address": "Adresse",
+      "expanded": "Forme développée",
+      "network": "Réseau",
+      "netmask": "Masque de sous-réseau",
+      "wildcard": "Masque générique (wildcard)",
+      "broadcast": "Broadcast",
+      "firstUsable": "Premier hôte utilisable",
+      "lastUsable": "Dernier hôte utilisable",
+      "total": "Nombre total d’adresses",
+      "usable": "Hôtes utilisables",
+      "type": "Type d’adresse"
+    },
+    "notes": {
+      "hostBits": "{address} est une adresse d’hôte ; son réseau est {network}.",
+      "p2p4": "Un /31 est une liaison point à point (RFC 3021) : les deux adresses sont utilisables et il n’y a ni adresse de réseau ni adresse de broadcast.",
+      "p2p6": "Un /127 est une liaison point à point (RFC 6164) : les deux adresses sont utilisables.",
+      "single": "Une seule adresse : le réseau, le premier et le dernier hôte sont identiques.",
+      "anycast6": "L’IPv6 n’a pas de broadcast. La première adresse est l’adresse anycast Subnet-Router (RFC 4291), les hôtes utilisables commencent donc juste après."
+    },
+    "binary": {
+      "title": "Binaire",
+      "network": "Bits de réseau",
+      "host": "Bits d’hôte"
+    },
+    "split": {
+      "title": "Découper en sous-réseaux",
+      "single": "Une adresse seule ne peut pas être découpée davantage.",
+      "prefix": "Nouvelle longueur de préfixe",
+      "summary": "Sous-réseaux : {count} · Adresses dans chacun : {size}",
+      "subnet": "Sous-réseau",
+      "range": "Hôtes utilisables",
+      "capped": "Affichage des {shown} premiers sous-réseaux sur {total}."
+    },
+    "check": {
+      "title": "Est-ce dans ce réseau ?",
+      "label": "Adresse ou sous-réseau",
+      "inside": "Oui : {target} est dans {network}.",
+      "outside": "Non : {target} est hors de {network}.",
+      "versionMismatch": "Le réseau est en IPv{network}, mais ceci est une adresse IPv{other}.",
+      "roles": {
+        "network": "C’est l’adresse de réseau, qui ne peut pas être attribuée à un hôte.",
+        "broadcast": "C’est l’adresse de broadcast, qui ne peut pas être attribuée à un hôte.",
+        "anycast": "C’est l’adresse anycast Subnet-Router, réservée aux routeurs.",
+        "host": "C’est une adresse d’hôte utilisable.",
+        "subnet": "Le sous-réseau entier est inclus."
+      }
+    },
+    "types": {
+      "unspecified": "Non spécifiée",
+      "thisNetwork": "« Ce réseau » (source uniquement)",
+      "private": "Privée",
+      "cgnat": "NAT de niveau opérateur (espace partagé)",
+      "loopback": "Bouclage (loopback)",
+      "linkLocal": "Lien local",
+      "ietf": "Affectations de protocoles de l’IETF",
+      "documentation": "Documentation (exemples uniquement)",
+      "benchmarking": "Tests de performance",
+      "multicast": "Multicast",
+      "reserved": "Réservée",
+      "broadcast": "Broadcast limité",
+      "ipv4Mapped": "IPv4 mappée",
+      "nat64": "NAT64 (traduction IPv4/IPv6)",
+      "discard": "Rejet uniquement (discard)",
+      "teredo": "Tunnel Teredo",
+      "sixToFour": "6to4",
+      "ula": "Locale unique (ULA)",
+      "siteLocal": "Site local (obsolète)",
+      "global": "Publique (unicast global)"
+    },
+    "errors": {
+      "format": "Saisissez une seule adresse, éventuellement suivie d’une barre oblique et d’un préfixe.",
+      "ipv4Format": "Adresse IP non valide. Une adresse IPv4 est formée de quatre nombres de 0 à 255 séparés par des points, comme 192.168.1.10.",
+      "ipv4Octet": "« {octet} » est hors limites : chaque partie d’une adresse IPv4 va de 0 à 255.",
+      "ipv4LeadingZero": "« {octet} » commence par un zéro. Certains systèmes le lisent en octal (010 = 8) : écrivez-le sans le zéro.",
+      "ipv6Format": "Adresse IPv6 non valide. Utilisez des groupes de chiffres hexadécimaux séparés par deux-points, comme 2001:db8::1.",
+      "ipv6DoubleColon": "« :: » ne peut apparaître qu’une fois dans une adresse IPv6.",
+      "ipv6Group": "« {group} » n’est pas un groupe valide : chacun compte de 1 à 4 chiffres hexadécimaux.",
+      "ipv6Count": "Une adresse IPv6 compte 8 groupes, ou moins si elle utilise ::. Celle-ci en a {count}.",
+      "ipv6Zone": "Retirez l’identifiant de zone (comme %eth0) : il désigne une interface réseau et ne fait pas partie de l’adresse.",
+      "prefixFormat": "Après la barre oblique, écrivez une longueur de préfixe de 0 à {max} ou, en IPv4, un masque pointé (255.255.255.0).",
+      "prefixRange": "La longueur de préfixe va de 0 à {max}.",
+      "maskNotContiguous": "{mask} n’est pas un masque valide : ses bits à 1 doivent être contigus en partant de la gauche.",
+      "splitRange": "Saisissez une longueur de préfixe de {min} à {max}."
+    },
+    "actions": {
+      "copy": "Copier",
+      "copied": "Copié !"
     }
   },
   "dropzone": {

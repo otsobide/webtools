@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Tạo mã vạch",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 và Code 39 với chữ số kiểm tra tự động. Điều chỉnh kích thước, lề và màu sắc rồi tải xuống dạng SVG hoặc PNG. Tất cả trong trình duyệt của bạn."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Tính mạng con IP",
+      "description": "Mạng, broadcast, dải host khả dụng, mặt nạ và loại địa chỉ cho mọi CIDR IPv4 hoặc IPv6. Chia thành các mạng con và kiểm tra xem một địa chỉ có nằm trong đó không. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Chuỗi thoát không xác định “{seq}”. Các chuỗi hợp lệ là {list}.",
       "code39Char": "Không thể mã hóa “{char}” bằng Code 39. Chỉ chấp nhận A–Z, 0–9, dấu cách và {symbols}.",
       "png": "Không thể tạo PNG."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "Địa chỉ IP và tiền tố",
+      "placeholder": "192.168.1.10/24 hoặc 2001:db8::1/64",
+      "examples": "Ví dụ:",
+      "hint": "Viết địa chỉ/tiền tố, dùng mặt nạ dạng dấu chấm cho IPv4 (10.0.0.1/255.255.255.0), hoặc chỉ nhập địa chỉ cho một host duy nhất."
+    },
+    "empty": "Nhập địa chỉ IPv4 hoặc IPv6 để xem mạng của nó.",
+    "results": {
+      "title": "Mạng"
+    },
+    "fields": {
+      "address": "Địa chỉ",
+      "expanded": "Dạng đầy đủ",
+      "network": "Mạng",
+      "netmask": "Mặt nạ mạng",
+      "wildcard": "Mặt nạ wildcard",
+      "broadcast": "Broadcast",
+      "firstUsable": "Host khả dụng đầu tiên",
+      "lastUsable": "Host khả dụng cuối cùng",
+      "total": "Tổng số địa chỉ",
+      "usable": "Số host khả dụng",
+      "type": "Loại địa chỉ"
+    },
+    "notes": {
+      "hostBits": "{address} là địa chỉ host; mạng của nó là {network}.",
+      "p2p4": "/31 là liên kết điểm-điểm (RFC 3021): cả hai địa chỉ đều dùng được và không có địa chỉ mạng hay broadcast.",
+      "p2p6": "/127 là liên kết điểm-điểm (RFC 6164): cả hai địa chỉ đều dùng được.",
+      "single": "Một địa chỉ duy nhất: mạng, host đầu tiên và host cuối cùng là một.",
+      "anycast6": "IPv6 không có broadcast. Địa chỉ đầu tiên là địa chỉ anycast Subnet-Router (RFC 4291), nên các host khả dụng bắt đầu ngay sau nó."
+    },
+    "binary": {
+      "title": "Nhị phân",
+      "network": "Bit mạng",
+      "host": "Bit host"
+    },
+    "split": {
+      "title": "Chia thành mạng con",
+      "single": "Một địa chỉ duy nhất không thể chia nhỏ hơn.",
+      "prefix": "Độ dài tiền tố mới",
+      "summary": "Số mạng con: {count} · Số địa chỉ mỗi mạng con: {size}",
+      "subnet": "Mạng con",
+      "range": "Host khả dụng",
+      "capped": "Đang hiển thị {shown} mạng con đầu tiên trong tổng số {total}."
+    },
+    "check": {
+      "title": "Có nằm trong mạng này không?",
+      "label": "Địa chỉ hoặc mạng con",
+      "inside": "Có: {target} nằm trong {network}.",
+      "outside": "Không: {target} nằm ngoài {network}.",
+      "versionMismatch": "Mạng là IPv{network}, nhưng đây là địa chỉ IPv{other}.",
+      "roles": {
+        "network": "Đây là địa chỉ mạng, không thể gán cho host.",
+        "broadcast": "Đây là địa chỉ broadcast, không thể gán cho host.",
+        "anycast": "Đây là địa chỉ anycast Subnet-Router, dành riêng cho router.",
+        "host": "Đây là địa chỉ host khả dụng.",
+        "subnet": "Toàn bộ mạng con nằm bên trong."
+      }
+    },
+    "types": {
+      "unspecified": "Không xác định",
+      "thisNetwork": "“Mạng này” (chỉ làm nguồn)",
+      "private": "Riêng",
+      "cgnat": "NAT cấp nhà mạng (không gian địa chỉ dùng chung)",
+      "loopback": "Loopback (vòng lặp)",
+      "linkLocal": "Liên kết cục bộ",
+      "ietf": "Phân bổ giao thức IETF",
+      "documentation": "Tài liệu (chỉ dùng làm ví dụ)",
+      "benchmarking": "Đo hiệu năng",
+      "multicast": "Multicast",
+      "reserved": "Dành riêng",
+      "broadcast": "Broadcast giới hạn",
+      "ipv4Mapped": "Ánh xạ IPv4",
+      "nat64": "NAT64 (chuyển đổi IPv4/IPv6)",
+      "discard": "Chỉ loại bỏ (discard)",
+      "teredo": "Đường hầm Teredo",
+      "sixToFour": "6to4",
+      "ula": "Cục bộ duy nhất (ULA)",
+      "siteLocal": "Cục bộ site (đã ngừng dùng)",
+      "global": "Công cộng (unicast toàn cầu)"
+    },
+    "errors": {
+      "format": "Nhập một địa chỉ, có thể kèm dấu gạch chéo và tiền tố.",
+      "ipv4Format": "Không phải địa chỉ IP hợp lệ. Địa chỉ IPv4 gồm bốn số từ 0 đến 255 cách nhau bằng dấu chấm, ví dụ 192.168.1.10.",
+      "ipv4Octet": "“{octet}” nằm ngoài phạm vi: mỗi phần của địa chỉ IPv4 từ 0 đến 255.",
+      "ipv4LeadingZero": "“{octet}” có số 0 ở đầu. Một số hệ thống đọc đó là số bát phân (010 = 8), nên hãy viết không có số 0.",
+      "ipv6Format": "Không phải địa chỉ IPv6 hợp lệ. Dùng các nhóm chữ số thập lục phân cách nhau bằng dấu hai chấm, ví dụ 2001:db8::1.",
+      "ipv6DoubleColon": "“::” chỉ được xuất hiện một lần trong địa chỉ IPv6.",
+      "ipv6Group": "“{group}” không phải nhóm hợp lệ: mỗi nhóm có từ 1 đến 4 chữ số thập lục phân.",
+      "ipv6Count": "Địa chỉ IPv6 có 8 nhóm, hoặc ít hơn nếu dùng ::. Địa chỉ này có {count}.",
+      "ipv6Zone": "Hãy bỏ ID vùng (như %eth0): nó chỉ một giao diện mạng và không thuộc địa chỉ.",
+      "prefixFormat": "Sau dấu gạch chéo, hãy viết độ dài tiền tố từ 0 đến {max}, hoặc mặt nạ dạng dấu chấm cho IPv4 (255.255.255.0).",
+      "prefixRange": "Độ dài tiền tố từ 0 đến {max}.",
+      "maskNotContiguous": "{mask} không phải mặt nạ mạng hợp lệ: các bit 1 phải liên tiếp từ bên trái.",
+      "splitRange": "Nhập độ dài tiền tố từ {min} đến {max}."
+    },
+    "actions": {
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!"
     }
   },
   "dropzone": {

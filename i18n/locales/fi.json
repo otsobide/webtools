@@ -270,6 +270,11 @@
       "name": "Barcody",
       "tagline": "Luo viivakoodeja",
       "description": "EAN-13, EAN-8, UPC-A, Code 128 ja Code 39 automaattisella tarkistusnumerolla. Säädä kokoa, marginaaleja ja värejä ja lataa SVG- tai PNG-tiedostona. Kaikki selaimessasi."
+    },
+    "subby": {
+      "name": "Subby",
+      "tagline": "Laske IP-aliverkkoja",
+      "description": "Verkko, yleislähetysosoite, käytettävien isäntien alue, maskit ja osoitetyyppi mille tahansa IPv4- tai IPv6-CIDR:lle. Jaa se aliverkkoihin ja tarkista, kuuluuko osoite siihen. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -2274,6 +2279,107 @@
       "badEscape": "Tuntematon escape-sekvenssi ”{seq}”. Kelvolliset: {list}.",
       "code39Char": "Merkkiä ”{char}” ei voi koodata Code 39 -koodiin. Sallittuja ovat A–Z, 0–9, välilyönti ja {symbols}.",
       "png": "PNG-tiedostoa ei voitu luoda."
+    }
+  },
+  "subby": {
+    "input": {
+      "label": "IP-osoite ja etuliite",
+      "placeholder": "192.168.1.10/24 tai 2001:db8::1/64",
+      "examples": "Esimerkkejä:",
+      "hint": "Kirjoita osoite/etuliite, käytä IPv4:lle pisteillä erotettua maskia (10.0.0.1/255.255.255.0) tai syötä pelkkä osoite yksittäiselle isännälle."
+    },
+    "empty": "Syötä IPv4- tai IPv6-osoite nähdäksesi sen verkon.",
+    "results": {
+      "title": "Verkko"
+    },
+    "fields": {
+      "address": "Osoite",
+      "expanded": "Täysi muoto",
+      "network": "Verkko",
+      "netmask": "Verkkomaski",
+      "wildcard": "Wildcard-maski",
+      "broadcast": "Yleislähetysosoite",
+      "firstUsable": "Ensimmäinen käytettävä isäntä",
+      "lastUsable": "Viimeinen käytettävä isäntä",
+      "total": "Osoitteita yhteensä",
+      "usable": "Käytettäviä isäntiä",
+      "type": "Osoitetyyppi"
+    },
+    "notes": {
+      "hostBits": "{address} on isännän osoite; sen verkko on {network}.",
+      "p2p4": "/31 on kahden pisteen välinen yhteys (RFC 3021): molemmat osoitteet ovat käytettävissä, eikä verkko- tai yleislähetysosoitetta ole.",
+      "p2p6": "/127 on kahden pisteen välinen yhteys (RFC 6164): molemmat osoitteet ovat käytettävissä.",
+      "single": "Yksittäinen osoite: verkko sekä ensimmäinen ja viimeinen isäntä ovat samat.",
+      "anycast6": "IPv6:ssa ei ole yleislähetystä. Ensimmäinen osoite on Subnet-Router-anycast-osoite (RFC 4291), joten käytettävät isännät alkavat heti sen jälkeen."
+    },
+    "binary": {
+      "title": "Binäärimuoto",
+      "network": "Verkkobitit",
+      "host": "Isäntäbitit"
+    },
+    "split": {
+      "title": "Jaa aliverkkoihin",
+      "single": "Yksittäistä osoitetta ei voi jakaa enempää.",
+      "prefix": "Uusi etuliitteen pituus",
+      "summary": "Aliverkkoja: {count} · Osoitteita kussakin: {size}",
+      "subnet": "Aliverkko",
+      "range": "Käytettävät isännät",
+      "capped": "Näytetään ensimmäiset {shown}, aliverkkoja yhteensä {total}."
+    },
+    "check": {
+      "title": "Kuuluuko se tähän verkkoon?",
+      "label": "Osoite tai aliverkko",
+      "inside": "Kyllä: {target} kuuluu verkkoon {network}.",
+      "outside": "Ei: {target} ei kuulu verkkoon {network}.",
+      "versionMismatch": "Verkko on IPv{network}, mutta tämä on IPv{other}-osoite.",
+      "roles": {
+        "network": "Se on verkko-osoite, jota ei voi antaa isännälle.",
+        "broadcast": "Se on yleislähetysosoite, jota ei voi antaa isännälle.",
+        "anycast": "Se on Subnet-Router-anycast-osoite, joka on varattu reitittimille.",
+        "host": "Se on käytettävä isännän osoite.",
+        "subnet": "Koko aliverkko kuuluu siihen."
+      }
+    },
+    "types": {
+      "unspecified": "Määrittelemätön",
+      "thisNetwork": "”Tämä verkko” (vain lähteenä)",
+      "private": "Yksityinen",
+      "cgnat": "Operaattoritason NAT (jaettu osoiteavaruus)",
+      "loopback": "Silmukka (loopback)",
+      "linkLocal": "Linkkipaikallinen (link-local)",
+      "ietf": "IETF-protokollamääritykset",
+      "documentation": "Dokumentaatio (vain esimerkit)",
+      "benchmarking": "Suorituskykytestaus",
+      "multicast": "Ryhmälähetys (multicast)",
+      "reserved": "Varattu",
+      "broadcast": "Rajoitettu yleislähetys",
+      "ipv4Mapped": "IPv4-kuvattu",
+      "nat64": "NAT64 (IPv4/IPv6-muunnos)",
+      "discard": "Vain hylkäys (discard)",
+      "teredo": "Teredo-tunneli",
+      "sixToFour": "6to4",
+      "ula": "Yksilöllinen paikallinen (ULA)",
+      "siteLocal": "Sivustopaikallinen (vanhentunut)",
+      "global": "Julkinen (globaali unicast)"
+    },
+    "errors": {
+      "format": "Syötä yksi osoite, halutessasi kauttaviivan ja etuliitteen kanssa.",
+      "ipv4Format": "Virheellinen IP-osoite. IPv4-osoite on neljä pisteillä erotettua lukua väliltä 0–255, esimerkiksi 192.168.1.10.",
+      "ipv4Octet": "”{octet}” on sallitun alueen ulkopuolella: IPv4-osoitteen jokainen osa on väliltä 0–255.",
+      "ipv4LeadingZero": "Arvossa ”{octet}” on etunolla. Jotkin järjestelmät tulkitsevat sen oktaaliluvuksi (010 = 8), joten kirjoita se ilman nollaa.",
+      "ipv6Format": "Virheellinen IPv6-osoite. Käytä kaksoispisteillä erotettuja heksadesimaalinumeroiden ryhmiä, esimerkiksi 2001:db8::1.",
+      "ipv6DoubleColon": "”::” saa esiintyä IPv6-osoitteessa vain kerran.",
+      "ipv6Group": "”{group}” ei ole kelvollinen ryhmä: jokaisessa on 1–4 heksadesimaalinumeroa.",
+      "ipv6Count": "IPv6-osoitteessa on 8 ryhmää, tai vähemmän jos siinä käytetään ::. Ryhmiä tässä osoitteessa: {count}.",
+      "ipv6Zone": "Poista vyöhyketunnus (esimerkiksi %eth0): se viittaa verkkoliitäntään eikä kuulu osoitteeseen.",
+      "prefixFormat": "Kirjoita kauttaviivan jälkeen etuliitteen pituus väliltä 0–{max} tai IPv4:lle pisteillä erotettu maski (255.255.255.0).",
+      "prefixRange": "Etuliitteen pituus on väliltä 0–{max}.",
+      "maskNotContiguous": "{mask} ei ole kelvollinen verkkomaski: sen 1-bittien on oltava yhtenäisenä jonona vasemmalta alkaen.",
+      "splitRange": "Syötä etuliitteen pituus väliltä {min}–{max}."
+    },
+    "actions": {
+      "copy": "Kopioi",
+      "copied": "Kopioitu!"
     }
   },
   "dropzone": {

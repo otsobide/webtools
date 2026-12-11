@@ -22,6 +22,7 @@
 import type { PDFDocumentProxy } from 'pdfjs-dist'
 import { PDFDocument, PDFHexString, PDFName } from 'pdf-lib'
 import piexif from 'piexifjs'
+import { openPdfDocument } from '~/utils/pdfjs'
 
 /** A hidden area, in page-relative units (0..1 of width and height). */
 export interface Box {
@@ -73,9 +74,6 @@ export const PREVIEW_LONG_SIDE = 1600
 /** iOS Safari refuses to draw into canvases above 16,777,216 pixels. */
 const MAX_CANVAS_PIXELS = 16_000_000
 
-/** Where nuxt.config.ts serves pdf.js's cmaps, fonts, wasm and ICC files. */
-const PDFJS_ASSETS = '/pdfjs/'
-
 /** Info dictionary keys for the named fields. */
 const PDF_KEYS: Record<MetaField, string> = {
   title: 'Title',
@@ -93,23 +91,6 @@ const PNG_KEYS: Record<MetaField, string> = {
   keywords: 'Keywords',
   creator: 'Software',
 }
-
-let pdfjsPromise: Promise<typeof import('pdfjs-dist')> | null = null
-
-/** pdf.js is ~500 KB gzipped, so it's only fetched once a PDF is opened. */
-const loadPdfjs = () =>
-  (pdfjsPromise ??= Promise.all([
-    import('pdfjs-dist'),
-    import('pdfjs-dist/build/pdf.worker.min.mjs?url'),
-  ])
-    .then(([pdfjs, worker]) => {
-      pdfjs.GlobalWorkerOptions.workerSrc = worker.default
-      return pdfjs
-    })
-    .catch((err) => {
-      pdfjsPromise = null
-      throw err
-    }))
 
 const encode = (canvas: HTMLCanvasElement, type: string, quality: number) =>
   new Promise<Blob>((resolve, reject) =>
@@ -302,28 +283,6 @@ export const useInky = () => {
   /** Decode an image file. Throws if the browser can't decode it. */
   const loadImage = async (file: File): Promise<ImageBitmap> => await createImageBitmap(file)
 
-  /**
-   * Open a PDF with pdf.js. `data` is transferred to the worker, so the
-   * caller's buffer is detached afterwards. Throws `PASSWORD` for
-   * password-protected files and `INVALID_PDF` for anything unreadable.
-   */
-  const openPdf = async (data: ArrayBuffer): Promise<PDFDocumentProxy> => {
-    const pdfjs = await loadPdfjs()
-    try {
-      return await pdfjs.getDocument({
-        data: new Uint8Array(data),
-        cMapUrl: `${PDFJS_ASSETS}cmaps/`,
-        cMapPacked: true,
-        standardFontDataUrl: `${PDFJS_ASSETS}standard_fonts/`,
-        wasmUrl: `${PDFJS_ASSETS}wasm/`,
-        iccUrl: `${PDFJS_ASSETS}iccs/`,
-        isEvalSupported: false,
-      }).promise
-    } catch (err) {
-      throw new Error((err as Error).name === 'PasswordException' ? 'PASSWORD' : 'INVALID_PDF')
-    }
-  }
-
   /** Rasterize page `pageNumber` (1-based) so its long side is `longSide` px. */
   const renderPdfPage = async (
     pdf: PDFDocumentProxy,
@@ -423,7 +382,7 @@ export const useInky = () => {
 
   return {
     loadImage,
-    openPdf,
+    openPdf: openPdfDocument,
     renderPdfPage,
     imagePreview,
     compose,

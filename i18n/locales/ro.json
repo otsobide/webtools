@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Semnează un PDF",
       "description": "Desenează, scrie sau încarcă semnătura ta și plaseaz-o pe orice pagină a unui PDF, cu data dacă vrei. O semnătură vizuală, nu o semnătură digitală certificată. Totul în browserul tău."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Criptează fișiere și texte cu o parolă",
+      "description": "Protejează orice fișier sau text cu o parolă prin criptare AES-256 și deschide-l aici cu aceeași parolă. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Acest PDF este criptat împotriva modificărilor, așa că nu se poate adăuga o semnătură fără a-l strica. Elimină mai întâi protecția, de exemplu tipărindu-l într-un PDF nou.",
       "image": "{name} nu a putut fi citit ca imagine.",
       "generic": "PDF-ul nu a putut fi semnat."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Criptează",
+      "decrypt": "Decriptează"
+    },
+    "source": {
+      "text": "Text",
+      "file": "Fișier"
+    },
+    "encrypt": {
+      "textPlaceholder": "Scrie sau lipește textul de criptat",
+      "dropzone": "Trage un fișier aici sau apasă pentru a selecta unul",
+      "sizeNote": "Fișiere de până la {max}. Tot fișierul este ținut în memorie cât timp e criptat, așa că fișierele foarte mari îți pot încetini dispozitivul."
+    },
+    "decrypt": {
+      "textPlaceholder": "Lipește un mesaj criptat (începe cu PADLOCK:)",
+      "dropzone": "Sau trage aici un fișier .padlock, ori apasă pentru a selecta unul"
+    },
+    "change": "Schimbă",
+    "password": "Parolă",
+    "confirm": "Repetă parola",
+    "show": "Arată",
+    "hide": "Ascunde",
+    "mismatch": "Parolele nu se potrivesc.",
+    "strength": {
+      "label": "Putere: {level}",
+      "weak": "Slabă",
+      "fair": "Acceptabilă",
+      "good": "Bună",
+      "strong": "Puternică"
+    },
+    "warning": "Dacă uiți parola, nimeni nu poate recupera datele: nu există resetare și nici ușă din spate. Păstreaz-o într-un loc sigur.",
+    "algorithm": "AES-256-GCM, cu cheia derivată prin PBKDF2-SHA-256, număr de iterații: {iterations}.",
+    "actions": {
+      "encrypt": "Criptează",
+      "encrypting": "Se criptează…",
+      "decrypt": "Decriptează",
+      "decrypting": "Se decriptează…",
+      "copy": "Copiază",
+      "copied": "Copiat!",
+      "download": "Descarcă"
+    },
+    "result": {
+      "armored": "Mesaj criptat",
+      "encrypted": "Fișier criptat",
+      "text": "Text decriptat",
+      "file": "Fișier decriptat",
+      "fileName": "Numele fișierului",
+      "fileNameHint": "Oricine vede fișierul îi poate citi numele, de aceea acesta este aleatoriu în mod implicit. Numele și tipul originale călătoresc criptate în interior și revin la decriptare.",
+      "shareHint": "Trimite parola pe un alt canal."
+    },
+    "errors": {
+      "notPadlock": "Acesta nu este un mesaj sau un fișier Padlock.",
+      "unsupported": "Aceste date folosesc un format sau un algoritm pe care această pagină nu îl cunoaște. Pot proveni dintr-o versiune mai nouă de Padlock sau pot fi deteriorate.",
+      "damaged": "Datele sunt deteriorate.",
+      "truncated": "Datele sunt incomplete. Dacă le-ai lipit, verifică dacă le-ai copiat pe toate.",
+      "decrypt": "Parolă greșită sau datele au fost modificate.",
+      "tooLarge": "Fișierul este prea mare. Limita este {max}.",
+      "noCrypto": "Browserul tău nu poate cripta pe această pagină (Web Crypto nu este disponibil).",
+      "clipboard": "Nu s-a putut copia în clipboard.",
+      "generic": "Ceva n-a mers bine. Încearcă din nou."
     }
   },
   "dropzone": {

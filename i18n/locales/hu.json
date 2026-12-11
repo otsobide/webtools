@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "PDF aláírása",
       "description": "Rajzolja meg, gépelje be vagy töltse fel az aláírását, és helyezze el egy PDF bármelyik oldalán, akár dátummal együtt. Vizuális aláírás, nem tanúsított digitális aláírás. Minden a böngészőben."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Fájlok és szövegek titkosítása jelszóval",
+      "description": "Zárjon le bármilyen fájlt vagy szöveget jelszóval, AES-256 titkosítással, és nyissa meg itt ugyanazzal a jelszóval. Mindez a böngészőben."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Ez a PDF módosítás ellen titkosított, ezért nem adható hozzá aláírás úgy, hogy ne sérüljön. Először távolítsa el a védelmet, például nyomtassa ki egy új PDF-be.",
       "image": "A(z) {name} nem olvasható be képként.",
       "generic": "Nem sikerült aláírni a PDF-et."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Titkosítás",
+      "decrypt": "Visszafejtés"
+    },
+    "source": {
+      "text": "Szöveg",
+      "file": "Fájl"
+    },
+    "encrypt": {
+      "textPlaceholder": "Írja be vagy illessze be a titkosítandó szöveget",
+      "dropzone": "Húzzon ide egy fájlt, vagy kattintson a kiválasztáshoz",
+      "sizeNote": "Legfeljebb {max} méretű fájlok. A teljes fájl a memóriában marad a titkosítás alatt, ezért a nagyon nagy fájlok lelassíthatják az eszközt."
+    },
+    "decrypt": {
+      "textPlaceholder": "Illesszen be egy titkosított üzenetet (így kezdődik: PADLOCK:)",
+      "dropzone": "Vagy húzzon ide egy .padlock fájlt, illetve kattintson a kiválasztáshoz"
+    },
+    "change": "Csere",
+    "password": "Jelszó",
+    "confirm": "Jelszó újra",
+    "show": "Megjelenítés",
+    "hide": "Elrejtés",
+    "mismatch": "A jelszavak nem egyeznek.",
+    "strength": {
+      "label": "Erősség: {level}",
+      "weak": "Gyenge",
+      "fair": "Közepes",
+      "good": "Jó",
+      "strong": "Erős"
+    },
+    "warning": "Ha elfelejti a jelszót, senki sem tudja visszaállítani az adatokat: nincs visszaállítás és nincs hátsó kapu. Tartsa biztonságos helyen.",
+    "algorithm": "AES-256-GCM, a kulcs PBKDF2-SHA-256-tal származtatva, iterációk száma: {iterations}.",
+    "actions": {
+      "encrypt": "Titkosítás",
+      "encrypting": "Titkosítás…",
+      "decrypt": "Visszafejtés",
+      "decrypting": "Visszafejtés…",
+      "copy": "Másolás",
+      "copied": "Másolva!",
+      "download": "Letöltés"
+    },
+    "result": {
+      "armored": "Titkosított üzenet",
+      "encrypted": "Titkosított fájl",
+      "text": "Visszafejtett szöveg",
+      "file": "Visszafejtett fájl",
+      "fileName": "Fájlnév",
+      "fileNameHint": "A fájl nevét bárki láthatja, aki látja a fájlt, ezért alapértelmezés szerint véletlenszerű. Az eredeti név és típus titkosítva utazik a fájlban, és visszafejtéskor visszakerül.",
+      "shareHint": "A jelszót másik csatornán küldje el."
+    },
+    "errors": {
+      "notPadlock": "Ez nem Padlock-üzenet és nem Padlock-fájl.",
+      "unsupported": "Ezek az adatok olyan formátumot vagy algoritmust használnak, amelyet ez az oldal nem ismer. Lehet, hogy a Padlock egy újabb verziójából származnak, vagy sérültek.",
+      "damaged": "Az adatok sérültek.",
+      "truncated": "Az adatok hiányosak. Ha beillesztette őket, ellenőrizze, hogy mindent kimásolt-e.",
+      "decrypt": "Hibás jelszó, vagy az adatokat módosították.",
+      "tooLarge": "A fájl túl nagy. A korlát: {max}.",
+      "noCrypto": "A böngészője ezen az oldalon nem tud titkosítani (a Web Crypto nem érhető el).",
+      "clipboard": "Nem sikerült a vágólapra másolni.",
+      "generic": "Hiba történt. Próbálja újra."
     }
   },
   "dropzone": {

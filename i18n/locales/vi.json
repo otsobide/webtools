@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Ký PDF",
       "description": "Vẽ, gõ hoặc tải lên chữ ký của bạn và đặt nó vào bất kỳ trang nào của PDF, kèm ngày nếu muốn. Đây là chữ ký hình ảnh, không phải chữ ký số được chứng thực. Mọi thứ trong trình duyệt."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Mã hóa tệp và văn bản bằng mật khẩu",
+      "description": "Khóa mọi tệp hoặc văn bản bằng mật khẩu với mã hóa AES-256, rồi mở lại tại đây bằng chính mật khẩu đó. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "PDF này được mã hóa để chống chỉnh sửa nên không thể thêm chữ ký mà không làm hỏng nó. Hãy gỡ bảo vệ trước, ví dụ in nó ra một PDF mới.",
       "image": "Không thể đọc {name} dưới dạng ảnh.",
       "generic": "Không thể ký PDF."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Mã hóa",
+      "decrypt": "Giải mã"
+    },
+    "source": {
+      "text": "Văn bản",
+      "file": "Tệp"
+    },
+    "encrypt": {
+      "textPlaceholder": "Nhập hoặc dán văn bản cần mã hóa",
+      "dropzone": "Kéo tệp vào đây hoặc nhấp để chọn",
+      "sizeNote": "Tệp tối đa {max}. Toàn bộ tệp được giữ trong bộ nhớ khi mã hóa, nên tệp rất lớn có thể làm chậm thiết bị của bạn."
+    },
+    "decrypt": {
+      "textPlaceholder": "Dán tin nhắn đã mã hóa (bắt đầu bằng PADLOCK:)",
+      "dropzone": "Hoặc kéo tệp .padlock vào đây, hay nhấp để chọn"
+    },
+    "change": "Đổi",
+    "password": "Mật khẩu",
+    "confirm": "Nhập lại mật khẩu",
+    "show": "Hiện",
+    "hide": "Ẩn",
+    "mismatch": "Mật khẩu không khớp.",
+    "strength": {
+      "label": "Độ mạnh: {level}",
+      "weak": "Yếu",
+      "fair": "Trung bình",
+      "good": "Khá",
+      "strong": "Mạnh"
+    },
+    "warning": "Nếu bạn quên mật khẩu, không ai có thể khôi phục dữ liệu: không có cách đặt lại và không có cửa hậu. Hãy cất giữ nó ở nơi an toàn.",
+    "algorithm": "AES-256-GCM, khóa được dẫn xuất bằng PBKDF2-SHA-256 với {iterations} vòng lặp.",
+    "actions": {
+      "encrypt": "Mã hóa",
+      "encrypting": "Đang mã hóa…",
+      "decrypt": "Giải mã",
+      "decrypting": "Đang giải mã…",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!",
+      "download": "Tải xuống"
+    },
+    "result": {
+      "armored": "Tin nhắn đã mã hóa",
+      "encrypted": "Tệp đã mã hóa",
+      "text": "Văn bản đã giải mã",
+      "file": "Tệp đã giải mã",
+      "fileName": "Tên tệp",
+      "fileNameHint": "Ai nhìn thấy tệp cũng đọc được tên của nó, nên tên mặc định là ngẫu nhiên. Tên và loại tệp gốc được mã hóa bên trong và sẽ trở lại khi giải mã.",
+      "shareHint": "Hãy gửi mật khẩu qua một kênh khác."
+    },
+    "errors": {
+      "notPadlock": "Đây không phải tin nhắn hay tệp Padlock.",
+      "unsupported": "Dữ liệu này dùng định dạng hoặc thuật toán mà trang này không nhận ra. Có thể nó đến từ phiên bản Padlock mới hơn, hoặc đã bị hỏng.",
+      "damaged": "Dữ liệu bị hỏng.",
+      "truncated": "Dữ liệu không đầy đủ. Nếu bạn đã dán, hãy kiểm tra xem đã sao chép hết chưa.",
+      "decrypt": "Sai mật khẩu, hoặc dữ liệu đã bị thay đổi.",
+      "tooLarge": "Tệp quá lớn. Giới hạn là {max}.",
+      "noCrypto": "Trình duyệt của bạn không thể mã hóa trên trang này (Web Crypto không khả dụng).",
+      "clipboard": "Không thể sao chép vào clipboard.",
+      "generic": "Đã xảy ra lỗi. Vui lòng thử lại."
     }
   },
   "dropzone": {

@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Podepište PDF",
       "description": "Nakreslete, napište nebo nahrajte svůj podpis a umístěte ho na libovolnou stránku PDF, případně i s datem. Jde o vizuální podpis, ne o certifikovaný digitální podpis. Vše ve vašem prohlížeči."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Šifrování souborů a textů heslem",
+      "description": "Zamkněte jakýkoli soubor nebo text heslem pomocí šifrování AES-256 a otevřete ho zde stejným heslem. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Toto PDF je zašifrované proti úpravám, takže do něj nelze přidat podpis, aniž by se poškodilo. Nejprve odstraňte ochranu, například vytištěním do nového PDF.",
       "image": "Soubor {name} nelze načíst jako obrázek.",
       "generic": "PDF se nepodařilo podepsat."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Zašifrovat",
+      "decrypt": "Dešifrovat"
+    },
+    "source": {
+      "text": "Text",
+      "file": "Soubor"
+    },
+    "encrypt": {
+      "textPlaceholder": "Napište nebo vložte text k zašifrování",
+      "dropzone": "Přetáhněte sem soubor nebo klikněte pro výběr",
+      "sizeNote": "Soubory do {max}. Celý soubor se během šifrování drží v paměti, takže velmi velké soubory mohou zařízení zpomalit."
+    },
+    "decrypt": {
+      "textPlaceholder": "Vložte zašifrovanou zprávu (začíná na PADLOCK:)",
+      "dropzone": "Nebo sem přetáhněte soubor .padlock, případně klikněte pro výběr"
+    },
+    "change": "Změnit",
+    "password": "Heslo",
+    "confirm": "Zopakujte heslo",
+    "show": "Zobrazit",
+    "hide": "Skrýt",
+    "mismatch": "Hesla se neshodují.",
+    "strength": {
+      "label": "Síla: {level}",
+      "weak": "Slabá",
+      "fair": "Průměrná",
+      "good": "Dobrá",
+      "strong": "Silná"
+    },
+    "warning": "Pokud heslo zapomenete, nikdo data neobnoví: neexistuje žádné resetování ani zadní vrátka. Uložte si ho na bezpečné místo.",
+    "algorithm": "AES-256-GCM, klíč odvozený pomocí PBKDF2-SHA-256 s počtem iterací {iterations}.",
+    "actions": {
+      "encrypt": "Zašifrovat",
+      "encrypting": "Šifruje se…",
+      "decrypt": "Dešifrovat",
+      "decrypting": "Dešifruje se…",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!",
+      "download": "Stáhnout"
+    },
+    "result": {
+      "armored": "Zašifrovaná zpráva",
+      "encrypted": "Zašifrovaný soubor",
+      "text": "Dešifrovaný text",
+      "file": "Dešifrovaný soubor",
+      "fileName": "Název souboru",
+      "fileNameHint": "Název souboru vidí každý, kdo soubor uvidí, proto je ve výchozím stavu náhodný. Původní název a typ jsou zašifrované uvnitř a vrátí se při dešifrování.",
+      "shareHint": "Heslo pošlete jiným kanálem."
+    },
+    "errors": {
+      "notPadlock": "Toto není zpráva ani soubor Padlock.",
+      "unsupported": "Tato data používají formát nebo algoritmus, který tato stránka nezná. Mohou pocházet z novější verze Padlocku, nebo jsou poškozená.",
+      "damaged": "Data jsou poškozená.",
+      "truncated": "Data jsou neúplná. Pokud jste je vložili, ověřte, že jste zkopírovali vše.",
+      "decrypt": "Nesprávné heslo, nebo byla data změněna.",
+      "tooLarge": "Soubor je příliš velký. Limit je {max}.",
+      "noCrypto": "Váš prohlížeč na této stránce nemůže šifrovat (Web Crypto není k dispozici).",
+      "clipboard": "Nelze zkopírovat do schránky.",
+      "generic": "Něco se pokazilo. Zkuste to znovu."
     }
   },
   "dropzone": {

@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Underskriv en PDF",
       "description": "Tegn, skriv eller upload din underskrift, og placer den på en hvilken som helst side i en PDF, gerne med dato. En visuel underskrift, ikke en certificeret digital signatur. Alt i din browser."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Kryptér filer og tekst med en adgangskode",
+      "description": "Lås enhver fil eller tekst med en adgangskode og AES-256-kryptering, og åbn den her igen med samme adgangskode. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Denne PDF er krypteret mod ændringer, så der kan ikke tilføjes en underskrift uden at ødelægge den. Fjern beskyttelsen først, for eksempel ved at udskrive den til en ny PDF.",
       "image": "{name} kunne ikke læses som et billede.",
       "generic": "PDF-filen kunne ikke underskrives."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Kryptér",
+      "decrypt": "Dekryptér"
+    },
+    "source": {
+      "text": "Tekst",
+      "file": "Fil"
+    },
+    "encrypt": {
+      "textPlaceholder": "Skriv eller indsæt teksten, der skal krypteres",
+      "dropzone": "Træk en fil hertil, eller klik for at vælge en",
+      "sizeNote": "Filer op til {max}. Hele filen holdes i hukommelsen, mens den krypteres, så meget store filer kan gøre din enhed langsom."
+    },
+    "decrypt": {
+      "textPlaceholder": "Indsæt en krypteret besked (den starter med PADLOCK:)",
+      "dropzone": "Eller træk en .padlock-fil hertil, eller klik for at vælge en"
+    },
+    "change": "Skift",
+    "password": "Adgangskode",
+    "confirm": "Gentag adgangskoden",
+    "show": "Vis",
+    "hide": "Skjul",
+    "mismatch": "Adgangskoderne er ikke ens.",
+    "strength": {
+      "label": "Styrke: {level}",
+      "weak": "Svag",
+      "fair": "Middel",
+      "good": "God",
+      "strong": "Stærk"
+    },
+    "warning": "Hvis du glemmer adgangskoden, kan ingen gendanne dataene: der er ingen nulstilling og ingen bagdør. Opbevar den et sikkert sted.",
+    "algorithm": "AES-256-GCM med nøglen afledt via PBKDF2-SHA-256 med {iterations} iterationer.",
+    "actions": {
+      "encrypt": "Kryptér",
+      "encrypting": "Krypterer…",
+      "decrypt": "Dekryptér",
+      "decrypting": "Dekrypterer…",
+      "copy": "Kopiér",
+      "copied": "Kopieret!",
+      "download": "Download"
+    },
+    "result": {
+      "armored": "Krypteret besked",
+      "encrypted": "Krypteret fil",
+      "text": "Dekrypteret tekst",
+      "file": "Dekrypteret fil",
+      "fileName": "Filnavn",
+      "fileNameHint": "Alle, der ser filen, kan læse dens navn, så det er tilfældigt som standard. Det oprindelige navn og filtypen ligger krypteret i filen og kommer tilbage, når den dekrypteres.",
+      "shareHint": "Send adgangskoden via en anden kanal."
+    },
+    "errors": {
+      "notPadlock": "Dette er hverken en Padlock-besked eller en Padlock-fil.",
+      "unsupported": "Disse data bruger et format eller en algoritme, som denne side ikke kender. De stammer måske fra en nyere version af Padlock, eller de er beskadigede.",
+      "damaged": "Dataene er beskadigede.",
+      "truncated": "Dataene er ufuldstændige. Hvis du har indsat dem, så tjek, at du kopierede det hele.",
+      "decrypt": "Forkert adgangskode, eller dataene er blevet ændret.",
+      "tooLarge": "Filen er for stor. Grænsen er {max}.",
+      "noCrypto": "Din browser kan ikke kryptere på denne side (Web Crypto er ikke tilgængelig).",
+      "clipboard": "Kunne ikke kopiere til udklipsholderen.",
+      "generic": "Noget gik galt. Prøv igen."
     }
   },
   "dropzone": {

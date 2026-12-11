@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Onderteken een PDF",
       "description": "Teken, typ of upload uw handtekening en plaats die op een willekeurige pagina van een PDF, desgewenst met de datum. Een visuele handtekening, geen gecertificeerde digitale handtekening. Alles in uw browser."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Bestanden en tekst versleutelen met een wachtwoord",
+      "description": "Beveilig elk bestand of elke tekst met een wachtwoord en AES-256-versleuteling, en open het hier weer met hetzelfde wachtwoord. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Deze PDF is versleuteld tegen wijzigingen, dus er kan geen handtekening worden toegevoegd zonder hem te beschadigen. Verwijder eerst de beveiliging, bijvoorbeeld door hem af te drukken naar een nieuwe PDF.",
       "image": "Kon {name} niet als afbeelding lezen.",
       "generic": "Kon de PDF niet ondertekenen."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Versleutelen",
+      "decrypt": "Ontsleutelen"
+    },
+    "source": {
+      "text": "Tekst",
+      "file": "Bestand"
+    },
+    "encrypt": {
+      "textPlaceholder": "Typ of plak de tekst die u wilt versleutelen",
+      "dropzone": "Sleep een bestand hierheen of klik om er een te selecteren",
+      "sizeNote": "Bestanden tot {max}. Het hele bestand wordt tijdens het versleutelen in het geheugen gehouden, dus zeer grote bestanden kunnen uw apparaat vertragen."
+    },
+    "decrypt": {
+      "textPlaceholder": "Plak een versleuteld bericht (het begint met PADLOCK:)",
+      "dropzone": "Of sleep een .padlock-bestand hierheen, of klik om er een te selecteren"
+    },
+    "change": "Wijzigen",
+    "password": "Wachtwoord",
+    "confirm": "Herhaal het wachtwoord",
+    "show": "Tonen",
+    "hide": "Verbergen",
+    "mismatch": "De wachtwoorden komen niet overeen.",
+    "strength": {
+      "label": "Sterkte: {level}",
+      "weak": "Zwak",
+      "fair": "Redelijk",
+      "good": "Goed",
+      "strong": "Sterk"
+    },
+    "warning": "Als u het wachtwoord vergeet, kan niemand de gegevens herstellen: er is geen reset en geen achterdeur. Bewaar het op een veilige plek.",
+    "algorithm": "AES-256-GCM, met de sleutel afgeleid via PBKDF2-SHA-256 met {iterations} iteraties.",
+    "actions": {
+      "encrypt": "Versleutelen",
+      "encrypting": "Bezig met versleutelen…",
+      "decrypt": "Ontsleutelen",
+      "decrypting": "Bezig met ontsleutelen…",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!",
+      "download": "Downloaden"
+    },
+    "result": {
+      "armored": "Versleuteld bericht",
+      "encrypted": "Versleuteld bestand",
+      "text": "Ontsleutelde tekst",
+      "file": "Ontsleuteld bestand",
+      "fileName": "Bestandsnaam",
+      "fileNameHint": "Iedereen die het bestand ziet, kan de naam lezen; daarom is die standaard willekeurig. De oorspronkelijke naam en het type zitten versleuteld in het bestand en komen terug bij het ontsleutelen.",
+      "shareHint": "Stuur het wachtwoord via een ander kanaal."
+    },
+    "errors": {
+      "notPadlock": "Dit is geen Padlock-bericht of -bestand.",
+      "unsupported": "Deze gegevens gebruiken een formaat of algoritme dat deze pagina niet kent. Ze komen mogelijk uit een nieuwere versie van Padlock, of ze zijn beschadigd.",
+      "damaged": "De gegevens zijn beschadigd.",
+      "truncated": "De gegevens zijn onvolledig. Als u ze hebt geplakt, controleer dan of u alles hebt gekopieerd.",
+      "decrypt": "Onjuist wachtwoord, of de gegevens zijn gewijzigd.",
+      "tooLarge": "Het bestand is te groot. De limiet is {max}.",
+      "noCrypto": "Uw browser kan op deze pagina niet versleutelen (Web Crypto is niet beschikbaar).",
+      "clipboard": "Kon niet naar het klembord kopiëren.",
+      "generic": "Er is iets misgegaan. Probeer het opnieuw."
     }
   },
   "dropzone": {

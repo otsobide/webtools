@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Firma un PDF",
       "description": "Dibuja, escribe o sube tu firma y colócala en cualquier página de un PDF, con la fecha si quieres. Es una firma visual, no una firma digital certificada. Todo en tu navegador."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Cifra archivos y textos con contraseña",
+      "description": "Protege cualquier archivo o texto con una contraseña mediante cifrado AES-256 y ábrelo aquí con la misma contraseña. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Este PDF está cifrado para impedir cambios, así que no se le puede añadir una firma sin estropearlo. Quítale antes la protección, por ejemplo imprimiéndolo en un PDF nuevo.",
       "image": "No se pudo leer {name} como imagen.",
       "generic": "No se pudo firmar el PDF."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Cifrar",
+      "decrypt": "Descifrar"
+    },
+    "source": {
+      "text": "Texto",
+      "file": "Archivo"
+    },
+    "encrypt": {
+      "textPlaceholder": "Escribe o pega el texto que quieres cifrar",
+      "dropzone": "Arrastra un archivo aquí o haz clic para elegirlo",
+      "sizeNote": "Archivos de hasta {max}. El archivo entero se guarda en memoria mientras se cifra, así que los muy grandes pueden ralentizar tu dispositivo."
+    },
+    "decrypt": {
+      "textPlaceholder": "Pega un mensaje cifrado (empieza por PADLOCK:)",
+      "dropzone": "O arrastra aquí un archivo .padlock, o haz clic para elegirlo"
+    },
+    "change": "Cambiar",
+    "password": "Contraseña",
+    "confirm": "Repite la contraseña",
+    "show": "Mostrar",
+    "hide": "Ocultar",
+    "mismatch": "Las contraseñas no coinciden.",
+    "strength": {
+      "label": "Robustez: {level}",
+      "weak": "Débil",
+      "fair": "Aceptable",
+      "good": "Buena",
+      "strong": "Fuerte"
+    },
+    "warning": "Si olvidas la contraseña, nadie podrá recuperar los datos: no hay forma de restablecerla ni puerta trasera. Guárdala en un lugar seguro.",
+    "algorithm": "AES-256-GCM, con la clave derivada mediante PBKDF2-SHA-256 en {iterations} iteraciones.",
+    "actions": {
+      "encrypt": "Cifrar",
+      "encrypting": "Cifrando…",
+      "decrypt": "Descifrar",
+      "decrypting": "Descifrando…",
+      "copy": "Copiar",
+      "copied": "¡Copiado!",
+      "download": "Descargar"
+    },
+    "result": {
+      "armored": "Mensaje cifrado",
+      "encrypted": "Archivo cifrado",
+      "text": "Texto descifrado",
+      "file": "Archivo descifrado",
+      "fileName": "Nombre del archivo",
+      "fileNameHint": "Cualquiera que vea el archivo puede leer su nombre, por eso es aleatorio por defecto. El nombre y el tipo originales viajan cifrados dentro y se recuperan al descifrarlo.",
+      "shareHint": "Envía la contraseña por otro canal."
+    },
+    "errors": {
+      "notPadlock": "Esto no es un mensaje ni un archivo de Padlock.",
+      "unsupported": "Estos datos usan un formato o un algoritmo que esta página no conoce. Puede que vengan de una versión más reciente de Padlock o que estén dañados.",
+      "damaged": "Los datos están dañados.",
+      "truncated": "Los datos están incompletos. Si los has pegado, comprueba que los copiaste enteros.",
+      "decrypt": "Contraseña incorrecta, o los datos han sido alterados.",
+      "tooLarge": "El archivo es demasiado grande. El límite es {max}.",
+      "noCrypto": "Tu navegador no puede cifrar en esta página (Web Crypto no está disponible).",
+      "clipboard": "No se pudo copiar al portapapeles.",
+      "generic": "Algo ha fallado. Inténtalo de nuevo."
     }
   },
   "dropzone": {

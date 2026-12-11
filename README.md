@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**46 tools** across **7 categories**, available in **25 languages**.
+**47 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -46,6 +46,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Privacy | `/hashy` | Hashy | Hashes (SHA-1/256/384/512) + integrity check |
 | Privacy | `/inky` | Inky | Redact sensitive areas, add a text watermark and custom metadata to images and PDFs |
 | Privacy | `/metaimg` | Metaimg | Read, edit or strip EXIF metadata |
+| Privacy | `/padlock` | Padlock | Encrypt and decrypt files or text with a password (AES-256-GCM) |
 | Privacy | `/signy` | Signy | Place a visual signature on a PDF |
 | Generators | `/combiny` | Combiny | Combine fields into variants (emails, usernames…) |
 | Generators | `/createpass` | Createpass | Generate strong passwords |

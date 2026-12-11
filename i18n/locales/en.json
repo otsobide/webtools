@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Sign a PDF",
       "description": "Draw, type or upload your signature and place it on any page of a PDF, with the date if you like. A visual signature, not a certified digital one. All in your browser."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Encrypt files and text with a password",
+      "description": "Lock any file or text with a password using AES-256 encryption, and unlock it here with the same password. All in your browser."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "This PDF is encrypted to prevent changes, so a signature can't be added without breaking it. Remove the protection first, for example by printing it to a new PDF.",
       "image": "Could not read {name} as an image.",
       "generic": "Could not sign the PDF."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Encrypt",
+      "decrypt": "Decrypt"
+    },
+    "source": {
+      "text": "Text",
+      "file": "File"
+    },
+    "encrypt": {
+      "textPlaceholder": "Type or paste the text to encrypt",
+      "dropzone": "Drag a file here, or click to choose one",
+      "sizeNote": "Files up to {max}. The whole file is held in memory while it is encrypted, so very large files can slow down your device."
+    },
+    "decrypt": {
+      "textPlaceholder": "Paste an encrypted message (it starts with PADLOCK:)",
+      "dropzone": "Or drag a .padlock file here, or click to choose one"
+    },
+    "change": "Change",
+    "password": "Password",
+    "confirm": "Repeat the password",
+    "show": "Show",
+    "hide": "Hide",
+    "mismatch": "The passwords don't match.",
+    "strength": {
+      "label": "Strength: {level}",
+      "weak": "Weak",
+      "fair": "Fair",
+      "good": "Good",
+      "strong": "Strong"
+    },
+    "warning": "If you forget the password, nobody can recover the data: there is no reset and no back door. Keep it somewhere safe.",
+    "algorithm": "AES-256-GCM, with the key derived by PBKDF2-SHA-256 over {iterations} iterations.",
+    "actions": {
+      "encrypt": "Encrypt",
+      "encrypting": "Encrypting…",
+      "decrypt": "Decrypt",
+      "decrypting": "Decrypting…",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "download": "Download"
+    },
+    "result": {
+      "armored": "Encrypted message",
+      "encrypted": "Encrypted file",
+      "text": "Decrypted text",
+      "file": "Decrypted file",
+      "fileName": "File name",
+      "fileNameHint": "Anyone who sees the file can read its name, so it is random by default. The original name and type travel encrypted inside and come back when it is decrypted.",
+      "shareHint": "Send the password through a different channel."
+    },
+    "errors": {
+      "notPadlock": "This is not a Padlock message or file.",
+      "unsupported": "This data uses a format or algorithm this page doesn't know. It may come from a newer version of Padlock, or it may be damaged.",
+      "damaged": "The data is damaged.",
+      "truncated": "The data is incomplete. If you pasted it, make sure you copied all of it.",
+      "decrypt": "Wrong password, or the data has been altered.",
+      "tooLarge": "The file is too large. The limit is {max}.",
+      "noCrypto": "Your browser can't encrypt on this page (Web Crypto is not available).",
+      "clipboard": "Could not copy to clipboard.",
+      "generic": "Something went wrong. Please try again."
     }
   },
   "dropzone": {

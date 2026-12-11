@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Signera en PDF",
       "description": "Rita, skriv eller ladda upp din namnteckning och placera den på valfri sida i en PDF, gärna med datum. En visuell signatur, inte en certifierad digital signatur. Allt i din webbläsare."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Kryptera filer och text med ett lösenord",
+      "description": "Lås vilken fil eller text som helst med ett lösenord och AES-256-kryptering, och öppna den här igen med samma lösenord. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Den här PDF:en är krypterad mot ändringar, så det går inte att lägga till en namnteckning utan att förstöra den. Ta bort skyddet först, till exempel genom att skriva ut den till en ny PDF.",
       "image": "Kunde inte läsa {name} som en bild.",
       "generic": "Kunde inte signera PDF:en."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Kryptera",
+      "decrypt": "Dekryptera"
+    },
+    "source": {
+      "text": "Text",
+      "file": "Fil"
+    },
+    "encrypt": {
+      "textPlaceholder": "Skriv eller klistra in texten som ska krypteras",
+      "dropzone": "Dra en fil hit eller klicka för att välja en",
+      "sizeNote": "Filer upp till {max}. Hela filen hålls i minnet medan den krypteras, så mycket stora filer kan göra din enhet långsam."
+    },
+    "decrypt": {
+      "textPlaceholder": "Klistra in ett krypterat meddelande (det börjar med PADLOCK:)",
+      "dropzone": "Eller dra en .padlock-fil hit, eller klicka för att välja en"
+    },
+    "change": "Byt",
+    "password": "Lösenord",
+    "confirm": "Upprepa lösenordet",
+    "show": "Visa",
+    "hide": "Dölj",
+    "mismatch": "Lösenorden stämmer inte överens.",
+    "strength": {
+      "label": "Styrka: {level}",
+      "weak": "Svag",
+      "fair": "Godtagbar",
+      "good": "Bra",
+      "strong": "Stark"
+    },
+    "warning": "Om du glömmer lösenordet kan ingen återställa datan: det finns ingen återställning och ingen bakdörr. Förvara det på ett säkert ställe.",
+    "algorithm": "AES-256-GCM, med nyckeln härledd via PBKDF2-SHA-256 med {iterations} iterationer.",
+    "actions": {
+      "encrypt": "Kryptera",
+      "encrypting": "Krypterar…",
+      "decrypt": "Dekryptera",
+      "decrypting": "Dekrypterar…",
+      "copy": "Kopiera",
+      "copied": "Kopierat!",
+      "download": "Ladda ner"
+    },
+    "result": {
+      "armored": "Krypterat meddelande",
+      "encrypted": "Krypterad fil",
+      "text": "Dekrypterad text",
+      "file": "Dekrypterad fil",
+      "fileName": "Filnamn",
+      "fileNameHint": "Alla som ser filen kan läsa dess namn, därför är det slumpmässigt som standard. Det ursprungliga namnet och filtypen ligger krypterade i filen och kommer tillbaka när den dekrypteras.",
+      "shareHint": "Skicka lösenordet via en annan kanal."
+    },
+    "errors": {
+      "notPadlock": "Det här är varken ett Padlock-meddelande eller en Padlock-fil.",
+      "unsupported": "Den här datan använder ett format eller en algoritm som den här sidan inte känner till. Den kan komma från en nyare version av Padlock, eller vara skadad.",
+      "damaged": "Datan är skadad.",
+      "truncated": "Datan är ofullständig. Om du klistrade in den, kontrollera att du kopierade allt.",
+      "decrypt": "Fel lösenord, eller så har datan ändrats.",
+      "tooLarge": "Filen är för stor. Gränsen är {max}.",
+      "noCrypto": "Din webbläsare kan inte kryptera på den här sidan (Web Crypto är inte tillgängligt).",
+      "clipboard": "Kunde inte kopiera till urklipp.",
+      "generic": "Något gick fel. Försök igen."
     }
   },
   "dropzone": {

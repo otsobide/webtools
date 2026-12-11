@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Tanda tangani PDF",
       "description": "Gambar, ketik, atau unggah tanda tangan Anda dan letakkan di halaman mana pun dalam PDF, dengan tanggal jika mau. Tanda tangan visual, bukan tanda tangan digital bersertifikat. Semua di peramban Anda."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Enkripsi file dan teks dengan kata sandi",
+      "description": "Kunci file atau teks apa pun dengan kata sandi menggunakan enkripsi AES-256, lalu buka di sini dengan kata sandi yang sama. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "PDF ini dienkripsi agar tidak dapat diubah, jadi tanda tangan tidak bisa ditambahkan tanpa merusaknya. Hapus perlindungannya terlebih dahulu, misalnya dengan mencetaknya ke PDF baru.",
       "image": "Tidak dapat membaca {name} sebagai gambar.",
       "generic": "Tidak dapat menandatangani PDF."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Enkripsi",
+      "decrypt": "Dekripsi"
+    },
+    "source": {
+      "text": "Teks",
+      "file": "File"
+    },
+    "encrypt": {
+      "textPlaceholder": "Ketik atau tempel teks yang ingin dienkripsi",
+      "dropzone": "Seret file ke sini atau klik untuk memilih",
+      "sizeNote": "File hingga {max}. Seluruh file disimpan di memori selama dienkripsi, jadi file yang sangat besar bisa memperlambat perangkat Anda."
+    },
+    "decrypt": {
+      "textPlaceholder": "Tempel pesan terenkripsi (diawali PADLOCK:)",
+      "dropzone": "Atau seret file .padlock ke sini, atau klik untuk memilih"
+    },
+    "change": "Ganti",
+    "password": "Kata sandi",
+    "confirm": "Ulangi kata sandi",
+    "show": "Tampilkan",
+    "hide": "Sembunyikan",
+    "mismatch": "Kata sandi tidak cocok.",
+    "strength": {
+      "label": "Kekuatan: {level}",
+      "weak": "Lemah",
+      "fair": "Cukup",
+      "good": "Baik",
+      "strong": "Kuat"
+    },
+    "warning": "Jika Anda lupa kata sandinya, tidak ada yang bisa memulihkan data: tidak ada reset dan tidak ada pintu belakang. Simpan di tempat yang aman.",
+    "algorithm": "AES-256-GCM, dengan kunci diturunkan melalui PBKDF2-SHA-256 sebanyak {iterations} iterasi.",
+    "actions": {
+      "encrypt": "Enkripsi",
+      "encrypting": "Mengenkripsi…",
+      "decrypt": "Dekripsi",
+      "decrypting": "Mendekripsi…",
+      "copy": "Salin",
+      "copied": "Tersalin!",
+      "download": "Unduh"
+    },
+    "result": {
+      "armored": "Pesan terenkripsi",
+      "encrypted": "File terenkripsi",
+      "text": "Teks terdekripsi",
+      "file": "File terdekripsi",
+      "fileName": "Nama file",
+      "fileNameHint": "Siapa pun yang melihat file dapat membaca namanya, jadi nama ini acak secara bawaan. Nama dan jenis aslinya ikut terenkripsi di dalam dan kembali saat file didekripsi.",
+      "shareHint": "Kirim kata sandi melalui saluran lain."
+    },
+    "errors": {
+      "notPadlock": "Ini bukan pesan atau file Padlock.",
+      "unsupported": "Data ini memakai format atau algoritma yang tidak dikenal halaman ini. Mungkin berasal dari versi Padlock yang lebih baru, atau datanya rusak.",
+      "damaged": "Data rusak.",
+      "truncated": "Data tidak lengkap. Jika Anda menempelkannya, pastikan semuanya tersalin.",
+      "decrypt": "Kata sandi salah, atau data telah diubah.",
+      "tooLarge": "File terlalu besar. Batasnya {max}.",
+      "noCrypto": "Peramban Anda tidak dapat mengenkripsi di halaman ini (Web Crypto tidak tersedia).",
+      "clipboard": "Tidak dapat menyalin ke clipboard.",
+      "generic": "Terjadi kesalahan. Silakan coba lagi."
     }
   },
   "dropzone": {

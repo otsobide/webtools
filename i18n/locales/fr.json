@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Signer un PDF",
       "description": "Dessinez, tapez ou importez votre signature et placez-la sur n'importe quelle page d'un PDF, avec la date si vous le souhaitez. Une signature visuelle, pas une signature numérique certifiée. Tout dans votre navigateur."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Chiffrer fichiers et textes avec un mot de passe",
+      "description": "Protégez n'importe quel fichier ou texte par un mot de passe grâce au chiffrement AES-256, et ouvrez-le ici avec le même mot de passe. Tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Ce PDF est chiffré pour empêcher les modifications : on ne peut pas y ajouter de signature sans l'abîmer. Retirez d'abord la protection, par exemple en l'imprimant dans un nouveau PDF.",
       "image": "Impossible de lire {name} comme image.",
       "generic": "Impossible de signer le PDF."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Chiffrer",
+      "decrypt": "Déchiffrer"
+    },
+    "source": {
+      "text": "Texte",
+      "file": "Fichier"
+    },
+    "encrypt": {
+      "textPlaceholder": "Saisissez ou collez le texte à chiffrer",
+      "dropzone": "Glissez un fichier ici ou cliquez pour en sélectionner un",
+      "sizeNote": "Fichiers jusqu'à {max}. Le fichier entier est gardé en mémoire pendant le chiffrement : les très gros fichiers peuvent ralentir votre appareil."
+    },
+    "decrypt": {
+      "textPlaceholder": "Collez un message chiffré (il commence par PADLOCK:)",
+      "dropzone": "Ou glissez un fichier .padlock ici, ou cliquez pour en sélectionner un"
+    },
+    "change": "Changer",
+    "password": "Mot de passe",
+    "confirm": "Répétez le mot de passe",
+    "show": "Afficher",
+    "hide": "Masquer",
+    "mismatch": "Les mots de passe ne correspondent pas.",
+    "strength": {
+      "label": "Robustesse : {level}",
+      "weak": "Faible",
+      "fair": "Moyenne",
+      "good": "Bonne",
+      "strong": "Forte"
+    },
+    "warning": "Si vous oubliez le mot de passe, personne ne pourra récupérer les données : il n'existe ni réinitialisation ni porte dérobée. Conservez-le en lieu sûr.",
+    "algorithm": "AES-256-GCM, clé dérivée par PBKDF2-SHA-256 avec {iterations} itérations.",
+    "actions": {
+      "encrypt": "Chiffrer",
+      "encrypting": "Chiffrement…",
+      "decrypt": "Déchiffrer",
+      "decrypting": "Déchiffrement…",
+      "copy": "Copier",
+      "copied": "Copié !",
+      "download": "Télécharger"
+    },
+    "result": {
+      "armored": "Message chiffré",
+      "encrypted": "Fichier chiffré",
+      "text": "Texte déchiffré",
+      "file": "Fichier déchiffré",
+      "fileName": "Nom du fichier",
+      "fileNameHint": "Toute personne qui voit le fichier peut lire son nom, c'est pourquoi il est aléatoire par défaut. Le nom et le type d'origine voyagent chiffrés à l'intérieur et réapparaissent au déchiffrement.",
+      "shareHint": "Transmettez le mot de passe par un autre canal."
+    },
+    "errors": {
+      "notPadlock": "Ce n'est ni un message ni un fichier Padlock.",
+      "unsupported": "Ces données utilisent un format ou un algorithme que cette page ne connaît pas. Elles proviennent peut-être d'une version plus récente de Padlock, ou elles sont endommagées.",
+      "damaged": "Les données sont endommagées.",
+      "truncated": "Les données sont incomplètes. Si vous les avez collées, vérifiez que vous avez tout copié.",
+      "decrypt": "Mot de passe incorrect, ou les données ont été modifiées.",
+      "tooLarge": "Le fichier est trop volumineux. La limite est de {max}.",
+      "noCrypto": "Votre navigateur ne peut pas chiffrer sur cette page (Web Crypto n'est pas disponible).",
+      "clipboard": "Impossible de copier dans le presse-papiers.",
+      "generic": "Une erreur s'est produite. Veuillez réessayer."
     }
   },
   "dropzone": {

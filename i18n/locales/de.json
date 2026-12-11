@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "PDF unterschreiben",
       "description": "Zeichnen, tippen oder laden Sie Ihre Unterschrift hoch und platzieren Sie sie auf einer beliebigen Seite eines PDFs, auf Wunsch mit Datum. Eine visuelle Unterschrift, keine zertifizierte digitale Signatur. Alles im Browser."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Dateien und Texte mit Passwort verschlüsseln",
+      "description": "Schützen Sie jede Datei und jeden Text mit einem Passwort und AES-256-Verschlüsselung und öffnen Sie sie hier mit demselben Passwort wieder. Alles im Browser."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Dieses PDF ist gegen Änderungen verschlüsselt, daher lässt sich keine Unterschrift hinzufügen, ohne es zu beschädigen. Entfernen Sie zuerst den Schutz, zum Beispiel indem Sie es als neues PDF drucken.",
       "image": "{name} konnte nicht als Bild gelesen werden.",
       "generic": "Das PDF konnte nicht unterschrieben werden."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Verschlüsseln",
+      "decrypt": "Entschlüsseln"
+    },
+    "source": {
+      "text": "Text",
+      "file": "Datei"
+    },
+    "encrypt": {
+      "textPlaceholder": "Text zum Verschlüsseln eingeben oder einfügen",
+      "dropzone": "Ziehen Sie eine Datei hierher oder klicken Sie, um eine auszuwählen",
+      "sizeNote": "Dateien bis {max}. Die ganze Datei wird beim Verschlüsseln im Arbeitsspeicher gehalten, sehr große Dateien können Ihr Gerät daher verlangsamen."
+    },
+    "decrypt": {
+      "textPlaceholder": "Verschlüsselte Nachricht einfügen (beginnt mit PADLOCK:)",
+      "dropzone": "Oder ziehen Sie eine .padlock-Datei hierher bzw. klicken Sie, um eine auszuwählen"
+    },
+    "change": "Ändern",
+    "password": "Passwort",
+    "confirm": "Passwort wiederholen",
+    "show": "Anzeigen",
+    "hide": "Verbergen",
+    "mismatch": "Die Passwörter stimmen nicht überein.",
+    "strength": {
+      "label": "Stärke: {level}",
+      "weak": "Schwach",
+      "fair": "Mittel",
+      "good": "Gut",
+      "strong": "Stark"
+    },
+    "warning": "Wenn Sie das Passwort vergessen, kann niemand die Daten wiederherstellen: Es gibt kein Zurücksetzen und keine Hintertür. Bewahren Sie es sicher auf.",
+    "algorithm": "AES-256-GCM, Schlüssel per PBKDF2-SHA-256 mit {iterations} Iterationen abgeleitet.",
+    "actions": {
+      "encrypt": "Verschlüsseln",
+      "encrypting": "Wird verschlüsselt…",
+      "decrypt": "Entschlüsseln",
+      "decrypting": "Wird entschlüsselt…",
+      "copy": "Kopieren",
+      "copied": "Kopiert!",
+      "download": "Herunterladen"
+    },
+    "result": {
+      "armored": "Verschlüsselte Nachricht",
+      "encrypted": "Verschlüsselte Datei",
+      "text": "Entschlüsselter Text",
+      "file": "Entschlüsselte Datei",
+      "fileName": "Dateiname",
+      "fileNameHint": "Den Dateinamen kann jeder sehen, deshalb ist er standardmäßig zufällig. Originalname und Dateityp stecken verschlüsselt in der Datei und kommen beim Entschlüsseln zurück.",
+      "shareHint": "Übermitteln Sie das Passwort über einen anderen Kanal."
+    },
+    "errors": {
+      "notPadlock": "Das ist keine Padlock-Nachricht und keine Padlock-Datei.",
+      "unsupported": "Diese Daten verwenden ein Format oder einen Algorithmus, den diese Seite nicht kennt. Sie stammen vielleicht aus einer neueren Padlock-Version oder sind beschädigt.",
+      "damaged": "Die Daten sind beschädigt.",
+      "truncated": "Die Daten sind unvollständig. Wenn Sie sie eingefügt haben, prüfen Sie, ob alles kopiert wurde.",
+      "decrypt": "Falsches Passwort, oder die Daten wurden verändert.",
+      "tooLarge": "Die Datei ist zu groß. Die Grenze liegt bei {max}.",
+      "noCrypto": "Ihr Browser kann auf dieser Seite nicht verschlüsseln (Web Crypto ist nicht verfügbar).",
+      "clipboard": "Konnte nicht in die Zwischenablage kopiert werden.",
+      "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
     }
   },
   "dropzone": {

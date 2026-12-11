@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Allekirjoita PDF",
       "description": "Piirrä, kirjoita tai lataa allekirjoituksesi ja sijoita se mille tahansa PDF-tiedoston sivulle, halutessasi päivämäärän kanssa. Visuaalinen allekirjoitus, ei varmennettu sähköinen allekirjoitus. Kaikki selaimessasi."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Salaa tiedostot ja tekstit salasanalla",
+      "description": "Lukitse mikä tahansa tiedosto tai teksti salasanalla AES-256-salauksella ja avaa se täällä samalla salasanalla. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Tämä PDF on salattu muutoksia vastaan, joten allekirjoitusta ei voi lisätä vahingoittamatta sitä. Poista suojaus ensin, esimerkiksi tulostamalla se uudeksi PDF-tiedostoksi.",
       "image": "Tiedostoa {name} ei voitu lukea kuvana.",
       "generic": "PDF:n allekirjoittaminen epäonnistui."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Salaa",
+      "decrypt": "Pura salaus"
+    },
+    "source": {
+      "text": "Teksti",
+      "file": "Tiedosto"
+    },
+    "encrypt": {
+      "textPlaceholder": "Kirjoita tai liitä salattava teksti",
+      "dropzone": "Vedä tiedosto tähän tai napsauta valitaksesi",
+      "sizeNote": "Tiedostot enintään {max}. Koko tiedosto pidetään muistissa salauksen ajan, joten hyvin suuret tiedostot voivat hidastaa laitettasi."
+    },
+    "decrypt": {
+      "textPlaceholder": "Liitä salattu viesti (se alkaa PADLOCK:)",
+      "dropzone": "Tai vedä .padlock-tiedosto tähän tai napsauta valitaksesi"
+    },
+    "change": "Vaihda",
+    "password": "Salasana",
+    "confirm": "Toista salasana",
+    "show": "Näytä",
+    "hide": "Piilota",
+    "mismatch": "Salasanat eivät täsmää.",
+    "strength": {
+      "label": "Vahvuus: {level}",
+      "weak": "Heikko",
+      "fair": "Kohtalainen",
+      "good": "Hyvä",
+      "strong": "Vahva"
+    },
+    "warning": "Jos unohdat salasanan, kukaan ei voi palauttaa tietoja: nollausta tai takaovea ei ole. Säilytä se turvallisessa paikassa.",
+    "algorithm": "AES-256-GCM, avain johdettu PBKDF2-SHA-256:lla, {iterations} iteraatiota.",
+    "actions": {
+      "encrypt": "Salaa",
+      "encrypting": "Salataan…",
+      "decrypt": "Pura salaus",
+      "decrypting": "Puretaan…",
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "download": "Lataa"
+    },
+    "result": {
+      "armored": "Salattu viesti",
+      "encrypted": "Salattu tiedosto",
+      "text": "Purettu teksti",
+      "file": "Purettu tiedosto",
+      "fileName": "Tiedostonimi",
+      "fileNameHint": "Kuka tahansa tiedoston näkevä voi lukea sen nimen, joten se on oletuksena satunnainen. Alkuperäinen nimi ja tyyppi kulkevat salattuina tiedoston sisällä ja palautuvat, kun salaus puretaan.",
+      "shareHint": "Lähetä salasana eri kanavaa pitkin."
+    },
+    "errors": {
+      "notPadlock": "Tämä ei ole Padlock-viesti eikä -tiedosto.",
+      "unsupported": "Nämä tiedot käyttävät muotoa tai algoritmia, jota tämä sivu ei tunne. Ne voivat olla Padlockin uudemmasta versiosta tai vahingoittuneita.",
+      "damaged": "Tiedot ovat vahingoittuneet.",
+      "truncated": "Tiedot ovat puutteelliset. Jos liitit ne, tarkista, että kopioit kaiken.",
+      "decrypt": "Väärä salasana, tai tietoja on muutettu.",
+      "tooLarge": "Tiedosto on liian suuri. Raja on {max}.",
+      "noCrypto": "Selaimesi ei voi salata tällä sivulla (Web Crypto ei ole käytettävissä).",
+      "clipboard": "Leikepöydälle ei voitu kopioida.",
+      "generic": "Jokin meni vikaan. Yritä uudelleen."
     }
   },
   "dropzone": {

@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "PDF'yi imzalayın",
       "description": "İmzanızı çizin, yazın veya yükleyin ve isterseniz tarihle birlikte bir PDF'nin herhangi bir sayfasına yerleştirin. Görsel bir imzadır, sertifikalı bir dijital imza değildir. Her şey tarayıcınızda."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Dosyaları ve metinleri parolayla şifrele",
+      "description": "Herhangi bir dosyayı veya metni AES-256 şifrelemesiyle bir parolaya bağlayın ve burada aynı parolayla açın. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Bu PDF değişikliklere karşı şifrelenmiş, bu yüzden bozulmadan imza eklenemez. Önce korumayı kaldırın, örneğin yeni bir PDF olarak yazdırarak.",
       "image": "{name} görsel olarak okunamadı.",
       "generic": "PDF imzalanamadı."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Şifrele",
+      "decrypt": "Şifreyi çöz"
+    },
+    "source": {
+      "text": "Metin",
+      "file": "Dosya"
+    },
+    "encrypt": {
+      "textPlaceholder": "Şifrelenecek metni yazın veya yapıştırın",
+      "dropzone": "Buraya bir dosya sürükleyin veya seçmek için tıklayın",
+      "sizeNote": "En büyük dosya boyutu: {max}. Şifreleme sırasında dosyanın tamamı bellekte tutulur, bu yüzden çok büyük dosyalar cihazınızı yavaşlatabilir."
+    },
+    "decrypt": {
+      "textPlaceholder": "Şifreli bir mesaj yapıştırın (PADLOCK: ile başlar)",
+      "dropzone": "Ya da buraya bir .padlock dosyası sürükleyin veya seçmek için tıklayın"
+    },
+    "change": "Değiştir",
+    "password": "Parola",
+    "confirm": "Parolayı tekrarlayın",
+    "show": "Göster",
+    "hide": "Gizle",
+    "mismatch": "Parolalar eşleşmiyor.",
+    "strength": {
+      "label": "Güç: {level}",
+      "weak": "Zayıf",
+      "fair": "Orta",
+      "good": "İyi",
+      "strong": "Güçlü"
+    },
+    "warning": "Parolayı unutursanız verileri kimse kurtaramaz: sıfırlama da arka kapı da yoktur. Parolayı güvenli bir yerde saklayın.",
+    "algorithm": "AES-256-GCM; anahtar PBKDF2-SHA-256 ile türetilir, yineleme sayısı: {iterations}.",
+    "actions": {
+      "encrypt": "Şifrele",
+      "encrypting": "Şifreleniyor…",
+      "decrypt": "Şifreyi çöz",
+      "decrypting": "Şifre çözülüyor…",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!",
+      "download": "İndir"
+    },
+    "result": {
+      "armored": "Şifreli mesaj",
+      "encrypted": "Şifreli dosya",
+      "text": "Şifresi çözülmüş metin",
+      "file": "Şifresi çözülmüş dosya",
+      "fileName": "Dosya adı",
+      "fileNameHint": "Dosyayı gören herkes adını okuyabilir, bu yüzden ad varsayılan olarak rastgeledir. Özgün ad ve tür dosyanın içinde şifreli olarak taşınır ve şifre çözülünce geri gelir.",
+      "shareHint": "Parolayı farklı bir kanaldan gönderin."
+    },
+    "errors": {
+      "notPadlock": "Bu bir Padlock mesajı ya da dosyası değil.",
+      "unsupported": "Bu veriler, bu sayfanın tanımadığı bir biçim veya algoritma kullanıyor. Padlock'un daha yeni bir sürümünden gelmiş ya da bozulmuş olabilir.",
+      "damaged": "Veriler bozuk.",
+      "truncated": "Veriler eksik. Yapıştırdıysanız tamamını kopyaladığınızdan emin olun.",
+      "decrypt": "Parola yanlış ya da veriler değiştirilmiş.",
+      "tooLarge": "Dosya çok büyük. Sınır: {max}.",
+      "noCrypto": "Tarayıcınız bu sayfada şifreleme yapamıyor (Web Crypto kullanılamıyor).",
+      "clipboard": "Panoya kopyalanamadı.",
+      "generic": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
     }
   },
   "dropzone": {

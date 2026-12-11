@@ -245,6 +245,11 @@
       "name": "Signy",
       "tagline": "Podpisz PDF",
       "description": "Narysuj, wpisz lub wczytaj swój podpis i umieść go na dowolnej stronie pliku PDF, w razie potrzeby z datą. To podpis wizualny, a nie certyfikowany podpis cyfrowy. Wszystko w Twojej przeglądarce."
+    },
+    "padlock": {
+      "name": "Padlock",
+      "tagline": "Szyfruj pliki i teksty hasłem",
+      "description": "Zabezpiecz dowolny plik lub tekst hasłem dzięki szyfrowaniu AES-256 i otwórz go tutaj tym samym hasłem. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1872,6 +1877,69 @@
       "encrypted": "Ten PDF jest zaszyfrowany przed zmianami, więc nie da się dodać podpisu bez jego uszkodzenia. Najpierw usuń zabezpieczenie, na przykład drukując go do nowego pliku PDF.",
       "image": "Nie udało się odczytać {name} jako obrazu.",
       "generic": "Nie udało się podpisać pliku PDF."
+    }
+  },
+  "padlock": {
+    "mode": {
+      "encrypt": "Szyfruj",
+      "decrypt": "Odszyfruj"
+    },
+    "source": {
+      "text": "Tekst",
+      "file": "Plik"
+    },
+    "encrypt": {
+      "textPlaceholder": "Wpisz lub wklej tekst do zaszyfrowania",
+      "dropzone": "Przeciągnij tutaj plik lub kliknij, aby go wybrać",
+      "sizeNote": "Pliki do {max}. Cały plik jest przechowywany w pamięci podczas szyfrowania, więc bardzo duże pliki mogą spowolnić urządzenie."
+    },
+    "decrypt": {
+      "textPlaceholder": "Wklej zaszyfrowaną wiadomość (zaczyna się od PADLOCK:)",
+      "dropzone": "Albo przeciągnij tutaj plik .padlock lub kliknij, aby go wybrać"
+    },
+    "change": "Zmień",
+    "password": "Hasło",
+    "confirm": "Powtórz hasło",
+    "show": "Pokaż",
+    "hide": "Ukryj",
+    "mismatch": "Hasła nie są takie same.",
+    "strength": {
+      "label": "Siła: {level}",
+      "weak": "Słaba",
+      "fair": "Przeciętna",
+      "good": "Dobra",
+      "strong": "Silna"
+    },
+    "warning": "Jeśli zapomnisz hasła, nikt nie odzyska danych: nie ma resetowania ani tylnej furtki. Przechowuj je w bezpiecznym miejscu.",
+    "algorithm": "AES-256-GCM, klucz wyprowadzony przez PBKDF2-SHA-256, liczba iteracji: {iterations}.",
+    "actions": {
+      "encrypt": "Szyfruj",
+      "encrypting": "Szyfrowanie…",
+      "decrypt": "Odszyfruj",
+      "decrypting": "Odszyfrowywanie…",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!",
+      "download": "Pobierz"
+    },
+    "result": {
+      "armored": "Zaszyfrowana wiadomość",
+      "encrypted": "Zaszyfrowany plik",
+      "text": "Odszyfrowany tekst",
+      "file": "Odszyfrowany plik",
+      "fileName": "Nazwa pliku",
+      "fileNameHint": "Każdy, kto zobaczy plik, może odczytać jego nazwę, dlatego domyślnie jest losowa. Oryginalna nazwa i typ są zaszyfrowane w środku i wracają po odszyfrowaniu.",
+      "shareHint": "Przekaż hasło innym kanałem."
+    },
+    "errors": {
+      "notPadlock": "To nie jest wiadomość ani plik Padlock.",
+      "unsupported": "Te dane używają formatu lub algorytmu, którego ta strona nie zna. Mogą pochodzić z nowszej wersji Padlock albo być uszkodzone.",
+      "damaged": "Dane są uszkodzone.",
+      "truncated": "Dane są niekompletne. Jeśli je wklejasz, sprawdź, czy skopiowano całość.",
+      "decrypt": "Nieprawidłowe hasło albo dane zostały zmienione.",
+      "tooLarge": "Plik jest za duży. Limit to {max}.",
+      "noCrypto": "Twoja przeglądarka nie może szyfrować na tej stronie (Web Crypto jest niedostępne).",
+      "clipboard": "Nie udało się skopiować do schowka.",
+      "generic": "Coś poszło nie tak. Spróbuj ponownie."
     }
   },
   "dropzone": {

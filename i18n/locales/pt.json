@@ -245,6 +245,11 @@
       "name": "Padlock",
       "tagline": "Criptografe arquivos e textos com senha",
       "description": "Proteja qualquer arquivo ou texto com uma senha usando criptografia AES-256 e abra-o aqui com a mesma senha. Tudo no seu navegador."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Gere e teste códigos 2FA",
+      "description": "Códigos TOTP a partir de um segredo ou de uma URI otpauth, além de novos segredos com QR code para testar a autenticação em dois fatores. Tudo no seu navegador."
     }
   },
   "gradienty": {
@@ -1903,6 +1908,49 @@
       "decrypt": "Senha incorreta, ou os dados foram alterados.",
       "tooLarge": "O arquivo é grande demais. O limite é {max}.",
       "noCrypto": "Seu navegador não consegue criptografar nesta página (Web Crypto não está disponível).",
+      "clipboard": "Não foi possível copiar para a área de transferência.",
+      "generic": "Algo deu errado. Tente novamente."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Ver códigos",
+      "create": "Criar segredo"
+    },
+    "input": {
+      "label": "Segredo ou URI otpauth",
+      "placeholder": "Segredo Base32 como JBSW Y3DP EHPK 3PXP, ou otpauth://totp/…"
+    },
+    "issuer": "Emissor",
+    "account": "Conta",
+    "algorithm": "Algoritmo",
+    "digits": "Dígitos",
+    "period": "Período (segundos)",
+    "secret": "Segredo (Base32)",
+    "fromUri": "O algoritmo, os dígitos e o período vêm da URI.",
+    "uri": "URI otpauth",
+    "qrLabel": "QR code da URI otpauth",
+    "qrHint": "Escaneie com seu app autenticador e confira se ele mostra os mesmos códigos que aparecem abaixo.",
+    "current": "Código atual",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "expiresIn": "Expira em {seconds} segundos",
+    "clock": "Os códigos dependem do relógio deste dispositivo. Se não coincidirem, verifique se a hora está sendo ajustada automaticamente.",
+    "empty": "Cole um segredo ou uma URI otpauth para ver os códigos.",
+    "privacy": "O segredo nunca sai do seu navegador e não é salvo: ao recarregar a página, ele some.",
+    "actions": {
+      "copy": "Copiar",
+      "copied": "Copiado!",
+      "newSecret": "Novo segredo"
+    },
+    "errors": {
+      "secret": "O segredo não é um Base32 válido: use as letras de A a Z e os dígitos de 2 a 7.",
+      "uri": "Isto não é uma URI otpauth://totp/.",
+      "hotp": "Esta é uma URI baseada em contador (HOTP). O Totpy só trabalha com códigos baseados em tempo (TOTP).",
+      "noSecret": "A URI não contém o segredo.",
+      "algorithm": "Algoritmo não suportado. Use SHA1, SHA256 ou SHA512.",
+      "digits": "Os códigos devem ter 6, 7 ou 8 dígitos.",
+      "period": "O período deve ser um número inteiro de segundos entre 1 e 3600.",
       "clipboard": "Não foi possível copiar para a área de transferência.",
       "generic": "Algo deu errado. Tente novamente."
     }

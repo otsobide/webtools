@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Šifrování souborů a textů heslem",
       "description": "Zamkněte jakýkoli soubor nebo text heslem pomocí šifrování AES-256 a otevřete ho zde stejným heslem. Vše ve vašem prohlížeči."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Generování a testování kódů 2FA",
+      "description": "Kódy TOTP z tajného klíče nebo URI otpauth a nové klíče s QR kódem pro testování dvoufázového ověření. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Nesprávné heslo, nebo byla data změněna.",
       "tooLarge": "Soubor je příliš velký. Limit je {max}.",
       "noCrypto": "Váš prohlížeč na této stránce nemůže šifrovat (Web Crypto není k dispozici).",
+      "clipboard": "Nelze zkopírovat do schránky.",
+      "generic": "Něco se pokazilo. Zkuste to znovu."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Získat kódy",
+      "create": "Vytvořit klíč"
+    },
+    "input": {
+      "label": "Tajný klíč nebo URI otpauth",
+      "placeholder": "Klíč v Base32, např. JBSW Y3DP EHPK 3PXP, nebo otpauth://totp/…"
+    },
+    "issuer": "Vydavatel",
+    "account": "Účet",
+    "algorithm": "Algoritmus",
+    "digits": "Číslice",
+    "period": "Perioda (sekundy)",
+    "secret": "Tajný klíč (Base32)",
+    "fromUri": "Algoritmus, počet číslic a perioda pocházejí z URI.",
+    "uri": "URI otpauth",
+    "qrLabel": "QR kód URI otpauth",
+    "qrHint": "Naskenujte ho ověřovací aplikací a zkontrolujte, že zobrazuje stejné kódy jako níže.",
+    "current": "Aktuální kód",
+    "previous": "Předchozí",
+    "next": "Další",
+    "expiresIn": "Vyprší za {seconds} s",
+    "clock": "Kódy závisí na hodinách tohoto zařízení. Pokud nesouhlasí, zkontrolujte, že se čas nastavuje automaticky.",
+    "empty": "Vložte tajný klíč nebo URI otpauth a zobrazí se jeho kódy.",
+    "privacy": "Tajný klíč nikdy neopustí váš prohlížeč a neukládá se: po obnovení stránky zmizí.",
+    "actions": {
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!",
+      "newSecret": "Nový klíč"
+    },
+    "errors": {
+      "secret": "Klíč není platný Base32: použijte písmena A až Z a číslice 2 až 7.",
+      "uri": "Toto není URI otpauth://totp/.",
+      "hotp": "Toto je URI založené na čítači (HOTP). Totpy pracuje jen s časovými kódy (TOTP).",
+      "noSecret": "URI neobsahuje tajný klíč.",
+      "algorithm": "Nepodporovaný algoritmus. Použijte SHA1, SHA256 nebo SHA512.",
+      "digits": "Kódy musí mít 6, 7 nebo 8 číslic.",
+      "period": "Perioda musí být celý počet sekund od 1 do 3600.",
       "clipboard": "Nelze zkopírovat do schránky.",
       "generic": "Něco se pokazilo. Zkuste to znovu."
     }

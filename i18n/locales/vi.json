@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Mã hóa tệp và văn bản bằng mật khẩu",
       "description": "Khóa mọi tệp hoặc văn bản bằng mật khẩu với mã hóa AES-256, rồi mở lại tại đây bằng chính mật khẩu đó. Tất cả trong trình duyệt của bạn."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Tạo và kiểm tra mã 2FA",
+      "description": "Mã TOTP từ khóa bí mật hoặc URI otpauth, cùng khóa mới kèm mã QR để kiểm tra xác thực hai yếu tố. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Sai mật khẩu, hoặc dữ liệu đã bị thay đổi.",
       "tooLarge": "Tệp quá lớn. Giới hạn là {max}.",
       "noCrypto": "Trình duyệt của bạn không thể mã hóa trên trang này (Web Crypto không khả dụng).",
+      "clipboard": "Không thể sao chép vào clipboard.",
+      "generic": "Đã xảy ra lỗi. Vui lòng thử lại."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Lấy mã",
+      "create": "Tạo khóa"
+    },
+    "input": {
+      "label": "Khóa bí mật hoặc URI otpauth",
+      "placeholder": "Khóa Base32 như JBSW Y3DP EHPK 3PXP, hoặc otpauth://totp/…"
+    },
+    "issuer": "Nhà phát hành",
+    "account": "Tài khoản",
+    "algorithm": "Thuật toán",
+    "digits": "Số chữ số",
+    "period": "Chu kỳ (giây)",
+    "secret": "Khóa bí mật (Base32)",
+    "fromUri": "Thuật toán, số chữ số và chu kỳ lấy từ URI.",
+    "uri": "URI otpauth",
+    "qrLabel": "Mã QR của URI otpauth",
+    "qrHint": "Quét bằng ứng dụng xác thực của bạn và kiểm tra xem nó có hiện đúng các mã như bên dưới không.",
+    "current": "Mã hiện tại",
+    "previous": "Trước",
+    "next": "Tiếp theo",
+    "expiresIn": "Hết hạn sau {seconds} giây",
+    "clock": "Mã phụ thuộc vào đồng hồ của thiết bị này. Nếu mã không khớp, hãy kiểm tra xem giờ có được đặt tự động không.",
+    "empty": "Dán khóa bí mật hoặc URI otpauth để xem mã.",
+    "privacy": "Khóa bí mật không bao giờ rời khỏi trình duyệt của bạn và không được lưu: tải lại trang là nó biến mất.",
+    "actions": {
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!",
+      "newSecret": "Khóa mới"
+    },
+    "errors": {
+      "secret": "Khóa không phải Base32 hợp lệ: hãy dùng các chữ cái từ A đến Z và chữ số từ 2 đến 7.",
+      "uri": "Đây không phải URI otpauth://totp/.",
+      "hotp": "Đây là URI dựa trên bộ đếm (HOTP). Totpy chỉ hỗ trợ mã dựa trên thời gian (TOTP).",
+      "noSecret": "URI không chứa khóa bí mật.",
+      "algorithm": "Thuật toán không được hỗ trợ. Hãy dùng SHA1, SHA256 hoặc SHA512.",
+      "digits": "Mã phải có 6, 7 hoặc 8 chữ số.",
+      "period": "Chu kỳ phải là số giây nguyên từ 1 đến 3600.",
       "clipboard": "Không thể sao chép vào clipboard.",
       "generic": "Đã xảy ra lỗi. Vui lòng thử lại."
     }

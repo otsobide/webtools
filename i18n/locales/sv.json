@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Kryptera filer och text med ett lösenord",
       "description": "Lås vilken fil eller text som helst med ett lösenord och AES-256-kryptering, och öppna den här igen med samma lösenord. Allt i din webbläsare."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Skapa och testa 2FA-koder",
+      "description": "TOTP-koder från en hemlig nyckel eller en otpauth-URI, plus nya nycklar med QR-kod för att testa tvåfaktorsautentisering. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Fel lösenord, eller så har datan ändrats.",
       "tooLarge": "Filen är för stor. Gränsen är {max}.",
       "noCrypto": "Din webbläsare kan inte kryptera på den här sidan (Web Crypto är inte tillgängligt).",
+      "clipboard": "Kunde inte kopiera till urklipp.",
+      "generic": "Något gick fel. Försök igen."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Hämta koder",
+      "create": "Skapa nyckel"
+    },
+    "input": {
+      "label": "Hemlig nyckel eller otpauth-URI",
+      "placeholder": "Base32-nyckel som JBSW Y3DP EHPK 3PXP, eller otpauth://totp/…"
+    },
+    "issuer": "Utfärdare",
+    "account": "Konto",
+    "algorithm": "Algoritm",
+    "digits": "Siffror",
+    "period": "Period (sekunder)",
+    "secret": "Hemlig nyckel (Base32)",
+    "fromUri": "Algoritm, siffror och period kommer från URI:n.",
+    "uri": "otpauth-URI",
+    "qrLabel": "QR-kod för otpauth-URI:n",
+    "qrHint": "Skanna den med din autentiseringsapp och kontrollera att den visar samma koder som nedan.",
+    "current": "Aktuell kod",
+    "previous": "Föregående",
+    "next": "Nästa",
+    "expiresIn": "Går ut om {seconds} sekunder",
+    "clock": "Koderna beror på enhetens klocka. Om de inte stämmer, kontrollera att tiden ställs in automatiskt.",
+    "empty": "Klistra in en hemlig nyckel eller en otpauth-URI för att se koderna.",
+    "privacy": "Nyckeln lämnar aldrig din webbläsare och sparas inte: ladda om sidan så är den borta.",
+    "actions": {
+      "copy": "Kopiera",
+      "copied": "Kopierat!",
+      "newSecret": "Ny nyckel"
+    },
+    "errors": {
+      "secret": "Nyckeln är inte giltig Base32: använd bokstäverna A till Z och siffrorna 2 till 7.",
+      "uri": "Det här är ingen otpauth://totp/-URI.",
+      "hotp": "Det här är en räknarbaserad URI (HOTP). Totpy hanterar bara tidsbaserade koder (TOTP).",
+      "noSecret": "URI:n innehåller ingen hemlig nyckel.",
+      "algorithm": "Algoritmen stöds inte. Använd SHA1, SHA256 eller SHA512.",
+      "digits": "Koderna måste ha 6, 7 eller 8 siffror.",
+      "period": "Perioden måste vara ett heltal sekunder mellan 1 och 3600.",
       "clipboard": "Kunde inte kopiera till urklipp.",
       "generic": "Något gick fel. Försök igen."
     }

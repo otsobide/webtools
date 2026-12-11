@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "파일과 텍스트를 비밀번호로 암호화",
       "description": "어떤 파일이나 텍스트든 AES-256 암호화와 비밀번호로 잠그고, 같은 비밀번호로 여기서 엽니다. 모두 브라우저에서 처리됩니다."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "2FA 코드 생성 및 테스트",
+      "description": "시크릿 키나 otpauth URI로 TOTP 코드를 만들고, 2단계 인증 테스트용 새 시크릿과 QR 코드도 생성합니다. 모두 브라우저에서 처리됩니다."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "비밀번호가 틀렸거나 데이터가 변경되었습니다.",
       "tooLarge": "파일이 너무 큽니다. 한도는 {max}입니다.",
       "noCrypto": "이 페이지에서는 브라우저가 암호화할 수 없습니다 (Web Crypto를 사용할 수 없음).",
+      "clipboard": "클립보드에 복사할 수 없습니다.",
+      "generic": "문제가 발생했습니다. 다시 시도하세요."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "코드 보기",
+      "create": "시크릿 만들기"
+    },
+    "input": {
+      "label": "시크릿 키 또는 otpauth URI",
+      "placeholder": "JBSW Y3DP EHPK 3PXP 같은 Base32 시크릿 또는 otpauth://totp/…"
+    },
+    "issuer": "발급자",
+    "account": "계정",
+    "algorithm": "알고리즘",
+    "digits": "자릿수",
+    "period": "주기(초)",
+    "secret": "시크릿 키 (Base32)",
+    "fromUri": "알고리즘, 자릿수, 주기는 URI에서 가져왔습니다.",
+    "uri": "otpauth URI",
+    "qrLabel": "otpauth URI의 QR 코드",
+    "qrHint": "인증 앱으로 스캔한 뒤 아래와 같은 코드가 표시되는지 확인하세요.",
+    "current": "현재 코드",
+    "previous": "이전",
+    "next": "다음",
+    "expiresIn": "{seconds}초 후 만료",
+    "clock": "코드는 이 기기의 시계에 따라 달라집니다. 일치하지 않으면 시간이 자동으로 설정되어 있는지 확인하세요.",
+    "empty": "시크릿 키나 otpauth URI를 붙여넣으면 코드가 표시됩니다.",
+    "privacy": "시크릿 키는 브라우저 밖으로 나가지 않으며 저장되지도 않습니다. 페이지를 새로 고치면 사라집니다.",
+    "actions": {
+      "copy": "복사",
+      "copied": "복사되었습니다!",
+      "newSecret": "새 시크릿"
+    },
+    "errors": {
+      "secret": "시크릿 키가 올바른 Base32가 아닙니다. A~Z 문자와 2~7 숫자를 사용하세요.",
+      "uri": "otpauth://totp/ URI가 아닙니다.",
+      "hotp": "카운터 기반(HOTP) URI입니다. Totpy는 시간 기반(TOTP) 코드만 처리합니다.",
+      "noSecret": "URI에 시크릿 키가 없습니다.",
+      "algorithm": "지원하지 않는 알고리즘입니다. SHA1, SHA256 또는 SHA512를 사용하세요.",
+      "digits": "코드는 6, 7 또는 8자리여야 합니다.",
+      "period": "주기는 1에서 3600 사이의 정수(초)여야 합니다.",
       "clipboard": "클립보드에 복사할 수 없습니다.",
       "generic": "문제가 발생했습니다. 다시 시도하세요."
     }

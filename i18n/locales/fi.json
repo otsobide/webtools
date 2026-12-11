@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Salaa tiedostot ja tekstit salasanalla",
       "description": "Lukitse mikä tahansa tiedosto tai teksti salasanalla AES-256-salauksella ja avaa se täällä samalla salasanalla. Kaikki selaimessasi."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Luo ja testaa 2FA-koodeja",
+      "description": "TOTP-koodit salaisesta avaimesta tai otpauth-URI:sta sekä uusia avaimia QR-koodeineen kaksivaiheisen tunnistautumisen testaamiseen. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Väärä salasana, tai tietoja on muutettu.",
       "tooLarge": "Tiedosto on liian suuri. Raja on {max}.",
       "noCrypto": "Selaimesi ei voi salata tällä sivulla (Web Crypto ei ole käytettävissä).",
+      "clipboard": "Leikepöydälle ei voitu kopioida.",
+      "generic": "Jokin meni vikaan. Yritä uudelleen."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Hae koodit",
+      "create": "Luo avain"
+    },
+    "input": {
+      "label": "Salainen avain tai otpauth-URI",
+      "placeholder": "Base32-avain, esim. JBSW Y3DP EHPK 3PXP, tai otpauth://totp/…"
+    },
+    "issuer": "Myöntäjä",
+    "account": "Tili",
+    "algorithm": "Algoritmi",
+    "digits": "Numerot",
+    "period": "Jakso (sekuntia)",
+    "secret": "Salainen avain (Base32)",
+    "fromUri": "Algoritmi, numeroiden määrä ja jakso tulevat URI:sta.",
+    "uri": "otpauth-URI",
+    "qrLabel": "otpauth-URI:n QR-koodi",
+    "qrHint": "Skannaa se todennussovelluksellasi ja tarkista, että se näyttää samat koodit kuin alla.",
+    "current": "Nykyinen koodi",
+    "previous": "Edellinen",
+    "next": "Seuraava",
+    "expiresIn": "Vanhenee: {seconds} s",
+    "clock": "Koodit riippuvat tämän laitteen kellosta. Jos ne eivät täsmää, tarkista, että aika asetetaan automaattisesti.",
+    "empty": "Liitä salainen avain tai otpauth-URI nähdäksesi koodit.",
+    "privacy": "Avain ei koskaan poistu selaimestasi eikä sitä tallenneta: lataa sivu uudelleen, niin se on poissa.",
+    "actions": {
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "newSecret": "Uusi avain"
+    },
+    "errors": {
+      "secret": "Avain ei ole kelvollista Base32-muotoa: käytä kirjaimia A–Z ja numeroita 2–7.",
+      "uri": "Tämä ei ole otpauth://totp/-URI.",
+      "hotp": "Tämä on laskuriin perustuva URI (HOTP). Totpy käsittelee vain aikaan perustuvia koodeja (TOTP).",
+      "noSecret": "URI ei sisällä salaista avainta.",
+      "algorithm": "Algoritmia ei tueta. Käytä SHA1, SHA256 tai SHA512.",
+      "digits": "Koodeissa on oltava 6, 7 tai 8 numeroa.",
+      "period": "Jakson on oltava kokonainen määrä sekunteja väliltä 1–3600.",
       "clipboard": "Leikepöydälle ei voitu kopioida.",
       "generic": "Jokin meni vikaan. Yritä uudelleen."
     }

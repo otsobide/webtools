@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Dateien und Texte mit Passwort verschlüsseln",
       "description": "Schützen Sie jede Datei und jeden Text mit einem Passwort und AES-256-Verschlüsselung und öffnen Sie sie hier mit demselben Passwort wieder. Alles im Browser."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "2FA-Codes erzeugen und testen",
+      "description": "TOTP-Codes aus einem Secret oder einer otpauth-URI, dazu neue Secrets mit QR-Code zum Testen von Zwei-Faktor-Einrichtungen. Alles im Browser."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Falsches Passwort, oder die Daten wurden verändert.",
       "tooLarge": "Die Datei ist zu groß. Die Grenze liegt bei {max}.",
       "noCrypto": "Ihr Browser kann auf dieser Seite nicht verschlüsseln (Web Crypto ist nicht verfügbar).",
+      "clipboard": "Konnte nicht in die Zwischenablage kopiert werden.",
+      "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Codes abrufen",
+      "create": "Secret erstellen"
+    },
+    "input": {
+      "label": "Secret oder otpauth-URI",
+      "placeholder": "Base32-Secret wie JBSW Y3DP EHPK 3PXP oder otpauth://totp/…"
+    },
+    "issuer": "Aussteller",
+    "account": "Konto",
+    "algorithm": "Algorithmus",
+    "digits": "Stellen",
+    "period": "Intervall (Sekunden)",
+    "secret": "Secret (Base32)",
+    "fromUri": "Algorithmus, Stellen und Intervall stammen aus der URI.",
+    "uri": "otpauth-URI",
+    "qrLabel": "QR-Code der otpauth-URI",
+    "qrHint": "Scannen Sie ihn mit Ihrer Authenticator-App und prüfen Sie, ob sie dieselben Codes wie unten anzeigt.",
+    "current": "Aktueller Code",
+    "previous": "Vorheriger",
+    "next": "Nächster",
+    "expiresIn": "Läuft in {seconds} Sekunden ab",
+    "clock": "Die Codes hängen von der Uhr dieses Geräts ab. Wenn sie nicht übereinstimmen, prüfen Sie, ob die Uhrzeit automatisch eingestellt wird.",
+    "empty": "Fügen Sie ein Secret oder eine otpauth-URI ein, um die Codes zu sehen.",
+    "privacy": "Das Secret verlässt nie Ihren Browser und wird nicht gespeichert: Nach dem Neuladen der Seite ist es weg.",
+    "actions": {
+      "copy": "Kopieren",
+      "copied": "Kopiert!",
+      "newSecret": "Neues Secret"
+    },
+    "errors": {
+      "secret": "Das Secret ist kein gültiges Base32: Verwenden Sie die Buchstaben A bis Z und die Ziffern 2 bis 7.",
+      "uri": "Das ist keine otpauth://totp/-URI.",
+      "hotp": "Das ist eine zählerbasierte URI (HOTP). Totpy unterstützt nur zeitbasierte Codes (TOTP).",
+      "noSecret": "Die URI enthält kein Secret.",
+      "algorithm": "Algorithmus nicht unterstützt. Verwenden Sie SHA1, SHA256 oder SHA512.",
+      "digits": "Codes müssen 6, 7 oder 8 Stellen haben.",
+      "period": "Das Intervall muss eine ganze Zahl von Sekunden zwischen 1 und 3600 sein.",
       "clipboard": "Konnte nicht in die Zwischenablage kopiert werden.",
       "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
     }

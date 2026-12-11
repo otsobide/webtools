@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Szyfruj pliki i teksty hasłem",
       "description": "Zabezpiecz dowolny plik lub tekst hasłem dzięki szyfrowaniu AES-256 i otwórz go tutaj tym samym hasłem. Wszystko w Twojej przeglądarce."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Generuj i testuj kody 2FA",
+      "description": "Kody TOTP z sekretu lub URI otpauth oraz nowe sekrety z kodem QR do testowania uwierzytelniania dwuskładnikowego. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Nieprawidłowe hasło albo dane zostały zmienione.",
       "tooLarge": "Plik jest za duży. Limit to {max}.",
       "noCrypto": "Twoja przeglądarka nie może szyfrować na tej stronie (Web Crypto jest niedostępne).",
+      "clipboard": "Nie udało się skopiować do schowka.",
+      "generic": "Coś poszło nie tak. Spróbuj ponownie."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Pobierz kody",
+      "create": "Utwórz sekret"
+    },
+    "input": {
+      "label": "Sekret lub URI otpauth",
+      "placeholder": "Sekret Base32, np. JBSW Y3DP EHPK 3PXP, albo otpauth://totp/…"
+    },
+    "issuer": "Wydawca",
+    "account": "Konto",
+    "algorithm": "Algorytm",
+    "digits": "Cyfry",
+    "period": "Okres (sekundy)",
+    "secret": "Sekret (Base32)",
+    "fromUri": "Algorytm, liczba cyfr i okres pochodzą z URI.",
+    "uri": "URI otpauth",
+    "qrLabel": "Kod QR dla URI otpauth",
+    "qrHint": "Zeskanuj go aplikacją uwierzytelniającą i sprawdź, czy pokazuje te same kody co poniżej.",
+    "current": "Bieżący kod",
+    "previous": "Poprzedni",
+    "next": "Następny",
+    "expiresIn": "Wygasa za {seconds} s",
+    "clock": "Kody zależą od zegara tego urządzenia. Jeśli się nie zgadzają, sprawdź, czy czas jest ustawiany automatycznie.",
+    "empty": "Wklej sekret lub URI otpauth, aby zobaczyć kody.",
+    "privacy": "Sekret nigdy nie opuszcza Twojej przeglądarki i nie jest zapisywany: po odświeżeniu strony znika.",
+    "actions": {
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!",
+      "newSecret": "Nowy sekret"
+    },
+    "errors": {
+      "secret": "Sekret nie jest poprawnym Base32: użyj liter od A do Z i cyfr od 2 do 7.",
+      "uri": "To nie jest URI otpauth://totp/.",
+      "hotp": "To jest URI oparty na liczniku (HOTP). Totpy obsługuje tylko kody oparte na czasie (TOTP).",
+      "noSecret": "URI nie zawiera sekretu.",
+      "algorithm": "Nieobsługiwany algorytm. Użyj SHA1, SHA256 lub SHA512.",
+      "digits": "Kody muszą mieć 6, 7 lub 8 cyfr.",
+      "period": "Okres musi być całkowitą liczbą sekund od 1 do 3600.",
       "clipboard": "Nie udało się skopiować do schowka.",
       "generic": "Coś poszło nie tak. Spróbuj ponownie."
     }

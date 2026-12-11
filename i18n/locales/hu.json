@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Fájlok és szövegek titkosítása jelszóval",
       "description": "Zárjon le bármilyen fájlt vagy szöveget jelszóval, AES-256 titkosítással, és nyissa meg itt ugyanazzal a jelszóval. Mindez a böngészőben."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "2FA-kódok generálása és tesztelése",
+      "description": "TOTP-kódok titkos kulcsból vagy otpauth URI-ból, valamint új kulcsok QR-kóddal a kétlépcsős azonosítás teszteléséhez. Mindez a böngészőben."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Hibás jelszó, vagy az adatokat módosították.",
       "tooLarge": "A fájl túl nagy. A korlát: {max}.",
       "noCrypto": "A böngészője ezen az oldalon nem tud titkosítani (a Web Crypto nem érhető el).",
+      "clipboard": "Nem sikerült a vágólapra másolni.",
+      "generic": "Hiba történt. Próbálja újra."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Kódok",
+      "create": "Kulcs létrehozása"
+    },
+    "input": {
+      "label": "Titkos kulcs vagy otpauth URI",
+      "placeholder": "Base32 kulcs, pl. JBSW Y3DP EHPK 3PXP, vagy otpauth://totp/…"
+    },
+    "issuer": "Kibocsátó",
+    "account": "Fiók",
+    "algorithm": "Algoritmus",
+    "digits": "Számjegyek",
+    "period": "Időköz (másodperc)",
+    "secret": "Titkos kulcs (Base32)",
+    "fromUri": "Az algoritmus, a számjegyek száma és az időköz az URI-ból származik.",
+    "uri": "otpauth URI",
+    "qrLabel": "Az otpauth URI QR-kódja",
+    "qrHint": "Olvassa be a hitelesítő alkalmazással, és ellenőrizze, hogy ugyanazokat a kódokat mutatja-e, mint lent.",
+    "current": "Aktuális kód",
+    "previous": "Előző",
+    "next": "Következő",
+    "expiresIn": "Lejár: {seconds} mp múlva",
+    "clock": "A kódok az eszköz órájától függenek. Ha nem egyeznek, ellenőrizze, hogy az idő beállítása automatikus-e.",
+    "empty": "Illesszen be egy titkos kulcsot vagy otpauth URI-t a kódok megjelenítéséhez.",
+    "privacy": "A kulcs soha nem hagyja el a böngészőt, és nem kerül mentésre: az oldal újratöltésével eltűnik.",
+    "actions": {
+      "copy": "Másolás",
+      "copied": "Másolva!",
+      "newSecret": "Új kulcs"
+    },
+    "errors": {
+      "secret": "A kulcs nem érvényes Base32: használja az A–Z betűket és a 2–7 számjegyeket.",
+      "uri": "Ez nem otpauth://totp/ URI.",
+      "hotp": "Ez számlálóalapú URI (HOTP). A Totpy csak időalapú kódokat kezel (TOTP).",
+      "noSecret": "Az URI nem tartalmaz titkos kulcsot.",
+      "algorithm": "Nem támogatott algoritmus. Használja a SHA1, SHA256 vagy SHA512 algoritmust.",
+      "digits": "A kódoknak 6, 7 vagy 8 számjegyből kell állniuk.",
+      "period": "Az időköznek 1 és 3600 közötti egész számú másodpercnek kell lennie.",
       "clipboard": "Nem sikerült a vágólapra másolni.",
       "generic": "Hiba történt. Próbálja újra."
     }

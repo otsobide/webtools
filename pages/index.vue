@@ -14,9 +14,9 @@ const localePath = useLocalePath()
 const categoriesRaw = [
   { id: 'imageEdit', tools: ['mochi', 'metaimg', 'convy', 'pixely', 'brandy', 'croppy', 'flippy', 'typewriter'] },
   { id: 'documents', tools: ['stapler', 'scissor', 'pdfspinner', 'albumy', 'metapdf', 'markpdf', 'wordy', 'inky', 'casey', 'snappy', 'signy'] },
-  { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky', 'ghosty', 'signy', 'padlock'] },
+  { id: 'privacy', tools: ['metaimg', 'createpass', 'hashy', 'inky', 'ghosty', 'signy', 'padlock', 'totpy'] },
   { id: 'generators', tools: ['createpass', 'idkun', 'combiny', 'lorempad', 'mdtably', 'qrgen', 'randy'] },
-  { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun', 'casey', 'ghosty'] },
+  { id: 'dev', tools: ['csvjson', 'jsonpad', 'regexpad', 'yamljson', 'urlpad', 'codecpad', 'jwtdecoder', 'diffy', 'cronpad', 'idkun', 'casey', 'ghosty', 'totpy'] },
   { id: 'design', tools: ['gradienty', 'shadowy', 'colory', 'picky', 'unity'] },
   { id: 'calculators', tools: ['timely', 'basey', 'lapsy', 'yieldy'] },
 ] as const
@@ -69,6 +69,7 @@ const toolPaths: Record<string, string> = {
   snappy: '/snappy',
   signy: '/signy',
   padlock: '/padlock',
+  totpy: '/totpy',
 }
 
 const categories = computed(() =>

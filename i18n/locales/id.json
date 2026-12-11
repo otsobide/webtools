@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Enkripsi file dan teks dengan kata sandi",
       "description": "Kunci file atau teks apa pun dengan kata sandi menggunakan enkripsi AES-256, lalu buka di sini dengan kata sandi yang sama. Semua di peramban Anda."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Buat dan uji kode 2FA",
+      "description": "Kode TOTP dari kunci rahasia atau URI otpauth, serta kunci baru beserta kode QR-nya untuk menguji autentikasi dua faktor. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Kata sandi salah, atau data telah diubah.",
       "tooLarge": "File terlalu besar. Batasnya {max}.",
       "noCrypto": "Peramban Anda tidak dapat mengenkripsi di halaman ini (Web Crypto tidak tersedia).",
+      "clipboard": "Tidak dapat menyalin ke clipboard.",
+      "generic": "Terjadi kesalahan. Silakan coba lagi."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Lihat kode",
+      "create": "Buat kunci"
+    },
+    "input": {
+      "label": "Kunci rahasia atau URI otpauth",
+      "placeholder": "Kunci Base32 seperti JBSW Y3DP EHPK 3PXP, atau otpauth://totp/…"
+    },
+    "issuer": "Penerbit",
+    "account": "Akun",
+    "algorithm": "Algoritma",
+    "digits": "Digit",
+    "period": "Periode (detik)",
+    "secret": "Kunci rahasia (Base32)",
+    "fromUri": "Algoritma, jumlah digit, dan periode diambil dari URI.",
+    "uri": "URI otpauth",
+    "qrLabel": "Kode QR untuk URI otpauth",
+    "qrHint": "Pindai dengan aplikasi autentikator Anda dan pastikan kodenya sama dengan yang ada di bawah.",
+    "current": "Kode saat ini",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "expiresIn": "Kedaluwarsa dalam {seconds} detik",
+    "clock": "Kode bergantung pada jam perangkat ini. Jika tidak cocok, pastikan waktu diatur secara otomatis.",
+    "empty": "Tempel kunci rahasia atau URI otpauth untuk melihat kodenya.",
+    "privacy": "Kunci rahasia tidak pernah keluar dari peramban Anda dan tidak disimpan: muat ulang halaman dan kunci itu hilang.",
+    "actions": {
+      "copy": "Salin",
+      "copied": "Tersalin!",
+      "newSecret": "Kunci baru"
+    },
+    "errors": {
+      "secret": "Kunci bukan Base32 yang valid: gunakan huruf A sampai Z dan angka 2 sampai 7.",
+      "uri": "Ini bukan URI otpauth://totp/.",
+      "hotp": "Ini URI berbasis penghitung (HOTP). Totpy hanya menangani kode berbasis waktu (TOTP).",
+      "noSecret": "URI tidak berisi kunci rahasia.",
+      "algorithm": "Algoritma tidak didukung. Gunakan SHA1, SHA256, atau SHA512.",
+      "digits": "Kode harus terdiri dari 6, 7, atau 8 digit.",
+      "period": "Periode harus berupa bilangan bulat detik dari 1 sampai 3600.",
       "clipboard": "Tidak dapat menyalin ke clipboard.",
       "generic": "Terjadi kesalahan. Silakan coba lagi."
     }

@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Kryptér filer og tekst med en adgangskode",
       "description": "Lås enhver fil eller tekst med en adgangskode og AES-256-kryptering, og åbn den her igen med samme adgangskode. Alt i din browser."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Generér og test 2FA-koder",
+      "description": "TOTP-koder ud fra en hemmelig nøgle eller en otpauth-URI, plus nye nøgler med QR-kode til at teste totrinsbekræftelse. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Forkert adgangskode, eller dataene er blevet ændret.",
       "tooLarge": "Filen er for stor. Grænsen er {max}.",
       "noCrypto": "Din browser kan ikke kryptere på denne side (Web Crypto er ikke tilgængelig).",
+      "clipboard": "Kunne ikke kopiere til udklipsholderen.",
+      "generic": "Noget gik galt. Prøv igen."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Hent koder",
+      "create": "Opret nøgle"
+    },
+    "input": {
+      "label": "Hemmelig nøgle eller otpauth-URI",
+      "placeholder": "Base32-nøgle som JBSW Y3DP EHPK 3PXP, eller otpauth://totp/…"
+    },
+    "issuer": "Udsteder",
+    "account": "Konto",
+    "algorithm": "Algoritme",
+    "digits": "Cifre",
+    "period": "Periode (sekunder)",
+    "secret": "Hemmelig nøgle (Base32)",
+    "fromUri": "Algoritme, cifre og periode kommer fra URI'en.",
+    "uri": "otpauth-URI",
+    "qrLabel": "QR-kode for otpauth-URI'en",
+    "qrHint": "Scan den med din godkendelsesapp, og tjek at den viser de samme koder som nedenfor.",
+    "current": "Aktuel kode",
+    "previous": "Forrige",
+    "next": "Næste",
+    "expiresIn": "Udløber om {seconds} sekunder",
+    "clock": "Koderne afhænger af enhedens ur. Hvis de ikke passer, så tjek at tiden indstilles automatisk.",
+    "empty": "Indsæt en hemmelig nøgle eller en otpauth-URI for at se koderne.",
+    "privacy": "Nøglen forlader aldrig din browser og gemmes ikke: genindlæs siden, så er den væk.",
+    "actions": {
+      "copy": "Kopiér",
+      "copied": "Kopieret!",
+      "newSecret": "Ny nøgle"
+    },
+    "errors": {
+      "secret": "Nøglen er ikke gyldig Base32: brug bogstaverne A til Z og cifrene 2 til 7.",
+      "uri": "Dette er ikke en otpauth://totp/-URI.",
+      "hotp": "Dette er en tællerbaseret URI (HOTP). Totpy håndterer kun tidsbaserede koder (TOTP).",
+      "noSecret": "URI'en indeholder ingen hemmelig nøgle.",
+      "algorithm": "Algoritmen understøttes ikke. Brug SHA1, SHA256 eller SHA512.",
+      "digits": "Koder skal have 6, 7 eller 8 cifre.",
+      "period": "Perioden skal være et helt antal sekunder fra 1 til 3600.",
       "clipboard": "Kunne ikke kopiere til udklipsholderen.",
       "generic": "Noget gik galt. Prøv igen."
     }

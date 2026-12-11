@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Dosyaları ve metinleri parolayla şifrele",
       "description": "Herhangi bir dosyayı veya metni AES-256 şifrelemesiyle bir parolaya bağlayın ve burada aynı parolayla açın. Hepsi tarayıcınızda."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "2FA kodları oluştur ve test et",
+      "description": "Bir gizli anahtardan veya otpauth URI'sinden TOTP kodları; ayrıca iki adımlı doğrulamayı test etmek için QR kodlu yeni anahtarlar. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Parola yanlış ya da veriler değiştirilmiş.",
       "tooLarge": "Dosya çok büyük. Sınır: {max}.",
       "noCrypto": "Tarayıcınız bu sayfada şifreleme yapamıyor (Web Crypto kullanılamıyor).",
+      "clipboard": "Panoya kopyalanamadı.",
+      "generic": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Kodları al",
+      "create": "Anahtar oluştur"
+    },
+    "input": {
+      "label": "Gizli anahtar veya otpauth URI",
+      "placeholder": "JBSW Y3DP EHPK 3PXP gibi bir Base32 anahtarı ya da otpauth://totp/…"
+    },
+    "issuer": "Sağlayıcı",
+    "account": "Hesap",
+    "algorithm": "Algoritma",
+    "digits": "Basamak",
+    "period": "Süre (saniye)",
+    "secret": "Gizli anahtar (Base32)",
+    "fromUri": "Algoritma, basamak sayısı ve süre URI'den alındı.",
+    "uri": "otpauth URI",
+    "qrLabel": "otpauth URI için QR kodu",
+    "qrHint": "Doğrulama uygulamanızla tarayın ve aşağıdakiyle aynı kodları gösterdiğini kontrol edin.",
+    "current": "Geçerli kod",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "expiresIn": "Kalan süre: {seconds} sn",
+    "clock": "Kodlar bu cihazın saatine bağlıdır. Eşleşmiyorlarsa saatin otomatik ayarlandığını kontrol edin.",
+    "empty": "Kodları görmek için bir gizli anahtar veya otpauth URI yapıştırın.",
+    "privacy": "Gizli anahtar tarayıcınızdan asla çıkmaz ve kaydedilmez: sayfayı yenilediğinizde kaybolur.",
+    "actions": {
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!",
+      "newSecret": "Yeni anahtar"
+    },
+    "errors": {
+      "secret": "Anahtar geçerli bir Base32 değil: A–Z harflerini ve 2–7 rakamlarını kullanın.",
+      "uri": "Bu bir otpauth://totp/ URI değil.",
+      "hotp": "Bu sayaca dayalı bir URI (HOTP). Totpy yalnızca zamana dayalı kodlarla (TOTP) çalışır.",
+      "noSecret": "URI gizli anahtar içermiyor.",
+      "algorithm": "Desteklenmeyen algoritma. SHA1, SHA256 veya SHA512 kullanın.",
+      "digits": "Kodlar 6, 7 veya 8 basamaklı olmalıdır.",
+      "period": "Süre, 1 ile 3600 arasında tam sayı olarak saniye cinsinden olmalıdır.",
       "clipboard": "Panoya kopyalanamadı.",
       "generic": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
     }

@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Encrypt files and text with a password",
       "description": "Lock any file or text with a password using AES-256 encryption, and unlock it here with the same password. All in your browser."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Generate and test 2FA codes",
+      "description": "TOTP codes from a secret or an otpauth URI, plus new secrets with their QR code to test two-factor setups. All in your browser."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Wrong password, or the data has been altered.",
       "tooLarge": "The file is too large. The limit is {max}.",
       "noCrypto": "Your browser can't encrypt on this page (Web Crypto is not available).",
+      "clipboard": "Could not copy to clipboard.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Get codes",
+      "create": "Create secret"
+    },
+    "input": {
+      "label": "Secret or otpauth URI",
+      "placeholder": "Base32 secret such as JBSW Y3DP EHPK 3PXP, or otpauth://totp/…"
+    },
+    "issuer": "Issuer",
+    "account": "Account",
+    "algorithm": "Algorithm",
+    "digits": "Digits",
+    "period": "Period (seconds)",
+    "secret": "Secret (Base32)",
+    "fromUri": "Algorithm, digits and period come from the URI.",
+    "uri": "otpauth URI",
+    "qrLabel": "QR code of the otpauth URI",
+    "qrHint": "Scan it with your authenticator app and check that it shows the same codes as below.",
+    "current": "Current code",
+    "previous": "Previous",
+    "next": "Next",
+    "expiresIn": "Expires in {seconds} seconds",
+    "clock": "Codes depend on this device's clock. If they don't match, check that the time is set automatically.",
+    "empty": "Paste a secret or an otpauth URI to see its codes.",
+    "privacy": "The secret never leaves your browser and is not stored: reload the page and it is gone.",
+    "actions": {
+      "copy": "Copy",
+      "copied": "Copied!",
+      "newSecret": "New secret"
+    },
+    "errors": {
+      "secret": "The secret is not valid Base32: use the letters A to Z and the digits 2 to 7.",
+      "uri": "This is not an otpauth://totp/ URI.",
+      "hotp": "This is a counter-based (HOTP) URI. Totpy only handles time-based (TOTP) codes.",
+      "noSecret": "The URI has no secret.",
+      "algorithm": "Unsupported algorithm. Use SHA1, SHA256 or SHA512.",
+      "digits": "Codes must have 6, 7 or 8 digits.",
+      "period": "The period must be a whole number of seconds from 1 to 3600.",
       "clipboard": "Could not copy to clipboard.",
       "generic": "Something went wrong. Please try again."
     }

@@ -250,6 +250,11 @@
       "name": "Padlock",
       "tagline": "Criptează fișiere și texte cu o parolă",
       "description": "Protejează orice fișier sau text cu o parolă prin criptare AES-256 și deschide-l aici cu aceeași parolă. Totul în browserul tău."
+    },
+    "totpy": {
+      "name": "Totpy",
+      "tagline": "Generează și testează coduri 2FA",
+      "description": "Coduri TOTP dintr-un secret sau un URI otpauth, plus secrete noi cu codul lor QR pentru a testa autentificarea în doi pași. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1938,6 +1943,49 @@
       "decrypt": "Parolă greșită sau datele au fost modificate.",
       "tooLarge": "Fișierul este prea mare. Limita este {max}.",
       "noCrypto": "Browserul tău nu poate cripta pe această pagină (Web Crypto nu este disponibil).",
+      "clipboard": "Nu s-a putut copia în clipboard.",
+      "generic": "Ceva n-a mers bine. Încearcă din nou."
+    }
+  },
+  "totpy": {
+    "mode": {
+      "codes": "Obține coduri",
+      "create": "Creează secret"
+    },
+    "input": {
+      "label": "Secret sau URI otpauth",
+      "placeholder": "Secret Base32, de ex. JBSW Y3DP EHPK 3PXP, sau otpauth://totp/…"
+    },
+    "issuer": "Emitent",
+    "account": "Cont",
+    "algorithm": "Algoritm",
+    "digits": "Cifre",
+    "period": "Perioadă (secunde)",
+    "secret": "Secret (Base32)",
+    "fromUri": "Algoritmul, cifrele și perioada provin din URI.",
+    "uri": "URI otpauth",
+    "qrLabel": "Codul QR al URI-ului otpauth",
+    "qrHint": "Scanează-l cu aplicația ta de autentificare și verifică dacă arată aceleași coduri ca mai jos.",
+    "current": "Codul actual",
+    "previous": "Anterior",
+    "next": "Următor",
+    "expiresIn": "Expiră în {seconds} s",
+    "clock": "Codurile depind de ceasul acestui dispozitiv. Dacă nu se potrivesc, verifică dacă ora se setează automat.",
+    "empty": "Lipește un secret sau un URI otpauth pentru a-i vedea codurile.",
+    "privacy": "Secretul nu părăsește niciodată browserul tău și nu este salvat: reîncarci pagina și dispare.",
+    "actions": {
+      "copy": "Copiază",
+      "copied": "Copiat!",
+      "newSecret": "Secret nou"
+    },
+    "errors": {
+      "secret": "Secretul nu este Base32 valid: folosește literele de la A la Z și cifrele de la 2 la 7.",
+      "uri": "Acesta nu este un URI otpauth://totp/.",
+      "hotp": "Acesta este un URI bazat pe contor (HOTP). Totpy lucrează doar cu coduri bazate pe timp (TOTP).",
+      "noSecret": "URI-ul nu conține secretul.",
+      "algorithm": "Algoritm neacceptat. Folosește SHA1, SHA256 sau SHA512.",
+      "digits": "Codurile trebuie să aibă 6, 7 sau 8 cifre.",
+      "period": "Perioada trebuie să fie un număr întreg de secunde între 1 și 3600.",
       "clipboard": "Nu s-a putut copia în clipboard.",
       "generic": "Ceva n-a mers bine. Încearcă din nou."
     }

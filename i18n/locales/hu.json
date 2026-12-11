@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Képek forgatása és tükrözése",
       "description": "Forgatás 90°-os lépésekben vagy tetszőleges szögben, tükrözés vízszintesen vagy függőlegesen, egy képen vagy egy egész csomagon egyszerre. Megtarthatja a formátumot, vagy menthet PNG, JPG vagy WebP formátumban. Mindezt az Ön böngészőjében."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Képek átalakítása ASCII-művészetté",
+      "description": "Kép átalakítása szöveggé klasszikus karakterekkel, blokkokkal vagy nagy felbontású Braille-írással. Állítsa be a szélességet, a fényerőt és a kontrasztot, adjon hozzá színt, majd másolja ki vagy töltse le .txt vagy PNG formátumban. Mindezt az Ön böngészőjében."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Nem nyitható meg képként: {names}",
       "preview": "A kép előnézete nem jeleníthető meg.",
       "export": "Nem sikerült menteni: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Húzzon ide egy képet, vagy kattintson a kiválasztáshoz",
+    "dropzoneHint": "Fotók, logók vagy rajzok. Az erős kontrasztú képek adják a legtisztább eredményt.",
+    "actions": {
+      "opening": "Megnyitás…",
+      "change": "Kép cseréje",
+      "copy": "Szöveg másolása",
+      "copied": "Másolva!",
+      "downloadTxt": ".txt letöltése",
+      "downloadPng": "PNG letöltése",
+      "processing": "Feldolgozás…",
+      "reset": "Beállítások visszaállítása"
+    },
+    "ramp": {
+      "label": "Karakterek",
+      "classic": "Klasszikus",
+      "detailed": "Részletes",
+      "blocks": "Blokkok",
+      "braille": "Braille (nagy felbontás)"
+    },
+    "columns": "Szélesség karakterben",
+    "brightness": "Fényerő",
+    "contrast": "Kontraszt",
+    "aspect": "Karakteralak",
+    "aspectHint": "Az egyes karakterek szélessége osztva a magasságukkal. A fix szélességű karakterek nagyjából feleakkora szélesek, mint amilyen magasak, így az alapértelmezett érték a legtöbb szerkesztőhöz és terminálhoz illik. 1-es értéknél nincs korrekció.",
+    "invert": "Invertálás (világos szöveg sötét háttéren)",
+    "color": "Szín",
+    "dither": "Dithering (lágyabb árnyalás)",
+    "preview": {
+      "size": "{columns} × {rows} karakter",
+      "capped": "Ez a kép nagyon magas, ezért a szélesség {columns} karakterre csökkent, hogy legfeljebb {rows} sor legyen.",
+      "colorHint": "A szín az előnézetben és a PNG-ben látszik. A kimásolt szöveg és a .txt fájl egyszerű szöveg."
+    },
+    "errors": {
+      "notImage": "A(z) {name} nem olyan kép, amelyet ez a böngésző meg tud nyitni.",
+      "generic": "Hiba történt a kép átalakítása közben.",
+      "copy": "Nem sikerült a vágólapra másolni. Jelölje ki a szöveget az előnézetben, és másolja ki kézzel."
     }
   },
   "dropzone": {

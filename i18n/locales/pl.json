@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Obracaj i odbijaj obrazy",
       "description": "Obracaj o 90° lub o dowolny kąt i odbijaj w poziomie lub w pionie, jeden obraz albo całą partię naraz. Zachowaj format lub zapisz jako PNG, JPG albo WebP. Wszystko w Twojej przeglądarce."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Zamieniaj obrazy w ASCII art",
+      "description": "Zamień obraz w tekst za pomocą klasycznych znaków, bloków lub alfabetu Braille'a w wysokiej rozdzielczości. Dostosuj szerokość, jasność i kontrast, dodaj kolor, a potem skopiuj wynik lub pobierz go jako .txt albo PNG. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Nie udało się otworzyć jako obrazu: {names}",
       "preview": "Nie udało się wyświetlić podglądu tego obrazu.",
       "export": "Nie udało się zapisać: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Przeciągnij obraz tutaj lub kliknij, aby wybrać",
+    "dropzoneHint": "Zdjęcia, logo lub rysunki. Obrazy o mocnym kontraście dają najwyraźniejsze wyniki.",
+    "actions": {
+      "opening": "Otwieranie…",
+      "change": "Zmień obraz",
+      "copy": "Kopiuj tekst",
+      "copied": "Skopiowano!",
+      "downloadTxt": "Pobierz .txt",
+      "downloadPng": "Pobierz PNG",
+      "processing": "Przetwarzanie…",
+      "reset": "Resetuj ustawienia"
+    },
+    "ramp": {
+      "label": "Znaki",
+      "classic": "Klasyczne",
+      "detailed": "Szczegółowe",
+      "blocks": "Bloki",
+      "braille": "Braille (wysoka rozdzielczość)"
+    },
+    "columns": "Szerokość w znakach",
+    "brightness": "Jasność",
+    "contrast": "Kontrast",
+    "aspect": "Kształt znaku",
+    "aspectHint": "Szerokość podzielona przez wysokość każdego znaku. Znaki o stałej szerokości są mniej więcej dwa razy wyższe niż szersze, więc wartość domyślna pasuje do większości edytorów i terminali. Przy 1 nie ma korekty.",
+    "invert": "Odwróć (jasny tekst na ciemnym tle)",
+    "color": "Kolor",
+    "dither": "Dithering (łagodniejsze cieniowanie)",
+    "preview": {
+      "size": "Znaki: {columns} × {rows}",
+      "capped": "Ten obraz jest bardzo wysoki, więc szerokość zmniejszono do {columns} znaków, aby zmieścić się w {rows} wierszach.",
+      "colorHint": "Kolor widać w podglądzie i w pliku PNG. Skopiowany tekst i plik .txt to zwykły tekst."
+    },
+    "errors": {
+      "notImage": "{name} nie jest obrazem, który ta przeglądarka potrafi otworzyć.",
+      "generic": "Coś poszło nie tak podczas konwersji obrazu.",
+      "copy": "Nie udało się skopiować do schowka. Zaznacz tekst w podglądzie i skopiuj go ręcznie."
     }
   },
   "dropzone": {

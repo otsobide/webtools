@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Gira y voltea imágenes",
       "description": "Gira en pasos de 90° o con cualquier ángulo y voltea en horizontal o en vertical, una imagen o un lote entero a la vez. Mantén el formato o guarda en PNG, JPG o WebP. Todo en tu navegador."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Convierte imágenes en arte ASCII",
+      "description": "Transforma una imagen en texto con caracteres clásicos, bloques o braille de alta resolución. Ajusta el ancho, el brillo y el contraste, añade color y cópialo o descárgalo como .txt o PNG. Todo en tu navegador."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "No se pudo abrir como imagen: {names}",
       "preview": "No se pudo mostrar la vista previa de esta imagen.",
       "export": "No se pudo guardar: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Arrastra una imagen aquí o haz clic para seleccionarla",
+    "dropzoneHint": "Fotos, logotipos o dibujos. Las imágenes con mucho contraste dan los resultados más nítidos.",
+    "actions": {
+      "opening": "Abriendo…",
+      "change": "Cambiar imagen",
+      "copy": "Copiar texto",
+      "copied": "¡Copiado!",
+      "downloadTxt": "Descargar .txt",
+      "downloadPng": "Descargar PNG",
+      "processing": "Procesando…",
+      "reset": "Restablecer ajustes"
+    },
+    "ramp": {
+      "label": "Caracteres",
+      "classic": "Clásicos",
+      "detailed": "Detallados",
+      "blocks": "Bloques",
+      "braille": "Braille (alta resolución)"
+    },
+    "columns": "Ancho en caracteres",
+    "brightness": "Brillo",
+    "contrast": "Contraste",
+    "aspect": "Forma del carácter",
+    "aspectHint": "Ancho dividido entre alto de cada carácter. Los caracteres monoespaciados miden más o menos la mitad de ancho que de alto, así que el valor por defecto sirve para la mayoría de editores y terminales. Con 1 no se corrige nada.",
+    "invert": "Invertir (texto claro sobre fondo oscuro)",
+    "color": "Color",
+    "dither": "Tramado (sombreado más suave)",
+    "preview": {
+      "size": "{columns} × {rows} caracteres",
+      "capped": "Esta imagen es muy alta, así que el ancho se redujo a {columns} caracteres para no pasar de {rows} líneas.",
+      "colorHint": "El color se ve en la vista previa y en el PNG. El texto copiado y el archivo .txt son texto plano."
+    },
+    "errors": {
+      "notImage": "{name} no es una imagen que este navegador pueda abrir.",
+      "generic": "Algo falló al convertir la imagen.",
+      "copy": "No se pudo copiar al portapapeles. Selecciona el texto de la vista previa y cópialo a mano."
     }
   },
   "dropzone": {

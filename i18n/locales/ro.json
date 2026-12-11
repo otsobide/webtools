@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Rotește și oglindește imagini",
       "description": "Rotește în pași de 90° sau la orice unghi și oglindește pe orizontală sau pe verticală, o singură imagine sau un lot întreg deodată. Păstrează formatul sau salvează ca PNG, JPG sau WebP. Totul în browserul tău."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Transformă imagini în artă ASCII",
+      "description": "Convertește o imagine în text cu caractere clasice, blocuri sau Braille de înaltă rezoluție. Ajustează lățimea, luminozitatea și contrastul, adaugă culoare, apoi copiază rezultatul sau descarcă-l ca .txt sau PNG. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Nu s-a putut deschide ca imagine: {names}",
       "preview": "Nu s-a putut afișa previzualizarea acestei imagini.",
       "export": "Nu s-a putut salva: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Trage o imagine aici sau dă clic pentru a selecta una",
+    "dropzoneHint": "Fotografii, logouri sau desene. Imaginile cu contrast puternic dau cele mai clare rezultate.",
+    "actions": {
+      "opening": "Se deschide…",
+      "change": "Schimbă imaginea",
+      "copy": "Copiază textul",
+      "copied": "Copiat!",
+      "downloadTxt": "Descarcă .txt",
+      "downloadPng": "Descarcă PNG",
+      "processing": "Se procesează…",
+      "reset": "Resetează setările"
+    },
+    "ramp": {
+      "label": "Caractere",
+      "classic": "Clasice",
+      "detailed": "Detaliate",
+      "blocks": "Blocuri",
+      "braille": "Braille (înaltă rezoluție)"
+    },
+    "columns": "Lățime în caractere",
+    "brightness": "Luminozitate",
+    "contrast": "Contrast",
+    "aspect": "Forma caracterului",
+    "aspectHint": "Lățimea fiecărui caracter împărțită la înălțime. Caracterele monospațiate sunt cam de două ori mai înalte decât late, așa că valoarea implicită se potrivește majorității editoarelor și terminalelor. La 1 nu se face nicio corecție.",
+    "invert": "Inversează (text deschis pe fundal închis)",
+    "color": "Culoare",
+    "dither": "Dithering (umbrire mai fină)",
+    "preview": {
+      "size": "Caractere: {columns} × {rows}",
+      "capped": "Imaginea este foarte înaltă, așa că lățimea a fost redusă (caractere: {columns}) pentru ca numărul de rânduri să nu depășească {rows}.",
+      "colorHint": "Culoarea apare în previzualizare și în PNG. Textul copiat și fișierul .txt sunt text simplu."
+    },
+    "errors": {
+      "notImage": "{name} nu este o imagine pe care acest browser o poate deschide.",
+      "generic": "Ceva nu a mers bine la convertirea imaginii.",
+      "copy": "Nu s-a putut copia în clipboard. Selectează textul din previzualizare și copiază-l manual."
     }
   },
   "dropzone": {

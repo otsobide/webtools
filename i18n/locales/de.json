@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Bilder drehen und spiegeln",
       "description": "Drehen Sie in 90°-Schritten oder um einen beliebigen Winkel und spiegeln Sie horizontal oder vertikal, ein Bild oder einen ganzen Stapel auf einmal. Behalten Sie das Format bei oder speichern Sie als PNG, JPG oder WebP. Alles in Ihrem Browser."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Bilder in ASCII-Art verwandeln",
+      "description": "Wandeln Sie ein Bild in Text um: mit klassischen Zeichen, Blöcken oder hochauflösender Braille-Schrift. Passen Sie Breite, Helligkeit und Kontrast an, fügen Sie Farbe hinzu und kopieren Sie das Ergebnis oder laden Sie es als .txt oder PNG herunter. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Konnte nicht als Bild geöffnet werden: {names}",
       "preview": "Die Vorschau dieses Bildes konnte nicht angezeigt werden.",
       "export": "Konnte nicht gespeichert werden: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Ziehen Sie ein Bild hierher oder klicken Sie, um eines auszuwählen",
+    "dropzoneHint": "Fotos, Logos oder Zeichnungen. Kontrastreiche Bilder liefern die klarsten Ergebnisse.",
+    "actions": {
+      "opening": "Wird geöffnet…",
+      "change": "Bild ändern",
+      "copy": "Text kopieren",
+      "copied": "Kopiert!",
+      "downloadTxt": ".txt herunterladen",
+      "downloadPng": "PNG herunterladen",
+      "processing": "Verarbeitung…",
+      "reset": "Einstellungen zurücksetzen"
+    },
+    "ramp": {
+      "label": "Zeichen",
+      "classic": "Klassisch",
+      "detailed": "Detailliert",
+      "blocks": "Blöcke",
+      "braille": "Braille (hohe Auflösung)"
+    },
+    "columns": "Breite in Zeichen",
+    "brightness": "Helligkeit",
+    "contrast": "Kontrast",
+    "aspect": "Zeichenform",
+    "aspectHint": "Breite geteilt durch Höhe jedes Zeichens. Festbreitenzeichen sind etwa halb so breit wie hoch, daher passt der Standardwert für die meisten Editoren und Terminals. Bei 1 wird nichts korrigiert.",
+    "invert": "Invertieren (heller Text auf dunklem Hintergrund)",
+    "color": "Farbe",
+    "dither": "Dithering (weichere Schattierung)",
+    "preview": {
+      "size": "{columns} × {rows} Zeichen",
+      "capped": "Dieses Bild ist sehr hoch, deshalb wurde die Breite auf {columns} Zeichen verringert, damit es höchstens {rows} Zeilen werden.",
+      "colorHint": "Die Farbe ist in der Vorschau und im PNG zu sehen. Kopierter Text und die .txt-Datei sind reiner Text."
+    },
+    "errors": {
+      "notImage": "{name} ist kein Bild, das dieser Browser öffnen kann.",
+      "generic": "Beim Umwandeln des Bildes ist etwas schiefgelaufen.",
+      "copy": "Kopieren in die Zwischenablage nicht möglich. Markieren Sie den Text in der Vorschau und kopieren Sie ihn von Hand."
     }
   },
   "dropzone": {

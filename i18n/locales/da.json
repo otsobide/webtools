@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Rotér og spejlvend billeder",
       "description": "Rotér i trin på 90° eller i en vilkårlig vinkel, og spejlvend vandret eller lodret, ét billede eller en hel bunke på én gang. Behold formatet, eller gem som PNG, JPG eller WebP. Alt i din browser."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Lav billeder om til ASCII-kunst",
+      "description": "Konvertér et billede til tekst med klassiske tegn, blokke eller braille i høj opløsning. Justér bredde, lysstyrke og kontrast, tilføj farve, og kopiér resultatet eller hent det som .txt eller PNG. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Kunne ikke åbnes som billede: {names}",
       "preview": "Kunne ikke vise forhåndsvisningen af dette billede.",
       "export": "Kunne ikke gemmes: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Træk et billede herhen, eller klik for at vælge et",
+    "dropzoneHint": "Fotos, logoer eller tegninger. Billeder med stærk kontrast giver de skarpeste resultater.",
+    "actions": {
+      "opening": "Åbner…",
+      "change": "Skift billede",
+      "copy": "Kopiér tekst",
+      "copied": "Kopieret!",
+      "downloadTxt": "Hent .txt",
+      "downloadPng": "Hent PNG",
+      "processing": "Behandler…",
+      "reset": "Nulstil indstillinger"
+    },
+    "ramp": {
+      "label": "Tegn",
+      "classic": "Klassisk",
+      "detailed": "Detaljeret",
+      "blocks": "Blokke",
+      "braille": "Braille (høj opløsning)"
+    },
+    "columns": "Bredde i tegn",
+    "brightness": "Lysstyrke",
+    "contrast": "Kontrast",
+    "aspect": "Tegnform",
+    "aspectHint": "Bredde divideret med højde for hvert tegn. Tegn med fast bredde er cirka halvt så brede, som de er høje, så standardværdien passer til de fleste editorer og terminaler. Ved 1 korrigeres der ikke.",
+    "invert": "Invertér (lys tekst på mørk baggrund)",
+    "color": "Farve",
+    "dither": "Dithering (blødere skygger)",
+    "preview": {
+      "size": "{columns} × {rows} tegn",
+      "capped": "Billedet er meget højt, så bredden blev sat ned til {columns} tegn for at holde sig inden for {rows} linjer.",
+      "colorHint": "Farven vises i forhåndsvisningen og i PNG-filen. Kopieret tekst og .txt-filen er ren tekst."
+    },
+    "errors": {
+      "notImage": "{name} er ikke et billede, som denne browser kan åbne.",
+      "generic": "Noget gik galt under konverteringen af billedet.",
+      "copy": "Kunne ikke kopiere til udklipsholderen. Markér teksten i forhåndsvisningen, og kopiér den manuelt."
     }
   },
   "dropzone": {

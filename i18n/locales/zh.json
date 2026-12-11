@@ -225,6 +225,11 @@
       "name": "Flippy",
       "tagline": "旋转和翻转图片",
       "description": "以 90° 为步进或按任意角度旋转，并水平或垂直翻转，单张或整批一次处理。保留原格式，或保存为 PNG、JPG 或 WebP。所有处理都在您的浏览器中完成。"
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "将图片转换为 ASCII 字符画",
+      "description": "用经典字符、方块或高分辨率盲文把图片转换成文本。调整宽度、亮度和对比度，添加颜色，然后复制或下载为 .txt 或 PNG。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1660,6 +1665,45 @@
       "notImage": "无法作为图片打开：{names}",
       "preview": "无法显示此图片的预览。",
       "export": "无法保存：{names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "将图片拖到此处或点击选择",
+    "dropzoneHint": "照片、标志或绘画均可。对比度高的图片效果最清晰。",
+    "actions": {
+      "opening": "正在打开…",
+      "change": "更换图片",
+      "copy": "复制文本",
+      "copied": "已复制！",
+      "downloadTxt": "下载 .txt",
+      "downloadPng": "下载 PNG",
+      "processing": "处理中…",
+      "reset": "重置设置"
+    },
+    "ramp": {
+      "label": "字符集",
+      "classic": "经典",
+      "detailed": "精细",
+      "blocks": "方块",
+      "braille": "盲文（高分辨率）"
+    },
+    "columns": "宽度（字符数）",
+    "brightness": "亮度",
+    "contrast": "对比度",
+    "aspect": "字符宽高比",
+    "aspectHint": "每个字符的宽度除以高度。等宽字符的宽度约为高度的一半，因此默认值适用于大多数编辑器和终端。设为 1 则不做校正。",
+    "invert": "反相（深色背景上的浅色文字）",
+    "color": "彩色",
+    "dither": "抖动（更平滑的明暗过渡）",
+    "preview": {
+      "size": "{columns} × {rows} 个字符",
+      "capped": "此图片非常高，宽度已减少到 {columns} 个字符，以保持在 {rows} 行以内。",
+      "colorHint": "颜色会显示在预览和 PNG 中。复制的文本和 .txt 文件为纯文本。"
+    },
+    "errors": {
+      "notImage": "{name} 不是此浏览器能打开的图片。",
+      "generic": "转换图片时出错。",
+      "copy": "无法复制到剪贴板。请在预览中选中文本并手动复制。"
     }
   },
   "dropzone": {

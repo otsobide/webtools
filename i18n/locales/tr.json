@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Görselleri döndürün ve çevirin",
       "description": "90° adımlarla veya istediğiniz açıyla döndürün, yatay ya da dikey çevirin; tek bir görseli veya bütün bir grubu tek seferde. Formatı koruyun ya da PNG, JPG veya WebP olarak kaydedin. Hepsi tarayıcınızda."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Görselleri ASCII sanatına dönüştürün",
+      "description": "Bir görseli klasik karakterler, bloklar veya yüksek çözünürlüklü Braille ile metne dönüştürün. Genişliği, parlaklığı ve kontrastı ayarlayın, renk ekleyin, ardından kopyalayın ya da .txt veya PNG olarak indirin. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Görsel olarak açılamadı: {names}",
       "preview": "Bu görselin önizlemesi gösterilemedi.",
       "export": "Kaydedilemedi: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Buraya bir görsel sürükleyin veya seçmek için tıklayın",
+    "dropzoneHint": "Fotoğraflar, logolar veya çizimler. Kontrastı yüksek görseller en net sonuçları verir.",
+    "actions": {
+      "opening": "Açılıyor…",
+      "change": "Görseli değiştir",
+      "copy": "Metni kopyala",
+      "copied": "Kopyalandı!",
+      "downloadTxt": ".txt indir",
+      "downloadPng": "PNG indir",
+      "processing": "İşleniyor…",
+      "reset": "Ayarları sıfırla"
+    },
+    "ramp": {
+      "label": "Karakterler",
+      "classic": "Klasik",
+      "detailed": "Ayrıntılı",
+      "blocks": "Bloklar",
+      "braille": "Braille (yüksek çözünürlük)"
+    },
+    "columns": "Karakter cinsinden genişlik",
+    "brightness": "Parlaklık",
+    "contrast": "Kontrast",
+    "aspect": "Karakter şekli",
+    "aspectHint": "Her karakterin genişliğinin yüksekliğine bölümü. Eş aralıklı karakterler, yüksekliklerinin yaklaşık yarısı genişliktedir; bu yüzden varsayılan değer çoğu düzenleyiciye ve terminale uyar. 1 değerinde düzeltme yapılmaz.",
+    "invert": "Ters çevir (koyu arka planda açık renkli metin)",
+    "color": "Renk",
+    "dither": "Dithering (daha yumuşak gölgelendirme)",
+    "preview": {
+      "size": "{columns} × {rows} karakter",
+      "capped": "Bu görsel çok uzun olduğu için genişlik {columns} karaktere düşürüldü, böylece satır sayısı {rows} değerini aşmıyor.",
+      "colorHint": "Renk önizlemede ve PNG'de görünür. Kopyalanan metin ve .txt dosyası düz metindir."
+    },
+    "errors": {
+      "notImage": "{name} bu tarayıcının açabileceği bir görsel değil.",
+      "generic": "Görsel dönüştürülürken bir sorun oluştu.",
+      "copy": "Panoya kopyalanamadı. Önizlemedeki metni seçip elle kopyalayın."
     }
   },
   "dropzone": {

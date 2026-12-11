@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Putar dan balik gambar",
       "description": "Putar per 90° atau ke sudut mana pun dan balik secara horizontal atau vertikal, satu gambar atau satu kumpulan sekaligus. Pertahankan formatnya atau simpan sebagai PNG, JPG, atau WebP. Semua di peramban Anda."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Ubah gambar menjadi seni ASCII",
+      "description": "Ubah gambar menjadi teks dengan karakter klasik, blok, atau braille beresolusi tinggi. Atur lebar, kecerahan, dan kontras, tambahkan warna, lalu salin atau unduh sebagai .txt atau PNG. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Tidak dapat dibuka sebagai gambar: {names}",
       "preview": "Tidak dapat menampilkan pratinjau gambar ini.",
       "export": "Tidak dapat menyimpan: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Seret gambar ke sini atau klik untuk memilih",
+    "dropzoneHint": "Foto, logo, atau gambar tangan. Gambar dengan kontras kuat memberikan hasil paling jelas.",
+    "actions": {
+      "opening": "Membuka…",
+      "change": "Ganti gambar",
+      "copy": "Salin teks",
+      "copied": "Tersalin!",
+      "downloadTxt": "Unduh .txt",
+      "downloadPng": "Unduh PNG",
+      "processing": "Memproses…",
+      "reset": "Atur ulang pengaturan"
+    },
+    "ramp": {
+      "label": "Karakter",
+      "classic": "Klasik",
+      "detailed": "Detail",
+      "blocks": "Blok",
+      "braille": "Braille (resolusi tinggi)"
+    },
+    "columns": "Lebar dalam karakter",
+    "brightness": "Kecerahan",
+    "contrast": "Kontras",
+    "aspect": "Bentuk karakter",
+    "aspectHint": "Lebar setiap karakter dibagi tingginya. Karakter monospace lebarnya kira-kira setengah dari tingginya, jadi nilai bawaan cocok untuk sebagian besar editor dan terminal. Pada nilai 1 tidak ada koreksi.",
+    "invert": "Balik warna (teks terang di latar gelap)",
+    "color": "Warna",
+    "dither": "Dithering (bayangan lebih halus)",
+    "preview": {
+      "size": "{columns} × {rows} karakter",
+      "capped": "Gambar ini sangat tinggi, jadi lebarnya dikurangi menjadi {columns} karakter agar tidak lebih dari {rows} baris.",
+      "colorHint": "Warna tampil di pratinjau dan di PNG. Teks yang disalin dan file .txt berupa teks biasa."
+    },
+    "errors": {
+      "notImage": "{name} bukan gambar yang dapat dibuka oleh peramban ini.",
+      "generic": "Terjadi kesalahan saat mengonversi gambar.",
+      "copy": "Tidak dapat menyalin ke papan klip. Pilih teks di pratinjau dan salin secara manual."
     }
   },
   "dropzone": {

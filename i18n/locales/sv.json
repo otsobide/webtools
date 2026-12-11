@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Rotera och spegelvänd bilder",
       "description": "Rotera i steg om 90° eller i valfri vinkel och spegelvänd vågrätt eller lodrätt, en bild eller en hel bunt på en gång. Behåll formatet eller spara som PNG, JPG eller WebP. Allt i din webbläsare."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Gör om bilder till ASCII-konst",
+      "description": "Omvandla en bild till text med klassiska tecken, block eller punktskrift i hög upplösning. Justera bredd, ljusstyrka och kontrast, lägg till färg och kopiera resultatet eller ladda ner det som .txt eller PNG. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Kunde inte öppnas som bild: {names}",
       "preview": "Kunde inte visa förhandsgranskningen av den här bilden.",
       "export": "Kunde inte sparas: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Dra en bild hit eller klicka för att välja en",
+    "dropzoneHint": "Foton, logotyper eller teckningar. Bilder med stark kontrast ger de skarpaste resultaten.",
+    "actions": {
+      "opening": "Öppnar…",
+      "change": "Byt bild",
+      "copy": "Kopiera text",
+      "copied": "Kopierat!",
+      "downloadTxt": "Ladda ner .txt",
+      "downloadPng": "Ladda ner PNG",
+      "processing": "Bearbetar…",
+      "reset": "Återställ inställningar"
+    },
+    "ramp": {
+      "label": "Tecken",
+      "classic": "Klassiska",
+      "detailed": "Detaljerade",
+      "blocks": "Block",
+      "braille": "Punktskrift (hög upplösning)"
+    },
+    "columns": "Bredd i tecken",
+    "brightness": "Ljusstyrka",
+    "contrast": "Kontrast",
+    "aspect": "Teckenform",
+    "aspectHint": "Bredd delat med höjd för varje tecken. Tecken med fast bredd är ungefär hälften så breda som de är höga, så standardvärdet passar de flesta redigerare och terminaler. Vid 1 görs ingen korrigering.",
+    "invert": "Invertera (ljus text på mörk bakgrund)",
+    "color": "Färg",
+    "dither": "Dithering (mjukare skuggning)",
+    "preview": {
+      "size": "{columns} × {rows} tecken",
+      "capped": "Bilden är mycket hög, så bredden minskades till {columns} tecken för att hålla sig inom {rows} rader.",
+      "colorHint": "Färgen syns i förhandsgranskningen och i PNG-filen. Kopierad text och .txt-filen är ren text."
+    },
+    "errors": {
+      "notImage": "{name} är inte en bild som den här webbläsaren kan öppna.",
+      "generic": "Något gick fel när bilden konverterades.",
+      "copy": "Kunde inte kopiera till urklipp. Markera texten i förhandsgranskningen och kopiera den manuellt."
     }
   },
   "dropzone": {

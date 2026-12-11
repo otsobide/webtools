@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Faire pivoter et retourner des images",
       "description": "Faites pivoter par pas de 90° ou selon n'importe quel angle, et retournez horizontalement ou verticalement, une image ou tout un lot d'un coup. Gardez le format ou enregistrez en PNG, JPG ou WebP. Le tout dans votre navigateur."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Transformer des images en art ASCII",
+      "description": "Convertissez une image en texte avec des caractères classiques, des blocs ou du braille haute résolution. Réglez la largeur, la luminosité et le contraste, ajoutez de la couleur, puis copiez le résultat ou téléchargez-le en .txt ou PNG. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Impossible d'ouvrir comme image : {names}",
       "preview": "Impossible d'afficher l'aperçu de cette image.",
       "export": "Impossible d'enregistrer : {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Glissez une image ici ou cliquez pour la sélectionner",
+    "dropzoneHint": "Photos, logos ou dessins. Les images bien contrastées donnent les résultats les plus nets.",
+    "actions": {
+      "opening": "Ouverture…",
+      "change": "Changer d'image",
+      "copy": "Copier le texte",
+      "copied": "Copié !",
+      "downloadTxt": "Télécharger le .txt",
+      "downloadPng": "Télécharger le PNG",
+      "processing": "Traitement…",
+      "reset": "Réinitialiser les réglages"
+    },
+    "ramp": {
+      "label": "Caractères",
+      "classic": "Classiques",
+      "detailed": "Détaillés",
+      "blocks": "Blocs",
+      "braille": "Braille (haute résolution)"
+    },
+    "columns": "Largeur en caractères",
+    "brightness": "Luminosité",
+    "contrast": "Contraste",
+    "aspect": "Forme des caractères",
+    "aspectHint": "Largeur divisée par la hauteur de chaque caractère. Les caractères à chasse fixe sont environ deux fois plus hauts que larges, donc la valeur par défaut convient à la plupart des éditeurs et terminaux. À 1, aucune correction.",
+    "invert": "Inverser (texte clair sur fond sombre)",
+    "color": "Couleur",
+    "dither": "Tramage (dégradés plus doux)",
+    "preview": {
+      "size": "{columns} × {rows} caractères",
+      "capped": "Cette image est très haute : la largeur a été réduite à {columns} caractères pour ne pas dépasser {rows} lignes.",
+      "colorHint": "La couleur apparaît dans l'aperçu et dans le PNG. Le texte copié et le fichier .txt sont en texte brut."
+    },
+    "errors": {
+      "notImage": "{name} n'est pas une image que ce navigateur peut ouvrir.",
+      "generic": "Un problème est survenu lors de la conversion de l'image.",
+      "copy": "Impossible de copier dans le presse-papiers. Sélectionnez le texte de l'aperçu et copiez-le manuellement."
     }
   },
   "dropzone": {

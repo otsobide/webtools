@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Xoay và lật ảnh",
       "description": "Xoay theo từng bước 90° hoặc theo góc bất kỳ và lật ngang hoặc lật dọc, một ảnh hay cả loạt ảnh cùng lúc. Giữ nguyên định dạng hoặc lưu dưới dạng PNG, JPG hay WebP. Tất cả trong trình duyệt của bạn."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Biến ảnh thành tranh ASCII",
+      "description": "Chuyển ảnh thành văn bản bằng ký tự cổ điển, khối hoặc chữ nổi Braille độ phân giải cao. Điều chỉnh độ rộng, độ sáng và độ tương phản, thêm màu, rồi sao chép hoặc tải xuống dưới dạng .txt hay PNG. Tất cả trong trình duyệt của bạn."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Không thể mở dưới dạng ảnh: {names}",
       "preview": "Không thể hiển thị bản xem trước của ảnh này.",
       "export": "Không thể lưu: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Kéo một hình ảnh vào đây hoặc nhấp để chọn",
+    "dropzoneHint": "Ảnh chụp, logo hoặc hình vẽ. Ảnh có độ tương phản cao cho kết quả rõ nét nhất.",
+    "actions": {
+      "opening": "Đang mở…",
+      "change": "Đổi hình ảnh",
+      "copy": "Sao chép văn bản",
+      "copied": "Đã sao chép!",
+      "downloadTxt": "Tải .txt",
+      "downloadPng": "Tải PNG",
+      "processing": "Đang xử lý…",
+      "reset": "Đặt lại cài đặt"
+    },
+    "ramp": {
+      "label": "Bộ ký tự",
+      "classic": "Cổ điển",
+      "detailed": "Chi tiết",
+      "blocks": "Khối",
+      "braille": "Chữ nổi Braille (độ phân giải cao)"
+    },
+    "columns": "Độ rộng (số ký tự)",
+    "brightness": "Độ sáng",
+    "contrast": "Độ tương phản",
+    "aspect": "Tỉ lệ ký tự",
+    "aspectHint": "Chiều rộng của mỗi ký tự chia cho chiều cao. Ký tự đơn cách rộng khoảng một nửa chiều cao, nên giá trị mặc định phù hợp với hầu hết trình soạn thảo và terminal. Ở giá trị 1 thì không hiệu chỉnh.",
+    "invert": "Đảo màu (chữ sáng trên nền tối)",
+    "color": "Màu",
+    "dither": "Dithering (đổ bóng mượt hơn)",
+    "preview": {
+      "size": "{columns} × {rows} ký tự",
+      "capped": "Ảnh này rất cao, nên độ rộng đã được giảm xuống {columns} ký tự để không vượt quá {rows} dòng.",
+      "colorHint": "Màu hiển thị trong bản xem trước và trong PNG. Văn bản đã sao chép và tệp .txt là văn bản thuần."
+    },
+    "errors": {
+      "notImage": "{name} không phải là ảnh mà trình duyệt này mở được.",
+      "generic": "Đã xảy ra lỗi khi chuyển đổi ảnh.",
+      "copy": "Không thể sao chép vào bộ nhớ tạm. Hãy chọn văn bản trong bản xem trước và sao chép thủ công."
     }
   },
   "dropzone": {

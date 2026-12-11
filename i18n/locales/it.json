@@ -225,6 +225,11 @@
       "name": "Flippy",
       "tagline": "Ruota e capovolgi immagini",
       "description": "Ruota a scatti di 90° o di qualsiasi angolo e capovolgi in orizzontale o in verticale, un'immagine o un intero gruppo in una volta. Mantieni il formato o salva in PNG, JPG o WebP. Tutto nel tuo browser."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Trasforma immagini in ASCII art",
+      "description": "Converti un'immagine in testo con caratteri classici, blocchi o braille ad alta risoluzione. Regola larghezza, luminosità e contrasto, aggiungi colore e poi copia il risultato o scaricalo come .txt o PNG. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -1660,6 +1665,45 @@
       "notImage": "Impossibile aprire come immagine: {names}",
       "preview": "Impossibile mostrare l'anteprima di questa immagine.",
       "export": "Impossibile salvare: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Trascina un'immagine qui o clicca per selezionarla",
+    "dropzoneHint": "Foto, loghi o disegni. Le immagini molto contrastate danno i risultati più nitidi.",
+    "actions": {
+      "opening": "Apertura…",
+      "change": "Cambia immagine",
+      "copy": "Copia testo",
+      "copied": "Copiato!",
+      "downloadTxt": "Scarica .txt",
+      "downloadPng": "Scarica PNG",
+      "processing": "Elaborazione…",
+      "reset": "Ripristina impostazioni"
+    },
+    "ramp": {
+      "label": "Caratteri",
+      "classic": "Classici",
+      "detailed": "Dettagliati",
+      "blocks": "Blocchi",
+      "braille": "Braille (alta risoluzione)"
+    },
+    "columns": "Larghezza in caratteri",
+    "brightness": "Luminosità",
+    "contrast": "Contrasto",
+    "aspect": "Forma dei caratteri",
+    "aspectHint": "Larghezza divisa per altezza di ogni carattere. I caratteri a spaziatura fissa sono larghi circa la metà della loro altezza, quindi il valore predefinito va bene per la maggior parte di editor e terminali. Con 1 non si corregge nulla.",
+    "invert": "Inverti (testo chiaro su sfondo scuro)",
+    "color": "Colore",
+    "dither": "Dithering (sfumature più morbide)",
+    "preview": {
+      "size": "{columns} × {rows} caratteri",
+      "capped": "Questa immagine è molto alta, quindi la larghezza è stata ridotta a {columns} caratteri per non superare {rows} righe.",
+      "colorHint": "Il colore si vede nell'anteprima e nel PNG. Il testo copiato e il file .txt sono testo semplice."
+    },
+    "errors": {
+      "notImage": "{name} non è un'immagine che questo browser può aprire.",
+      "generic": "Qualcosa è andato storto durante la conversione dell'immagine.",
+      "copy": "Impossibile copiare negli appunti. Seleziona il testo nell'anteprima e copialo a mano."
     }
   },
   "dropzone": {

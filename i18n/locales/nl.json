@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Afbeeldingen draaien en spiegelen",
       "description": "Draai in stappen van 90° of onder elke hoek en spiegel horizontaal of verticaal, één afbeelding of een hele reeks tegelijk. Behoud het formaat of sla op als PNG, JPG of WebP. Alles in uw browser."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Afbeeldingen omzetten in ASCII-art",
+      "description": "Zet een afbeelding om in tekst met klassieke tekens, blokken of braille in hoge resolutie. Pas breedte, helderheid en contrast aan, voeg kleur toe en kopieer het resultaat of download het als .txt of PNG. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Kon niet als afbeelding worden geopend: {names}",
       "preview": "Kon de voorvertoning van deze afbeelding niet tonen.",
       "export": "Kon niet worden opgeslagen: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Sleep een afbeelding hierheen of klik om er een te selecteren",
+    "dropzoneHint": "Foto's, logo's of tekeningen. Afbeeldingen met veel contrast geven de scherpste resultaten.",
+    "actions": {
+      "opening": "Bezig met openen…",
+      "change": "Afbeelding wijzigen",
+      "copy": "Tekst kopiëren",
+      "copied": "Gekopieerd!",
+      "downloadTxt": ".txt downloaden",
+      "downloadPng": "PNG downloaden",
+      "processing": "Bezig met verwerken…",
+      "reset": "Instellingen herstellen"
+    },
+    "ramp": {
+      "label": "Tekens",
+      "classic": "Klassiek",
+      "detailed": "Gedetailleerd",
+      "blocks": "Blokken",
+      "braille": "Braille (hoge resolutie)"
+    },
+    "columns": "Breedte in tekens",
+    "brightness": "Helderheid",
+    "contrast": "Contrast",
+    "aspect": "Tekenvorm",
+    "aspectHint": "Breedte gedeeld door hoogte van elk teken. Tekens met vaste breedte zijn ongeveer half zo breed als hoog, dus de standaardwaarde past bij de meeste editors en terminals. Bij 1 wordt niets gecorrigeerd.",
+    "invert": "Omkeren (lichte tekst op een donkere achtergrond)",
+    "color": "Kleur",
+    "dither": "Dithering (zachtere schaduwen)",
+    "preview": {
+      "size": "{columns} × {rows} tekens",
+      "capped": "Deze afbeelding is erg hoog, dus de breedte is verkleind tot {columns} tekens om binnen {rows} regels te blijven.",
+      "colorHint": "Kleur is te zien in de voorvertoning en de PNG. Gekopieerde tekst en het .txt-bestand zijn platte tekst."
+    },
+    "errors": {
+      "notImage": "{name} is geen afbeelding die deze browser kan openen.",
+      "generic": "Er ging iets mis bij het omzetten van de afbeelding.",
+      "copy": "Kopiëren naar het klembord is mislukt. Selecteer de tekst in de voorvertoning en kopieer hem handmatig."
     }
   },
   "dropzone": {

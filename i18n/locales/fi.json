@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Kierrä ja peilaa kuvia",
       "description": "Kierrä 90° askelin tai mihin tahansa kulmaan ja peilaa vaaka- tai pystysuunnassa, yksi kuva tai koko erä kerralla. Säilytä muoto tai tallenna PNG-, JPG- tai WebP-muodossa. Kaikki selaimessasi."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Muunna kuvia ASCII-taiteeksi",
+      "description": "Muunna kuva tekstiksi klassisilla merkeillä, lohkoilla tai tarkalla pistekirjoituksella. Säädä leveyttä, kirkkautta ja kontrastia, lisää väriä ja kopioi tulos tai lataa se .txt- tai PNG-tiedostona. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Ei voitu avata kuvana: {names}",
       "preview": "Tämän kuvan esikatselua ei voitu näyttää.",
       "export": "Ei voitu tallentaa: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Vedä kuva tähän tai napsauta valitaksesi",
+    "dropzoneHint": "Valokuvat, logot tai piirrokset. Voimakaskontrastiset kuvat antavat selkeimmät tulokset.",
+    "actions": {
+      "opening": "Avataan…",
+      "change": "Vaihda kuva",
+      "copy": "Kopioi teksti",
+      "copied": "Kopioitu!",
+      "downloadTxt": "Lataa .txt",
+      "downloadPng": "Lataa PNG",
+      "processing": "Käsitellään…",
+      "reset": "Palauta asetukset"
+    },
+    "ramp": {
+      "label": "Merkit",
+      "classic": "Klassiset",
+      "detailed": "Yksityiskohtaiset",
+      "blocks": "Lohkot",
+      "braille": "Pistekirjoitus (tarkka)"
+    },
+    "columns": "Leveys merkkeinä",
+    "brightness": "Kirkkaus",
+    "contrast": "Kontrasti",
+    "aspect": "Merkin muoto",
+    "aspectHint": "Kunkin merkin leveys jaettuna korkeudella. Tasalevyiset merkit ovat noin puolet niin leveitä kuin korkeita, joten oletusarvo sopii useimpiin editoreihin ja päätteisiin. Arvolla 1 korjausta ei tehdä.",
+    "invert": "Käänteinen (vaalea teksti tummalla taustalla)",
+    "color": "Väri",
+    "dither": "Dithering (pehmeämpi sävytys)",
+    "preview": {
+      "size": "{columns} × {rows} merkkiä",
+      "capped": "Kuva on hyvin korkea, joten leveys pienennettiin {columns} merkkiin, jotta rivejä on enintään {rows}.",
+      "colorHint": "Väri näkyy esikatselussa ja PNG-kuvassa. Kopioitu teksti ja .txt-tiedosto ovat pelkkää tekstiä."
+    },
+    "errors": {
+      "notImage": "{name} ei ole kuva, jonka tämä selain voi avata.",
+      "generic": "Kuvan muuntamisessa tapahtui virhe.",
+      "copy": "Leikepöydälle kopiointi epäonnistui. Valitse teksti esikatselusta ja kopioi se käsin."
     }
   },
   "dropzone": {

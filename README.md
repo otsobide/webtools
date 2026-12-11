@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**43 tools** across **7 categories**, available in **25 languages**.
+**44 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -29,6 +29,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Image editing | `/metaimg` | Metaimg | Read, edit or strip EXIF metadata |
 | Image editing | `/mochi` | Mochi | Resize images |
 | Image editing | `/pixely` | Pixely | Pixelate an image (full or selected area) |
+| Image editing | `/typewriter` | Typewriter | Turn an image into ASCII art (text, braille, colour) |
 | Documents | `/albumy` | Albumy | Combine several images into a single PDF |
 | Documents | `/casey` | Casey | Convert text case (camelCase, snake_case, Title Case, slug…) |
 | Documents | `/inky` | Inky | Redact sensitive areas, add a text watermark and custom metadata to images and PDFs |

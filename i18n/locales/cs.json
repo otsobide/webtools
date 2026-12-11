@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Otáčení a překlápění obrázků",
       "description": "Otáčejte po 90° nebo o libovolný úhel a překlápějte vodorovně či svisle, jeden obrázek nebo celou dávku najednou. Zachovejte formát, nebo uložte jako PNG, JPG či WebP. Vše ve vašem prohlížeči."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Převod obrázků na ASCII art",
+      "description": "Převeďte obrázek na text pomocí klasických znaků, bloků nebo Braillova písma ve vysokém rozlišení. Upravte šířku, jas a kontrast, přidejte barvu a výsledek zkopírujte nebo stáhněte jako .txt či PNG. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Nelze otevřít jako obrázek: {names}",
       "preview": "Náhled tohoto obrázku nelze zobrazit.",
       "export": "Nelze uložit: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Přetáhněte sem obrázek nebo klikněte pro výběr",
+    "dropzoneHint": "Fotky, loga nebo kresby. Nejostřejší výsledky dávají kontrastní obrázky.",
+    "actions": {
+      "opening": "Otevírání…",
+      "change": "Změnit obrázek",
+      "copy": "Kopírovat text",
+      "copied": "Zkopírováno!",
+      "downloadTxt": "Stáhnout .txt",
+      "downloadPng": "Stáhnout PNG",
+      "processing": "Zpracovává se…",
+      "reset": "Obnovit nastavení"
+    },
+    "ramp": {
+      "label": "Znaky",
+      "classic": "Klasické",
+      "detailed": "Podrobné",
+      "blocks": "Bloky",
+      "braille": "Braillovo písmo (vysoké rozlišení)"
+    },
+    "columns": "Šířka ve znacích",
+    "brightness": "Jas",
+    "contrast": "Kontrast",
+    "aspect": "Tvar znaku",
+    "aspectHint": "Šířka dělená výškou každého znaku. Znaky s pevnou šířkou jsou zhruba dvakrát vyšší než širší, takže výchozí hodnota se hodí pro většinu editorů a terminálů. Při hodnotě 1 se nic nekoriguje.",
+    "invert": "Invertovat (světlý text na tmavém pozadí)",
+    "color": "Barva",
+    "dither": "Dithering (jemnější stínování)",
+    "preview": {
+      "size": "Znaky: {columns} × {rows}",
+      "capped": "Tento obrázek je velmi vysoký, proto byla šířka snížena (znaky: {columns}), aby počet řádků nepřesáhl {rows}.",
+      "colorHint": "Barva se zobrazí v náhledu a v PNG. Zkopírovaný text a soubor .txt jsou prostý text."
+    },
+    "errors": {
+      "notImage": "{name} není obrázek, který tento prohlížeč dokáže otevřít.",
+      "generic": "Při převodu obrázku se něco pokazilo.",
+      "copy": "Kopírování do schránky se nezdařilo. Označte text v náhledu a zkopírujte ho ručně."
     }
   },
   "dropzone": {

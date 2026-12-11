@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "이미지 회전 및 뒤집기",
       "description": "90° 단위나 원하는 각도로 회전하고 좌우 또는 상하로 뒤집으세요. 이미지 한 장이든 여러 장이든 한 번에 처리합니다. 원래 형식을 유지하거나 PNG, JPG, WebP로 저장하세요. 모두 브라우저에서 처리됩니다."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "이미지를 아스키 아트로 변환",
+      "description": "클래식 문자, 블록 또는 고해상도 점자로 이미지를 텍스트로 바꾸세요. 너비, 밝기, 대비를 조절하고 색을 입힌 뒤 복사하거나 .txt 또는 PNG로 다운로드하세요. 모두 브라우저에서 처리됩니다."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "이미지로 열 수 없습니다: {names}",
       "preview": "이 이미지의 미리 보기를 표시할 수 없습니다.",
       "export": "저장할 수 없습니다: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "여기에 이미지를 끌어 놓거나 클릭해 선택하세요",
+    "dropzoneHint": "사진, 로고, 그림 모두 좋습니다. 대비가 강한 이미지일수록 결과가 선명합니다.",
+    "actions": {
+      "opening": "여는 중…",
+      "change": "이미지 변경",
+      "copy": "텍스트 복사",
+      "copied": "복사되었습니다!",
+      "downloadTxt": ".txt 다운로드",
+      "downloadPng": "PNG 다운로드",
+      "processing": "처리 중…",
+      "reset": "설정 초기화"
+    },
+    "ramp": {
+      "label": "문자 세트",
+      "classic": "클래식",
+      "detailed": "정밀",
+      "blocks": "블록",
+      "braille": "점자 (고해상도)"
+    },
+    "columns": "너비 (문자 수)",
+    "brightness": "밝기",
+    "contrast": "대비",
+    "aspect": "문자 비율",
+    "aspectHint": "각 문자의 너비를 높이로 나눈 값입니다. 고정폭 문자는 너비가 높이의 약 절반이므로 기본값이 대부분의 편집기와 터미널에 맞습니다. 1이면 보정하지 않습니다.",
+    "invert": "반전 (어두운 배경에 밝은 글자)",
+    "color": "색상",
+    "dither": "디더링 (더 부드러운 음영)",
+    "preview": {
+      "size": "{columns} × {rows} 문자",
+      "capped": "이미지가 매우 길어서 {rows}줄을 넘지 않도록 너비를 {columns}자로 줄였습니다.",
+      "colorHint": "색상은 미리 보기와 PNG에 표시됩니다. 복사한 텍스트와 .txt 파일은 일반 텍스트입니다."
+    },
+    "errors": {
+      "notImage": "{name} 파일은 이 브라우저에서 열 수 있는 이미지가 아닙니다.",
+      "generic": "이미지를 변환하는 중 문제가 발생했습니다.",
+      "copy": "클립보드에 복사할 수 없습니다. 미리 보기에서 텍스트를 선택해 직접 복사하세요."
     }
   },
   "dropzone": {

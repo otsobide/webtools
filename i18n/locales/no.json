@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Roter og speilvend bilder",
       "description": "Roter i trinn på 90° eller i hvilken som helst vinkel, og speilvend vannrett eller loddrett, ett bilde eller en hel bunke på én gang. Behold formatet eller lagre som PNG, JPG eller WebP. Alt i nettleseren din."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Gjør bilder om til ASCII-kunst",
+      "description": "Gjør om et bilde til tekst med klassiske tegn, blokker eller punktskrift i høy oppløsning. Juster bredde, lysstyrke og kontrast, legg til farge, og kopier resultatet eller last det ned som .txt eller PNG. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Kunne ikke åpnes som bilde: {names}",
       "preview": "Kunne ikke vise forhåndsvisningen av dette bildet.",
       "export": "Kunne ikke lagres: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Dra et bilde hit eller klikk for å velge et",
+    "dropzoneHint": "Bilder, logoer eller tegninger. Bilder med sterk kontrast gir de skarpeste resultatene.",
+    "actions": {
+      "opening": "Åpner…",
+      "change": "Bytt bilde",
+      "copy": "Kopier tekst",
+      "copied": "Kopiert!",
+      "downloadTxt": "Last ned .txt",
+      "downloadPng": "Last ned PNG",
+      "processing": "Behandler…",
+      "reset": "Tilbakestill innstillinger"
+    },
+    "ramp": {
+      "label": "Tegn",
+      "classic": "Klassisk",
+      "detailed": "Detaljert",
+      "blocks": "Blokker",
+      "braille": "Punktskrift (høy oppløsning)"
+    },
+    "columns": "Bredde i tegn",
+    "brightness": "Lysstyrke",
+    "contrast": "Kontrast",
+    "aspect": "Tegnform",
+    "aspectHint": "Bredde delt på høyde for hvert tegn. Tegn med fast bredde er omtrent halvparten så brede som de er høye, så standardverdien passer de fleste redigeringsprogrammer og terminaler. Ved 1 korrigeres ingenting.",
+    "invert": "Inverter (lys tekst på mørk bakgrunn)",
+    "color": "Farge",
+    "dither": "Dithering (mykere skyggelegging)",
+    "preview": {
+      "size": "{columns} × {rows} tegn",
+      "capped": "Bildet er svært høyt, så bredden ble redusert til {columns} tegn for å holde seg innenfor {rows} linjer.",
+      "colorHint": "Fargen vises i forhåndsvisningen og i PNG-filen. Kopiert tekst og .txt-filen er ren tekst."
+    },
+    "errors": {
+      "notImage": "{name} er ikke et bilde denne nettleseren kan åpne.",
+      "generic": "Noe gikk galt under konverteringen av bildet.",
+      "copy": "Kunne ikke kopiere til utklippstavlen. Merk teksten i forhåndsvisningen og kopier den manuelt."
     }
   },
   "dropzone": {

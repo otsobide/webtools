@@ -230,6 +230,11 @@
       "name": "Flippy",
       "tagline": "Rotate and flip images",
       "description": "Rotate in 90° steps or by any angle and mirror horizontally or vertically, one image or a whole batch at once. Keep the format or save as PNG, JPG or WebP. All in your browser."
+    },
+    "typewriter": {
+      "name": "Typewriter",
+      "tagline": "Turn images into ASCII art",
+      "description": "Convert a picture into text with classic characters, blocks or high-resolution braille. Adjust width, brightness and contrast, add color, then copy it or download it as .txt or PNG. All in your browser."
     }
   },
   "gradienty": {
@@ -1695,6 +1700,45 @@
       "notImage": "Couldn't open as an image: {names}",
       "preview": "Couldn't show the preview of this image.",
       "export": "Couldn't save: {names}"
+    }
+  },
+  "typewriter": {
+    "dropzone": "Drag an image here or click to select one",
+    "dropzoneHint": "Photos, logos or drawings. Images with strong contrast give the clearest results.",
+    "actions": {
+      "opening": "Opening…",
+      "change": "Change image",
+      "copy": "Copy text",
+      "copied": "Copied!",
+      "downloadTxt": "Download .txt",
+      "downloadPng": "Download PNG",
+      "processing": "Processing…",
+      "reset": "Reset settings"
+    },
+    "ramp": {
+      "label": "Characters",
+      "classic": "Classic",
+      "detailed": "Detailed",
+      "blocks": "Blocks",
+      "braille": "Braille (high resolution)"
+    },
+    "columns": "Width in characters",
+    "brightness": "Brightness",
+    "contrast": "Contrast",
+    "aspect": "Character shape",
+    "aspectHint": "Width divided by height of each character. Monospace characters are about half as wide as they are tall, so the default suits most editors and terminals. At 1 there is no correction.",
+    "invert": "Invert (light text on a dark background)",
+    "color": "Color",
+    "dither": "Dithering (smoother shading)",
+    "preview": {
+      "size": "{columns} × {rows} characters",
+      "capped": "This image is very tall, so the width was reduced to {columns} characters to stay within {rows} lines.",
+      "colorHint": "Color shows in the preview and the PNG. Copied text and the .txt file are plain text."
+    },
+    "errors": {
+      "notImage": "{name} isn't an image this browser can open.",
+      "generic": "Something went wrong while converting the image.",
+      "copy": "Couldn't copy to the clipboard. Select the text in the preview and copy it by hand."
     }
   },
   "dropzone": {

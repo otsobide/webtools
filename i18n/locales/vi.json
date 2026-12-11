@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Biến ảnh thành tranh ASCII",
       "description": "Chuyển ảnh thành văn bản bằng ký tự cổ điển, khối hoặc chữ nổi Braille độ phân giải cao. Điều chỉnh độ rộng, độ sáng và độ tương phản, thêm màu, rồi sao chép hoặc tải xuống dưới dạng .txt hay PNG. Tất cả trong trình duyệt của bạn."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Chuyển trang PDF thành ảnh",
+      "description": "Chuyển các trang của PDF thành ảnh PNG, JPG hoặc WebP ở độ phân giải bạn chọn, từng trang một hoặc tất cả cùng lúc trong một tệp ZIP. Mọi thứ trong trình duyệt."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} không phải là ảnh mà trình duyệt này mở được.",
       "generic": "Đã xảy ra lỗi khi chuyển đổi ảnh.",
       "copy": "Không thể sao chép vào bộ nhớ tạm. Hãy chọn văn bản trong bản xem trước và sao chép thủ công."
+    }
+  },
+  "snappy": {
+    "dropzone": "Kéo PDF vào đây, hoặc nhấp để chọn",
+    "dropzoneHint": "Mỗi trang trở thành một ảnh PNG, JPG hoặc WebP. Không có gì được tải lên.",
+    "pages": "Số trang: {n}",
+    "output": {
+      "title": "1. Cài đặt ảnh",
+      "format": "Định dạng",
+      "resolution": "Độ phân giải",
+      "dpi": "{dpi} DPI",
+      "quality": "Chất lượng",
+      "dpiHint": "72–96 DPI là đủ cho màn hình, 150 để đọc tài liệu, 300 trở lên để in.",
+      "noWebp": "Trình duyệt này không tạo được ảnh WebP nên tùy chọn đó bị tắt.",
+      "size": "Trang {page}: {width} × {height} px",
+      "capped": "Một số trang đã chọn quá lớn so với độ phân giải này và sẽ được xuất nhỏ hơn, trong giới hạn 16 megapixel mỗi ảnh của trình duyệt."
+    },
+    "formats": {
+      "png": "PNG (không mất dữ liệu)",
+      "jpeg": "JPG (mất dữ liệu)",
+      "webp": "WebP (mất dữ liệu)"
+    },
+    "pagesStep": {
+      "title": "2. Trang",
+      "ranges": "Các trang cần chuyển",
+      "placeholder": "VD: 1-3, 5, 8-10",
+      "hint": "Nhấp vào ảnh thu nhỏ để chọn trang, hoặc nhập số trang và phạm vi cách nhau bằng dấu phẩy.",
+      "selected": "Đã chọn: {n} / {total}",
+      "all": "Chọn tất cả",
+      "none": "Bỏ chọn tất cả",
+      "toggle": "Chọn hoặc bỏ chọn trang {page}",
+      "downloadPage": "Tải trang {page}"
+    },
+    "actions": {
+      "opening": "Đang mở…",
+      "change": "Đổi PDF",
+      "downloadOne": "Tải ảnh",
+      "downloadZip": "Tải {n} ảnh (ZIP)",
+      "rendering": "Đang tạo ảnh {n} / {total}…",
+      "cancel": "Hủy"
+    },
+    "errors": {
+      "notPdf": "{name} không phải là PDF.",
+      "invalidPdf": "Không thể đọc {name}.",
+      "password": "PDF này được bảo vệ bằng mật khẩu. Hãy gỡ mật khẩu rồi thử lại.",
+      "encode": "Trình duyệt này không tạo được ảnh ở định dạng đó. Hãy thử PNG hoặc JPG.",
+      "tooLarge": "Quá nhiều cho một tệp ZIP. Hãy chọn ít trang hơn hoặc độ phân giải thấp hơn.",
+      "generic": "Không thể chuyển đổi các trang.",
+      "invalidTokens": "Không thể phân tích: {tokens}.",
+      "outOfRange": "Ngoài phạm vi (tối đa {max}): {tokens}."
     }
   },
   "dropzone": {

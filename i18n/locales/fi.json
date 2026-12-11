@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Muunna kuvia ASCII-taiteeksi",
       "description": "Muunna kuva tekstiksi klassisilla merkeillä, lohkoilla tai tarkalla pistekirjoituksella. Säädä leveyttä, kirkkautta ja kontrastia, lisää väriä ja kopioi tulos tai lataa se .txt- tai PNG-tiedostona. Kaikki selaimessasi."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Muunna PDF-sivut kuviksi",
+      "description": "Muunna PDF-tiedoston sivut PNG-, JPG- tai WebP-kuviksi valitsemallasi tarkkuudella, yksi kerrallaan tai kaikki kerralla ZIP-tiedostoon. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} ei ole kuva, jonka tämä selain voi avata.",
       "generic": "Kuvan muuntamisessa tapahtui virhe.",
       "copy": "Leikepöydälle kopiointi epäonnistui. Valitse teksti esikatselusta ja kopioi se käsin."
+    }
+  },
+  "snappy": {
+    "dropzone": "Vedä PDF tähän tai napsauta valitaksesi",
+    "dropzoneHint": "Jokaisesta sivusta tulee PNG-, JPG- tai WebP-kuva. Mitään ei ladata palvelimelle.",
+    "pages": "Sivuja: {n}",
+    "output": {
+      "title": "1. Kuva-asetukset",
+      "format": "Muoto",
+      "resolution": "Tarkkuus",
+      "dpi": "{dpi} DPI",
+      "quality": "Laatu",
+      "dpiHint": "72–96 DPI riittää näytölle, 150 asiakirjojen lukemiseen ja 300 tai enemmän tulostukseen.",
+      "noWebp": "Tämä selain ei osaa luoda WebP-kuvia, joten vaihtoehto on poistettu käytöstä.",
+      "size": "Sivu {page}: {width} × {height} px",
+      "capped": "Osa valituista sivuista on liian suuria tälle tarkkuudelle, joten niistä tulee pienempiä selaimen 16 megapikselin kuvakohtaisen rajan puitteissa."
+    },
+    "formats": {
+      "png": "PNG (häviötön)",
+      "jpeg": "JPG (häviöllinen)",
+      "webp": "WebP (häviöllinen)"
+    },
+    "pagesStep": {
+      "title": "2. Sivut",
+      "ranges": "Muunnettavat sivut",
+      "placeholder": "Esim. 1-3, 5, 8-10",
+      "hint": "Valitse sivut napsauttamalla pikkukuvia tai kirjoita numeroita ja välejä pilkuilla erotettuina.",
+      "selected": "Valittu: {n}/{total}",
+      "all": "Valitse kaikki",
+      "none": "Poista valinnat",
+      "toggle": "Valitse sivu {page} tai poista valinta",
+      "downloadPage": "Lataa sivu {page}"
+    },
+    "actions": {
+      "opening": "Avataan…",
+      "change": "Vaihda PDF",
+      "downloadOne": "Lataa kuva",
+      "downloadZip": "Lataa ZIP (kuvia: {n})",
+      "rendering": "Luodaan kuvaa {n}/{total}…",
+      "cancel": "Peruuta"
+    },
+    "errors": {
+      "notPdf": "{name} ei ole PDF.",
+      "invalidPdf": "Tiedostoa {name} ei voitu lukea.",
+      "password": "Tämä PDF on suojattu salasanalla. Poista salasana ja yritä uudelleen.",
+      "encode": "Tämä selain ei pystynyt luomaan kuvia tässä muodossa. Kokeile PNG:tä tai JPG:tä.",
+      "tooLarge": "Tämä on liikaa yhteen ZIP-tiedostoon. Valitse vähemmän sivuja tai pienempi tarkkuus.",
+      "generic": "Sivujen muuntaminen epäonnistui.",
+      "invalidTokens": "Ei voitu jäsentää: {tokens}.",
+      "outOfRange": "Alueen ulkopuolella (enintään {max}): {tokens}."
     }
   },
   "dropzone": {

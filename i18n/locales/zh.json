@@ -230,6 +230,11 @@
       "name": "Typewriter",
       "tagline": "将图片转换为 ASCII 字符画",
       "description": "用经典字符、方块或高分辨率盲文把图片转换成文本。调整宽度、亮度和对比度，添加颜色，然后复制或下载为 .txt 或 PNG。所有处理都在您的浏览器中完成。"
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "将 PDF 页面转换为图片",
+      "description": "将 PDF 的页面按您选择的分辨率转换为 PNG、JPG 或 WebP 图片，可逐页下载，也可打包成 ZIP 一次下载。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -1704,6 +1709,56 @@
       "notImage": "{name} 不是此浏览器能打开的图片。",
       "generic": "转换图片时出错。",
       "copy": "无法复制到剪贴板。请在预览中选中文本并手动复制。"
+    }
+  },
+  "snappy": {
+    "dropzone": "将 PDF 拖到此处，或点击选择",
+    "dropzoneHint": "每一页都会变成一张 PNG、JPG 或 WebP 图片。不会上传任何内容。",
+    "pages": "页数：{n}",
+    "output": {
+      "title": "1. 图片设置",
+      "format": "格式",
+      "resolution": "分辨率",
+      "dpi": "{dpi} DPI",
+      "quality": "质量",
+      "dpiHint": "屏幕查看用 72–96 DPI 即可，阅读文档用 150，打印用 300 或更高。",
+      "noWebp": "此浏览器无法生成 WebP 图片，因此该选项已停用。",
+      "size": "第 {page} 页：{width} × {height} px",
+      "capped": "部分所选页面对此分辨率而言过大，将按浏览器每张图片 1600 万像素的上限缩小输出。"
+    },
+    "formats": {
+      "png": "PNG（无损）",
+      "jpeg": "JPG（有损）",
+      "webp": "WebP（有损）"
+    },
+    "pagesStep": {
+      "title": "2. 页面",
+      "ranges": "要转换的页面",
+      "placeholder": "例如 1-3, 5, 8-10",
+      "hint": "点击缩略图选择页面，或输入以逗号分隔的页码和范围。",
+      "selected": "已选择：{n} / {total}",
+      "all": "全选",
+      "none": "全部取消",
+      "toggle": "选择或取消第 {page} 页",
+      "downloadPage": "下载第 {page} 页"
+    },
+    "actions": {
+      "opening": "正在打开…",
+      "change": "更换 PDF",
+      "downloadOne": "下载图片",
+      "downloadZip": "下载 {n} 张图片（ZIP）",
+      "rendering": "正在生成第 {n} 张，共 {total} 张…",
+      "cancel": "取消"
+    },
+    "errors": {
+      "notPdf": "{name} 不是 PDF。",
+      "invalidPdf": "无法读取 {name}。",
+      "password": "此 PDF 受密码保护。请移除密码后重试。",
+      "encode": "此浏览器无法生成该格式的图片。请尝试 PNG 或 JPG。",
+      "tooLarge": "内容太多，无法放进一个 ZIP 文件。请减少页面数量或降低分辨率。",
+      "generic": "无法转换页面。",
+      "invalidTokens": "无法解析：{tokens}。",
+      "outOfRange": "超出范围（最大 {max}）：{tokens}。"
     }
   },
   "dropzone": {

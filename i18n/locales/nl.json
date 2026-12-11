@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Afbeeldingen omzetten in ASCII-art",
       "description": "Zet een afbeelding om in tekst met klassieke tekens, blokken of braille in hoge resolutie. Pas breedte, helderheid en contrast aan, voeg kleur toe en kopieer het resultaat of download het als .txt of PNG. Alles in uw browser."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Zet PDF-pagina's om in afbeeldingen",
+      "description": "Zet de pagina's van een PDF om in PNG-, JPG- of WebP-afbeeldingen in de resolutie die u kiest, één voor één of allemaal samen in een ZIP. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} is geen afbeelding die deze browser kan openen.",
       "generic": "Er ging iets mis bij het omzetten van de afbeelding.",
       "copy": "Kopiëren naar het klembord is mislukt. Selecteer de tekst in de voorvertoning en kopieer hem handmatig."
+    }
+  },
+  "snappy": {
+    "dropzone": "Sleep een PDF hierheen of klik om er een te kiezen",
+    "dropzoneHint": "Elke pagina wordt een PNG-, JPG- of WebP-afbeelding. Er wordt niets geüpload.",
+    "pages": "Pagina's: {n}",
+    "output": {
+      "title": "1. Afbeeldingsinstellingen",
+      "format": "Formaat",
+      "resolution": "Resolutie",
+      "dpi": "{dpi} DPI",
+      "quality": "Kwaliteit",
+      "dpiHint": "72–96 DPI is genoeg voor schermen, 150 om documenten te lezen, 300 of meer om af te drukken.",
+      "noWebp": "Deze browser kan geen WebP-afbeeldingen maken, dus die optie is uitgeschakeld.",
+      "size": "Pagina {page}: {width} × {height} px",
+      "capped": "Sommige geselecteerde pagina's zijn te groot voor deze resolutie en worden kleiner, binnen de browserlimiet van 16 megapixel per afbeelding."
+    },
+    "formats": {
+      "png": "PNG (verliesvrij)",
+      "jpeg": "JPG (met verlies)",
+      "webp": "WebP (met verlies)"
+    },
+    "pagesStep": {
+      "title": "2. Pagina's",
+      "ranges": "Te converteren pagina's",
+      "placeholder": "Bijv. 1-3, 5, 8-10",
+      "hint": "Klik op de miniaturen om pagina's te kiezen, of typ nummers en bereiken gescheiden door komma's.",
+      "selected": "Geselecteerd: {n} van {total}",
+      "all": "Alles selecteren",
+      "none": "Niets selecteren",
+      "toggle": "Pagina {page} selecteren of deselecteren",
+      "downloadPage": "Pagina {page} downloaden"
+    },
+    "actions": {
+      "opening": "Openen…",
+      "change": "Andere PDF",
+      "downloadOne": "Afbeelding downloaden",
+      "downloadZip": "{n} afbeeldingen downloaden (ZIP)",
+      "rendering": "Afbeelding {n} van {total} maken…",
+      "cancel": "Annuleren"
+    },
+    "errors": {
+      "notPdf": "{name} is geen PDF.",
+      "invalidPdf": "Kon {name} niet lezen.",
+      "password": "Deze PDF is met een wachtwoord beveiligd. Verwijder het wachtwoord en probeer het opnieuw.",
+      "encode": "Deze browser kon geen afbeeldingen in dat formaat maken. Probeer PNG of JPG.",
+      "tooLarge": "Dat is te veel voor één ZIP-bestand. Kies minder pagina's of een lagere resolutie.",
+      "generic": "Kon de pagina's niet omzetten.",
+      "invalidTokens": "Kon niet verwerken: {tokens}.",
+      "outOfRange": "Buiten bereik (max {max}): {tokens}."
     }
   },
   "dropzone": {

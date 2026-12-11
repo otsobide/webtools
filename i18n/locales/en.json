@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Turn images into ASCII art",
       "description": "Convert a picture into text with classic characters, blocks or high-resolution braille. Adjust width, brightness and contrast, add color, then copy it or download it as .txt or PNG. All in your browser."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Convert PDF pages to images",
+      "description": "Turn the pages of a PDF into PNG, JPG or WebP images at the resolution you choose, one at a time or all together in a ZIP. All in your browser."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} isn't an image this browser can open.",
       "generic": "Something went wrong while converting the image.",
       "copy": "Couldn't copy to the clipboard. Select the text in the preview and copy it by hand."
+    }
+  },
+  "snappy": {
+    "dropzone": "Drag a PDF here, or click to select one",
+    "dropzoneHint": "Each page becomes a PNG, JPG or WebP image. Nothing is uploaded.",
+    "pages": "Pages: {n}",
+    "output": {
+      "title": "1. Image settings",
+      "format": "Format",
+      "resolution": "Resolution",
+      "dpi": "{dpi} DPI",
+      "quality": "Quality",
+      "dpiHint": "72–96 DPI is enough for screens, 150 for reading documents, 300 or more for printing.",
+      "noWebp": "This browser can't create WebP images, so that option is disabled.",
+      "size": "Page {page}: {width} × {height} px",
+      "capped": "Some selected pages are too large for this resolution and will come out smaller, within the browser's limit of 16 megapixels per image."
+    },
+    "formats": {
+      "png": "PNG (lossless)",
+      "jpeg": "JPG (lossy)",
+      "webp": "WebP (lossy)"
+    },
+    "pagesStep": {
+      "title": "2. Pages",
+      "ranges": "Pages to convert",
+      "placeholder": "E.g. 1-3, 5, 8-10",
+      "hint": "Click the thumbnails to pick pages, or type numbers and ranges separated by commas.",
+      "selected": "Selected: {n} of {total}",
+      "all": "Select all",
+      "none": "Select none",
+      "toggle": "Select or deselect page {page}",
+      "downloadPage": "Download page {page}"
+    },
+    "actions": {
+      "opening": "Opening…",
+      "change": "Change PDF",
+      "downloadOne": "Download image",
+      "downloadZip": "Download {n} images (ZIP)",
+      "rendering": "Rendering {n} of {total}…",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "notPdf": "{name} is not a PDF.",
+      "invalidPdf": "Could not read {name}.",
+      "password": "This PDF is password-protected. Remove the password and try again.",
+      "encode": "This browser couldn't create images in that format. Try PNG or JPG.",
+      "tooLarge": "That's too much for a single ZIP file. Select fewer pages or a lower resolution.",
+      "generic": "Could not render the pages.",
+      "invalidTokens": "Could not parse: {tokens}.",
+      "outOfRange": "Out of range (max {max}): {tokens}."
     }
   },
   "dropzone": {

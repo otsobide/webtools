@@ -230,6 +230,11 @@
       "name": "Typewriter",
       "tagline": "画像をアスキーアートに変換",
       "description": "画像を、定番の文字、ブロック、高解像度の点字でテキストに変換。幅・明るさ・コントラストを調整し、色を付けて、コピーするか .txt または PNG でダウンロード。すべてブラウザで処理。"
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "PDFのページを画像に変換",
+      "description": "PDFのページを好きな解像度でPNG・JPG・WebP画像に変換。1枚ずつでも、まとめてZIPでも保存できます。すべてブラウザで処理されます。"
     }
   },
   "gradienty": {
@@ -1704,6 +1709,56 @@
       "notImage": "{name} はこのブラウザで開ける画像ではありません。",
       "generic": "画像の変換中に問題が発生しました。",
       "copy": "クリップボードにコピーできませんでした。プレビューのテキストを選択して手動でコピーしてください。"
+    }
+  },
+  "snappy": {
+    "dropzone": "PDFをここにドラッグするか、クリックして選択",
+    "dropzoneHint": "各ページがPNG・JPG・WebP画像になります。何もアップロードされません。",
+    "pages": "ページ数：{n}",
+    "output": {
+      "title": "1. 画像の設定",
+      "format": "フォーマット",
+      "resolution": "解像度",
+      "dpi": "{dpi} DPI",
+      "quality": "品質",
+      "dpiHint": "画面用なら72〜96 DPI、文書を読むなら150、印刷には300以上が目安です。",
+      "noWebp": "このブラウザはWebP画像を作成できないため、この選択肢は無効になっています。",
+      "size": "{page} ページ：{width} × {height} px",
+      "capped": "選択したページの一部はこの解像度では大きすぎるため、ブラウザの上限（1枚あたり16メガピクセル）に収まるよう小さく出力されます。"
+    },
+    "formats": {
+      "png": "PNG（無劣化）",
+      "jpeg": "JPG（劣化あり）",
+      "webp": "WebP（劣化あり）"
+    },
+    "pagesStep": {
+      "title": "2. ページ",
+      "ranges": "変換するページ",
+      "placeholder": "例：1-3, 5, 8-10",
+      "hint": "サムネイルをクリックしてページを選ぶか、番号や範囲をカンマ区切りで入力してください。",
+      "selected": "選択中：{n} / {total}",
+      "all": "すべて選択",
+      "none": "すべて解除",
+      "toggle": "{page} ページを選択または解除",
+      "downloadPage": "{page} ページをダウンロード"
+    },
+    "actions": {
+      "opening": "開いています…",
+      "change": "PDFを変更",
+      "downloadOne": "画像をダウンロード",
+      "downloadZip": "{n} 枚の画像をダウンロード（ZIP）",
+      "rendering": "画像を作成中：{n} / {total}…",
+      "cancel": "キャンセル"
+    },
+    "errors": {
+      "notPdf": "{name} はPDFではありません。",
+      "invalidPdf": "{name} を読み込めませんでした。",
+      "password": "このPDFはパスワードで保護されています。パスワードを解除してからもう一度お試しください。",
+      "encode": "このブラウザではその形式の画像を作成できませんでした。PNGかJPGをお試しください。",
+      "tooLarge": "1つのZIPファイルには大きすぎます。ページ数を減らすか、解像度を下げてください。",
+      "generic": "ページを変換できませんでした。",
+      "invalidTokens": "解釈できません：{tokens}。",
+      "outOfRange": "範囲外（最大 {max}）：{tokens}。"
     }
   },
   "dropzone": {

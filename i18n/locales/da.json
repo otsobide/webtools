@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Lav billeder om til ASCII-kunst",
       "description": "Konvertér et billede til tekst med klassiske tegn, blokke eller braille i høj opløsning. Justér bredde, lysstyrke og kontrast, tilføj farve, og kopiér resultatet eller hent det som .txt eller PNG. Alt i din browser."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Lav PDF-sider om til billeder",
+      "description": "Lav siderne i en PDF om til PNG-, JPG- eller WebP-billeder i den opløsning, du vælger, én ad gangen eller alle samlet i en ZIP. Alt i din browser."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} er ikke et billede, som denne browser kan åbne.",
       "generic": "Noget gik galt under konverteringen af billedet.",
       "copy": "Kunne ikke kopiere til udklipsholderen. Markér teksten i forhåndsvisningen, og kopiér den manuelt."
+    }
+  },
+  "snappy": {
+    "dropzone": "Træk en PDF hertil, eller klik for at vælge",
+    "dropzoneHint": "Hver side bliver til et PNG-, JPG- eller WebP-billede. Intet bliver uploadet.",
+    "pages": "Sider: {n}",
+    "output": {
+      "title": "1. Billedindstillinger",
+      "format": "Format",
+      "resolution": "Opløsning",
+      "dpi": "{dpi} DPI",
+      "quality": "Kvalitet",
+      "dpiHint": "72–96 DPI er nok til skærm, 150 til at læse dokumenter og 300 eller mere til udskrift.",
+      "noWebp": "Denne browser kan ikke lave WebP-billeder, så den mulighed er slået fra.",
+      "size": "Side {page}: {width} × {height} px",
+      "capped": "Nogle valgte sider er for store til denne opløsning og bliver mindre, inden for browserens grænse på 16 megapixel pr. billede."
+    },
+    "formats": {
+      "png": "PNG (tabsfri)",
+      "jpeg": "JPG (tabsgivende)",
+      "webp": "WebP (tabsgivende)"
+    },
+    "pagesStep": {
+      "title": "2. Sider",
+      "ranges": "Sider, der skal konverteres",
+      "placeholder": "F.eks. 1-3, 5, 8-10",
+      "hint": "Klik på miniaturerne for at vælge sider, eller skriv numre og intervaller adskilt af kommaer.",
+      "selected": "Valgt: {n} af {total}",
+      "all": "Vælg alle",
+      "none": "Fravælg alle",
+      "toggle": "Vælg eller fravælg side {page}",
+      "downloadPage": "Hent side {page}"
+    },
+    "actions": {
+      "opening": "Åbner…",
+      "change": "Skift PDF",
+      "downloadOne": "Hent billede",
+      "downloadZip": "Hent {n} billeder (ZIP)",
+      "rendering": "Laver billede {n} af {total}…",
+      "cancel": "Annuller"
+    },
+    "errors": {
+      "notPdf": "{name} er ikke en PDF.",
+      "invalidPdf": "{name} kunne ikke læses.",
+      "password": "Denne PDF er beskyttet med adgangskode. Fjern adgangskoden, og prøv igen.",
+      "encode": "Denne browser kunne ikke lave billeder i det format. Prøv PNG eller JPG.",
+      "tooLarge": "Det er for meget til én ZIP-fil. Vælg færre sider eller en lavere opløsning.",
+      "generic": "Siderne kunne ikke konverteres.",
+      "invalidTokens": "Kunne ikke fortolke: {tokens}.",
+      "outOfRange": "Uden for intervallet (maks. {max}): {tokens}."
     }
   },
   "dropzone": {

@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Převod obrázků na ASCII art",
       "description": "Převeďte obrázek na text pomocí klasických znaků, bloků nebo Braillova písma ve vysokém rozlišení. Upravte šířku, jas a kontrast, přidejte barvu a výsledek zkopírujte nebo stáhněte jako .txt či PNG. Vše ve vašem prohlížeči."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Převeďte stránky PDF na obrázky",
+      "description": "Převeďte stránky PDF na obrázky PNG, JPG nebo WebP ve zvoleném rozlišení, jednotlivě nebo všechny najednou v archivu ZIP. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} není obrázek, který tento prohlížeč dokáže otevřít.",
       "generic": "Při převodu obrázku se něco pokazilo.",
       "copy": "Kopírování do schránky se nezdařilo. Označte text v náhledu a zkopírujte ho ručně."
+    }
+  },
+  "snappy": {
+    "dropzone": "Přetáhněte sem PDF nebo klikněte a vyberte ho",
+    "dropzoneHint": "Z každé stránky vznikne obrázek PNG, JPG nebo WebP. Nic se nenahrává.",
+    "pages": "Stránky: {n}",
+    "output": {
+      "title": "1. Nastavení obrázků",
+      "format": "Formát",
+      "resolution": "Rozlišení",
+      "dpi": "{dpi} DPI",
+      "quality": "Kvalita",
+      "dpiHint": "72–96 DPI stačí pro obrazovku, 150 pro čtení dokumentů, 300 a více pro tisk.",
+      "noWebp": "Tento prohlížeč neumí vytvářet obrázky WebP, proto je tato možnost vypnutá.",
+      "size": "Strana {page}: {width} × {height} px",
+      "capped": "Některé vybrané stránky jsou pro toto rozlišení příliš velké a budou menší, v rámci limitu prohlížeče 16 megapixelů na obrázek."
+    },
+    "formats": {
+      "png": "PNG (bezeztrátový)",
+      "jpeg": "JPG (ztrátový)",
+      "webp": "WebP (ztrátový)"
+    },
+    "pagesStep": {
+      "title": "2. Stránky",
+      "ranges": "Stránky k převodu",
+      "placeholder": "Např. 1-3, 5, 8-10",
+      "hint": "Klikněte na náhledy a vyberte stránky, nebo zadejte čísla a rozsahy oddělené čárkami.",
+      "selected": "Vybráno: {n} z {total}",
+      "all": "Vybrat vše",
+      "none": "Zrušit výběr",
+      "toggle": "Vybrat nebo zrušit stranu {page}",
+      "downloadPage": "Stáhnout stranu {page}"
+    },
+    "actions": {
+      "opening": "Otevírání…",
+      "change": "Změnit PDF",
+      "downloadOne": "Stáhnout obrázek",
+      "downloadZip": "Stáhnout ZIP (obrázky: {n})",
+      "rendering": "Vytváření obrázku {n} z {total}…",
+      "cancel": "Zrušit"
+    },
+    "errors": {
+      "notPdf": "{name} není PDF.",
+      "invalidPdf": "Soubor {name} nelze přečíst.",
+      "password": "Toto PDF je chráněno heslem. Odstraňte heslo a zkuste to znovu.",
+      "encode": "Tento prohlížeč nedokázal vytvořit obrázky v tomto formátu. Zkuste PNG nebo JPG.",
+      "tooLarge": "To je na jeden soubor ZIP příliš mnoho. Vyberte méně stránek nebo nižší rozlišení.",
+      "generic": "Stránky se nepodařilo převést.",
+      "invalidTokens": "Nelze zpracovat: {tokens}.",
+      "outOfRange": "Mimo rozsah (max {max}): {tokens}."
     }
   },
   "dropzone": {

@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Ubah gambar menjadi seni ASCII",
       "description": "Ubah gambar menjadi teks dengan karakter klasik, blok, atau braille beresolusi tinggi. Atur lebar, kecerahan, dan kontras, tambahkan warna, lalu salin atau unduh sebagai .txt atau PNG. Semua di peramban Anda."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Ubah halaman PDF menjadi gambar",
+      "description": "Ubah halaman PDF menjadi gambar PNG, JPG, atau WebP dengan resolusi pilihan Anda, satu per satu atau semuanya sekaligus dalam ZIP. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} bukan gambar yang dapat dibuka oleh peramban ini.",
       "generic": "Terjadi kesalahan saat mengonversi gambar.",
       "copy": "Tidak dapat menyalin ke papan klip. Pilih teks di pratinjau dan salin secara manual."
+    }
+  },
+  "snappy": {
+    "dropzone": "Seret PDF ke sini, atau klik untuk memilih",
+    "dropzoneHint": "Setiap halaman menjadi gambar PNG, JPG, atau WebP. Tidak ada yang diunggah.",
+    "pages": "Halaman: {n}",
+    "output": {
+      "title": "1. Pengaturan gambar",
+      "format": "Format",
+      "resolution": "Resolusi",
+      "dpi": "{dpi} DPI",
+      "quality": "Kualitas",
+      "dpiHint": "72–96 DPI cukup untuk layar, 150 untuk membaca dokumen, 300 atau lebih untuk mencetak.",
+      "noWebp": "Peramban ini tidak dapat membuat gambar WebP, jadi opsi itu dinonaktifkan.",
+      "size": "Halaman {page}: {width} × {height} px",
+      "capped": "Beberapa halaman terpilih terlalu besar untuk resolusi ini dan akan dibuat lebih kecil, dalam batas peramban 16 megapiksel per gambar."
+    },
+    "formats": {
+      "png": "PNG (tanpa kehilangan)",
+      "jpeg": "JPG (dengan kehilangan)",
+      "webp": "WebP (dengan kehilangan)"
+    },
+    "pagesStep": {
+      "title": "2. Halaman",
+      "ranges": "Halaman yang dikonversi",
+      "placeholder": "Mis. 1-3, 5, 8-10",
+      "hint": "Klik gambar mini untuk memilih halaman, atau ketik nomor dan rentang yang dipisahkan koma.",
+      "selected": "Dipilih: {n} dari {total}",
+      "all": "Pilih semua",
+      "none": "Batalkan semua",
+      "toggle": "Pilih atau batalkan halaman {page}",
+      "downloadPage": "Unduh halaman {page}"
+    },
+    "actions": {
+      "opening": "Membuka…",
+      "change": "Ganti PDF",
+      "downloadOne": "Unduh gambar",
+      "downloadZip": "Unduh {n} gambar (ZIP)",
+      "rendering": "Membuat gambar {n} dari {total}…",
+      "cancel": "Batal"
+    },
+    "errors": {
+      "notPdf": "{name} bukan PDF.",
+      "invalidPdf": "Tidak dapat membaca {name}.",
+      "password": "PDF ini dilindungi kata sandi. Hapus kata sandinya lalu coba lagi.",
+      "encode": "Peramban ini tidak dapat membuat gambar dalam format itu. Coba PNG atau JPG.",
+      "tooLarge": "Itu terlalu banyak untuk satu file ZIP. Pilih lebih sedikit halaman atau resolusi yang lebih rendah.",
+      "generic": "Tidak dapat mengonversi halaman.",
+      "invalidTokens": "Tidak dapat mengurai: {tokens}.",
+      "outOfRange": "Di luar rentang (maks {max}): {tokens}."
     }
   },
   "dropzone": {

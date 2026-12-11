@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Gör om bilder till ASCII-konst",
       "description": "Omvandla en bild till text med klassiska tecken, block eller punktskrift i hög upplösning. Justera bredd, ljusstyrka och kontrast, lägg till färg och kopiera resultatet eller ladda ner det som .txt eller PNG. Allt i din webbläsare."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Gör om PDF-sidor till bilder",
+      "description": "Gör om sidorna i en PDF till PNG-, JPG- eller WebP-bilder i den upplösning du väljer, en i taget eller alla samlade i en ZIP. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} är inte en bild som den här webbläsaren kan öppna.",
       "generic": "Något gick fel när bilden konverterades.",
       "copy": "Kunde inte kopiera till urklipp. Markera texten i förhandsgranskningen och kopiera den manuellt."
+    }
+  },
+  "snappy": {
+    "dropzone": "Dra en PDF hit, eller klicka för att välja",
+    "dropzoneHint": "Varje sida blir en PNG-, JPG- eller WebP-bild. Inget laddas upp.",
+    "pages": "Sidor: {n}",
+    "output": {
+      "title": "1. Bildinställningar",
+      "format": "Format",
+      "resolution": "Upplösning",
+      "dpi": "{dpi} DPI",
+      "quality": "Kvalitet",
+      "dpiHint": "72–96 DPI räcker för skärm, 150 för att läsa dokument och 300 eller mer för utskrift.",
+      "noWebp": "Den här webbläsaren kan inte skapa WebP-bilder, så det alternativet är avstängt.",
+      "size": "Sida {page}: {width} × {height} px",
+      "capped": "Vissa valda sidor är för stora för den här upplösningen och blir mindre, inom webbläsarens gräns på 16 megapixel per bild."
+    },
+    "formats": {
+      "png": "PNG (förlustfritt)",
+      "jpeg": "JPG (förlustbehäftat)",
+      "webp": "WebP (förlustbehäftat)"
+    },
+    "pagesStep": {
+      "title": "2. Sidor",
+      "ranges": "Sidor att konvertera",
+      "placeholder": "T.ex. 1-3, 5, 8-10",
+      "hint": "Klicka på miniatyrerna för att välja sidor, eller skriv nummer och intervall åtskilda med kommatecken.",
+      "selected": "Valda: {n} av {total}",
+      "all": "Markera alla",
+      "none": "Avmarkera alla",
+      "toggle": "Markera eller avmarkera sida {page}",
+      "downloadPage": "Ladda ner sida {page}"
+    },
+    "actions": {
+      "opening": "Öppnar…",
+      "change": "Byt PDF",
+      "downloadOne": "Ladda ner bild",
+      "downloadZip": "Ladda ner {n} bilder (ZIP)",
+      "rendering": "Skapar bild {n} av {total}…",
+      "cancel": "Avbryt"
+    },
+    "errors": {
+      "notPdf": "{name} är inte en PDF.",
+      "invalidPdf": "Kunde inte läsa {name}.",
+      "password": "Den här PDF:en är lösenordsskyddad. Ta bort lösenordet och försök igen.",
+      "encode": "Den här webbläsaren kunde inte skapa bilder i det formatet. Prova PNG eller JPG.",
+      "tooLarge": "Det är för mycket för en enda ZIP-fil. Välj färre sidor eller en lägre upplösning.",
+      "generic": "Kunde inte konvertera sidorna.",
+      "invalidTokens": "Kunde inte tolka: {tokens}.",
+      "outOfRange": "Utanför intervallet (max {max}): {tokens}."
     }
   },
   "dropzone": {

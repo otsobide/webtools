@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**44 tools** across **7 categories**, available in **25 languages**.
+**45 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -37,6 +37,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Documents | `/metapdf` | Metapdf | Read and edit PDF metadata (title, author, dates…) |
 | Documents | `/pdfspinner` | PdfSpinner | Rotate pages of a PDF |
 | Documents | `/scissor` | Scissor | Extract pages from a PDF |
+| Documents | `/snappy` | Snappy | Export PDF pages as PNG, JPG or WebP |
 | Documents | `/stapler` | Stapler | Merge several PDFs into one |
 | Documents | `/wordy` | Wordy | Word/character counter + reading time |
 | Privacy | `/createpass` | Createpass | Generate strong passwords |

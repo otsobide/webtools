@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Gjør bilder om til ASCII-kunst",
       "description": "Gjør om et bilde til tekst med klassiske tegn, blokker eller punktskrift i høy oppløsning. Juster bredde, lysstyrke og kontrast, legg til farge, og kopier resultatet eller last det ned som .txt eller PNG. Alt i nettleseren din."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Gjør PDF-sider om til bilder",
+      "description": "Gjør sidene i en PDF om til PNG-, JPG- eller WebP-bilder i oppløsningen du velger, én om gangen eller alle samlet i en ZIP. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} er ikke et bilde denne nettleseren kan åpne.",
       "generic": "Noe gikk galt under konverteringen av bildet.",
       "copy": "Kunne ikke kopiere til utklippstavlen. Merk teksten i forhåndsvisningen og kopier den manuelt."
+    }
+  },
+  "snappy": {
+    "dropzone": "Dra en PDF hit, eller klikk for å velge",
+    "dropzoneHint": "Hver side blir et PNG-, JPG- eller WebP-bilde. Ingenting lastes opp.",
+    "pages": "Sider: {n}",
+    "output": {
+      "title": "1. Bildeinnstillinger",
+      "format": "Format",
+      "resolution": "Oppløsning",
+      "dpi": "{dpi} DPI",
+      "quality": "Kvalitet",
+      "dpiHint": "72–96 DPI holder for skjerm, 150 for å lese dokumenter og 300 eller mer for utskrift.",
+      "noWebp": "Denne nettleseren kan ikke lage WebP-bilder, så det valget er slått av.",
+      "size": "Side {page}: {width} × {height} px",
+      "capped": "Noen valgte sider er for store for denne oppløsningen og blir mindre, innenfor nettleserens grense på 16 megapiksler per bilde."
+    },
+    "formats": {
+      "png": "PNG (tapsfri)",
+      "jpeg": "JPG (med tap)",
+      "webp": "WebP (med tap)"
+    },
+    "pagesStep": {
+      "title": "2. Sider",
+      "ranges": "Sider som skal konverteres",
+      "placeholder": "F.eks. 1-3, 5, 8-10",
+      "hint": "Klikk på miniatyrene for å velge sider, eller skriv inn tall og områder atskilt med komma.",
+      "selected": "Valgt: {n} av {total}",
+      "all": "Velg alle",
+      "none": "Fjern alle valg",
+      "toggle": "Velg eller fjern valget av side {page}",
+      "downloadPage": "Last ned side {page}"
+    },
+    "actions": {
+      "opening": "Åpner…",
+      "change": "Bytt PDF",
+      "downloadOne": "Last ned bilde",
+      "downloadZip": "Last ned {n} bilder (ZIP)",
+      "rendering": "Lager bilde {n} av {total}…",
+      "cancel": "Avbryt"
+    },
+    "errors": {
+      "notPdf": "{name} er ikke en PDF.",
+      "invalidPdf": "Kunne ikke lese {name}.",
+      "password": "Denne PDF-en er passordbeskyttet. Fjern passordet og prøv igjen.",
+      "encode": "Denne nettleseren klarte ikke å lage bilder i det formatet. Prøv PNG eller JPG.",
+      "tooLarge": "Det er for mye for én ZIP-fil. Velg færre sider eller lavere oppløsning.",
+      "generic": "Kunne ikke konvertere sidene.",
+      "invalidTokens": "Kunne ikke tolke: {tokens}.",
+      "outOfRange": "Utenfor området (maks {max}): {tokens}."
     }
   },
   "dropzone": {

@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Görselleri ASCII sanatına dönüştürün",
       "description": "Bir görseli klasik karakterler, bloklar veya yüksek çözünürlüklü Braille ile metne dönüştürün. Genişliği, parlaklığı ve kontrastı ayarlayın, renk ekleyin, ardından kopyalayın ya da .txt veya PNG olarak indirin. Hepsi tarayıcınızda."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "PDF sayfalarını görsele dönüştürün",
+      "description": "Bir PDF'nin sayfalarını seçtiğiniz çözünürlükte PNG, JPG veya WebP görsellerine dönüştürün; tek tek ya da hepsini bir ZIP içinde. Her şey tarayıcınızda."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} bu tarayıcının açabileceği bir görsel değil.",
       "generic": "Görsel dönüştürülürken bir sorun oluştu.",
       "copy": "Panoya kopyalanamadı. Önizlemedeki metni seçip elle kopyalayın."
+    }
+  },
+  "snappy": {
+    "dropzone": "Buraya bir PDF sürükleyin ya da seçmek için tıklayın",
+    "dropzoneHint": "Her sayfa bir PNG, JPG veya WebP görseline dönüşür. Hiçbir şey yüklenmez.",
+    "pages": "Sayfa sayısı: {n}",
+    "output": {
+      "title": "1. Görsel ayarları",
+      "format": "Format",
+      "resolution": "Çözünürlük",
+      "dpi": "{dpi} DPI",
+      "quality": "Kalite",
+      "dpiHint": "Ekran için 72–96 DPI, belge okumak için 150, baskı için 300 veya daha fazlası yeterlidir.",
+      "noWebp": "Bu tarayıcı WebP görseli oluşturamıyor, bu yüzden bu seçenek devre dışı.",
+      "size": "Sayfa {page}: {width} × {height} px",
+      "capped": "Seçilen bazı sayfalar bu çözünürlük için çok büyük; tarayıcının görsel başına 16 megapiksel sınırına sığacak şekilde daha küçük çıkacaklar."
+    },
+    "formats": {
+      "png": "PNG (kayıpsız)",
+      "jpeg": "JPG (kayıplı)",
+      "webp": "WebP (kayıplı)"
+    },
+    "pagesStep": {
+      "title": "2. Sayfalar",
+      "ranges": "Dönüştürülecek sayfalar",
+      "placeholder": "Örn. 1-3, 5, 8-10",
+      "hint": "Sayfaları seçmek için küçük resimlere tıklayın ya da virgülle ayrılmış numaralar ve aralıklar yazın.",
+      "selected": "Seçilen: {n} / {total}",
+      "all": "Tümünü seç",
+      "none": "Seçimi kaldır",
+      "toggle": "{page}. sayfayı seç veya seçimi kaldır",
+      "downloadPage": "{page}. sayfayı indir"
+    },
+    "actions": {
+      "opening": "Açılıyor…",
+      "change": "PDF'yi değiştir",
+      "downloadOne": "Görseli indir",
+      "downloadZip": "{n} görseli indir (ZIP)",
+      "rendering": "Görsel oluşturuluyor: {n} / {total}…",
+      "cancel": "İptal"
+    },
+    "errors": {
+      "notPdf": "{name} bir PDF değil.",
+      "invalidPdf": "{name} okunamadı.",
+      "password": "Bu PDF parola korumalı. Parolayı kaldırıp tekrar deneyin.",
+      "encode": "Bu tarayıcı o biçimde görsel oluşturamadı. PNG veya JPG deneyin.",
+      "tooLarge": "Bu tek bir ZIP dosyası için fazla. Daha az sayfa ya da daha düşük çözünürlük seçin.",
+      "generic": "Sayfalar dönüştürülemedi.",
+      "invalidTokens": "Çözümlenemedi: {tokens}.",
+      "outOfRange": "Aralık dışı (maksimum {max}): {tokens}."
     }
   },
   "dropzone": {

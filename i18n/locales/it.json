@@ -230,6 +230,11 @@
       "name": "Typewriter",
       "tagline": "Trasforma immagini in ASCII art",
       "description": "Converti un'immagine in testo con caratteri classici, blocchi o braille ad alta risoluzione. Regola larghezza, luminosità e contrasto, aggiungi colore e poi copia il risultato o scaricalo come .txt o PNG. Tutto nel tuo browser."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Converti pagine PDF in immagini",
+      "description": "Trasforma le pagine di un PDF in immagini PNG, JPG o WebP alla risoluzione che preferisci, una alla volta o tutte insieme in uno ZIP. Tutto nel tuo browser."
     }
   },
   "gradienty": {
@@ -1704,6 +1709,56 @@
       "notImage": "{name} non è un'immagine che questo browser può aprire.",
       "generic": "Qualcosa è andato storto durante la conversione dell'immagine.",
       "copy": "Impossibile copiare negli appunti. Seleziona il testo nell'anteprima e copialo a mano."
+    }
+  },
+  "snappy": {
+    "dropzone": "Trascina qui un PDF o fai clic per sceglierne uno",
+    "dropzoneHint": "Ogni pagina diventa un'immagine PNG, JPG o WebP. Non viene caricato nulla.",
+    "pages": "Pagine: {n}",
+    "output": {
+      "title": "1. Impostazioni immagine",
+      "format": "Formato",
+      "resolution": "Risoluzione",
+      "dpi": "{dpi} DPI",
+      "quality": "Qualità",
+      "dpiHint": "72–96 DPI bastano per lo schermo, 150 per leggere documenti, 300 o più per stampare.",
+      "noWebp": "Questo browser non può creare immagini WebP, quindi l'opzione è disattivata.",
+      "size": "Pagina {page}: {width} × {height} px",
+      "capped": "Alcune pagine selezionate sono troppo grandi per questa risoluzione e usciranno più piccole, entro il limite del browser di 16 megapixel per immagine."
+    },
+    "formats": {
+      "png": "PNG (senza perdita)",
+      "jpeg": "JPG (con perdita)",
+      "webp": "WebP (con perdita)"
+    },
+    "pagesStep": {
+      "title": "2. Pagine",
+      "ranges": "Pagine da convertire",
+      "placeholder": "Es.: 1-3, 5, 8-10",
+      "hint": "Fai clic sulle miniature per scegliere le pagine, oppure scrivi numeri e intervalli separati da virgole.",
+      "selected": "Selezionate: {n} di {total}",
+      "all": "Seleziona tutto",
+      "none": "Deseleziona tutto",
+      "toggle": "Seleziona o deseleziona la pagina {page}",
+      "downloadPage": "Scarica la pagina {page}"
+    },
+    "actions": {
+      "opening": "Apertura…",
+      "change": "Cambia PDF",
+      "downloadOne": "Scarica immagine",
+      "downloadZip": "Scarica {n} immagini (ZIP)",
+      "rendering": "Creazione immagine {n} di {total}…",
+      "cancel": "Annulla"
+    },
+    "errors": {
+      "notPdf": "{name} non è un PDF.",
+      "invalidPdf": "Impossibile leggere {name}.",
+      "password": "Questo PDF è protetto da password. Rimuovi la password e riprova.",
+      "encode": "Questo browser non è riuscito a creare immagini in quel formato. Prova con PNG o JPG.",
+      "tooLarge": "È troppo per un solo file ZIP. Seleziona meno pagine o una risoluzione più bassa.",
+      "generic": "Impossibile convertire le pagine.",
+      "invalidTokens": "Impossibile interpretare: {tokens}.",
+      "outOfRange": "Fuori intervallo (max {max}): {tokens}."
     }
   },
   "dropzone": {

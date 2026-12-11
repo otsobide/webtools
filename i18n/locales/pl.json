@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Zamieniaj obrazy w ASCII art",
       "description": "Zamień obraz w tekst za pomocą klasycznych znaków, bloków lub alfabetu Braille'a w wysokiej rozdzielczości. Dostosuj szerokość, jasność i kontrast, dodaj kolor, a potem skopiuj wynik lub pobierz go jako .txt albo PNG. Wszystko w Twojej przeglądarce."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Zamień strony PDF na obrazy",
+      "description": "Zamień strony pliku PDF na obrazy PNG, JPG lub WebP w wybranej rozdzielczości, pojedynczo lub wszystkie naraz w pliku ZIP. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} nie jest obrazem, który ta przeglądarka potrafi otworzyć.",
       "generic": "Coś poszło nie tak podczas konwersji obrazu.",
       "copy": "Nie udało się skopiować do schowka. Zaznacz tekst w podglądzie i skopiuj go ręcznie."
+    }
+  },
+  "snappy": {
+    "dropzone": "Przeciągnij tutaj plik PDF lub kliknij, aby go wybrać",
+    "dropzoneHint": "Każda strona staje się obrazem PNG, JPG lub WebP. Nic nie jest wysyłane.",
+    "pages": "Strony: {n}",
+    "output": {
+      "title": "1. Ustawienia obrazu",
+      "format": "Format",
+      "resolution": "Rozdzielczość",
+      "dpi": "{dpi} DPI",
+      "quality": "Jakość",
+      "dpiHint": "72–96 DPI wystarczy na ekran, 150 do czytania dokumentów, 300 lub więcej do druku.",
+      "noWebp": "Ta przeglądarka nie potrafi tworzyć obrazów WebP, więc ta opcja jest wyłączona.",
+      "size": "Strona {page}: {width} × {height} px",
+      "capped": "Niektóre wybrane strony są za duże dla tej rozdzielczości i wyjdą mniejsze, w granicach limitu przeglądarki wynoszącego 16 megapikseli na obraz."
+    },
+    "formats": {
+      "png": "PNG (bezstratny)",
+      "jpeg": "JPG (stratny)",
+      "webp": "WebP (stratny)"
+    },
+    "pagesStep": {
+      "title": "2. Strony",
+      "ranges": "Strony do konwersji",
+      "placeholder": "Np. 1-3, 5, 8-10",
+      "hint": "Kliknij miniatury, aby wybrać strony, albo wpisz numery i zakresy oddzielone przecinkami.",
+      "selected": "Wybrano: {n} z {total}",
+      "all": "Zaznacz wszystkie",
+      "none": "Odznacz wszystkie",
+      "toggle": "Zaznacz lub odznacz stronę {page}",
+      "downloadPage": "Pobierz stronę {page}"
+    },
+    "actions": {
+      "opening": "Otwieranie…",
+      "change": "Zmień PDF",
+      "downloadOne": "Pobierz obraz",
+      "downloadZip": "Pobierz ZIP (obrazy: {n})",
+      "rendering": "Tworzenie obrazu {n} z {total}…",
+      "cancel": "Anuluj"
+    },
+    "errors": {
+      "notPdf": "{name} nie jest plikiem PDF.",
+      "invalidPdf": "Nie udało się odczytać {name}.",
+      "password": "Ten PDF jest chroniony hasłem. Usuń hasło i spróbuj ponownie.",
+      "encode": "Ta przeglądarka nie potrafiła utworzyć obrazów w tym formacie. Spróbuj PNG lub JPG.",
+      "tooLarge": "To za dużo na jeden plik ZIP. Wybierz mniej stron lub niższą rozdzielczość.",
+      "generic": "Nie udało się przekonwertować stron.",
+      "invalidTokens": "Nie udało się przeanalizować: {tokens}.",
+      "outOfRange": "Poza zakresem (maks. {max}): {tokens}."
     }
   },
   "dropzone": {

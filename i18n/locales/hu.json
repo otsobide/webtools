@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Képek átalakítása ASCII-művészetté",
       "description": "Kép átalakítása szöveggé klasszikus karakterekkel, blokkokkal vagy nagy felbontású Braille-írással. Állítsa be a szélességet, a fényerőt és a kontrasztot, adjon hozzá színt, majd másolja ki vagy töltse le .txt vagy PNG formátumban. Mindezt az Ön böngészőjében."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "PDF-oldalak képpé alakítása",
+      "description": "Alakítsa egy PDF oldalait PNG, JPG vagy WebP képekké a választott felbontásban, egyenként vagy mindet egyszerre egy ZIP-fájlban. Minden a böngészőben."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "A(z) {name} nem olyan kép, amelyet ez a böngésző meg tud nyitni.",
       "generic": "Hiba történt a kép átalakítása közben.",
       "copy": "Nem sikerült a vágólapra másolni. Jelölje ki a szöveget az előnézetben, és másolja ki kézzel."
+    }
+  },
+  "snappy": {
+    "dropzone": "Húzzon ide egy PDF-et, vagy kattintson a kiválasztáshoz",
+    "dropzoneHint": "Minden oldalból PNG, JPG vagy WebP kép lesz. Semmi sem kerül feltöltésre.",
+    "pages": "Oldalak: {n}",
+    "output": {
+      "title": "1. Képbeállítások",
+      "format": "Formátum",
+      "resolution": "Felbontás",
+      "dpi": "{dpi} DPI",
+      "quality": "Minőség",
+      "dpiHint": "Képernyőre 72–96 DPI elég, dokumentumok olvasásához 150, nyomtatáshoz 300 vagy több.",
+      "noWebp": "Ez a böngésző nem tud WebP képeket készíteni, ezért ez a lehetőség ki van kapcsolva.",
+      "size": "{page}. oldal: {width} × {height} px",
+      "capped": "Néhány kijelölt oldal túl nagy ehhez a felbontáshoz, ezért kisebb lesz, a böngésző képenkénti 16 megapixeles korlátján belül."
+    },
+    "formats": {
+      "png": "PNG (veszteségmentes)",
+      "jpeg": "JPG (veszteséges)",
+      "webp": "WebP (veszteséges)"
+    },
+    "pagesStep": {
+      "title": "2. Oldalak",
+      "ranges": "Konvertálandó oldalak",
+      "placeholder": "Pl. 1-3, 5, 8-10",
+      "hint": "Kattintson a bélyegképekre az oldalak kiválasztásához, vagy írjon be vesszővel elválasztott számokat és tartományokat.",
+      "selected": "Kijelölve: {n} / {total}",
+      "all": "Összes kijelölése",
+      "none": "Kijelölés törlése",
+      "toggle": "{page}. oldal kijelölése vagy elvetése",
+      "downloadPage": "{page}. oldal letöltése"
+    },
+    "actions": {
+      "opening": "Megnyitás…",
+      "change": "Másik PDF",
+      "downloadOne": "Kép letöltése",
+      "downloadZip": "{n} kép letöltése (ZIP)",
+      "rendering": "Kép készítése: {n} / {total}…",
+      "cancel": "Mégse"
+    },
+    "errors": {
+      "notPdf": "A(z) {name} nem PDF.",
+      "invalidPdf": "A(z) {name} nem olvasható.",
+      "password": "Ez a PDF jelszóval védett. Távolítsa el a jelszót, és próbálja újra.",
+      "encode": "Ez a böngésző nem tudott ilyen formátumú képeket készíteni. Próbálja PNG vagy JPG formátummal.",
+      "tooLarge": "Ez túl sok egyetlen ZIP-fájlhoz. Válasszon kevesebb oldalt vagy kisebb felbontást.",
+      "generic": "Nem sikerült átalakítani az oldalakat.",
+      "invalidTokens": "Nem sikerült értelmezni: {tokens}.",
+      "outOfRange": "Tartományon kívül (max {max}): {tokens}."
     }
   },
   "dropzone": {

@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Transformă imagini în artă ASCII",
       "description": "Convertește o imagine în text cu caractere clasice, blocuri sau Braille de înaltă rezoluție. Ajustează lățimea, luminozitatea și contrastul, adaugă culoare, apoi copiază rezultatul sau descarcă-l ca .txt sau PNG. Totul în browserul tău."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "Transformă paginile PDF în imagini",
+      "description": "Transformă paginile unui PDF în imagini PNG, JPG sau WebP la rezoluția aleasă, pe rând sau toate odată într-o arhivă ZIP. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} nu este o imagine pe care acest browser o poate deschide.",
       "generic": "Ceva nu a mers bine la convertirea imaginii.",
       "copy": "Nu s-a putut copia în clipboard. Selectează textul din previzualizare și copiază-l manual."
+    }
+  },
+  "snappy": {
+    "dropzone": "Trage un PDF aici sau dă clic pentru a-l alege",
+    "dropzoneHint": "Fiecare pagină devine o imagine PNG, JPG sau WebP. Nu se încarcă nimic.",
+    "pages": "Pagini: {n}",
+    "output": {
+      "title": "1. Setări imagine",
+      "format": "Format",
+      "resolution": "Rezoluție",
+      "dpi": "{dpi} DPI",
+      "quality": "Calitate",
+      "dpiHint": "72–96 DPI ajung pentru ecran, 150 pentru citirea documentelor, 300 sau mai mult pentru tipărire.",
+      "noWebp": "Acest browser nu poate crea imagini WebP, așa că opțiunea este dezactivată.",
+      "size": "Pagina {page}: {width} × {height} px",
+      "capped": "Unele pagini selectate sunt prea mari pentru această rezoluție și vor ieși mai mici, în limita browserului de 16 megapixeli pe imagine."
+    },
+    "formats": {
+      "png": "PNG (fără pierderi)",
+      "jpeg": "JPG (cu pierderi)",
+      "webp": "WebP (cu pierderi)"
+    },
+    "pagesStep": {
+      "title": "2. Pagini",
+      "ranges": "Pagini de convertit",
+      "placeholder": "Ex. 1-3, 5, 8-10",
+      "hint": "Dă clic pe miniaturi pentru a alege pagini sau scrie numere și intervale separate prin virgule.",
+      "selected": "Selectate: {n} din {total}",
+      "all": "Selectează tot",
+      "none": "Deselectează tot",
+      "toggle": "Selectează sau deselectează pagina {page}",
+      "downloadPage": "Descarcă pagina {page}"
+    },
+    "actions": {
+      "opening": "Se deschide…",
+      "change": "Schimbă PDF-ul",
+      "downloadOne": "Descarcă imaginea",
+      "downloadZip": "Descarcă ZIP (imagini: {n})",
+      "rendering": "Se creează imaginea {n} din {total}…",
+      "cancel": "Anulează"
+    },
+    "errors": {
+      "notPdf": "{name} nu este un PDF.",
+      "invalidPdf": "{name} nu a putut fi citit.",
+      "password": "Acest PDF este protejat cu parolă. Elimină parola și încearcă din nou.",
+      "encode": "Acest browser nu a putut crea imagini în acel format. Încearcă PNG sau JPG.",
+      "tooLarge": "E prea mult pentru o singură arhivă ZIP. Alege mai puține pagini sau o rezoluție mai mică.",
+      "generic": "Paginile nu au putut fi convertite.",
+      "invalidTokens": "Nu s-a putut interpreta: {tokens}.",
+      "outOfRange": "În afara intervalului (max {max}): {tokens}."
     }
   },
   "dropzone": {

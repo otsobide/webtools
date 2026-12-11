@@ -235,6 +235,11 @@
       "name": "Typewriter",
       "tagline": "Bilder in ASCII-Art verwandeln",
       "description": "Wandeln Sie ein Bild in Text um: mit klassischen Zeichen, Blöcken oder hochauflösender Braille-Schrift. Passen Sie Breite, Helligkeit und Kontrast an, fügen Sie Farbe hinzu und kopieren Sie das Ergebnis oder laden Sie es als .txt oder PNG herunter. Alles in Ihrem Browser."
+    },
+    "snappy": {
+      "name": "Snappy",
+      "tagline": "PDF-Seiten in Bilder umwandeln",
+      "description": "Wandeln Sie die Seiten eines PDFs in PNG-, JPG- oder WebP-Bilder in der gewünschten Auflösung um, einzeln oder alle zusammen als ZIP. Alles im Browser."
     }
   },
   "gradienty": {
@@ -1739,6 +1744,56 @@
       "notImage": "{name} ist kein Bild, das dieser Browser öffnen kann.",
       "generic": "Beim Umwandeln des Bildes ist etwas schiefgelaufen.",
       "copy": "Kopieren in die Zwischenablage nicht möglich. Markieren Sie den Text in der Vorschau und kopieren Sie ihn von Hand."
+    }
+  },
+  "snappy": {
+    "dropzone": "Ziehen Sie ein PDF hierher oder klicken Sie, um eines auszuwählen",
+    "dropzoneHint": "Jede Seite wird zu einem PNG-, JPG- oder WebP-Bild. Es wird nichts hochgeladen.",
+    "pages": "Seiten: {n}",
+    "output": {
+      "title": "1. Bildeinstellungen",
+      "format": "Format",
+      "resolution": "Auflösung",
+      "dpi": "{dpi} DPI",
+      "quality": "Qualität",
+      "dpiHint": "72–96 DPI reichen für Bildschirme, 150 zum Lesen von Dokumenten, 300 oder mehr zum Drucken.",
+      "noWebp": "Dieser Browser kann keine WebP-Bilder erstellen, daher ist diese Option deaktiviert.",
+      "size": "Seite {page}: {width} × {height} px",
+      "capped": "Einige ausgewählte Seiten sind für diese Auflösung zu groß und werden kleiner ausgegeben, innerhalb der Browsergrenze von 16 Megapixeln pro Bild."
+    },
+    "formats": {
+      "png": "PNG (verlustfrei)",
+      "jpeg": "JPG (verlustbehaftet)",
+      "webp": "WebP (verlustbehaftet)"
+    },
+    "pagesStep": {
+      "title": "2. Seiten",
+      "ranges": "Zu konvertierende Seiten",
+      "placeholder": "Z. B. 1-3, 5, 8-10",
+      "hint": "Klicken Sie auf die Miniaturansichten, um Seiten auszuwählen, oder geben Sie durch Kommas getrennte Nummern und Bereiche ein.",
+      "selected": "Ausgewählt: {n} von {total}",
+      "all": "Alle auswählen",
+      "none": "Auswahl aufheben",
+      "toggle": "Seite {page} aus- oder abwählen",
+      "downloadPage": "Seite {page} herunterladen"
+    },
+    "actions": {
+      "opening": "Wird geöffnet…",
+      "change": "PDF ändern",
+      "downloadOne": "Bild herunterladen",
+      "downloadZip": "{n} Bilder herunterladen (ZIP)",
+      "rendering": "Bild {n} von {total} wird erstellt…",
+      "cancel": "Abbrechen"
+    },
+    "errors": {
+      "notPdf": "{name} ist kein PDF.",
+      "invalidPdf": "{name} konnte nicht gelesen werden.",
+      "password": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort und versuchen Sie es erneut.",
+      "encode": "Dieser Browser konnte keine Bilder in diesem Format erstellen. Versuchen Sie PNG oder JPG.",
+      "tooLarge": "Das ist zu viel für eine einzelne ZIP-Datei. Wählen Sie weniger Seiten oder eine niedrigere Auflösung.",
+      "generic": "Die Seiten konnten nicht umgewandelt werden.",
+      "invalidTokens": "Konnte nicht analysiert werden: {tokens}.",
+      "outOfRange": "Außerhalb des Bereichs (max {max}): {tokens}."
     }
   },
   "dropzone": {

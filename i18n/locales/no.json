@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Beregn IP-subnett",
       "description": "Nettverk, kringkasting, område med brukbare verter, masker og adressetype for enhver IPv4- eller IPv6-CIDR. Del det opp i subnett og sjekk om en adresse ligger i det. Alt i nettleseren din."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Konverter mellom XML og JSON",
+      "description": "Lim inn XML eller JSON og få det andre formatet umiddelbart. Håndterer attributter, navnerom, CDATA-seksjoner og kommentarer, og viser feil med linje og kolonne. Alt i nettleseren din."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopier",
       "copied": "Kopiert!"
+    }
+  },
+  "xmljson": {
+    "input": "Inndata",
+    "output": "Utdata",
+    "inputPlaceholder": "Lim inn XML eller JSON her…",
+    "outputPlaceholder": "Resultatet vil vises her.",
+    "indent": "Innrykk",
+    "attrPrefix": "Attributtprefiks",
+    "attrPrefixHint": "Nøkler som starter med dette prefikset, er XML-attributter i begge retninger. Tekst i et element som også har attributter eller underelementer, havner under #text.",
+    "coerce": "Konverter tall og boolske verdier",
+    "alwaysArray": "Bruk alltid matriser for underelementer",
+    "keepComments": "Behold kommentarer som #comment",
+    "keepCdata": "Behold CDATA-seksjoner som #cdata",
+    "rootName": "Rotelement",
+    "rootNameHint": "Brukes når JSON-en har flere nøkler på øverste nivå, er en matrise eller én enkelt verdi. Matriseoppføringer uten eget navn blir item-elementer.",
+    "declaration": "Legg til XML-deklarasjonen",
+    "direction": {
+      "label": "Retning",
+      "auto": "Automatisk",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Oppdaget",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Ukjent"
+    },
+    "actions": {
+      "example": "Eksempel",
+      "clear": "Tøm",
+      "copy": "Kopier",
+      "copied": "Kopiert!",
+      "download": "Last ned",
+      "useAsInput": "Bruk som inndata"
+    },
+    "errors": {
+      "unknownInput": "Kunne ikke oppdage formatet. Velg retning manuelt.",
+      "invalidXml": "Ugyldig XML",
+      "invalidJson": "Ugyldig JSON",
+      "atLine": "linje {line}, kolonne {col}",
+      "badName": "«{name}» (ved {path}) er ikke et gyldig XML-navn. Navn starter med en bokstav eller et understrek og kan ikke inneholde mellomrom eller de fleste symboler.",
+      "badRootName": "«{name}» er ikke et gyldig navn på rotelementet.",
+      "badChar": "Verdien ved {path} inneholder et kontrolltegn som XML ikke kan representere."
     }
   },
   "dropzone": {

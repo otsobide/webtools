@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "IP-alhálózatok számítása",
       "description": "Hálózat, broadcast, használható hosztok tartománya, maszkok és címtípus bármely IPv4 vagy IPv6 CIDR-hez. Ossza fel alhálózatokra, és ellenőrizze, hogy egy cím beletartozik-e. Mindez az Ön böngészőjében."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Konvertálás XML és JSON között",
+      "description": "Illesszen be XML-t vagy JSON-t, és azonnal megkapja a másik formátumot. Kezeli az attribútumokat, névtereket, CDATA-szakaszokat és megjegyzéseket, és sor- és oszlopszámmal jelzi a hibákat. Mindez a böngészőben."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Másolás",
       "copied": "Másolva!"
+    }
+  },
+  "xmljson": {
+    "input": "Bemenet",
+    "output": "Kimenet",
+    "inputPlaceholder": "Illesszen be ide XML-t vagy JSON-t…",
+    "outputPlaceholder": "Az eredmény itt fog megjelenni.",
+    "indent": "Behúzás",
+    "attrPrefix": "Attribútumelőtag",
+    "attrPrefixHint": "Az ezzel az előtaggal kezdődő kulcsok XML-attribútumok, mindkét irányban. Ha egy elemnek attribútumai vagy gyermekelemei is vannak, a szövege a #text alá kerül.",
+    "coerce": "Számok és logikai értékek átalakítása",
+    "alwaysArray": "Gyermekelemek mindig tömbként",
+    "keepComments": "Megjegyzések megtartása #comment néven",
+    "keepCdata": "CDATA-szakaszok megtartása #cdata néven",
+    "rootName": "Gyökérelem",
+    "rootNameHint": "Akkor használjuk, ha a JSON-nak több legfelső szintű kulcsa van, tömb vagy egyetlen érték. A saját név nélküli tömbelemekből item elemek lesznek.",
+    "declaration": "XML-deklaráció hozzáadása",
+    "direction": {
+      "label": "Irány",
+      "auto": "Automatikus",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Felismerve",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Ismeretlen"
+    },
+    "actions": {
+      "example": "Példa",
+      "clear": "Törlés",
+      "copy": "Másolás",
+      "copied": "Másolva!",
+      "download": "Letöltés",
+      "useAsInput": "Bemenetként használ"
+    },
+    "errors": {
+      "unknownInput": "Nem sikerült felismerni a formátumot. Válassza ki az irányt kézzel.",
+      "invalidXml": "Érvénytelen XML",
+      "invalidJson": "Érvénytelen JSON",
+      "atLine": "{line}. sor, {col}. oszlop",
+      "badName": "„{name}” (itt: {path}) nem érvényes XML-név. A nevek betűvel vagy aláhúzásjellel kezdődnek, és nem tartalmazhatnak szóközt vagy a legtöbb szimbólumot.",
+      "badRootName": "„{name}” nem érvényes név a gyökérelemhez.",
+      "badChar": "A(z) {path} helyen lévő érték olyan vezérlőkaraktert tartalmaz, amelyet az XML nem tud ábrázolni."
     }
   },
   "dropzone": {

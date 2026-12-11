@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "IP-subnetten berekenen",
       "description": "Netwerk, broadcast, bruikbaar hostbereik, maskers en adrestype voor elke IPv4- of IPv6-CIDR. Splits het op in subnetten en controleer of een adres erbinnen valt. Alles in uw browser."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Converteren tussen XML en JSON",
+      "description": "Plak XML of JSON en krijg direct het andere formaat. Ondersteunt attributen, namespaces, CDATA-secties en commentaar, en toont fouten met regel en kolom. Alles in uw browser."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopiëren",
       "copied": "Gekopieerd!"
+    }
+  },
+  "xmljson": {
+    "input": "Invoer",
+    "output": "Uitvoer",
+    "inputPlaceholder": "Plak hier XML of JSON…",
+    "outputPlaceholder": "Het resultaat verschijnt hier.",
+    "indent": "Inspringing",
+    "attrPrefix": "Attribuutprefix",
+    "attrPrefixHint": "Sleutels die met dit prefix beginnen zijn XML-attributen, in beide richtingen. Tekst van een element dat ook attributen of kindelementen heeft, komt onder #text.",
+    "coerce": "Getallen en booleans omzetten",
+    "alwaysArray": "Altijd arrays gebruiken voor kindelementen",
+    "keepComments": "Commentaar behouden als #comment",
+    "keepCdata": "CDATA-secties behouden als #cdata",
+    "rootName": "Rootelement",
+    "rootNameHint": "Wordt gebruikt als de JSON meerdere sleutels op het hoogste niveau heeft, een array is of één losse waarde. Array-items zonder eigen naam worden item-elementen.",
+    "declaration": "XML-declaratie toevoegen",
+    "direction": {
+      "label": "Richting",
+      "auto": "Automatisch",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Gedetecteerd",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Onbekend"
+    },
+    "actions": {
+      "example": "Voorbeeld",
+      "clear": "Wissen",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd!",
+      "download": "Downloaden",
+      "useAsInput": "Als invoer gebruiken"
+    },
+    "errors": {
+      "unknownInput": "Het formaat kon niet worden gedetecteerd. Kies de richting handmatig.",
+      "invalidXml": "Ongeldige XML",
+      "invalidJson": "Ongeldige JSON",
+      "atLine": "regel {line}, kolom {col}",
+      "badName": "‘{name}’ (bij {path}) is geen geldige XML-naam. Namen beginnen met een letter of een underscore en mogen geen spaties of de meeste symbolen bevatten.",
+      "badRootName": "‘{name}’ is geen geldige naam voor het rootelement.",
+      "badChar": "De waarde bij {path} bevat een stuurteken dat XML niet kan weergeven."
     }
   },
   "dropzone": {

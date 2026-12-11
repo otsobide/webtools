@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Beräkna IP-subnät",
       "description": "Nätverk, broadcast, intervall med användbara värdar, masker och adresstyp för valfri IPv4- eller IPv6-CIDR. Dela upp det i subnät och kontrollera om en adress ingår. Allt i din webbläsare."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Konvertera mellan XML och JSON",
+      "description": "Klistra in XML eller JSON och få det andra formatet direkt. Hanterar attribut, namnrymder, CDATA-sektioner och kommentarer och visar fel med rad och kolumn. Allt i din webbläsare."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopiera",
       "copied": "Kopierat!"
+    }
+  },
+  "xmljson": {
+    "input": "Indata",
+    "output": "Utdata",
+    "inputPlaceholder": "Klistra in XML eller JSON här…",
+    "outputPlaceholder": "Resultatet visas här.",
+    "indent": "Indrag",
+    "attrPrefix": "Attributprefix",
+    "attrPrefixHint": "Nycklar som börjar med detta prefix är XML-attribut, åt båda hållen. Text i ett element som också har attribut eller underelement hamnar under #text.",
+    "coerce": "Konvertera tal och booleska värden",
+    "alwaysArray": "Använd alltid arrayer för underelement",
+    "keepComments": "Behåll kommentarer som #comment",
+    "keepCdata": "Behåll CDATA-sektioner som #cdata",
+    "rootName": "Rotelement",
+    "rootNameHint": "Används när JSON har flera nycklar på översta nivån, är en array eller ett enskilt värde. Arrayposter utan eget namn blir item-element.",
+    "declaration": "Lägg till XML-deklarationen",
+    "direction": {
+      "label": "Riktning",
+      "auto": "Automatisk",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Identifierad",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Okänd"
+    },
+    "actions": {
+      "example": "Exempel",
+      "clear": "Rensa",
+      "copy": "Kopiera",
+      "copied": "Kopierat!",
+      "download": "Ladda ner",
+      "useAsInput": "Använd som indata"
+    },
+    "errors": {
+      "unknownInput": "Kunde inte identifiera formatet. Välj riktningen manuellt.",
+      "invalidXml": "Ogiltig XML",
+      "invalidJson": "Ogiltig JSON",
+      "atLine": "rad {line}, kolumn {col}",
+      "badName": "”{name}” (vid {path}) är inte ett giltigt XML-namn. Namn börjar med en bokstav eller ett understreck och får inte innehålla mellanslag eller de flesta symboler.",
+      "badRootName": "”{name}” är inte ett giltigt namn på rotelementet.",
+      "badChar": "Värdet vid {path} innehåller ett styrtecken som XML inte kan representera."
     }
   },
   "dropzone": {

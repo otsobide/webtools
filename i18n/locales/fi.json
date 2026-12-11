@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Laske IP-aliverkkoja",
       "description": "Verkko, yleislähetysosoite, käytettävien isäntien alue, maskit ja osoitetyyppi mille tahansa IPv4- tai IPv6-CIDR:lle. Jaa se aliverkkoihin ja tarkista, kuuluuko osoite siihen. Kaikki selaimessasi."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Muunna XML:n ja JSONin välillä",
+      "description": "Liitä XML tai JSON ja saat toisen muodon välittömästi. Käsittelee attribuutit, nimiavaruudet, CDATA-osiot ja kommentit ja näyttää virheet rivin ja sarakkeen kanssa. Kaikki selaimessasi."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopioi",
       "copied": "Kopioitu!"
+    }
+  },
+  "xmljson": {
+    "input": "Syöte",
+    "output": "Tulos",
+    "inputPlaceholder": "Liitä XML tai JSON tähän…",
+    "outputPlaceholder": "Tulos näkyy tässä.",
+    "indent": "Sisennys",
+    "attrPrefix": "Attribuuttien etuliite",
+    "attrPrefixHint": "Tällä etuliitteellä alkavat avaimet ovat XML-attribuutteja molempiin suuntiin. Jos elementillä on myös attribuutteja tai alielementtejä, sen teksti menee kohtaan #text.",
+    "coerce": "Muunna luvut ja totuusarvot",
+    "alwaysArray": "Käytä alielementeille aina taulukoita",
+    "keepComments": "Säilytä kommentit muodossa #comment",
+    "keepCdata": "Säilytä CDATA-osiot muodossa #cdata",
+    "rootName": "Juurielementti",
+    "rootNameHint": "Käytetään, kun JSONissa on useita ylimmän tason avaimia, se on taulukko tai yksittäinen arvo. Taulukon alkioista, joilla ei ole omaa nimeä, tulee item-elementtejä.",
+    "declaration": "Lisää XML-esittely",
+    "direction": {
+      "label": "Suunta",
+      "auto": "Automaattinen",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Tunnistettu",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Tuntematon"
+    },
+    "actions": {
+      "example": "Esimerkki",
+      "clear": "Tyhjennä",
+      "copy": "Kopioi",
+      "copied": "Kopioitu!",
+      "download": "Lataa",
+      "useAsInput": "Käytä syötteenä"
+    },
+    "errors": {
+      "unknownInput": "Muotoa ei voitu tunnistaa. Valitse suunta manuaalisesti.",
+      "invalidXml": "Virheellinen XML",
+      "invalidJson": "Virheellinen JSON",
+      "atLine": "rivi {line}, sarake {col}",
+      "badName": "”{name}” (kohdassa {path}) ei ole kelvollinen XML-nimi. Nimet alkavat kirjaimella tai alaviivalla, eivätkä ne voi sisältää välilyöntejä tai useimpia symboleja.",
+      "badRootName": "”{name}” ei kelpaa juurielementin nimeksi.",
+      "badChar": "Kohdan {path} arvo sisältää ohjausmerkin, jota XML ei pysty esittämään."
     }
   },
   "dropzone": {

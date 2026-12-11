@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Calculer des sous-réseaux IP",
       "description": "Réseau, broadcast, plage d’hôtes utilisables, masques et type d’adresse pour tout CIDR IPv4 ou IPv6. Découpez-le en sous-réseaux et vérifiez si une adresse en fait partie. Le tout dans votre navigateur."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Convertir entre XML et JSON",
+      "description": "Collez du XML ou du JSON et obtenez l'autre format instantanément. Gère les attributs, les espaces de noms, les sections CDATA et les commentaires, et signale les erreurs avec ligne et colonne. Le tout dans votre navigateur."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Copier",
       "copied": "Copié !"
+    }
+  },
+  "xmljson": {
+    "input": "Entrée",
+    "output": "Sortie",
+    "inputPlaceholder": "Collez ici du XML ou du JSON…",
+    "outputPlaceholder": "Le résultat apparaîtra ici.",
+    "indent": "Indentation",
+    "attrPrefix": "Préfixe des attributs",
+    "attrPrefixHint": "Les clés qui commencent par ce préfixe sont des attributs XML, dans les deux sens. Le texte d'un élément qui a aussi des attributs ou des éléments enfants va dans #text.",
+    "coerce": "Convertir les nombres et les booléens",
+    "alwaysArray": "Toujours utiliser des tableaux pour les éléments enfants",
+    "keepComments": "Conserver les commentaires dans #comment",
+    "keepCdata": "Conserver les sections CDATA dans #cdata",
+    "rootName": "Élément racine",
+    "rootNameHint": "Utilisé quand le JSON a plusieurs clés de premier niveau, est un tableau ou une valeur seule. Les entrées de tableau sans nom propre deviennent des éléments item.",
+    "declaration": "Ajouter la déclaration XML",
+    "direction": {
+      "label": "Direction",
+      "auto": "Automatique",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Détecté",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Inconnu"
+    },
+    "actions": {
+      "example": "Exemple",
+      "clear": "Effacer",
+      "copy": "Copier",
+      "copied": "Copié !",
+      "download": "Télécharger",
+      "useAsInput": "Utiliser comme entrée"
+    },
+    "errors": {
+      "unknownInput": "Impossible de détecter le format. Choisissez la direction manuellement.",
+      "invalidXml": "XML invalide",
+      "invalidJson": "JSON invalide",
+      "atLine": "ligne {line}, colonne {col}",
+      "badName": "« {name} » (dans {path}) n'est pas un nom XML valide. Les noms commencent par une lettre ou un tiret bas et ne peuvent contenir ni espaces ni la plupart des symboles.",
+      "badRootName": "« {name} » n'est pas un nom valide pour l'élément racine.",
+      "badChar": "La valeur de {path} contient un caractère de contrôle que XML ne peut pas représenter."
     }
   },
   "dropzone": {

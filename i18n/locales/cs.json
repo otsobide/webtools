@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Výpočet IP podsítí",
       "description": "Síť, broadcast, rozsah použitelných hostů, masky a typ adresy pro libovolný CIDR IPv4 nebo IPv6. Rozdělte ji na podsítě a ověřte, zda do ní adresa patří. Vše ve vašem prohlížeči."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Převod mezi XML a JSON",
+      "description": "Vložte XML nebo JSON a okamžitě získáte druhý formát. Zvládá atributy, jmenné prostory, sekce CDATA i komentáře a zobrazuje chyby s řádkem a sloupcem. Vše ve vašem prohlížeči."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopírovat",
       "copied": "Zkopírováno!"
+    }
+  },
+  "xmljson": {
+    "input": "Vstup",
+    "output": "Výstup",
+    "inputPlaceholder": "Vložte sem XML nebo JSON…",
+    "outputPlaceholder": "Výsledek se zobrazí zde.",
+    "indent": "Odsazení",
+    "attrPrefix": "Předpona atributů",
+    "attrPrefixHint": "Klíče začínající touto předponou jsou atributy XML, v obou směrech. Text prvku, který má i atributy nebo podřízené prvky, se ukládá pod #text.",
+    "coerce": "Převádět čísla a logické hodnoty",
+    "alwaysArray": "Pro podřízené prvky vždy použít pole",
+    "keepComments": "Zachovat komentáře jako #comment",
+    "keepCdata": "Zachovat sekce CDATA jako #cdata",
+    "rootName": "Kořenový prvek",
+    "rootNameHint": "Použije se, když má JSON více klíčů nejvyšší úrovně, je to pole nebo samostatná hodnota. Položky pole bez vlastního názvu se stanou prvky item.",
+    "declaration": "Přidat deklaraci XML",
+    "direction": {
+      "label": "Směr",
+      "auto": "Automaticky",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Detekováno",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Neznámý"
+    },
+    "actions": {
+      "example": "Příklad",
+      "clear": "Vymazat",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno!",
+      "download": "Stáhnout",
+      "useAsInput": "Použít jako vstup"
+    },
+    "errors": {
+      "unknownInput": "Formát nebylo možné detekovat. Vyberte směr ručně.",
+      "invalidXml": "Neplatné XML",
+      "invalidJson": "Neplatný JSON",
+      "atLine": "řádek {line}, sloupec {col}",
+      "badName": "„{name}“ (v {path}) není platný název XML. Názvy začínají písmenem nebo podtržítkem a nesmí obsahovat mezery ani většinu symbolů.",
+      "badRootName": "„{name}“ není platný název kořenového prvku.",
+      "badChar": "Hodnota v {path} obsahuje řídicí znak, který XML nedokáže vyjádřit."
     }
   },
   "dropzone": {

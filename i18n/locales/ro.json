@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Calculează subrețele IP",
       "description": "Rețea, broadcast, interval de gazde utilizabile, măști și tipul adresei pentru orice CIDR IPv4 sau IPv6. Împarte-o în subrețele și verifică dacă o adresă se află în ea. Totul în browserul tău."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Convertește între XML și JSON",
+      "description": "Lipește XML sau JSON și obține instantaneu celălalt format. Gestionează atribute, spații de nume, secțiuni CDATA și comentarii și afișează erorile cu linie și coloană. Totul în browserul tău."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Copiază",
       "copied": "Copiat!"
+    }
+  },
+  "xmljson": {
+    "input": "Intrare",
+    "output": "Ieșire",
+    "inputPlaceholder": "Lipește XML sau JSON aici…",
+    "outputPlaceholder": "Rezultatul va apărea aici.",
+    "indent": "Indentare",
+    "attrPrefix": "Prefix pentru atribute",
+    "attrPrefixHint": "Cheile care încep cu acest prefix sunt atribute XML, în ambele direcții. Textul unui element care are și atribute sau elemente copil merge în #text.",
+    "coerce": "Convertește numerele și valorile booleene",
+    "alwaysArray": "Folosește mereu tablouri pentru elementele copil",
+    "keepComments": "Păstrează comentariile ca #comment",
+    "keepCdata": "Păstrează secțiunile CDATA ca #cdata",
+    "rootName": "Element rădăcină",
+    "rootNameHint": "Se folosește când JSON-ul are mai multe chei de prim nivel, este un tablou sau o singură valoare. Intrările de tablou fără nume propriu devin elemente item.",
+    "declaration": "Adaugă declarația XML",
+    "direction": {
+      "label": "Direcție",
+      "auto": "Automat",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Detectat",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Necunoscut"
+    },
+    "actions": {
+      "example": "Exemplu",
+      "clear": "Șterge",
+      "copy": "Copiază",
+      "copied": "Copiat!",
+      "download": "Descarcă",
+      "useAsInput": "Folosește ca intrare"
+    },
+    "errors": {
+      "unknownInput": "Nu s-a putut detecta formatul. Alege manual direcția.",
+      "invalidXml": "XML nevalid",
+      "invalidJson": "JSON nevalid",
+      "atLine": "linia {line}, coloana {col}",
+      "badName": "„{name}” (la {path}) nu este un nume XML valid. Numele încep cu o literă sau o liniuță de subliniere și nu pot conține spații sau majoritatea simbolurilor.",
+      "badRootName": "„{name}” nu este un nume valid pentru elementul rădăcină.",
+      "badChar": "Valoarea de la {path} conține un caracter de control pe care XML nu îl poate reprezenta."
     }
   },
   "dropzone": {

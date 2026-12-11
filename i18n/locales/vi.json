@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Tính mạng con IP",
       "description": "Mạng, broadcast, dải host khả dụng, mặt nạ và loại địa chỉ cho mọi CIDR IPv4 hoặc IPv6. Chia thành các mạng con và kiểm tra xem một địa chỉ có nằm trong đó không. Tất cả trong trình duyệt của bạn."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Chuyển đổi giữa XML và JSON",
+      "description": "Dán XML hoặc JSON và nhận định dạng còn lại ngay lập tức. Xử lý thuộc tính, không gian tên, phần CDATA và chú thích, đồng thời hiển thị lỗi với dòng và cột. Tất cả trong trình duyệt."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Sao chép",
       "copied": "Đã sao chép!"
+    }
+  },
+  "xmljson": {
+    "input": "Đầu vào",
+    "output": "Đầu ra",
+    "inputPlaceholder": "Dán XML hoặc JSON tại đây…",
+    "outputPlaceholder": "Kết quả sẽ hiển thị tại đây.",
+    "indent": "Thụt lề",
+    "attrPrefix": "Tiền tố thuộc tính",
+    "attrPrefixHint": "Các khóa bắt đầu bằng tiền tố này là thuộc tính XML, theo cả hai chiều. Văn bản của phần tử có cả thuộc tính hoặc phần tử con sẽ nằm trong #text.",
+    "coerce": "Chuyển đổi số và giá trị boolean",
+    "alwaysArray": "Luôn dùng mảng cho phần tử con",
+    "keepComments": "Giữ chú thích dưới dạng #comment",
+    "keepCdata": "Giữ phần CDATA dưới dạng #cdata",
+    "rootName": "Phần tử gốc",
+    "rootNameHint": "Dùng khi JSON có nhiều khóa cấp cao nhất, là một mảng hoặc là một giá trị đơn. Các mục mảng không có tên riêng sẽ thành phần tử item.",
+    "declaration": "Thêm khai báo XML",
+    "direction": {
+      "label": "Hướng",
+      "auto": "Tự động",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Đã nhận dạng",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Không xác định"
+    },
+    "actions": {
+      "example": "Ví dụ",
+      "clear": "Xóa",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép!",
+      "download": "Tải về",
+      "useAsInput": "Dùng làm đầu vào"
+    },
+    "errors": {
+      "unknownInput": "Không thể nhận dạng định dạng. Vui lòng chọn hướng thủ công.",
+      "invalidXml": "XML không hợp lệ",
+      "invalidJson": "JSON không hợp lệ",
+      "atLine": "dòng {line}, cột {col}",
+      "badName": "“{name}” (tại {path}) không phải là tên XML hợp lệ. Tên phải bắt đầu bằng chữ cái hoặc dấu gạch dưới và không được chứa khoảng trắng hay hầu hết các ký hiệu.",
+      "badRootName": "“{name}” không phải là tên hợp lệ cho phần tử gốc.",
+      "badChar": "Giá trị tại {path} chứa ký tự điều khiển mà XML không thể biểu diễn."
     }
   },
   "dropzone": {

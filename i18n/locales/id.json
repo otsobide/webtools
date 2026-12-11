@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Hitung subnet IP",
       "description": "Jaringan, broadcast, rentang host yang dapat dipakai, mask, dan jenis alamat untuk CIDR IPv4 atau IPv6 apa pun. Bagi menjadi subnet dan periksa apakah sebuah alamat ada di dalamnya. Semua di peramban Anda."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Konversi antara XML dan JSON",
+      "description": "Tempel XML atau JSON dan dapatkan format lainnya secara instan. Menangani atribut, namespace, bagian CDATA, dan komentar, serta menampilkan kesalahan dengan baris dan kolom. Semua di peramban Anda."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Salin",
       "copied": "Tersalin!"
+    }
+  },
+  "xmljson": {
+    "input": "Masukan",
+    "output": "Keluaran",
+    "inputPlaceholder": "Tempel XML atau JSON di sini…",
+    "outputPlaceholder": "Hasil akan muncul di sini.",
+    "indent": "Indentasi",
+    "attrPrefix": "Awalan atribut",
+    "attrPrefixHint": "Kunci yang diawali awalan ini adalah atribut XML, di kedua arah. Teks dari elemen yang juga punya atribut atau elemen anak masuk ke #text.",
+    "coerce": "Konversi angka dan boolean",
+    "alwaysArray": "Selalu gunakan array untuk elemen anak",
+    "keepComments": "Simpan komentar sebagai #comment",
+    "keepCdata": "Simpan bagian CDATA sebagai #cdata",
+    "rootName": "Elemen akar",
+    "rootNameHint": "Dipakai saat JSON memiliki beberapa kunci tingkat atas, berupa array, atau satu nilai tunggal. Entri array tanpa nama sendiri menjadi elemen item.",
+    "declaration": "Tambahkan deklarasi XML",
+    "direction": {
+      "label": "Arah",
+      "auto": "Otomatis",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Terdeteksi",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Tidak diketahui"
+    },
+    "actions": {
+      "example": "Contoh",
+      "clear": "Bersihkan",
+      "copy": "Salin",
+      "copied": "Tersalin!",
+      "download": "Unduh",
+      "useAsInput": "Gunakan sebagai masukan"
+    },
+    "errors": {
+      "unknownInput": "Tidak dapat mendeteksi format. Pilih arah secara manual.",
+      "invalidXml": "XML tidak valid",
+      "invalidJson": "JSON tidak valid",
+      "atLine": "baris {line}, kolom {col}",
+      "badName": "“{name}” (di {path}) bukan nama XML yang valid. Nama diawali huruf atau garis bawah dan tidak boleh berisi spasi atau sebagian besar simbol.",
+      "badRootName": "“{name}” bukan nama yang valid untuk elemen akar.",
+      "badChar": "Nilai di {path} berisi karakter kontrol yang tidak dapat direpresentasikan oleh XML."
     }
   },
   "dropzone": {

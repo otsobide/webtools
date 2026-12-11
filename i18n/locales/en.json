@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Calculate IP subnets",
       "description": "Network, broadcast, usable host range, masks and address type for any IPv4 or IPv6 CIDR. Split it into subnets and check whether an address is inside. All in your browser."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Convert between XML and JSON",
+      "description": "Paste XML or JSON and get the other format instantly. Handles attributes, namespaces, CDATA and comments, and shows errors with line and column. All in your browser."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Copy",
       "copied": "Copied!"
+    }
+  },
+  "xmljson": {
+    "input": "Input",
+    "output": "Output",
+    "inputPlaceholder": "Paste XML or JSON here…",
+    "outputPlaceholder": "The result will appear here.",
+    "indent": "Indent",
+    "attrPrefix": "Attribute prefix",
+    "attrPrefixHint": "Keys that start with this prefix are XML attributes, in both directions. Text in an element that also has attributes or child elements goes under #text.",
+    "coerce": "Convert numbers and booleans",
+    "alwaysArray": "Always use arrays for child elements",
+    "keepComments": "Keep comments as #comment",
+    "keepCdata": "Keep CDATA sections as #cdata",
+    "rootName": "Root element",
+    "rootNameHint": "Used when the JSON has several top-level keys, is an array or is a single value. Array entries without a name of their own become item elements.",
+    "declaration": "Add the XML declaration",
+    "direction": {
+      "label": "Direction",
+      "auto": "Automatic",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Detected",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Unknown"
+    },
+    "actions": {
+      "example": "Example",
+      "clear": "Clear",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "download": "Download",
+      "useAsInput": "Use as input"
+    },
+    "errors": {
+      "unknownInput": "Could not detect the format. Pick the direction manually.",
+      "invalidXml": "Invalid XML",
+      "invalidJson": "Invalid JSON",
+      "atLine": "line {line}, column {col}",
+      "badName": "“{name}” (at {path}) is not a valid XML name. Names start with a letter or an underscore and can't contain spaces or most symbols.",
+      "badRootName": "“{name}” is not a valid name for the root element.",
+      "badChar": "The value at {path} contains a control character that XML can't represent."
     }
   },
   "dropzone": {

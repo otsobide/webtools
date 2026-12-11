@@ -4,7 +4,7 @@ Source code of **Cervantic** — a growing collection
 of small web utilities that run **entirely in the browser**. No backend,
 no uploads, no telemetry: files never leave the user's device.
 
-**52 tools** across **7 categories**, available in **25 languages**.
+**53 tools** across **7 categories**, available in **25 languages**.
 
 ## Philosophy
 
@@ -73,6 +73,7 @@ no uploads, no telemetry: files never leave the user's device.
 | Development | `/subby` | Subby | IPv4/IPv6 subnet calculator (CIDR, ranges, splits) |
 | Development | `/totpy` | Totpy | TOTP 2FA codes from a secret or otpauth URI |
 | Development | `/urlpad` | Urlpad | URL-encode / decode |
+| Development | `/xmljson` | XmlJson | Convert between XML and JSON |
 | Development | `/yamljson` | YamlJson | Convert between YAML and JSON |
 | Design | `/colory` | Colory | Color picker, palette and WCAG contrast |
 | Design | `/gradienty` | Gradienty | CSS gradient generator (linear, radial, conic) |

@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "Obliczaj podsieci IP",
       "description": "Sieć, adres rozgłoszeniowy, zakres dostępnych hostów, maski i typ adresu dla dowolnego CIDR IPv4 lub IPv6. Podziel ją na podsieci i sprawdź, czy adres do niej należy. Wszystko w Twojej przeglądarce."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Konwertuj między XML a JSON",
+      "description": "Wklej XML lub JSON i natychmiast otrzymaj drugi format. Obsługuje atrybuty, przestrzenie nazw, sekcje CDATA i komentarze oraz pokazuje błędy z numerem wiersza i kolumny. Wszystko w Twojej przeglądarce."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopiuj",
       "copied": "Skopiowano!"
+    }
+  },
+  "xmljson": {
+    "input": "Wejście",
+    "output": "Wyjście",
+    "inputPlaceholder": "Wklej tutaj XML lub JSON…",
+    "outputPlaceholder": "Wynik pojawi się tutaj.",
+    "indent": "Wcięcie",
+    "attrPrefix": "Prefiks atrybutów",
+    "attrPrefixHint": "Klucze zaczynające się od tego prefiksu są atrybutami XML, w obu kierunkach. Tekst elementu, który ma też atrybuty lub elementy podrzędne, trafia do #text.",
+    "coerce": "Konwertuj liczby i wartości logiczne",
+    "alwaysArray": "Zawsze używaj tablic dla elementów podrzędnych",
+    "keepComments": "Zachowaj komentarze jako #comment",
+    "keepCdata": "Zachowaj sekcje CDATA jako #cdata",
+    "rootName": "Element główny",
+    "rootNameHint": "Używany, gdy JSON ma kilka kluczy najwyższego poziomu, jest tablicą lub pojedynczą wartością. Elementy tablicy bez własnej nazwy stają się elementami item.",
+    "declaration": "Dodaj deklarację XML",
+    "direction": {
+      "label": "Kierunek",
+      "auto": "Automatyczny",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Wykryto",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Nieznany"
+    },
+    "actions": {
+      "example": "Przykład",
+      "clear": "Wyczyść",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano!",
+      "download": "Pobierz",
+      "useAsInput": "Użyj jako wejścia"
+    },
+    "errors": {
+      "unknownInput": "Nie udało się wykryć formatu. Wybierz kierunek ręcznie.",
+      "invalidXml": "Nieprawidłowy XML",
+      "invalidJson": "Nieprawidłowy JSON",
+      "atLine": "wiersz {line}, kolumna {col}",
+      "badName": "„{name}” (w {path}) nie jest prawidłową nazwą XML. Nazwy zaczynają się od litery lub podkreślenia i nie mogą zawierać spacji ani większości symboli.",
+      "badRootName": "„{name}” nie jest prawidłową nazwą elementu głównego.",
+      "badChar": "Wartość w {path} zawiera znak sterujący, którego XML nie potrafi zapisać."
     }
   },
   "dropzone": {

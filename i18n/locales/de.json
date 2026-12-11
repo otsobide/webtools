@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "IP-Subnetze berechnen",
       "description": "Netzwerk, Broadcast, nutzbarer Hostbereich, Masken und Adresstyp für jedes IPv4- oder IPv6-CIDR. Teilen Sie es in Subnetze auf und prüfen Sie, ob eine Adresse darin liegt. Alles in Ihrem Browser."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "Zwischen XML und JSON konvertieren",
+      "description": "Fügen Sie XML oder JSON ein und erhalten Sie das andere Format sofort. Unterstützt Attribute, Namensräume, CDATA-Abschnitte und Kommentare und zeigt Fehler mit Zeile und Spalte. Alles in Ihrem Browser."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopieren",
       "copied": "Kopiert!"
+    }
+  },
+  "xmljson": {
+    "input": "Eingabe",
+    "output": "Ausgabe",
+    "inputPlaceholder": "XML oder JSON hier einfügen…",
+    "outputPlaceholder": "Das Ergebnis erscheint hier.",
+    "indent": "Einrückung",
+    "attrPrefix": "Attribut-Präfix",
+    "attrPrefixHint": "Schlüssel, die mit diesem Präfix beginnen, sind XML-Attribute, in beide Richtungen. Text eines Elements, das auch Attribute oder Kindelemente hat, landet unter #text.",
+    "coerce": "Zahlen und Wahrheitswerte umwandeln",
+    "alwaysArray": "Kindelemente immer als Arrays ausgeben",
+    "keepComments": "Kommentare als #comment behalten",
+    "keepCdata": "CDATA-Abschnitte als #cdata behalten",
+    "rootName": "Wurzelelement",
+    "rootNameHint": "Wird verwendet, wenn das JSON mehrere Schlüssel auf oberster Ebene hat, ein Array oder ein einzelner Wert ist. Array-Einträge ohne eigenen Namen werden zu item-Elementen.",
+    "declaration": "XML-Deklaration hinzufügen",
+    "direction": {
+      "label": "Richtung",
+      "auto": "Automatisch",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Erkannt",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Unbekannt"
+    },
+    "actions": {
+      "example": "Beispiel",
+      "clear": "Leeren",
+      "copy": "Kopieren",
+      "copied": "Kopiert!",
+      "download": "Herunterladen",
+      "useAsInput": "Als Eingabe verwenden"
+    },
+    "errors": {
+      "unknownInput": "Format konnte nicht erkannt werden. Wählen Sie die Richtung manuell.",
+      "invalidXml": "Ungültiges XML",
+      "invalidJson": "Ungültiges JSON",
+      "atLine": "Zeile {line}, Spalte {col}",
+      "badName": "„{name}“ (bei {path}) ist kein gültiger XML-Name. Namen beginnen mit einem Buchstaben oder Unterstrich und dürfen weder Leerzeichen noch die meisten Sonderzeichen enthalten.",
+      "badRootName": "„{name}“ ist kein gültiger Name für das Wurzelelement.",
+      "badChar": "Der Wert bei {path} enthält ein Steuerzeichen, das XML nicht darstellen kann."
     }
   },
   "dropzone": {

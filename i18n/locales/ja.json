@@ -270,6 +270,11 @@
       "name": "Subby",
       "tagline": "IP サブネットを計算",
       "description": "IPv4・IPv6 の任意の CIDR について、ネットワーク、ブロードキャスト、使用可能なホスト範囲、マスク、アドレスの種類を表示。サブネットへの分割や、アドレスが含まれるかの確認もできます。すべてブラウザで処理。"
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "XMLとJSONを相互変換",
+      "description": "XMLまたはJSONを貼り付けると、もう一方の形式に即座に変換します。属性、名前空間、CDATAセクション、コメントに対応し、エラーは行と列で表示。すべてブラウザで処理。"
     }
   },
   "gradienty": {
@@ -2345,6 +2350,51 @@
     "actions": {
       "copy": "コピー",
       "copied": "コピーしました！"
+    }
+  },
+  "xmljson": {
+    "input": "入力",
+    "output": "出力",
+    "inputPlaceholder": "ここにXMLまたはJSONを貼り付け…",
+    "outputPlaceholder": "結果はここに表示されます。",
+    "indent": "インデント",
+    "attrPrefix": "属性のプレフィックス",
+    "attrPrefixHint": "このプレフィックスで始まるキーは、どちらの方向でもXML属性として扱われます。属性や子要素も持つ要素のテキストは #text に入ります。",
+    "coerce": "数値と真偽値を変換",
+    "alwaysArray": "子要素を常に配列にする",
+    "keepComments": "コメントを #comment として残す",
+    "keepCdata": "CDATAセクションを #cdata として残す",
+    "rootName": "ルート要素",
+    "rootNameHint": "JSONの最上位に複数のキーがある場合、配列の場合、単一の値の場合に使われます。名前を持たない配列の要素は item 要素になります。",
+    "declaration": "XML宣言を追加",
+    "direction": {
+      "label": "方向",
+      "auto": "自動",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "検出",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "不明"
+    },
+    "actions": {
+      "example": "例",
+      "clear": "クリア",
+      "copy": "コピー",
+      "copied": "コピーしました！",
+      "download": "ダウンロード",
+      "useAsInput": "入力として使用"
+    },
+    "errors": {
+      "unknownInput": "形式を検出できませんでした。手動で方向を選択してください。",
+      "invalidXml": "無効なXML",
+      "invalidJson": "無効なJSON",
+      "atLine": "{line}行{col}列",
+      "badName": "「{name}」（{path}）は有効なXML名ではありません。名前は文字またはアンダースコアで始まり、空白やほとんどの記号は使えません。",
+      "badRootName": "「{name}」はルート要素の名前として無効です。",
+      "badChar": "{path} の値に、XMLで表現できない制御文字が含まれています。"
     }
   },
   "dropzone": {

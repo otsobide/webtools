@@ -275,6 +275,11 @@
       "name": "Subby",
       "tagline": "IP alt ağlarını hesapla",
       "description": "Her IPv4 veya IPv6 CIDR için ağ, yayın adresi, kullanılabilir ana makine aralığı, maskeler ve adres türü. Alt ağlara bölün ve bir adresin içinde olup olmadığını kontrol edin. Hepsi tarayıcınızda."
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "XML ve JSON arasında dönüştür",
+      "description": "XML veya JSON yapıştırın ve diğer formatı anında alın. Öznitelikleri, ad alanlarını, CDATA bölümlerini ve yorumları işler, hataları satır ve sütun ile gösterir. Hepsi tarayıcınızda."
     }
   },
   "gradienty": {
@@ -2380,6 +2385,51 @@
     "actions": {
       "copy": "Kopyala",
       "copied": "Kopyalandı!"
+    }
+  },
+  "xmljson": {
+    "input": "Giriş",
+    "output": "Çıkış",
+    "inputPlaceholder": "Buraya XML veya JSON yapıştırın…",
+    "outputPlaceholder": "Sonuç burada görünecek.",
+    "indent": "Girinti",
+    "attrPrefix": "Öznitelik öneki",
+    "attrPrefixHint": "Bu önekle başlayan anahtarlar, her iki yönde de XML öznitelikleridir. Öznitelikleri veya alt öğeleri de olan bir öğenin metni #text altına gider.",
+    "coerce": "Sayıları ve mantıksal değerleri dönüştür",
+    "alwaysArray": "Alt öğeler için her zaman dizi kullan",
+    "keepComments": "Yorumları #comment olarak koru",
+    "keepCdata": "CDATA bölümlerini #cdata olarak koru",
+    "rootName": "Kök öğe",
+    "rootNameHint": "JSON'da birden çok üst düzey anahtar olduğunda, JSON bir dizi ya da tek bir değer olduğunda kullanılır. Kendi adı olmayan dizi girdileri item öğelerine dönüşür.",
+    "declaration": "XML bildirimini ekle",
+    "direction": {
+      "label": "Yön",
+      "auto": "Otomatik",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "Algılanan",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "Bilinmiyor"
+    },
+    "actions": {
+      "example": "Örnek",
+      "clear": "Temizle",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı!",
+      "download": "İndir",
+      "useAsInput": "Giriş olarak kullan"
+    },
+    "errors": {
+      "unknownInput": "Format algılanamadı. Yönü manuel olarak seçin.",
+      "invalidXml": "Geçersiz XML",
+      "invalidJson": "Geçersiz JSON",
+      "atLine": "satır {line}, sütun {col}",
+      "badName": "“{name}” ({path} konumunda) geçerli bir XML adı değil. Adlar bir harf veya alt çizgiyle başlar; boşluk ve çoğu simgeyi içeremez.",
+      "badRootName": "“{name}” kök öğe için geçerli bir ad değil.",
+      "badChar": "{path} konumundaki değer, XML'in gösteremeyeceği bir denetim karakteri içeriyor."
     }
   },
   "dropzone": {

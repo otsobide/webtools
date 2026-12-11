@@ -270,6 +270,11 @@
       "name": "Subby",
       "tagline": "计算 IP 子网",
       "description": "显示任意 IPv4 或 IPv6 CIDR 的网络地址、广播地址、可用主机范围、掩码和地址类型。还可以划分子网，并检查某个地址是否在网络内。所有处理都在您的浏览器中完成。"
+    },
+    "xmljson": {
+      "name": "XmlJson",
+      "tagline": "在 XML 和 JSON 之间转换",
+      "description": "粘贴 XML 或 JSON，立即获得另一种格式。支持属性、命名空间、CDATA 段和注释，并显示带行列号的错误。所有处理都在您的浏览器中完成。"
     }
   },
   "gradienty": {
@@ -2345,6 +2350,51 @@
     "actions": {
       "copy": "复制",
       "copied": "已复制！"
+    }
+  },
+  "xmljson": {
+    "input": "输入",
+    "output": "输出",
+    "inputPlaceholder": "在此粘贴 XML 或 JSON…",
+    "outputPlaceholder": "结果将显示在此处。",
+    "indent": "缩进",
+    "attrPrefix": "属性前缀",
+    "attrPrefixHint": "以此前缀开头的键在两个方向上都表示 XML 属性。如果元素同时带有属性或子元素，其文本放在 #text 下。",
+    "coerce": "转换数字和布尔值",
+    "alwaysArray": "子元素始终使用数组",
+    "keepComments": "将注释保留为 #comment",
+    "keepCdata": "将 CDATA 段保留为 #cdata",
+    "rootName": "根元素",
+    "rootNameHint": "当 JSON 有多个顶层键、是数组或是单个值时使用。没有自身名称的数组项会变成 item 元素。",
+    "declaration": "添加 XML 声明",
+    "direction": {
+      "label": "方向",
+      "auto": "自动",
+      "xml2json": "XML → JSON",
+      "json2xml": "JSON → XML"
+    },
+    "detected": {
+      "label": "检测到",
+      "xml": "XML",
+      "json": "JSON",
+      "unknown": "未知"
+    },
+    "actions": {
+      "example": "示例",
+      "clear": "清除",
+      "copy": "复制",
+      "copied": "已复制！",
+      "download": "下载",
+      "useAsInput": "用作输入"
+    },
+    "errors": {
+      "unknownInput": "无法检测格式。请手动选择方向。",
+      "invalidXml": "无效的 XML",
+      "invalidJson": "无效的 JSON",
+      "atLine": "第 {line} 行第 {col} 列",
+      "badName": "“{name}”（位于 {path}）不是有效的 XML 名称。名称须以字母或下划线开头，不能包含空格和大多数符号。",
+      "badRootName": "“{name}”不是有效的根元素名称。",
+      "badChar": "{path} 处的值包含 XML 无法表示的控制字符。"
     }
   },
   "dropzone": {

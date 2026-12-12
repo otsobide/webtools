@@ -3,9 +3,9 @@
  *
  * Configures the project as a fully static SPA (`ssr: false`,
  * `nitro.output.publicDir: 'dist'`) with `@nuxtjs/i18n` set to 25 locales
- * lazy-loaded from `i18n/locales/*.json`. The default locale is `es` and
- * `en` is the fallback; route prefixes are added for every locale except
- * the default (`prefix_except_default`). The 📦 favicon is embedded as an
+ * lazy-loaded from `i18n/locales/*.json`. The default locale is `es` (the
+ * `en` fallback lives in `i18n/i18n.config.ts`); route prefixes are added
+ * for every locale except the default (`prefix_except_default`). The 📦 favicon is embedded as an
  * inline SVG data URI so no extra binary asset is required.
  *
  * See https://nuxt.com/docs/api/configuration/nuxt-config for the full
@@ -63,7 +63,6 @@ export default defineNuxtConfig({
 
   i18n: {
     defaultLocale: 'es',
-    fallbackLocale: 'en',
     strategy: 'prefix_except_default',
     lazy: true,
     compilation: {

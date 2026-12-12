@@ -46,6 +46,11 @@
       "tagline": "计算哈希并验证完整性",
       "description": "计算文本或文件的 SHA-1、SHA-256、SHA-384 和 SHA-512 哈希。与期望的哈希值比较以验证下载。"
     },
+    "idkun": {
+      "name": "Idkun",
+      "tagline": "生成唯一标识符",
+      "description": "UUID v4、UUID v7、UUID NIL、ULID 和 NanoID。在您的浏览器中以密码学安全的方式生成。"
+    },
     "stapler": {
       "name": "Stapler",
       "tagline": "将多个 PDF 合并为一个",
@@ -985,6 +990,36 @@
     },
     "errors": {
       "noCharset": "请至少选择一种字符类型。",
+      "clipboard": "无法复制到剪贴板。"
+    }
+  },
+  "idkun": {
+    "format": "格式",
+    "count": "多少个？",
+    "nanoidSize": "NanoID 长度",
+    "uppercase": "大写",
+    "hyphens": "带连字符",
+    "formats": {
+      "uuidv4": "UUID v4（随机）",
+      "uuidv7": "UUID v7（时间戳 + 随机）",
+      "uuidNil": "UUID NIL（全零）",
+      "ulid": "ULID (Crockford Base32)",
+      "nanoid": "NanoID（URL 安全）"
+    },
+    "about": {
+      "uuidv4": "最常用的标准 UUID。包含 122 个随机位。RFC 4122。",
+      "uuidv7": "结合时间戳与随机数。可按字典序排序。RFC 9562 (2024)。",
+      "uuidNil": "nil UUID，所有位均为零。适合用作默认值或哨兵值。",
+      "ulid": "Universally Unique Lexicographically Sortable Identifier（通用唯一、可按字典序排序的标识符）。由 26 个 Crockford Base32 字符组成。",
+      "nanoid": "简短且流行的 URL 安全标识符。长度可配置。"
+    },
+    "actions": {
+      "generate": "生成",
+      "copy": "复制",
+      "copyAll": "复制全部",
+      "copied": "已复制！"
+    },
+    "errors": {
       "clipboard": "无法复制到剪贴板。"
     }
   },
@@ -2514,5 +2549,110 @@
     "privacy": "隐私",
     "terms": "条款",
     "cookies": "Cookies"
+  },
+  "legal": {
+    "lastUpdated": "最后更新：2026年5月15日",
+    "privacy": {
+      "title": "隐私政策",
+      "intro": "<p>在 Cervantic，我们相信您的文件只属于您。因此，我们所有的工具都<strong>完全在您的浏览器中运行</strong>：您处理的图片、PDF、文本或任何其他文件都不会离开您的设备。</p>",
+      "sections": {
+        "scope": {
+          "title": "1. 适用范围",
+          "body": "<p>本政策适用于 Cervantic 及其所有工具，说明您访问本网站时会收集哪些信息，以及我们如何处理这些信息。</p>"
+        },
+        "data": {
+          "title": "2. 我们收集的数据",
+          "body": "<p>我们没有接收您文件的服务器。各个工具（Mochi、Metaimg、Createpass、Hashy 等）借助浏览器原生 API（Canvas、Web Crypto 等）直接在您的浏览器中处理数据。因此：</p><ul><li><strong>我们不会收集</strong>您处理的文件、文件内容或处理结果。</li><li><strong>没有用户账户</strong>，也没有密码或个人资料。</li><li>Cervantic 的服务器仅提供网站的静态资源（HTML、CSS、JS）。</li></ul><p>唯一会被存储的内容已在 Cookie 一节中说明。</p>"
+        },
+        "cookies": {
+          "title": "3. Cookie 与本地存储",
+          "body": "<p>我们仅使用一个名为 <code>cervantic_lang</code> 的技术性 Cookie 来记住您的语言偏好。它不会识别用户身份，也不会与第三方共享。</p><p>详情请参阅 <a href='/cookies'>Cookie 政策</a>。</p>"
+        },
+        "tracking": {
+          "title": "4. 统计分析与广告",
+          "body": "<p>我们目前不使用任何统计分析工具，也不展示广告。如果将来接入 Google AdSense 或统计分析服务商等服务，我们将相应更新本政策，并在法律要求时（GDPR/欧盟）征求您的同意。</p>"
+        },
+        "gdpr": {
+          "title": "5. 您的权利（GDPR）",
+          "body": "<p>由于我们的服务器不存储任何可识别个人身份的信息，《通用数据保护条例》（GDPR）规定的大多数权利（访问权、更正权、删除权、可携带权）并不适用，因为不存在可以行使这些权利的数据。</p><p>尽管如此，您仍可以通过本政策末尾列出的地址联系我们，行使任何权利。</p>"
+        },
+        "children": {
+          "title": "6. 未成年人",
+          "body": "<p>本网站并非面向 14 岁以下的儿童。我们不会在知情的情况下收集未成年人的数据。</p>"
+        },
+        "changes": {
+          "title": "7. 本政策的变更",
+          "body": "<p>当我们添加新功能或出于法律原因时，可能会更新本政策。最后更新日期显示在本文档的顶部。</p>"
+        },
+        "contact": {
+          "title": "8. 联系方式",
+          "body": "<p>如有任何与隐私相关的问题，请联系：<a href='mailto:info&#64;cervantic.com'>info&#64;cervantic.com</a>。</p>"
+        }
+      }
+    },
+    "terms": {
+      "title": "使用条款",
+      "intro": "<p>欢迎使用 Cervantic。使用本网站即表示您接受以下条款。如果您不同意，请不要使用本服务。</p>",
+      "sections": {
+        "acceptance": {
+          "title": "1. 接受条款",
+          "body": "<p>访问和使用 Cervantic 即表示您完全接受本条款。本条款可能随时更新；变更后继续使用即视为接受变更后的条款。</p>"
+        },
+        "service": {
+          "title": "2. 服务说明",
+          "body": "<p>Cervantic 提供一系列完全在您的浏览器中运行的实用工具（本地处理）。本服务<strong>免费并按“现状”提供</strong>，不对可用性、准确性或特定用途的适用性作任何保证。</p>"
+        },
+        "use": {
+          "title": "3. 允许的使用",
+          "body": "<p>您可以将这些工具用于任何合法目的，无论是个人用途还是职业用途。您不得：</p><ul><li>试图破坏本网站的安全性或可用性。</li><li>使用本服务处理违法内容。</li><li>未经授权复制或再分发本网站的代码。</li></ul>"
+        },
+        "responsibility": {
+          "title": "4. 用户责任",
+          "body": "<p>在根据各工具的结果作出决定之前，您有责任对结果进行核实。例如，手动验证哈希值、在您信任的密码管理器中检查生成的密码，或在发布图片前检查已删除的元数据。</p>"
+        },
+        "ip": {
+          "title": "5. 知识产权",
+          "body": "<p>Cervantic 名称、标志和网站设计归其作者所有。源代码可能以开源许可证的形式在其公开代码仓库中提供；具体条款请查阅该仓库。</p>"
+        },
+        "liability": {
+          "title": "6. 责任限制",
+          "body": "<p>在法律允许的最大范围内，对于因使用或无法使用本服务而产生的任何直接、间接、附带或后果性损害（包括数据丢失），Cervantic 概不负责。</p>"
+        },
+        "changes": {
+          "title": "7. 修改",
+          "body": "<p>我们保留随时修改、暂停或终止任何工具的权利，恕不另行通知。</p>"
+        },
+        "jurisdiction": {
+          "title": "8. 适用法律与管辖",
+          "body": "<p>本条款受西班牙法律管辖。如发生任何争议，双方同意提交用户住所地的法院管辖；如用户并非消费者，则提交马德里的法院管辖。</p>"
+        }
+      }
+    },
+    "cookies": {
+      "title": "Cookie 政策",
+      "intro": "<p>本页面说明 Cervantic 使用了哪些 Cookie 和存储机制。</p>",
+      "sections": {
+        "what": {
+          "title": "1. 什么是 Cookie",
+          "body": "<p>Cookie 是网站存储在您设备上的小文件，用于在多次访问之间记住信息（偏好设置、会话等）。Cervantic 仅使用必不可少的 Cookie。</p>"
+        },
+        "used": {
+          "title": "2. 我们使用的 Cookie",
+          "body": "<ul><li><strong><code>cervantic_lang</code></strong> — 技术性偏好 Cookie。保存您选择的语言，这样每次访问时就无需再次询问。有效期 1 年。不会识别用户身份。</li></ul><p>我们目前不使用跟踪类或广告类 Cookie。</p>"
+        },
+        "thirdParty": {
+          "title": "3. 第三方 Cookie",
+          "body": "<p>Cervantic 目前不会加载任何会设置 Cookie 的第三方脚本。如果将来接入 Google AdSense 或统计分析工具等服务，我们将更新本节内容，并通过横幅提示征求您的同意。</p>"
+        },
+        "manage": {
+          "title": "4. 如何管理 Cookie",
+          "body": "<p>您可以在浏览器设置中删除或阻止 Cookie。如果您阻止 <code>cervantic_lang</code>，网站仍可正常使用，但不会记住您的语言偏好。</p>"
+        },
+        "changes": {
+          "title": "5. 本政策的变更",
+          "body": "<p>如果我们添加新的 Cookie 或第三方服务，将更新本页面以及顶部的日期。</p>"
+        }
+      }
+    }
   }
 }

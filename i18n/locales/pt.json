@@ -46,6 +46,11 @@
       "tagline": "Calcule hashes e verifique integridade",
       "description": "SHA-1, SHA-256, SHA-384 e SHA-512 de texto ou arquivos. Compare com um hash esperado para verificar downloads."
     },
+    "idkun": {
+      "name": "Idkun",
+      "tagline": "Gere identificadores únicos",
+      "description": "UUID v4, UUID v7, UUID NIL, ULID e NanoID. Geração criptograficamente segura no seu navegador."
+    },
     "stapler": {
       "name": "Stapler",
       "tagline": "Una vários PDFs em um",
@@ -985,6 +990,36 @@
     },
     "errors": {
       "noCharset": "Selecione pelo menos um tipo de caractere.",
+      "clipboard": "Não foi possível copiar para a área de transferência."
+    }
+  },
+  "idkun": {
+    "format": "Formato",
+    "count": "Quantos?",
+    "nanoidSize": "Tamanho do NanoID",
+    "uppercase": "Maiúsculas",
+    "hyphens": "Com hifens",
+    "formats": {
+      "uuidv4": "UUID v4 (aleatório)",
+      "uuidv7": "UUID v7 (timestamp + aleatório)",
+      "uuidNil": "UUID NIL (só zeros)",
+      "ulid": "ULID (Crockford Base32)",
+      "nanoid": "NanoID (seguro para URL)"
+    },
+    "about": {
+      "uuidv4": "O UUID padrão mais comum. 122 bits aleatórios. RFC 4122.",
+      "uuidv7": "Combina timestamp e parte aleatória. Ordenável lexicograficamente. RFC 9562 (2024).",
+      "uuidNil": "O UUID nulo, só zeros. Útil como valor padrão ou sentinela.",
+      "ulid": "Universally Unique Lexicographically Sortable Identifier. 26 caracteres em Crockford Base32.",
+      "nanoid": "Identificador curto e popular, seguro para URL. Tamanho configurável."
+    },
+    "actions": {
+      "generate": "Gerar",
+      "copy": "Copiar",
+      "copyAll": "Copiar todos",
+      "copied": "Copiado!"
+    },
+    "errors": {
       "clipboard": "Não foi possível copiar para a área de transferência."
     }
   },
@@ -2514,5 +2549,110 @@
     "privacy": "Privacidade",
     "terms": "Termos",
     "cookies": "Cookies"
+  },
+  "legal": {
+    "lastUpdated": "Última atualização: 15 de maio de 2026",
+    "privacy": {
+      "title": "Política de Privacidade",
+      "intro": "<p>Na Cervantic acreditamos que seus arquivos são seus. Por isso todas as nossas ferramentas rodam <strong>inteiramente no seu navegador</strong>: as imagens, PDFs, textos ou qualquer arquivo que você processar nunca saem do seu dispositivo.</p>",
+      "sections": {
+        "scope": {
+          "title": "1. Abrangência",
+          "body": "<p>Esta política se aplica à Cervantic e a todas as suas ferramentas. Ela descreve quais informações são coletadas quando você visita o site e o que fazemos com elas.</p>"
+        },
+        "data": {
+          "title": "2. Dados que coletamos",
+          "body": "<p>Não temos um servidor que receba seus arquivos. As ferramentas (Mochi, Metaimg, Createpass, Hashy etc.) processam os dados diretamente no seu navegador usando APIs nativas (Canvas, Web Crypto etc.). Por isso:</p><ul><li><strong>Não coletamos</strong> os arquivos que você processa, o conteúdo deles nem os resultados.</li><li><strong>Não há contas de usuário</strong>, senhas nem perfis.</li><li>O servidor da Cervantic apenas entrega os arquivos estáticos do site (HTML, CSS, JS).</li></ul><p>A única coisa armazenada está descrita na seção de cookies.</p>"
+        },
+        "cookies": {
+          "title": "3. Cookies e armazenamento local",
+          "body": "<p>Usamos um único cookie técnico chamado <code>cervantic_lang</code> para lembrar sua preferência de idioma. Ele não identifica o usuário e não é compartilhado com terceiros.</p><p>Mais detalhes na <a href='/cookies'>política de cookies</a>.</p>"
+        },
+        "tracking": {
+          "title": "4. Análise e publicidade",
+          "body": "<p>No momento não usamos ferramentas de análise nem exibimos publicidade. Se no futuro integrarmos serviços como o Google AdSense ou um provedor de análise, esta política será atualizada para refletir isso e seu consentimento será solicitado quando a lei exigir (RGPD/UE).</p>"
+        },
+        "gdpr": {
+          "title": "5. Seus direitos (RGPD)",
+          "body": "<p>Como não armazenamos dados pessoais identificáveis em nossos servidores, a maioria dos direitos do RGPD (acesso, retificação, exclusão, portabilidade) não se aplica, porque não há dados aos quais aplicá-los.</p><p>Mesmo assim, você pode exercer qualquer direito entrando em contato pelo endereço indicado no final desta política.</p>"
+        },
+        "children": {
+          "title": "6. Crianças",
+          "body": "<p>O site não é direcionado a menores de 14 anos. Não coletamos intencionalmente dados de menores.</p>"
+        },
+        "changes": {
+          "title": "7. Alterações nesta política",
+          "body": "<p>Podemos atualizar esta política ao adicionar novos recursos ou por motivos legais. A data da última atualização aparece no cabeçalho do documento.</p>"
+        },
+        "contact": {
+          "title": "8. Contato",
+          "body": "<p>Para qualquer dúvida sobre privacidade: <a href='mailto:info&#64;cervantic.com'>info&#64;cervantic.com</a>.</p>"
+        }
+      }
+    },
+    "terms": {
+      "title": "Termos de Uso",
+      "intro": "<p>Bem-vindo à Cervantic. Ao usar este site, você aceita as condições descritas abaixo. Se não concordar, por favor não use o serviço.</p>",
+      "sections": {
+        "acceptance": {
+          "title": "1. Aceitação",
+          "body": "<p>Acessar e usar a Cervantic implica a aceitação integral destes termos. Eles podem ser atualizados a qualquer momento; o uso continuado após as alterações implica sua aceitação.</p>"
+        },
+        "service": {
+          "title": "2. Descrição do serviço",
+          "body": "<p>A Cervantic oferece um conjunto de utilitários que rodam inteiramente no seu navegador (processamento local). O serviço é fornecido <strong>gratuitamente e “no estado em que se encontra”</strong>, sem garantias de disponibilidade, precisão ou adequação a uma finalidade específica.</p>"
+        },
+        "use": {
+          "title": "3. Uso permitido",
+          "body": "<p>Você pode usar as ferramentas para qualquer finalidade lícita, pessoal ou profissional. Você não pode:</p><ul><li>Tentar comprometer a segurança ou a disponibilidade do site.</li><li>Usar o serviço para processar conteúdo ilegal.</li><li>Copiar ou redistribuir o código do site sem autorização.</li></ul>"
+        },
+        "responsibility": {
+          "title": "4. Responsabilidade do usuário",
+          "body": "<p>Você é responsável por validar os resultados de cada ferramenta antes de tomar decisões com base neles. Por exemplo, conferir um hash manualmente, verificar uma senha gerada em um gerenciador confiável ou revisar os metadados removidos antes de publicar uma imagem.</p>"
+        },
+        "ip": {
+          "title": "5. Propriedade intelectual",
+          "body": "<p>O nome, o logotipo e o design do site Cervantic são propriedade do seu autor. O código-fonte pode estar disponível sob uma licença aberta no seu repositório público; consulte o repositório para os termos exatos.</p>"
+        },
+        "liability": {
+          "title": "6. Limitação de responsabilidade",
+          "body": "<p>Na máxima extensão permitida por lei, a Cervantic não será responsável por danos diretos, indiretos, incidentais ou consequenciais decorrentes do uso ou da impossibilidade de uso do serviço, incluindo a perda de dados.</p>"
+        },
+        "changes": {
+          "title": "7. Modificações",
+          "body": "<p>Reservamo-nos o direito de modificar, suspender ou descontinuar qualquer ferramenta a qualquer momento, sem aviso prévio.</p>"
+        },
+        "jurisdiction": {
+          "title": "8. Lei aplicável e foro",
+          "body": "<p>Estes termos são regidos pela lei espanhola. Para qualquer controvérsia, as partes se submetem aos juízos e tribunais do domicílio do usuário ou, se o usuário não for consumidor, aos de Madri.</p>"
+        }
+      }
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "intro": "<p>Esta página descreve quais cookies e mecanismos de armazenamento a Cervantic utiliza.</p>",
+      "sections": {
+        "what": {
+          "title": "1. O que são cookies",
+          "body": "<p>Cookies são pequenos arquivos que um site armazena no seu dispositivo para lembrar informações entre visitas (preferências, sessão etc.). A Cervantic usa o mínimo indispensável.</p>"
+        },
+        "used": {
+          "title": "2. Cookies que usamos",
+          "body": "<ul><li><strong><code>cervantic_lang</code></strong> — cookie técnico de preferência. Armazena o idioma escolhido para não perguntarmos a cada visita. Expira em 1 ano. Não identifica o usuário.</li></ul><p>No momento não usamos cookies de rastreamento nem de publicidade.</p>"
+        },
+        "thirdParty": {
+          "title": "3. Cookies de terceiros",
+          "body": "<p>Atualmente a Cervantic não carrega scripts de terceiros que instalem cookies. Se no futuro integrarmos serviços como o Google AdSense ou uma ferramenta de análise, esta seção será atualizada e seu consentimento será solicitado por meio de um banner.</p>"
+        },
+        "manage": {
+          "title": "4. Como gerenciar os cookies",
+          "body": "<p>Você pode excluir ou bloquear cookies nas configurações do seu navegador. Se bloquear <code>cervantic_lang</code>, o site continuará funcionando, mas não lembrará sua preferência de idioma.</p>"
+        },
+        "changes": {
+          "title": "5. Alterações nesta política",
+          "body": "<p>Se adicionarmos novos cookies ou serviços de terceiros, atualizaremos esta página e a data do cabeçalho.</p>"
+        }
+      }
+    }
   }
 }

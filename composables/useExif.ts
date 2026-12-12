@@ -237,15 +237,14 @@ export const useExif = () => {
     if (!isJpeg(file)) throw new Error('not-jpeg')
     const dataUrl = await fileToDataUrl(file)
 
-    const exifObj: Record<ExifIfdName, Record<number, unknown>> & {
-      thumbnail: string | null
-    } = {
+    // No `thumbnail` key: piexif then writes no thumbnail, and with it skips
+    // the 1st IFD entirely.
+    const exifObj: Record<ExifIfdName, Record<number, unknown>> = {
       '0th': {},
       Exif: {},
       GPS: {},
       Interop: {},
       '1st': {},
-      thumbnail: null,
     }
 
     for (const tag of tags) {
